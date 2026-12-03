@@ -40,6 +40,7 @@ jobs:
           git add monitoring/maaritsa/state.json
           if ! git diff --cached --quiet; then
             git commit -m 'chore: update Maaritsa public-register monitoring state [skip ci]'
+            git pull --rebase origin main
             git push
           fi
       - name: Teavita uutest leidudest või kontrolli tervise muutusest
