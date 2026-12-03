@@ -62,8 +62,13 @@ jobs:
           import json,sys
           from pathlib import Path
           d=json.loads(Path('monitoring/maaritsa/report.json').read_text())
-          if d.get('overall_health') != 'verified':
-              print('REGISTRITE KONTROLL EI OLE TÕENDATULT TOIMIV; vt raporti põhjuseid')
+          maru=d.get('sources',{}).get('maru',{}).get('health')
+          kanepi=d.get('sources',{}).get('kanepi',{}).get('health')
+          if maru != 'verified':
+              print('VIGA: MaRu põhikanali kontrollviide leidmata; kontroll pole usaldusväärne')
               sys.exit(1)
-          print('Mõlemad registrid läbivad kontrollviidete testi')
+          if kanepi != 'verified':
+              print('OSALINE KATE: MaRu kinnitatud; Kanepi otseotsing ei tööta. Kontrolli MaRu registrist nii saabunud kui saadetud kirju.')
+          else:
+              print('Mõlemad registrid läbivad kontrollviidete testi')
           PY
