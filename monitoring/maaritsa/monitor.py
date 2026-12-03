@@ -29,14 +29,14 @@ def relevant(value):
 
 def get(session, method, url, **kwargs):
     last = None
-    for attempt in range(3):
+    for attempt in range(2):
         try:
-            r = session.request(method, url, timeout=(12, 35), **kwargs)
+            r = session.request(method, url, timeout=(8, 15), **kwargs)
             r.raise_for_status()
             return r
         except requests.RequestException as e:
             last = e
-            if attempt < 2:
+            if attempt < 1:
                 time.sleep(2 * (attempt + 1))
     raise RuntimeError(f"{method} {url}: {type(last).__name__}: {last}")
 
