@@ -1,6 +1,6 @@
 {
   "health": {
-    "kanepi": "control_not_found",
+    "kanepi": "blocked_antibot",
     "maru": "verified"
   },
   "seen": {
@@ -64,5 +64,7 @@
       "https://adr.envir.ee/et/document.html?id=f945952b-8c6e-45f2-b6ee-d1b37ea1d2be",
       "https://adr.envir.ee/et/document.html?id=fc50ce5a-bf9b-4084-a323-e6a6792d32da"
     ]
-  }
+  },
+  "last_checked_utc": "2026-12-03T15:28:26+00:00",
+  "overall_health": "partial_verified"
 }
