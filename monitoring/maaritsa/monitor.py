@@ -43,7 +43,7 @@ def get(session, method, url, **kwargs):
 
 def kanepi(session):
     endpoint = "https://adr.novian.ee/kanepi_vald/kiirotsing"
-    found, links, errors, answered, preview = set(), {}, [], 0, []
+    found, links, errors, answered, preview, blocked = set(), {}, [], 0, [], False
     for query in ("7-6/2026/139", "Maaritsa", "Kiriku tee 5", "28401:001:0376"):
         try:
             r = get(session, "POST", endpoint, data={"input": query, "pageNumber": "1"},
@@ -54,6 +54,10 @@ def kanepi(session):
             for tag in soup(("script", "style", "noscript")):
                 tag.decompose()
             visible = normalize(soup.get_text(" ", strip=True))
+            if "Anubis" in visible or "Kontrollime, et sa ei ole bott" in visible:
+                blocked = True
+                preview.append({"query":query,"block":"Anubis anti-bot challenge"})
+                continue
             preview.append({"query": query, "first_chars": visible[:300]})
             answered += 1
             for control in CONTROLS["kanepi"]:
@@ -66,7 +70,7 @@ def kanepi(session):
                     links[url] = {"url": url, "title": title[:160]}
         except Exception as e:
             errors.append(f"{query}: {type(e).__name__} {e}"[:320])
-    return {"health": "verified" if found else ("control_not_found" if answered else "request_failed"),
+    return {"health": "verified" if found else ("blocked_antibot" if blocked else ("control_not_found" if answered else "request_failed")),
             "controls": sorted(found), "answered": answered, "links": list(links.values())[:90],
             "errors": errors, "preview": preview}
 
@@ -86,6 +90,14 @@ def find_org(data):
             if k in c and str(c[k]).isdigit():
                 return str(c[k])
     return None
+
+
+def relevant_maru(row):
+    title = normalize(row.get("title") or row.get("name")).casefold()
+    raw = json.dumps(row, ensure_ascii=False).casefold()
+    return ("28401:001:0376" in raw or
+            ("kiriku tee 5" in title and ("kanepi" in title or "maaritsa" in title)) or
+            ("maaritsa" in title and any(k in title for k in ("kirik", "maareform", "issandamuutmise"))))
 
 
 def maru(session):
@@ -113,13 +125,14 @@ def maru(session):
                 for control in CONTROLS["maru"]:
                     if control in text:
                         found.add(control)
-                if relevant(text):
+                if relevant_maru(row):
                     docid = row.get("id") or row.get("guid") or row.get("documentId")
                     if docid:
                         url = f"{base}/et/document.html?id={docid}"
                         links[url] = {"url": url,
                                       "title": normalize(row.get("title") or row.get("name"))[:160],
-                                      "number": normalize(row.get("registrationNumber") or row.get("number"))[:80]}
+                                      "number": normalize(row.get("registrationNumber") or row.get("regNumber") or row.get("number"))[:80],
+                                      "date": normalize(row.get("registeredAt") or row.get("registrationDate") or row.get("date"))[:40]}
         except Exception as e:
             errors.append(f"{query}: {type(e).__name__} {e}"[:320])
     return {"health": "verified" if found else ("control_not_found" if answered else "request_failed"),
@@ -158,9 +171,10 @@ def main():
                 events.append({"kind": "new_documents", "source": key,
                                "documents": [x for x in info["links"] if x["url"] in newly_seen]})
             future["seen"][key] = sorted(urls | previous)
-    good = all(x["health"] == "verified" for x in sources.values())
+    good = sources["maru"]["health"] == "verified" and sources["kanepi"]["health"] == "verified"
+    partial = sources["maru"]["health"] == "verified" and not good
     report = {"time_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-              "overall_health": "verified" if good else "unverified",
+              "overall_health": "verified" if good else ("partial_verified" if partial else "unverified"),
               "sources": sources, "events": events}
     REPORT.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n")
     STATE.write_text(json.dumps(future, indent=2, ensure_ascii=False) + "\n")
@@ -171,7 +185,7 @@ def main():
             out.write("## Maaritsa registrikontroll\n\n")
             for name, info in sources.items():
                 out.write(f"- **{name}**: {info['health']}; controls: {', '.join(info.get('controls', [])) or 'none'}\n")
-            out.write(f"\n**Overall:** {'VERIFIED' if good else 'UNVERIFIED'}\n")
+            out.write(f"\n**Overall:** {'VERIFIED' if good else ('PARTIAL VERIFIED (MaRu)' if partial else 'UNVERIFIED')}\n")
     return 0
 
 
