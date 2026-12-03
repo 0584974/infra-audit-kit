@@ -132,8 +132,8 @@ def maru(session):
                         url = f"{base}/et/document.html?id={docid}"
                         links[url] = {"url": url,
                                       "title": normalize(row.get("title") or row.get("name"))[:160],
-                                      "number": normalize(row.get("registrationNumber") or row.get("regNumber") or row.get("number"))[:80],
-                                      "date": normalize(row.get("registeredAt") or row.get("registrationDate") or row.get("date"))[:40]}
+                                      "number": normalize(row.get("regCode") or row.get("registrationNumber") or row.get("regNumber") or row.get("number"))[:80],
+                                      "date": normalize(row.get("regDate") or row.get("registeredAt") or row.get("registrationDate") or row.get("date"))[:40]}
         except Exception as e:
             errors.append(f"{query}: {type(e).__name__} {e}"[:320])
     return {"health": "verified" if found else ("control_not_found" if answered else "request_failed"),
