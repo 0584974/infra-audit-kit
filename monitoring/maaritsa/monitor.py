@@ -97,7 +97,7 @@ def relevant_maru(row):
     raw = json.dumps(row, ensure_ascii=False).casefold()
     return ("28401:001:0376" in raw or
             ("kiriku tee 5" in title and ("kanepi" in title or "maaritsa" in title)) or
-            ("maaritsa" in title and any(k in title for k in ("kirik", "maareform", "issandamuutmise"))))
+            ("maaritsa" in title and ("issandamuutmise" in title or "õigeusu kirik" in title or ("maareform" in title and "kiriku tee 5" in title))))
 
 
 def maru(session):
@@ -106,7 +106,7 @@ def maru(session):
     org = find_org(opts)
     if not org:
         return {"health": "request_failed", "errors": ["Maa- ja Ruumiamet orgId not found"], "preview": str(opts)[:400]}
-    found, links, errors, answered, preview = set(), {}, [], 0, []
+    found, links, errors, answered, preview, keys = set(), {}, [], 0, [], set()
     for query in ("Kiriku tee 5", "Maaritsa", "6-8/25/4159"):
         try:
             r = get(session, "GET", base + "/api/v1/documents.json",
@@ -126,6 +126,7 @@ def maru(session):
                     if control in text:
                         found.add(control)
                 if relevant_maru(row):
+                    keys.update(row.keys())
                     docid = row.get("id") or row.get("guid") or row.get("documentId")
                     if docid:
                         url = f"{base}/et/document.html?id={docid}"
@@ -137,7 +138,7 @@ def maru(session):
             errors.append(f"{query}: {type(e).__name__} {e}"[:320])
     return {"health": "verified" if found else ("control_not_found" if answered else "request_failed"),
             "orgId": org, "controls": sorted(found), "answered": answered,
-            "links": list(links.values())[:100], "errors": errors, "preview": preview}
+            "links": list(links.values())[:100], "errors": errors, "preview": preview, "sample_field_names": sorted(keys)}
 
 
 def main():
