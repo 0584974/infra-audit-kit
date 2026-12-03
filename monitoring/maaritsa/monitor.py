@@ -177,6 +177,8 @@ def main():
     report = {"time_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
               "overall_health": "verified" if good else ("partial_verified" if partial else "unverified"),
               "sources": sources, "events": events}
+    future["last_checked_utc"] = report["time_utc"]
+    future["overall_health"] = report["overall_health"]
     REPORT.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n")
     STATE.write_text(json.dumps(future, indent=2, ensure_ascii=False) + "\n")
     print(json.dumps(report, indent=2, ensure_ascii=False)[:12000])
