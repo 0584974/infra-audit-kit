@@ -24,6 +24,7 @@
       "https://adr.envir.ee/et/document.html?id=4b4eaa99-e8f5-4308-b47c-9cd155f42b4c",
       "https://adr.envir.ee/et/document.html?id=4f72dfe0-6f6d-4afd-8d32-6e82a294b28b",
       "https://adr.envir.ee/et/document.html?id=504c0ca8-64ca-403d-82f4-e9ab6c3a8aec",
+      "https://adr.envir.ee/et/document.html?id=5167eb1e-66f5-406e-bc6d-85c9be017bfc",
       "https://adr.envir.ee/et/document.html?id=52fce087-e008-40f7-82d8-fb631021bc45",
       "https://adr.envir.ee/et/document.html?id=55d2c05e-2e45-43ef-b376-e76927e73305",
       "https://adr.envir.ee/et/document.html?id=59cc4375-1bd0-453b-a592-d910d4ae84ad",
@@ -65,6 +66,6 @@
       "https://adr.envir.ee/et/document.html?id=fc50ce5a-bf9b-4084-a323-e6a6792d32da"
     ]
   },
-  "last_checked_utc": "2026-12-04T15:52:33+00:00",
+  "last_checked_utc": "2026-12-07T20:43:45+00:00",
   "overall_health": "partial_verified"
 }
