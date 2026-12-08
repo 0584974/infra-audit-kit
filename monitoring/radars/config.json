@@ -253,28 +253,76 @@
     "title": "Bibliotheca Antiqua – Aquino Thomas, kloostrid, liturgia ja Liivimaa",
     "sources": [
       {
-        "id": "catawiki_aquinas",
+        "id": "zvab_aquinas_inkunaablid",
         "kind": "property_page",
-        "url": "https://www.catawiki.com/en/x/537201-latin-incunabula-early-printing-book",
-        "host": "catawiki.com",
-        "path_regex": "^/(en|fr|de|it)/l/[0-9]+[-/]",
-        "require": "aquin|aquino|thoma|tommaso|summa theolog"
+        "url": "https://www.zvab.com/servlet/SearchResults?an=Thomas%20Aquinas&yrl=1450&yrh=1500&sortby=1&ds=50",
+        "host": "zvab.com",
+        "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
       },
       {
-        "id": "catawiki_ordud",
+        "id": "zvab_aquinas_varatrukid",
         "kind": "property_page",
-        "url": "https://www.catawiki.com/en/x/198149-incunabula-early-printing-book",
-        "host": "catawiki.com",
-        "path_regex": "^/(en|fr|de|it)/l/[0-9]+[-/]",
-        "require": "dominic|franciscan|cisterc|benedict|monastic|missal|breviari|liturg|ordo|rigens|teutonic"
+        "url": "https://www.zvab.com/servlet/SearchResults?an=Thomas%20Aquinas&yrl=1501&yrh=1550&sortby=1&ds=50",
+        "host": "zvab.com",
+        "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
       },
       {
-        "id": "drouot_liturgia",
+        "id": "zvab_missaalid",
         "kind": "property_page",
-        "url": "https://drouot.com/en/c/765/religious-books",
-        "host": "drouot.com",
-        "path_regex": "^/(en|fr|de|it)/l/[0-9]+[-/]",
-        "require": "missal|missel|breviari|bréviaire|ritual|liturg|processional|monastic|antiphon|graduale|ceremonial"
+        "url": "https://www.zvab.com/servlet/SearchResults?tn=Missale%20Romanum&yrl=1450&yrh=1800&sortby=1&ds=50",
+        "host": "zvab.com",
+        "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+      },
+      {
+        "id": "zvab_kloostri_breviaarid",
+        "kind": "property_page",
+        "url": "https://www.zvab.com/servlet/SearchResults?tn=Breviarium%20Monasticum&yrl=1450&yrh=1800&sortby=1&ds=50",
+        "host": "zvab.com",
+        "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+      },
+      {
+        "id": "zvab_ordureeglid",
+        "kind": "property_page",
+        "url": "https://www.zvab.com/servlet/SearchResults?tn=Regula%20Sancti%20Benedicti&yrl=1450&yrh=1800&sortby=1&ds=50",
+        "host": "zvab.com",
+        "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+      },
+      {
+        "id": "zvab_liivimaa_riia",
+        "kind": "property_page",
+        "url": "https://www.zvab.com/servlet/SearchResults?kn=Breviarium%20Rigense&yrl=1450&yrh=1524&sortby=1&ds=50",
+        "host": "zvab.com",
+        "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+      },
+      {
+        "id": "zvab_saksa_ordu",
+        "kind": "property_page",
+        "url": "https://www.zvab.com/servlet/SearchResults?kn=Dominorum%20Teutonicorum&yrl=1450&yrh=1524&sortby=1&ds=50",
+        "host": "zvab.com",
+        "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+      },
+      {
+        "id": "zvab_idakiriku_teenistus",
+        "kind": "property_page",
+        "url": "https://www.zvab.com/servlet/SearchResults?tn=Euchologion&yrl=1450&yrh=1800&sortby=1&ds=50",
+        "host": "zvab.com",
+        "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+      },
+      {
+        "id": "zvab_dorpat_viljandi",
+        "kind": "property_page",
+        "url": "https://www.zvab.com/servlet/SearchResults?kn=Dorpat%20Fellin&yrl=1450&yrh=1524&sortby=1&ds=50",
+        "host": "zvab.com",
+        "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
       },
       {
         "id": "aquinas_1496_abe",
