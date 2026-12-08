@@ -321,7 +321,7 @@
         "url": "https://www.zvab.com/servlet/SearchResults?tn=Sluzhebnik&yrl=1450&yrh=1800&sortby=1&ds=50",
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
-        "require": "(?:sluzhebnik|služebnik|sluzebnik|служебник|euchologion|liturgikon)",
+        "require": "^(?!.*(?:editions of|history of|magazine|zeitschriften|study of|bibliograph|softcover|modern))(?:.*(?:sluzhebnik|služebnik|sluzebnik|служебник|euchologion|liturgikon))",
         "allow_empty": true
       },
       {
