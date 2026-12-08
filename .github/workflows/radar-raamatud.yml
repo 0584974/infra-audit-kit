@@ -1,0 +1,99 @@
+name: Bibliotheca Antiqua raamaturadar
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/radar-raamatud.yml'
+      - 'monitoring/radars/runner.py'
+      - 'monitoring/radars/config.json'
+  schedule:
+    - cron: '05 9 * * *'
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: radar-raamatud
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install source parsers
+        run: pip install 'requests>=2.31,<3' 'beautifulsoup4>=4.12,<5'
+      - name: Compile program and validate JSON configuration
+        run: |
+          python -m py_compile monitoring/radars/runner.py
+          python -m json.tool monitoring/radars/config.json > /dev/null
+      - name: Check book auctions and antiquarian sources
+        id: scan
+        continue-on-error: true
+        run: python monitoring/radars/runner.py raamatud
+      - name: Upload source report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bibliotheca-antiqua-report
+          path: monitoring/radars/report.json
+          retention-days: 30
+          if-no-files-found: warn
+      - name: Persist radar state safely with concurrent writers
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          statefile="monitoring/radars/state/raamatud.json"
+          cp "$statefile" /tmp/radar-current-state.json
+          for attempt in 1 2 3 4 5 6 7 8; do
+            git fetch origin main
+            git reset --hard origin/main
+            mkdir -p monitoring/radars/state
+            cp /tmp/radar-current-state.json "$statefile"
+            git add "$statefile"
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'chore: Bibliotheca Antiqua heartbeat [skip ci]'
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 2
+          done
+          echo 'State write failed after eight attempts'
+          exit 1
+      - name: Create issue only for fresh leads or source health changes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          d=json.loads(Path('monitoring/radars/report.json').read_text())
+          findings=d.get('new',[])[:12]
+          alerts=d.get('health_alerts',[])
+          first=d.get('first_run')
+          if not (findings or alerts or first):
+              print('No fresh leads / no new errors')
+          else:
+              lines=[f"Checked: {d['time_utc']}; source coverage: {d['overall_health']}.", '']
+              if first:
+                  lines+=['Initial run only: known catalogues were saved as baseline; none are automatically new.', '']
+                  lines+=['Source health:']+[f"- {s['source']}: {s['status']} ({s.get('records',s.get('error',''))})" for s in d['source_checks']]
+              if findings:
+                  lines+=['New book-listing candidates; verify original edition, year, complete volume and live availability:']
+                  lines += [f"- [{x['title']}]({x['url']}) — {x['source']}" for x in findings]
+              if alerts:
+                  lines+=['New source failure(s):']+[f"- {e['source']}: {e['error']}" for e in alerts]
+              lines+=['','Search-index appearance is not proof of listing publication date or current availability. Full report: latest workflow artifact.']
+              title=f"{d['title']}: "+('esmakontroll' if first else 'uued kandidaadid' if findings else 'allika tõrge')
+              subprocess.run(['gh','issue','create','--title',title[:125],'--body','\n'.join(lines)],check=True)
+          PY
+      - name: Require at least one successful query
+        run: |
+          python - <<'PY'
+          import json,sys
+          from pathlib import Path
+          d=json.loads(Path('monitoring/radars/report.json').read_text())
+          if d['overall_health']=='failed':
+              sys.exit('All external source checks failed')
+          print('Book radar: '+d['overall_health'])
+          PY
