@@ -1,0 +1,24 @@
+{
+  "initialized": true,
+  "last_checked_utc": "2026-12-08T16:17:55+00:00",
+  "overall_health": "partial_verified",
+  "source_health": {
+    "catawiki_aquinas": "failed",
+    "catawiki_ordud": "failed",
+    "drouot_liturgia": "failed",
+    "aquinas_1496_abe": "verified",
+    "aquinas_1496_catawiki": "verified",
+    "aquinas_early_zvab": "verified",
+    "aquinas_postincunable": "verified",
+    "ordureeglid": "verified",
+    "breviaarid_zvab": "verified",
+    "missaalid_drouot": "verified",
+    "liturgilised_rituaalid": "verified",
+    "oigeusu_raamatud": "verified",
+    "saksa_ordu_breviaar": "verified",
+    "saksa_ordu_missaal": "verified",
+    "liivimaa_riia_breviaar": "verified",
+    "tartu_viljandi_provenients": "verified"
+  },
+  "seen": {}
+}
