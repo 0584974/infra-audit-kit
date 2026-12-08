@@ -1,0 +1,215 @@
+{
+  "initialized": true,
+  "last_checked_utc": "2026-12-08T12:29:49+00:00",
+  "overall_health": "verified",
+  "source_health": {
+    "eesti_ajaloolised_bing": "verified",
+    "katerini_greece_bing": "verified",
+    "athens_greece_bing": "verified",
+    "us_river_condo_bing": "verified",
+    "italy_historic_bing": "verified",
+    "greece_historic_news": "verified"
+  },
+  "seen": {
+    "https://en.wikipedia.org/wiki/Katerini": {
+      "title": "Katerini - Wikipedia",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "katerini_greece_bing"
+    },
+    "https://www.tripadvisor.com/Attractions-g189470-Activities-Katerini_Pieria_Region_Central_Macedonia.html": {
+      "title": "THE 15 BEST Things to Do in Katerini (2026) - Tripadvisor",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "katerini_greece_bing"
+    },
+    "https://www.visitgreece.gr/mainland/macedonia/katerini": {
+      "title": "Katerini - Visit Greece",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "katerini_greece_bing"
+    },
+    "https://katerini.gr/": {
+      "title": "ΔΗΜΟΣ ΚΑΤΕΡΙΝΗΣ – Municipality of Katerini",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "katerini_greece_bing"
+    },
+    "https://www.tripadvisor.co.uk/Attractions-g189470-Activities-Katerini_Pieria_Region_Central_Macedonia.html": {
+      "title": "THE 10 BEST Things to Do in Katerini (2026) - Tripadvisor",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "katerini_greece_bing"
+    },
+    "https://www.tripadvisor.com/Tourism-g189470-Katerini_Pieria_Region_Central_Macedonia-Vacations.html": {
+      "title": "Katerini, Greece: All You Must Know Before You Go (2026) - Tripadvisor",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "katerini_greece_bing"
+    },
+    "https://fr.wikipedia.org/wiki/Kater%C3%ADni": {
+      "title": "Kateríni — Wikipédia",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "katerini_greece_bing"
+    },
+    "https://www.visitgreece.gr/el/mainland/macedonia/katerini": {
+      "title": "Κατερίνη - Visit Greece",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "katerini_greece_bing"
+    },
+    "https://www.greecetravel.com/macedonia/katerini": {
+      "title": "Katerini and the Mount Olympus Coast - Greece Travel",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "katerini_greece_bing"
+    },
+    "https://www.discovergreece.com/macedonia/katerini-platamonas-litohoro": {
+      "title": "Katerini | Holidays in Macedonia | Discover Greece",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "katerini_greece_bing"
+    },
+    "https://en.wikipedia.org/wiki/Athens": {
+      "title": "Athens - Wikipedia",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "athens_greece_bing"
+    },
+    "https://www.britannica.com/place/Athens": {
+      "title": "Athens | History, Population, Landmarks, & Facts | Britannica",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "athens_greece_bing"
+    },
+    "https://www.accgov.com/": {
+      "title": "Athens-Clarke County, GA - Official Website | Official Website",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "athens_greece_bing"
+    },
+    "https://www.onlineathens.com/": {
+      "title": "Online Athens: Local News, Politics & Sports in Athens, GA",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "athens_greece_bing"
+    },
+    "https://www.athenstech.edu/": {
+      "title": "Home - Athens Technical College",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "athens_greece_bing"
+    },
+    "https://www.visitathensga.com/things-to-do": {
+      "title": "Things To Do in Athens, GA - Top Attractions & Activities",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "athens_greece_bing"
+    },
+    "https://www.visitathensga.com/": {
+      "title": "Athens, Georgia | Hotels, Restaurants, Events & Things To Do",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "athens_greece_bing"
+    },
+    "https://www.worldhistory.org/Athens": {
+      "title": "Athens - World History Encyclopedia",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "athens_greece_bing"
+    },
+    "https://www.thisisathens.org/": {
+      "title": "This is Athens | The Official Athens Guide",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "athens_greece_bing"
+    },
+    "https://en.wikipedia.org/wiki/History_of_Athens": {
+      "title": "History of Athens - Wikipedia",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "athens_greece_bing"
+    },
+    "https://en.wikipedia.org/wiki/United_States": {
+      "title": "United States - Wikipedia",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "us_river_condo_bing"
+    },
+    "https://www.usa.gov/": {
+      "title": "Making government services easier to find | USAGov",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "us_river_condo_bing"
+    },
+    "https://www.usatoday.com/": {
+      "title": "USA TODAY - Breaking News and Latest News Today",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "us_river_condo_bing"
+    },
+    "https://www.usajobs.gov/": {
+      "title": "USAJOBS - The Federal Government's Official Jobs Site",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "us_river_condo_bing"
+    },
+    "https://ontheworldmap.com/usa": {
+      "title": "USA Map | Maps of the United States of America",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "us_river_condo_bing"
+    },
+    "https://www.google.us/": {
+      "title": "Google",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "us_river_condo_bing"
+    },
+    "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States": {
+      "title": "List of states and territories of the United States - Wikipedia",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "us_river_condo_bing"
+    },
+    "https://www.britannica.com/facts/United-States": {
+      "title": "United States Facts | Britannica",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "us_river_condo_bing"
+    },
+    "https://fr.wikipedia.org/wiki/%C3%89tats-Unis": {
+      "title": "États-Unis — Wikipédia",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "us_river_condo_bing"
+    },
+    "https://www.usa.gov/about-the-us": {
+      "title": "The U.S. and its government - USAGov",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "us_river_condo_bing"
+    },
+    "https://en.wikipedia.org/wiki/Convent": {
+      "title": "Convent - Wikipedia",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://www.merriam-webster.com/dictionary/convent": {
+      "title": "CONVENT Definition & Meaning - Merriam-Webster",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://www.britannica.com/topic/convent": {
+      "title": "Convent | religion | Britannica",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://www.vocabulary.com/dictionary/convent": {
+      "title": "Convent - Definition, Meaning & Synonyms | Vocabulary.com",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://www.dictionary.com/browse/convent": {
+      "title": "CONVENT Definition & Meaning | Dictionary.com",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://www.thefreedictionary.com/convent": {
+      "title": "Convent - definition of convent by The Free Dictionary",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://dictionary.cambridge.org/dictionary/english/convent": {
+      "title": "CONVENT | English meaning - Cambridge Dictionary",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://dictionary.cambridge.org/us/dictionary/english/convent": {
+      "title": "CONVENT | definition in the Cambridge English Dictionary",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://www.etymonline.com/word/convent": {
+      "title": "Convent - Etymology, Origin & Meaning - Etymonline",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://www.merriam-webster.com/simple/convent": {
+      "title": "CONVENT Simple Definition - Merriam-Webster",
+      "last_seen": "2026-12-08T12:29:49+00:00",
+      "source": "italy_historic_bing"
+    }
+  }
+}
