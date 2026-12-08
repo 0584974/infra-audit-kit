@@ -134,6 +134,85 @@ def official_notices(session,source):
             title=next((fields[k] for k in ('pealkiri','title','nimetus') if k in fields),text[:130])
             link=next((fields[k] for k in ('url','link','uri','veebiaadress') if k in fields),'')
             if not link.startswith('http'):link=url  # Known official category URI, not invented item URL
+            # The XML often has no human-readable title. Use its actual type and notice number.
+            if title==text[:130] or re.match(r'^\\d+\\s+\\d+',title):
+                match=re.search(r'/(\\d{6,})/?
+            key=source['id']+':'+(number or hashlib.sha256(text.encode()).hexdigest()[:20])
+            rec['key']=key
+            results[key]=rec
+    return list(results.values())[:150],{'result_count':len(results)}
+
+HANDLERS={'rss':rss,'property_page':property_page,'maru_pdr':maru_pdr,'official_notices':official_notices}
+
+def run(radar,session,before):
+    now=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+    results=[]
+    new=[]
+    alerts=[]
+    seen=dict(before.get('seen',{}))
+    old_health=before.get('source_health',{})
+    health={}
+    for src in CONFIG[radar]['sources']:
+        sid=src['id']
+        try:
+            records,detail=HANDLERS[src['kind']](session,src)
+            health[sid]='verified'
+            count=0
+            for rec in records:
+                key=rec.get('key') or rec.get('url')
+                if not key:continue
+                count+=1
+                if before.get('initialized') and old_health.get(sid)=='verified' and key not in seen:
+                    new.append(rec)
+                seen[key]={'title':rec['title'],'last_seen':now,'source':sid}
+            results.append({'source':sid,'status':'verified','records':count,**detail})
+        except Exception as e:
+            health[sid]='failed'
+            results.append({'source':sid,'status':'failed','error':f'{type(e).__name__}: {e}'[:300]})
+            if before.get('initialized') and old_health.get(sid)!='failed':
+                alerts.append({'source':sid,'error':str(e)[:200]})
+    overall=('verified' if all(x['status']=='verified' for x in results) else
+             'partial_verified' if any(x['status']=='verified' for x in results) else 'failed')
+    if before.get('initialized') and overall=='failed' and before.get('overall_health')!='failed':
+        alerts.append({'source':'all','error':'All external sources failed'})
+    if len(seen)>2500:
+        seen=dict(sorted(seen.items(),key=lambda x:x[1].get('last_seen',''),reverse=True)[:2500])
+    state={'initialized':True,'last_checked_utc':now,'overall_health':overall,'source_health':health,'seen':seen}
+    report={'radar':radar,'title':CONFIG[radar]['title'],'time_utc':now,
+            'overall_health':overall,'source_checks':results,
+            'new_count':len(new),'new':new[:20],'health_alerts':alerts,
+            'first_run':not before.get('initialized',False)}
+    return report,state
+
+def main():
+    radar=sys.argv[1] if len(sys.argv)>1 else ''
+    if radar not in CONFIG:
+        print('Valid radars: '+', '.join(CONFIG),file=sys.stderr)
+        return 2
+    path=BASE/'state'/(radar+'.json')
+    path.parent.mkdir(exist_ok=True)
+    before=json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}
+    session=requests.Session()
+    session.headers.update({'User-Agent':'PublicPropertyRadar/1.0','Accept-Language':'et,en;q=0.8'})
+    report,state=run(radar,session,before)
+    (BASE/'report.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+    path.write_text(json.dumps(state,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+    print(json.dumps({k:v for k,v in report.items() if k!='new'},ensure_ascii=False,indent=2))
+    print('NEW ITEMS',len(report['new']))
+    summary=os.environ.get('GITHUB_STEP_SUMMARY')
+    if summary:
+        with open(summary,'a',encoding='utf-8') as f:
+            f.write('## '+report['title']+'\n\n')
+            f.write(f"Coverage: {report['overall_health']}; new records: {report['new_count']}\n\n")
+            for src in report['source_checks']:
+                f.write(f"- {src['source']}: {src['status']}, {src.get('records',src.get('error'))}\n")
+    return 2 if report['overall_health']=='failed' else 0
+
+if __name__=='__main__':sys.exit(main())
+,link)
+                if match and not number:number=match.group(1)
+                title=source.get('subcategory','enampakkumine').replace('-',' ').capitalize()
+                title+=' – teade '+(number or day.isoformat())
             rec=item(title,link,source['id'],number+' '+text[:160],day.isoformat())
             key=source['id']+':'+(number or hashlib.sha256(text.encode()).hexdigest()[:20])
             rec['key']=key
