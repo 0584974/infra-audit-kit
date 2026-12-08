@@ -33,3 +33,20 @@ for u in pages:
         r=s.get(u,timeout=12)
         print('PAGE',r.status_code,len(r.content),r.url[:110],u,flush=True)
     except Exception as e:print('PAGE ERROR',u,str(e)[:120],flush=True)
+
+from bs4 import BeautifulSoup
+for u in [
+  'https://www.zvab.com/servlet/SearchResults?tn=Missale+Romanum&yrl=1450&yrh=1800',
+  'https://www.zvab.com/servlet/SearchResults?an=Thomas+Aquinas&yrl=1450&yrh=1500',
+  'https://www.zvab.com/servlet/SearchResults?tn=Breviarium+Monasticum&yrl=1450&yrh=1800',
+  'https://www.booklooker.de/B%C3%BCcher/Angebote?autor=Thomas+Aquinas',
+  'https://www.antiquariat.de/',
+]:
+    try:
+        r=s.get(u,timeout=18);r.raise_for_status()
+        soup=BeautifulSoup(r.text,'html.parser')
+        matches=[a for a in soup.select('a[href]') if 'bookdetails' in a.get('href','').lower() or '/bd' in a.get('href','').lower() or '/buecher/' in a.get('href','').lower()]
+        print('HTML',u,'matches',len(matches),'titles',[(a.get_text(' ',strip=True)[:85],a.get('href','')[:140],a.parent.get_text(' ',strip=True)[:110]) for a in matches[:5]],flush=True)
+        for form in soup.select('form')[:3]:
+            print('FORM',u,form.get('action'),[(inp.get('name'),inp.get('value','')[:40]) for inp in form.select('input[name]')[:15]],flush=True)
+    except Exception as e:print('HTML ERROR',u,str(e)[:160],flush=True)
