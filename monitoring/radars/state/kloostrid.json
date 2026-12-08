@@ -1,0 +1,125 @@
+{
+  "initialized": true,
+  "last_checked_utc": "2026-12-08T12:29:44+00:00",
+  "overall_health": "verified",
+  "source_health": {
+    "romolini_monasteries": "verified",
+    "romolini_convents": "verified",
+    "france_monastery_bing": "verified",
+    "italy_monastery_bing": "verified",
+    "spain_monastery_bing": "verified",
+    "monastery_news": "verified"
+  },
+  "seen": {
+    "https://www.romolini.com/en/former_monastery_for_sale_umbria_2427": {
+      "title": "Discover the property",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "romolini_convents"
+    },
+    "https://www.romolini.com/en/108-ha-wine-estate-prosecco-vineyards-for-sale_1833": {
+      "title": "Discover the property",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "romolini_monasteries"
+    },
+    "https://en.wikipedia.org/wiki/Convent": {
+      "title": "Convent - Wikipedia",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "france_monastery_bing"
+    },
+    "https://www.merriam-webster.com/dictionary/convent": {
+      "title": "CONVENT Definition & Meaning - Merriam-Webster",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "france_monastery_bing"
+    },
+    "https://www.britannica.com/topic/convent": {
+      "title": "Convent | religion | Britannica",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "france_monastery_bing"
+    },
+    "https://www.vocabulary.com/dictionary/convent": {
+      "title": "Convent - Definition, Meaning & Synonyms | Vocabulary.com",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "france_monastery_bing"
+    },
+    "https://www.dictionary.com/browse/convent": {
+      "title": "CONVENT Definition & Meaning | Dictionary.com",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "france_monastery_bing"
+    },
+    "https://www.thefreedictionary.com/convent": {
+      "title": "Convent - definition of convent by The Free Dictionary",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "france_monastery_bing"
+    },
+    "https://dictionary.cambridge.org/dictionary/english/convent": {
+      "title": "CONVENT | English meaning - Cambridge Dictionary",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "france_monastery_bing"
+    },
+    "https://dictionary.cambridge.org/us/dictionary/english/convent": {
+      "title": "CONVENT | definition in the Cambridge English Dictionary",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "france_monastery_bing"
+    },
+    "https://www.etymonline.com/word/convent": {
+      "title": "Convent - Etymology, Origin & Meaning - Etymonline",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "france_monastery_bing"
+    },
+    "https://www.merriam-webster.com/simple/convent": {
+      "title": "CONVENT Simple Definition - Merriam-Webster",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "france_monastery_bing"
+    },
+    "https://en.wikipedia.org/wiki/Monastery": {
+      "title": "Monastery - Wikipedia",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "italy_monastery_bing"
+    },
+    "https://www.monasteries.com/": {
+      "title": "Monastery Stays, Visits, Courses and Retreats | Monasteries.com",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "italy_monastery_bing"
+    },
+    "https://www.monasteryretreats.org/": {
+      "title": "Monastery Retreats : A list of Christian Monasteries in the USA",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "italy_monastery_bing"
+    },
+    "https://www.monasterycouture.com/": {
+      "title": "Monastery Couture | Official Online Shop",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "italy_monastery_bing"
+    },
+    "https://www.merriam-webster.com/dictionary/monastery": {
+      "title": "MONASTERY Definition & Meaning - Merriam-Webster",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "italy_monastery_bing"
+    },
+    "https://www.britannica.com/topic/monastery": {
+      "title": "Monastery | religion | Britannica",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "italy_monastery_bing"
+    },
+    "https://en.wikipedia.org/wiki/Abbey": {
+      "title": "Abbey - Wikipedia",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "italy_monastery_bing"
+    },
+    "https://monkmap.com/": {
+      "title": "MonkMap | Monastery Stays, Silent Retreats & Meditation Centers",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "italy_monastery_bing"
+    },
+    "https://www.themonastery.org/": {
+      "title": "Universal Life Church - Official Site - Est. 1977",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "italy_monastery_bing"
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlF5cWlqYmtENzM2SklOVC1xRHdubXV6cUVFYnBlZmsyaXBuYTVqVHRZeDVGeTU5cXhaejR1bkFEMWt2dmJtZkVPUkUtenVGV21tM3ZBRXR3T1hvNmkwYnR0Znp3WHR3VnloR1A1aDMwc3ZoMUc4dGpfZjZPZTdvSEg0MG1QSUZhZmJjQWV1a1dzd1hkdV9v0gGcAUFVX3lxTE1fTDYtaUN4cFJnNkFDRHhyMk5ET0tCOHYxU3ItbkN5T0QtZVZJUi1qTjlqbGJzLVBUV3ROVHlJTUl0N1VuRW12eEFVSjNNVnZDNU9pYnRFSEp0bGJkaFJlUGdSbUdjLTNucXZNb0M0S0xpVnd3LUNVODNIYS1VRi1wR1lnakE4Qmh3LVcwWVh3cGM0ZF9JTGFUNkZhUA?oc=5": {
+      "title": "Old convents for sale in Italy - Idealista",
+      "last_seen": "2026-12-08T12:29:44+00:00",
+      "source": "monastery_news"
+    }
+  }
+}
