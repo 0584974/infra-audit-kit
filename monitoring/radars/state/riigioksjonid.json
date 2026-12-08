@@ -1,11 +1,207 @@
 {
   "initialized": true,
-  "last_checked_utc": "2026-12-08T12:29:50+00:00",
-  "overall_health": "partial_verified",
+  "last_checked_utc": "2026-12-08T12:31:00+00:00",
+  "overall_health": "verified",
   "source_health": {
-    "ametlikud_teadaanded_enampakkumised": "failed",
+    "ametlikud_teadaanded_enampakkumised": "verified",
     "riigimaaoksjon_bing": "verified",
     "riigivarateated_bing": "verified"
   },
-  "seen": {}
+  "seen": {
+    "ametlikud_teadaanded_enampakkumised:2685394": {
+      "title": "1 2685394 2705216 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Arvi%20Pink/enapakkumine-myyk/taitemenetluses-vallasasj",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685361": {
+      "title": "1 2685361 2705182 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Oksana%20Kut%C5%A1mei/enapakkumine-myyk/taitemenetluses",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685348": {
+      "title": "1 2685348 2705169 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Oksana%20Kut%C5%A1mei/enapakkumine-myyk/taitemenetluses",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685266": {
+      "title": "1 2685266 2705087 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Rocki%20Albert/enapakkumine-myyk/taitemenetluses-kinnis",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685257": {
+      "title": "1 2685257 2705078 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Oksana%20Kut%C5%A1mei/enapakkumine-myyk/taitemenetluses",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685198": {
+      "title": "1 2685198 2705019 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685192": {
+      "title": "1 2685192 2705013 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685183": {
+      "title": "1 2685183 2705004 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Oksana%20Kut%C5%A1mei/enapakkumine-myyk/taitemenetluses",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685182": {
+      "title": "1 2685182 2705003 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685173": {
+      "title": "1 2685173 2704994 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685105": {
+      "title": "1 2685105 2704926 https://www.ametlikudteadaanded.ee/ee/pankrotihaldur%20J%C3%BCri%20Truuts/enapakkumine-myyk/pankrotimenetluses-v",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685057": {
+      "title": "1 2685057 2704878 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Ivi%20Kalmet/enapakkumine-myyk/taitemenetluses-kinnisas",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685039": {
+      "title": "1 2685039 2704859 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Ivi%20Kalmet/enapakkumine-myyk/taitemenetluses-kinnisas",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685034": {
+      "title": "1 2685034 2704854 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Ivi%20Kalmet/enapakkumine-myyk/taitemenetluses-kinnisas",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2685011": {
+      "title": "1 2685011 2704831 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Oksana%20Kut%C5%A1mei/enapakkumine-myyk/taitemenetluses",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684998": {
+      "title": "1 2684998 2704818 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Oksana%20Kut%C5%A1mei/enapakkumine-myyk/taitemenetluses",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684993": {
+      "title": "1 2684993 2704813 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Oksana%20Kut%C5%A1mei/enapakkumine-myyk/taitemenetluses",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684946": {
+      "title": "1 2684946 2704766 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Heimo%20Vilpuu/enapakkumine-myyk/taitemenetluses-kinnis",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684939": {
+      "title": "1 2684939 2704759 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Jaanika%20Pajuste/enapakkumine-myyk/taitemenetluses-kin",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684910": {
+      "title": "1 2684910 2704730 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Jaanika%20Pajuste/enapakkumine-myyk/taitemenetluses-kin",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684849": {
+      "title": "1 2684849 2704669 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684828": {
+      "title": "1 2684828 2704647 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684815": {
+      "title": "1 2684815 2704634 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684808": {
+      "title": "1 2684808 2704627 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684800": {
+      "title": "1 2684800 2704619 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684780": {
+      "title": "1 2684780 2704599 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Risto%20Sepp/enapakkumine-myyk/taitemenetluses-kinnisas",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684714": {
+      "title": "1 2684714 2704532 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684712": {
+      "title": "1 2684712 2704530 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684702": {
+      "title": "1 2684702 2704520 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684701": {
+      "title": "1 2684701 2704519 https://www.ametlikudteadaanded.ee/ee/pankrotihaldur%20Indrek%20Lepsoo/enapakkumine-myyk/pankrotimenetluses-kinn",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684700": {
+      "title": "1 2684700 2704518 https://www.ametlikudteadaanded.ee/ee/pankrotihaldur%20Indrek%20Lepsoo/enapakkumine-myyk/pankrotimenetluses-kinn",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684687": {
+      "title": "1 2684687 2704505 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684685": {
+      "title": "1 2684685 2704503 https://www.ametlikudteadaanded.ee/ee/pankrotihaldur%20Vladimir%20Kut%C5%A1mei/enapakkumine-myyk/pankrotimenetlu",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684666": {
+      "title": "1 2684666 2704484 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-vallasa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684637": {
+      "title": "1 2684637 2704453 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Oksana%20Kut%C5%A1mei/enapakkumine-myyk/taitemenetluses",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684626": {
+      "title": "1 2684626 2704442 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Andrei%20Krek/enapakkumine-myyk/taitemenetluses-kinnisa",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684584": {
+      "title": "1 2684584 2704400 https://www.ametlikudteadaanded.ee/ee/pankrotihaldur%20Ly%20M%C3%BC%C3%BCrsoo/enapakkumine-myyk/pankrotimenetlus",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684582": {
+      "title": "1 2684582 2704398 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Natalja%20Malahhova/enapakkumine-myyk/taitemenetluses-k",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    },
+    "ametlikud_teadaanded_enampakkumised:2684570": {
+      "title": "1 2684570 2704386 https://www.ametlikudteadaanded.ee/ee/Kohtut%C3%A4itur%20Natalja%20Malahhova/enapakkumine-myyk/taitemenetluses-k",
+      "last_seen": "2026-12-08T12:31:00+00:00",
+      "source": "ametlikud_teadaanded_enampakkumised"
+    }
+  }
 }
