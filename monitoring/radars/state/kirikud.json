@@ -1,0 +1,12 @@
+{
+  "initialized": true,
+  "last_checked_utc": "2026-12-08T12:29:44+00:00",
+  "overall_health": "verified",
+  "source_health": {
+    "maru_juuru_kastolatsi": "verified",
+    "kirikud_bing_juuru": "verified",
+    "kirikud_bing_kastolatsi": "verified",
+    "kirikud_news": "verified"
+  },
+  "seen": {}
+}
