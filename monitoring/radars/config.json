@@ -248,5 +248,180 @@
         ]
       }
     ]
+  },
+  "raamatud": {
+    "title": "Bibliotheca Antiqua – Aquino Thomas, kloostrid, liturgia ja Liivimaa",
+    "sources": [
+      {
+        "id": "catawiki_aquinas",
+        "kind": "property_page",
+        "url": "https://www.catawiki.com/en/x/537201-latin-incunabula-early-printing-book",
+        "host": "catawiki.com",
+        "path_regex": "^/(en|fr|de|it)/l/[0-9]+[-/]",
+        "require": "aquin|aquino|thoma|tommaso|summa theolog"
+      },
+      {
+        "id": "catawiki_ordud",
+        "kind": "property_page",
+        "url": "https://www.catawiki.com/en/x/198149-incunabula-early-printing-book",
+        "host": "catawiki.com",
+        "path_regex": "^/(en|fr|de|it)/l/[0-9]+[-/]",
+        "require": "dominic|franciscan|cisterc|benedict|monastic|missal|breviari|liturg|ordo|rigens|teutonic"
+      },
+      {
+        "id": "drouot_liturgia",
+        "kind": "property_page",
+        "url": "https://drouot.com/en/c/765/religious-books",
+        "host": "drouot.com",
+        "path_regex": "^/(en|fr|de|it)/l/[0-9]+[-/]",
+        "require": "missal|missel|breviari|bréviaire|ritual|liturg|processional|monastic|antiphon|graduale|ceremonial"
+      },
+      {
+        "id": "aquinas_1496_abe",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:abebooks.com \"Thomas Aquinas\" \"1496\"",
+        "allowed_domains": [
+          "abebooks.com"
+        ],
+        "require": "(?=.*(?:aquin|thoma|tommaso|summa))(?=.*(?:14[5-9][0-9]|1500|incunab))",
+        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+      },
+      {
+        "id": "aquinas_1496_catawiki",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:catawiki.com/en/l \"Thomas Aquinas\" \"1496\"",
+        "allowed_domains": [
+          "catawiki.com"
+        ],
+        "require": "(?=.*(?:aquin|thoma|tommaso))(?=.*(?:14[5-9][0-9]|incunab))",
+        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+      },
+      {
+        "id": "aquinas_early_zvab",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:zvab.com \"Thomae Aquinatis\" \"1496\"",
+        "allowed_domains": [
+          "zvab.com"
+        ],
+        "require": "(?=.*(?:aquin|thoma))(?=.*(?:14[5-9][0-9]|incunab|inkunab))",
+        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+      },
+      {
+        "id": "aquinas_postincunable",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:abebooks.com \"Thomas Aquinas\" \"Opuscula\" 1520",
+        "allowed_domains": [
+          "abebooks.com"
+        ],
+        "require": "(aquin|thoma|tommaso).*(150[0-9]|15[1-4][0-9]|opuscula|incunab)",
+        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+      },
+      {
+        "id": "ordureeglid",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:abebooks.com \"Regula Sancti Benedicti\" \"1600\"",
+        "allowed_domains": [
+          "abebooks.com"
+        ],
+        "require": "(?=.*(?:regula|constitution|consuetudin|ceremoniale|directorium))(?=.*(?:benedict|cisterc|monast|ordinis))",
+        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+      },
+      {
+        "id": "breviaarid_zvab",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:zvab.com \"Breviarium Monasticum\" 1700",
+        "allowed_domains": [
+          "zvab.com"
+        ],
+        "require": "(?=.*breviari)(?=.*(?:monastic|cisterc|carmelit|dominican|praedicator|benedict|romanum))",
+        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+      },
+      {
+        "id": "missaalid_drouot",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:drouot.com/en/l \"Missale Romanum\" \"1700\"",
+        "allowed_domains": [
+          "drouot.com"
+        ],
+        "require": "(?=.*(?:missale|missel|missal))(?=.*(?:romanum|cisterc|dominic|carmelit|ordinis|monastic))",
+        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+      },
+      {
+        "id": "liturgilised_rituaalid",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:drouot.com/en/l \"rituale\" \"breviarium\" old book",
+        "allowed_domains": [
+          "drouot.com"
+        ],
+        "require": "breviarium|rituale|ceremoniale|processionale|antiphonarium|graduale|psalterium",
+        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+      },
+      {
+        "id": "oigeusu_raamatud",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:abebooks.com (euchologion OR trebnik OR liturgikon OR sluzhebnik)",
+        "allowed_domains": [
+          "abebooks.com"
+        ],
+        "require": "eucholog|trebnik|sluzhebnik|liturgikon|typikon|menaion|oktoech|triodion|horologion",
+        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+      },
+      {
+        "id": "saksa_ordu_breviaar",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:abebooks.com \"Breviarium Dominorum Teutonicorum\" 1493",
+        "allowed_domains": [
+          "abebooks.com"
+        ],
+        "require": "(?=.*(?:breviari|missal|regula|constitution))(?=.*(?:teutonic|deutschorden|ritterorden))",
+        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+      },
+      {
+        "id": "saksa_ordu_missaal",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:catawiki.com/en/l \"Missale Dominorum Teutonicorum\" 1499",
+        "allowed_domains": [
+          "catawiki.com"
+        ],
+        "require": "(?=.*(?:missal|breviari))(?=.*(?:teutonic|deutschorden|ritterorden))",
+        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+      },
+      {
+        "id": "liivimaa_riia_breviaar",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:abebooks.com \"Breviarium Rigense\" 1513",
+        "allowed_domains": [
+          "abebooks.com"
+        ],
+        "require": "(?=.*(?:breviari|missal|ritual))(?=.*(?:rigens|livoni|riga))",
+        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+      },
+      {
+        "id": "tartu_viljandi_provenients",
+        "kind": "rss",
+        "service": "bing",
+        "query": "(Dorpat OR Fellin OR Livonia) incunabula monastery ownership book sale",
+        "allowed_domains": [
+          "abebooks.com",
+          "catawiki.com",
+          "drouot.com",
+          "zvab.com"
+        ],
+        "require": "(?=.*(?:dorpat|fellin|livoni|livland|tartu|viljand))(?=.*(?:incunab|inkunab|149[0-9]|150[0-9]|151[0-9]|152[0-4]|provenance|ex libris))",
+        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+      }
+    ]
   }
 }
