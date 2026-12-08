@@ -1,0 +1,175 @@
+{
+  "kirikud": {
+    "title": "Kirikute radar – Juuru, Kastolatsi ja müügiteated",
+    "sources": [
+      {
+        "id": "maru_juuru_kastolatsi",
+        "kind": "maru_pdr",
+        "queries": [
+          "Juuru kirik",
+          "Kastolatsi",
+          "Juuru õigeusu",
+          "kiriku müük"
+        ],
+        "require": "(juuru|kastolatsi).{0,180}(kirik|kogudus|õigeusu)|(kirik|kogudus|õigeusu).{0,180}(juuru|kastolatsi)"
+      },
+      {
+        "id": "kirikud_bing_juuru",
+        "kind": "rss",
+        "service": "bing",
+        "query": "\"Juuru\" \"kirik\" (müük OR enampakkumine OR võõrandamine OR maa)"
+      },
+      {
+        "id": "kirikud_bing_kastolatsi",
+        "kind": "rss",
+        "service": "bing",
+        "query": "\"Kastolatsi\" \"kirik\" (müük OR omand OR enampakkumine)"
+      },
+      {
+        "id": "kirikud_news",
+        "kind": "rss",
+        "service": "google_news",
+        "query": "Eesti õigeusu kirik müüki kirikuhoone enampakkumine",
+        "require": "kirik|kiriku|õigeusu|kogudus"
+      }
+    ]
+  },
+  "kloostrid": {
+    "title": "Euroopa ajalooliste kloostrite müügiradar",
+    "sources": [
+      {
+        "id": "romolini_monasteries",
+        "kind": "property_page",
+        "url": "https://www.romolini.com/en/type/monastery.php",
+        "host": "romolini.com",
+        "path_regex": "^/en/[a-z0-9_-]+_[0-9]+$"
+      },
+      {
+        "id": "romolini_convents",
+        "kind": "property_page",
+        "url": "https://www.romolini.com/en/type/convent.php",
+        "host": "romolini.com",
+        "path_regex": "^/en/[a-z0-9_-]+_[0-9]+$"
+      },
+      {
+        "id": "france_monastery_bing",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:patrice-besse.co.uk/for-sale/ \"convent\" OR \"monastery\" OR \"priory\""
+      },
+      {
+        "id": "italy_monastery_bing",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:romolini.com/en/ \"monastery\" \"for sale\""
+      },
+      {
+        "id": "spain_monastery_bing",
+        "kind": "rss",
+        "service": "bing",
+        "query": "monasterio convento entero venta inmueble España Galicia Cataluña"
+      },
+      {
+        "id": "monastery_news",
+        "kind": "rss",
+        "service": "google_news",
+        "query": "monastery convent abbey for sale France Spain Italy",
+        "require": "monastery|convent|abbey|monasterio|monast[eè]re|monastero|kloster"
+      }
+    ]
+  },
+  "riigioksjonid": {
+    "title": "Riigivara ja kinnisvara enampakkumiste radar",
+    "sources": [
+      {
+        "id": "ametlikud_teadaanded_enampakkumised",
+        "kind": "official_notices",
+        "category": "enapakkumine-myyk",
+        "require": "kinnis|kinnistu|maaüksus|hoon|krunt|kinnisasi|kirik|klooster|maatükk",
+        "lookback_days": 3
+      },
+      {
+        "id": "riigimaaoksjon_bing",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:riigimaaoksjon.ee (enampakkumine OR müük OR oksjon OR kinnistu)"
+      },
+      {
+        "id": "riigivarateated_bing",
+        "kind": "rss",
+        "service": "bing",
+        "query": "(riigivara OR \"Maa- ja Ruumiamet\" OR \"RMK\") kinnisvara oksjon enampakkumine"
+      }
+    ]
+  },
+  "kinnisvara": {
+    "title": "Valitud Eesti ja välismaa kinnisvarapakkumiste radar",
+    "sources": [
+      {
+        "id": "eesti_ajaloolised_bing",
+        "kind": "rss",
+        "service": "bing",
+        "query": "(site:kv.ee OR site:city24.ee OR site:oksjonikeskus.ee) kirik klooster mõis müük kinnisvara"
+      },
+      {
+        "id": "katerini_greece_bing",
+        "kind": "rss",
+        "service": "bing",
+        "query": "Katerini apartment for sale Greece seaside under 100000"
+      },
+      {
+        "id": "athens_greece_bing",
+        "kind": "rss",
+        "service": "bing",
+        "query": "Athens apartment for sale Greece coastal property under 150000"
+      },
+      {
+        "id": "us_river_condo_bing",
+        "kind": "rss",
+        "service": "bing",
+        "query": "USA river view condominium for sale 200000 HOA fees"
+      },
+      {
+        "id": "italy_historic_bing",
+        "kind": "rss",
+        "service": "bing",
+        "query": "site:immobiliare.it/en/ convent monastery historic property for sale"
+      },
+      {
+        "id": "greece_historic_news",
+        "kind": "rss",
+        "service": "google_news",
+        "query": "Greece historic property apartment Katerini Athens listing",
+        "require": "property|sale|apartment|housing|immobiliare|katerini|athens"
+      }
+    ]
+  },
+  "dokumendid": {
+    "title": "Avalike dokumendiregistrite radar – kiriku- ja maareformiküsimused",
+    "sources": [
+      {
+        "id": "maru_kirikud",
+        "kind": "maru_pdr",
+        "queries": [
+          "Kanepi vald, Kiriku tee 5",
+          "Juuru kirik",
+          "Kastolatsi",
+          "Maaritsa õigeusu"
+        ],
+        "require": "kanepi.{0,30}kiriku tee 5|kiriku tee 5.{0,35}kanepi|maaritsa.{0,90}(kirik|maa)|juuru.{0,90}kirik|kastolatsi.{0,120}(kirik|maa)|kirik.{0,90}(juuru|kastolatsi)"
+      },
+      {
+        "id": "dokumendiregister_index",
+        "kind": "rss",
+        "service": "bing",
+        "query": "(site:adr.novian.ee/kanepi_vald OR site:adr.envir.ee) (Maaritsa OR Kastolatsi OR Juuru) kirik"
+      },
+      {
+        "id": "muinsuskaitse_index",
+        "kind": "rss",
+        "service": "bing",
+        "query": "(site:muinsuskaitseamet.ee OR site:register.muinas.ee) (Maaritsa OR Juuru OR Kastolatsi) kirik"
+      }
+    ]
+  }
+}
