@@ -63,6 +63,11 @@ def rss(session,source):
     for e in elements:
         title=e.findtext('title') or ''
         link=e.findtext('link') or ''
+        allowed=source.get('allowed_domains',[])
+        if allowed:
+            host=(urllib.parse.urlsplit(link).hostname or '').lower()
+            if not any(host==domain or host.endswith('.'+domain) for domain in allowed):
+                continue
         detail=BeautifulSoup(e.findtext('description') or '','html.parser').get_text(' ',strip=True)
         text=title+' '+detail
         if source.get('require') and not re.search(source['require'],text,re.I):continue
