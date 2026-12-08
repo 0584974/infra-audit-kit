@@ -1,14 +1,14 @@
 {
   "initialized": true,
-  "last_checked_utc": "2026-12-08T16:24:16+00:00",
-  "overall_health": "partial_verified",
+  "last_checked_utc": "2026-12-08T16:24:58+00:00",
+  "overall_health": "verified",
   "source_health": {
     "eesti_ajaloolised_bing": "verified",
     "katerini_greece_bing": "verified",
     "athens_greece_bing": "verified",
     "us_river_condo_bing": "verified",
     "italy_historic_bing": "verified",
-    "greece_historic_news": "failed"
+    "greece_historic_news": "verified"
   },
   "seen": {
     "https://en.wikipedia.org/wiki/Katerini": {
