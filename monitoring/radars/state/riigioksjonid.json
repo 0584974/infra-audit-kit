@@ -1,0 +1,11 @@
+{
+  "initialized": true,
+  "last_checked_utc": "2026-12-08T12:29:50+00:00",
+  "overall_health": "partial_verified",
+  "source_health": {
+    "ametlikud_teadaanded_enampakkumised": "failed",
+    "riigimaaoksjon_bing": "verified",
+    "riigivarateated_bing": "verified"
+  },
+  "seen": {}
+}
