@@ -92,7 +92,12 @@ def property_page(session,source):
         if source.get('require') and not re.search(source['require'],title+' '+path,re.I):continue
         record=item(title or path.rsplit('/',1)[-1].replace('_',' '),link,source['id'])
         if record['url']:links[record['url']]=record
-    if not links:raise ValueError('HTML fetched; no listing links matched expected structure')
+    if not links:
+        forms=soup.select('form[action]')
+        recognized_empty=source.get('allow_empty',False) and any('SearchResults' in form.get('action','') for form in forms)
+        if recognized_empty:
+            return [],{'result_count':0,'valid_empty_search':True}
+        raise ValueError('HTML fetched; no listing links matched expected structure')
     return list(links.values())[:150],{'result_count':len(links)}
 
 def maru_pdr(session,source):
