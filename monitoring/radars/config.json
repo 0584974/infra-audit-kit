@@ -258,7 +258,8 @@
         "url": "https://www.zvab.com/servlet/SearchResults?an=Thomas%20Aquinas&yrl=1450&yrh=1500&sortby=1&ds=50",
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
-        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
+        "allow_empty": true
       },
       {
         "id": "zvab_aquinas_varatrukid",
@@ -266,7 +267,8 @@
         "url": "https://www.zvab.com/servlet/SearchResults?an=Thomas%20Aquinas&yrl=1501&yrh=1550&sortby=1&ds=50",
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
-        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
+        "allow_empty": true
       },
       {
         "id": "zvab_missaalid",
@@ -274,7 +276,8 @@
         "url": "https://www.zvab.com/servlet/SearchResults?tn=Missale%20Romanum&yrl=1450&yrh=1800&sortby=1&ds=50",
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
-        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
+        "allow_empty": true
       },
       {
         "id": "zvab_kloostri_breviaarid",
@@ -282,7 +285,8 @@
         "url": "https://www.zvab.com/servlet/SearchResults?tn=Breviarium%20Monasticum&yrl=1450&yrh=1800&sortby=1&ds=50",
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
-        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
+        "allow_empty": true
       },
       {
         "id": "zvab_ordureeglid",
@@ -290,7 +294,8 @@
         "url": "https://www.zvab.com/servlet/SearchResults?tn=Regula%20Sancti%20Benedicti&yrl=1450&yrh=1800&sortby=1&ds=50",
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
-        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
+        "allow_empty": true
       },
       {
         "id": "zvab_liivimaa_riia",
@@ -298,7 +303,8 @@
         "url": "https://www.zvab.com/servlet/SearchResults?kn=Breviarium%20Rigense&yrl=1450&yrh=1524&sortby=1&ds=50",
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
-        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
+        "allow_empty": true
       },
       {
         "id": "zvab_saksa_ordu",
@@ -306,169 +312,26 @@
         "url": "https://www.zvab.com/servlet/SearchResults?kn=Dominorum%20Teutonicorum&yrl=1450&yrh=1524&sortby=1&ds=50",
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
-        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
+        "allow_empty": true
       },
       {
         "id": "zvab_idakiriku_teenistus",
         "kind": "property_page",
-        "url": "https://www.zvab.com/servlet/SearchResults?tn=Euchologion&yrl=1450&yrh=1800&sortby=1&ds=50",
+        "url": "https://www.zvab.com/servlet/SearchResults?tn=Sluzhebnik&yrl=1450&yrh=1800&sortby=1&ds=50",
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
-        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
+        "require": "(?:sluzhebnik|služebnik|sluzebnik|служебник|euchologion|liturgikon)",
+        "allow_empty": true
       },
       {
         "id": "zvab_dorpat_viljandi",
         "kind": "property_page",
-        "url": "https://www.zvab.com/servlet/SearchResults?kn=Dorpat%20Fellin&yrl=1450&yrh=1524&sortby=1&ds=50",
+        "url": "https://www.zvab.com/servlet/SearchResults?kn=Dorpat&yrl=1450&yrh=1524&sortby=1&ds=50",
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
-        "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*"
-      },
-      {
-        "id": "aquinas_1496_abe",
-        "kind": "rss",
-        "service": "bing",
-        "query": "site:abebooks.com \"Thomas Aquinas\" \"1496\"",
-        "allowed_domains": [
-          "abebooks.com"
-        ],
-        "require": "(?=.*(?:aquin|thoma|tommaso|summa))(?=.*(?:14[5-9][0-9]|1500|incunab))",
-        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
-      },
-      {
-        "id": "aquinas_1496_catawiki",
-        "kind": "rss",
-        "service": "bing",
-        "query": "site:catawiki.com/en/l \"Thomas Aquinas\" \"1496\"",
-        "allowed_domains": [
-          "catawiki.com"
-        ],
-        "require": "(?=.*(?:aquin|thoma|tommaso))(?=.*(?:14[5-9][0-9]|incunab))",
-        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
-      },
-      {
-        "id": "aquinas_early_zvab",
-        "kind": "rss",
-        "service": "bing",
-        "query": "site:zvab.com \"Thomae Aquinatis\" \"1496\"",
-        "allowed_domains": [
-          "zvab.com"
-        ],
-        "require": "(?=.*(?:aquin|thoma))(?=.*(?:14[5-9][0-9]|incunab|inkunab))",
-        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
-      },
-      {
-        "id": "aquinas_postincunable",
-        "kind": "rss",
-        "service": "bing",
-        "query": "site:abebooks.com \"Thomas Aquinas\" \"Opuscula\" 1520",
-        "allowed_domains": [
-          "abebooks.com"
-        ],
-        "require": "(aquin|thoma|tommaso).*(150[0-9]|15[1-4][0-9]|opuscula|incunab)",
-        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
-      },
-      {
-        "id": "ordureeglid",
-        "kind": "rss",
-        "service": "bing",
-        "query": "site:abebooks.com \"Regula Sancti Benedicti\" \"1600\"",
-        "allowed_domains": [
-          "abebooks.com"
-        ],
-        "require": "(?=.*(?:regula|constitution|consuetudin|ceremoniale|directorium))(?=.*(?:benedict|cisterc|monast|ordinis))",
-        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
-      },
-      {
-        "id": "breviaarid_zvab",
-        "kind": "rss",
-        "service": "bing",
-        "query": "site:zvab.com \"Breviarium Monasticum\" 1700",
-        "allowed_domains": [
-          "zvab.com"
-        ],
-        "require": "(?=.*breviari)(?=.*(?:monastic|cisterc|carmelit|dominican|praedicator|benedict|romanum))",
-        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
-      },
-      {
-        "id": "missaalid_drouot",
-        "kind": "rss",
-        "service": "bing",
-        "query": "site:drouot.com/en/l \"Missale Romanum\" \"1700\"",
-        "allowed_domains": [
-          "drouot.com"
-        ],
-        "require": "(?=.*(?:missale|missel|missal))(?=.*(?:romanum|cisterc|dominic|carmelit|ordinis|monastic))",
-        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
-      },
-      {
-        "id": "liturgilised_rituaalid",
-        "kind": "rss",
-        "service": "bing",
-        "query": "site:drouot.com/en/l \"rituale\" \"breviarium\" old book",
-        "allowed_domains": [
-          "drouot.com"
-        ],
-        "require": "breviarium|rituale|ceremoniale|processionale|antiphonarium|graduale|psalterium",
-        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
-      },
-      {
-        "id": "oigeusu_raamatud",
-        "kind": "rss",
-        "service": "bing",
-        "query": "site:abebooks.com (euchologion OR trebnik OR liturgikon OR sluzhebnik)",
-        "allowed_domains": [
-          "abebooks.com"
-        ],
-        "require": "eucholog|trebnik|sluzhebnik|liturgikon|typikon|menaion|oktoech|triodion|horologion",
-        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
-      },
-      {
-        "id": "saksa_ordu_breviaar",
-        "kind": "rss",
-        "service": "bing",
-        "query": "site:abebooks.com \"Breviarium Dominorum Teutonicorum\" 1493",
-        "allowed_domains": [
-          "abebooks.com"
-        ],
-        "require": "(?=.*(?:breviari|missal|regula|constitution))(?=.*(?:teutonic|deutschorden|ritterorden))",
-        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
-      },
-      {
-        "id": "saksa_ordu_missaal",
-        "kind": "rss",
-        "service": "bing",
-        "query": "site:catawiki.com/en/l \"Missale Dominorum Teutonicorum\" 1499",
-        "allowed_domains": [
-          "catawiki.com"
-        ],
-        "require": "(?=.*(?:missal|breviari))(?=.*(?:teutonic|deutschorden|ritterorden))",
-        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
-      },
-      {
-        "id": "liivimaa_riia_breviaar",
-        "kind": "rss",
-        "service": "bing",
-        "query": "site:abebooks.com \"Breviarium Rigense\" 1513",
-        "allowed_domains": [
-          "abebooks.com"
-        ],
-        "require": "(?=.*(?:breviari|missal|ritual))(?=.*(?:rigens|livoni|riga))",
-        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
-      },
-      {
-        "id": "tartu_viljandi_provenients",
-        "kind": "rss",
-        "service": "bing",
-        "query": "(Dorpat OR Fellin OR Livonia) incunabula monastery ownership book sale",
-        "allowed_domains": [
-          "abebooks.com",
-          "catawiki.com",
-          "drouot.com",
-          "zvab.com"
-        ],
-        "require": "(?=.*(?:dorpat|fellin|livoni|livland|tartu|viljand))(?=.*(?:incunab|inkunab|149[0-9]|150[0-9]|151[0-9]|152[0-4]|provenance|ex libris))",
-        "exclude": "facsimile|faksimile|paperback|reprint|print.on.demand|ebook|digital edition"
+        "require": "(?=.*(?:Dorpat|Tartu|Fellin|Livon|Livland))(?=.*(?:14[5-9][0-9]|150[0-9]|151[0-9]|152[0-4]))",
+        "allow_empty": true
       }
     ]
   }
