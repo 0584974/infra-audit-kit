@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_utc": "2026-12-08T12:30:59+00:00",
+  "last_checked_utc": "2026-12-08T12:32:22+00:00",
   "overall_health": "verified",
   "source_health": {
     "eesti_ajaloolised_bing": "verified",
@@ -63,12 +63,12 @@
     },
     "https://en.wikipedia.org/wiki/Athens": {
       "title": "Athens - Wikipedia",
-      "last_seen": "2026-12-08T12:29:49+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "athens_greece_bing"
     },
     "https://www.britannica.com/place/Athens": {
       "title": "Athens | History, Population, Landmarks, & Facts | Britannica",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "athens_greece_bing"
     },
     "https://www.accgov.com/": {
@@ -98,77 +98,77 @@
     },
     "https://www.worldhistory.org/Athens": {
       "title": "Athens - World History Encyclopedia",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "athens_greece_bing"
     },
     "https://www.thisisathens.org/": {
       "title": "This is Athens | The Official Athens Guide",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "athens_greece_bing"
     },
     "https://en.wikipedia.org/wiki/History_of_Athens": {
       "title": "History of Athens - Wikipedia",
-      "last_seen": "2026-12-08T12:29:49+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "athens_greece_bing"
     },
     "https://en.wikipedia.org/wiki/United_States": {
       "title": "United States - Wikipedia",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "us_river_condo_bing"
     },
     "https://www.usa.gov/": {
       "title": "Making government services easier to find | USAGov",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "us_river_condo_bing"
     },
     "https://www.usatoday.com/": {
       "title": "USA TODAY - Breaking News and Latest News Today",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "us_river_condo_bing"
     },
     "https://www.usajobs.gov/": {
       "title": "USAJOBS - The Federal Government's Official Jobs Site",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "us_river_condo_bing"
     },
     "https://ontheworldmap.com/usa": {
       "title": "USA Map | Maps of the United States of America",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "us_river_condo_bing"
     },
     "https://www.google.us/": {
       "title": "Google",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "us_river_condo_bing"
     },
     "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States": {
       "title": "List of states and territories of the United States - Wikipedia",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "us_river_condo_bing"
     },
     "https://www.britannica.com/facts/United-States": {
       "title": "United States Facts | Britannica",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "us_river_condo_bing"
     },
     "https://fr.wikipedia.org/wiki/%C3%89tats-Unis": {
       "title": "États-Unis — Wikipédia",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "us_river_condo_bing"
     },
     "https://www.usa.gov/about-the-us": {
       "title": "The U.S. and its government - USAGov",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "us_river_condo_bing"
     },
     "https://en.wikipedia.org/wiki/Convent": {
       "title": "Convent - Wikipedia",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "italy_historic_bing"
     },
     "https://www.merriam-webster.com/dictionary/convent": {
       "title": "CONVENT Definition & Meaning - Merriam-Webster",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "italy_historic_bing"
     },
     "https://www.britannica.com/topic/convent": {
@@ -228,12 +228,12 @@
     },
     "https://www.visitgreece.gr/mainland/attica/athens": {
       "title": "Athens - Visit Greece",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "athens_greece_bing"
     },
     "https://www.earthtrekkers.com/best-things-to-do-in-athens-greece": {
       "title": "20 Unforgettable Things to Do in Athens, Greece - Earth Trekkers",
-      "last_seen": "2026-12-08T12:30:59+00:00",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "athens_greece_bing"
     },
     "https://simple.m.wikipedia.org/wiki/Athens": {
@@ -254,6 +254,61 @@
     "https://en.wikipedia.org/wiki/Convent,_Louisiana": {
       "title": "Convent, Louisiana - Wikipedia",
       "last_seen": "2026-12-08T12:30:59+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://athensservices.com/": {
+      "title": "Athens Services - Los Angeles Waste & Recycling Experts",
+      "last_seen": "2026-12-08T12:32:22+00:00",
+      "source": "athens_greece_bing"
+    },
+    "https://athensservices.com/billing": {
+      "title": "Pay My Bill - Billing Portal - Athens Services",
+      "last_seen": "2026-12-08T12:32:22+00:00",
+      "source": "athens_greece_bing"
+    },
+    "https://www.britannica.com/place/ancient-Greece/Athens": {
+      "title": "Ancient Greek civilization - Athens, Democracy, Philosophy | Britannica",
+      "last_seen": "2026-12-08T12:32:22+00:00",
+      "source": "athens_greece_bing"
+    },
+    "https://www.sacredsf.org/": {
+      "title": "Home | Convent & Stuart Hall",
+      "last_seen": "2026-12-08T12:32:22+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://laconvent.org/": {
+      "title": "St. Katherine of Alexandria & St. Verena Coptic Orthodox Convent",
+      "last_seen": "2026-12-08T12:32:22+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://www.sacredsf.org/about": {
+      "title": "About | Convent & Stuart Hall",
+      "last_seen": "2026-12-08T12:32:22+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://obitel-minsk.org/": {
+      "title": "Saint Elisabeth Convent Official Website",
+      "last_seen": "2026-12-08T12:32:22+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://www.conventgardens.com/": {
+      "title": "Convent Gardens - St. Louis Apartments",
+      "last_seen": "2026-12-08T12:32:22+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://www.sacredsf.org/about/campus-map": {
+      "title": "Campus Overview | Convent & Stuart Hall",
+      "last_seen": "2026-12-08T12:32:22+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://www.sacredsf.org/admissions/high-school": {
+      "title": "High School | Convent & Stuart Hall",
+      "last_seen": "2026-12-08T12:32:22+00:00",
+      "source": "italy_historic_bing"
+    },
+    "https://www.sacredsf.org/admissions": {
+      "title": "Admissions | Convent & Stuart Hall",
+      "last_seen": "2026-12-08T12:32:22+00:00",
       "source": "italy_historic_bing"
     }
   }
