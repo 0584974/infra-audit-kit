@@ -160,7 +160,7 @@ def run(radar,session,before):
                 key=rec.get('key') or rec.get('url')
                 if not key:continue
                 count+=1
-                if before.get('initialized') and key not in seen:
+                if before.get('initialized') and old_health.get(sid)=='verified' and key not in seen:
                     new.append(rec)
                 seen[key]={'title':rec['title'],'last_seen':now,'source':sid}
             results.append({'source':sid,'status':'verified','records':count,**detail})
