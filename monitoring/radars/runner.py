@@ -119,7 +119,7 @@ def official_notices(session,source):
     results={}
     for daysback in range(source.get('lookback_days',3)):
         day=dt.datetime.now(dt.timezone.utc).date()-dt.timedelta(days=daysback)
-        url=f"https://www.ametlikudteadaanded.ee/ee/-/{source['category']}/-/{day.year}/{day.month:02d}/{day.day:02d}/-/xml"
+        url=f"https://www.ametlikudteadaanded.ee/ee/-/{source['category']}/{source.get('subcategory','-')}/{day.year}/{day.month:02d}/{day.day:02d}/xml"
         response=fetch(session,url)
         root=ET.fromstring(response.content)
         if tagname(root.tag) in ('html','body'):raise ValueError('HTML returned instead of XML')
