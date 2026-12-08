@@ -122,21 +122,30 @@ def official_notices(session,source):
         url=f"https://www.ametlikudteadaanded.ee/ee/-/{source['category']}/{source.get('subcategory','-')}/{day.year}/{day.month:02d}/{day.day:02d}/xml"
         response=fetch(session,url)
         root=ET.fromstring(response.content)
-        if tagname(root.tag) in ('html','body'):raise ValueError('HTML returned instead of XML')
+        if tagname(root.tag) in ('html','body'):
+            raise ValueError('HTML returned instead of XML')
         nodes=[e for e in root.iter() if tagname(e.tag) in ('teadaanne','teade','item','announcement')]
-        if not nodes and day==dt.datetime.now(dt.timezone.utc).date():
-            if len(list(root)) and 'tead' not in tagname(root.tag):raise ValueError('Unknown official notices XML schema: '+tagname(root.tag))
+        if not nodes and daysback==0 and len(list(root)) and 'tead' not in tagname(root.tag):
+            raise ValueError('Unknown official notices XML schema: '+tagname(root.tag))
         for e in nodes:
             text=clean(' '.join(t.strip() for t in e.itertext() if t and t.strip()))
-            if not text or source.get('require') and not re.search(source['require'],text,re.I):continue
+            if not text:
+                continue
+            if source.get('require') and not re.search(source['require'],text,re.I):
+                continue
             fields={tagname(x.tag):clean(x.text) for x in e.iter() if x.text and x.text.strip()}
             number=next((fields[k] for k in ('teatenumber','teate_number','number','id','nr') if k in fields),'')
             title=next((fields[k] for k in ('pealkiri','title','nimetus') if k in fields),text[:130])
             link=next((fields[k] for k in ('url','link','uri','veebiaadress') if k in fields),'')
-            if not link.startswith('http'):link=url  # Known official category URI, not invented item URL
-            # The XML often has no human-readable title. Use its actual type and notice number.
-            if title==text[:130] or re.match(r'^\\d+\\s+\\d+',title):
-                match=re.search(r'/(\\d{6,})/?
+            if not link.startswith('http'):
+                link=url
+            tail=link.rstrip('/').rsplit('/',1)[-1]
+            if tail.isdigit() and len(tail)>=6:
+                number=tail
+            if title==text[:130] or re.match(r'^[0-9]+[ ]+[0-9]+',title):
+                title=source.get('subcategory','enampakkumine').replace('-',' ').capitalize()
+                title+=' - teade '+(number or day.isoformat())
+            rec=item(title,link,source['id'],number+' '+text[:160],day.isoformat())
             key=source['id']+':'+(number or hashlib.sha256(text.encode()).hexdigest()[:20])
             rec['key']=key
             results[key]=rec
