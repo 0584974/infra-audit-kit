@@ -55,26 +55,40 @@
         "id": "france_monastery_bing",
         "kind": "rss",
         "service": "bing",
-        "query": "site:patrice-besse.co.uk/for-sale/ \"convent\" OR \"monastery\" OR \"priory\""
+        "query": "site:patrice-besse.co.uk/for-sale/ \"convent\" OR \"monastery\" OR \"priory\"",
+        "allowed_domains": [
+          "patrice-besse.co.uk",
+          "patrice-besse.com"
+        ]
       },
       {
         "id": "italy_monastery_bing",
         "kind": "rss",
         "service": "bing",
-        "query": "site:romolini.com/en/ \"monastery\" \"for sale\""
+        "query": "site:romolini.com/en/ \"monastery\" \"for sale\"",
+        "allowed_domains": [
+          "romolini.com"
+        ]
       },
       {
         "id": "spain_monastery_bing",
         "kind": "rss",
         "service": "bing",
-        "query": "monasterio convento entero venta inmueble España Galicia Cataluña"
+        "query": "site:idealista.com/inmueble monasterio convento en venta España",
+        "allowed_domains": [
+          "idealista.com",
+          "fotocasa.es",
+          "thinkspain.com",
+          "kyero.com"
+        ],
+        "require": "(?=.*(?:monasterio|convento|abad[ií]a))(?=.*(?:venta|comprar|sale))"
       },
       {
         "id": "monastery_news",
         "kind": "rss",
         "service": "google_news",
         "query": "monastery convent abbey for sale France Spain Italy",
-        "require": "monastery|convent|abbey|monasterio|monast[eè]re|monastero|kloster"
+        "require": "(?=.*(?:monastery|convent|abbey|monasterio|monast[eè]re|monastero|kloster))(?=.*(?:for sale|sale|auction|vendita|venta|en vente))"
       }
     ]
   },
@@ -109,7 +123,10 @@
         "id": "riigimaaoksjon_bing",
         "kind": "rss",
         "service": "bing",
-        "query": "site:riigimaaoksjon.ee (enampakkumine OR müük OR oksjon OR kinnistu)"
+        "query": "site:riigimaaoksjon.ee (enampakkumine OR müük OR oksjon OR kinnistu)",
+        "allowed_domains": [
+          "riigimaaoksjon.ee"
+        ]
       },
       {
         "id": "riigivarateated_bing",
@@ -127,35 +144,65 @@
         "kind": "rss",
         "service": "bing",
         "query": "(site:kv.ee OR site:city24.ee OR site:oksjonikeskus.ee) kirik klooster mõis müük kinnisvara",
-        "require": "(?=.*(?:kirik|klooster|mõis))(?=.*(?:müük|müügis|sale|oksjon|enampakkumine))"
+        "require": "(?=.*(?:kirik|klooster|mõis))(?=.*(?:müük|müügis|sale|oksjon|enampakkumine))",
+        "allowed_domains": [
+          "kv.ee",
+          "city24.ee",
+          "oksjonikeskus.ee"
+        ]
       },
       {
         "id": "katerini_greece_bing",
         "kind": "rss",
         "service": "bing",
-        "query": "Katerini apartment for sale Greece seaside under 100000",
-        "require": "(?=.*\\bkaterini\\b)(?=.*\\b(?:greece|greek|pieria|apartment|flat|property)\\b)(?=.*\\b(?:sale|selling|apartment|property listings?)\\b)"
+        "query": "Katerini apartment for sale Greece site:spitogatos.gr",
+        "require": "(?=.*\\bkaterini\\b)(?=.*\\b(?:greece|greek|pieria|apartment|flat|property)\\b)(?=.*\\b(?:sale|selling|apartment|property listings?)\\b)",
+        "allowed_domains": [
+          "spitogatos.gr",
+          "xe.gr",
+          "properstar.com",
+          "green-acres.gr",
+          "realting.com",
+          "indomio.gr"
+        ]
       },
       {
         "id": "athens_greece_bing",
         "kind": "rss",
         "service": "bing",
-        "query": "Athens apartment for sale Greece coastal property under 150000",
-        "require": "(?=.*\\b(?:athens|glyfada|piraeus)\\b)(?=.*\\b(?:greece|greek|attica)\\b)(?=.*\\b(?:apartments?|property|flat|condo|real estate)\\b)(?=.*\\b(?:sale|selling|price|listings?)\\b)"
+        "query": "Athens Greece apartment for sale site:spitogatos.gr",
+        "require": "(?=.*\\b(?:athens|glyfada|piraeus)\\b)(?=.*\\b(?:greece|greek|attica)\\b)(?=.*\\b(?:apartments?|property|flat|condo|real estate)\\b)(?=.*\\b(?:sale|selling|price|listings?)\\b)",
+        "allowed_domains": [
+          "spitogatos.gr",
+          "xe.gr",
+          "properstar.com",
+          "green-acres.gr",
+          "realting.com",
+          "indomio.gr"
+        ]
       },
       {
         "id": "us_river_condo_bing",
         "kind": "rss",
         "service": "bing",
-        "query": "USA river view condominium for sale 200000 HOA fees",
-        "require": "(?=.*\\b(?:river|waterfront|riverside)\\b)(?=.*\\b(?:condo|condominium|apartment)\\b)(?=.*\\b(?:sale|selling|listing|price|homes)\\b)"
+        "query": "river view condo for sale site:zillow.com",
+        "require": "(?=.*\\b(?:river|waterfront|riverside)\\b)(?=.*\\b(?:condo|condominium|apartment)\\b)(?=.*\\b(?:sale|selling|listing|price|homes)\\b)",
+        "allowed_domains": [
+          "zillow.com",
+          "realtor.com",
+          "redfin.com",
+          "trulia.com"
+        ]
       },
       {
         "id": "italy_historic_bing",
         "kind": "rss",
         "service": "bing",
         "query": "site:immobiliare.it/en/ convent monastery historic property for sale",
-        "require": "(?=.*\\b(?:convent|monastery|abbey|historical|historic)\\b)(?=.*\\b(?:sale|vendita|selling|listing)\\b)"
+        "require": "(?=.*\\b(?:convent|monastery|abbey|historical|historic)\\b)(?=.*\\b(?:sale|vendita|selling|listing)\\b)",
+        "allowed_domains": [
+          "immobiliare.it"
+        ]
       },
       {
         "id": "greece_historic_news",
@@ -184,13 +231,21 @@
         "id": "dokumendiregister_index",
         "kind": "rss",
         "service": "bing",
-        "query": "(site:adr.novian.ee/kanepi_vald OR site:adr.envir.ee) (Maaritsa OR Kastolatsi OR Juuru) kirik"
+        "query": "(site:adr.novian.ee/kanepi_vald OR site:adr.envir.ee) (Maaritsa OR Kastolatsi OR Juuru) kirik",
+        "allowed_domains": [
+          "adr.novian.ee",
+          "adr.envir.ee"
+        ]
       },
       {
         "id": "muinsuskaitse_index",
         "kind": "rss",
         "service": "bing",
-        "query": "(site:muinsuskaitseamet.ee OR site:register.muinas.ee) (Maaritsa OR Juuru OR Kastolatsi) kirik"
+        "query": "(site:muinsuskaitseamet.ee OR site:register.muinas.ee) (Maaritsa OR Juuru OR Kastolatsi) kirik",
+        "allowed_domains": [
+          "muinsuskaitseamet.ee",
+          "register.muinas.ee"
+        ]
       }
     ]
   }
