@@ -1,0 +1,96 @@
+name: Kirikute radar
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/radar-kirikud.yml'
+      - 'monitoring/radars/runner.py'
+      - 'monitoring/radars/config.json'
+  schedule:
+    - cron: '40 7 * * 1-5'
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: radar-kirikud
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install source parsers
+        run: pip install 'requests>=2.31,<3' 'beautifulsoup4>=4.12,<5'
+      - name: Compile radar and validate configuration
+        run: |
+          python -m py_compile monitoring/radars/runner.py
+          python -m json.tool monitoring/radars/config.json > /dev/null
+      - name: Query actual external sources and build state
+        id: scan
+        continue-on-error: true
+        run: python monitoring/radars/runner.py kirikud
+      - name: Publish complete source health and candidate records
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: radar-kirikud-report
+          path: monitoring/radars/report.json
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Commit state, retry if another radar updated main
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add monitoring/radars/state/kirikud.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: kirikud radar heartbeat [skip ci]'
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then exit 0; fi
+              sleep 2
+            done
+            echo 'Failed to store radar state after retries'
+            exit 1
+          fi
+      - name: Notify by GitHub Issue only on a new finding or health problem
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          d=json.loads(Path('monitoring/radars/report.json').read_text())
+          findings=d.get('new',[])[:12]
+          alerts=d.get('health_alerts',[])
+          first=d.get('first_run')
+          if not (findings or alerts or first):
+              print('Nothing new: no notification needed')
+          else:
+              lines=[f"Checked: {d['time_utc']}; coverage: {d['overall_health']}.", '']
+              if first:
+                  lines+=['Initial run: established baseline, not treating older results as new.', '']
+                  lines+=['Source health:']+[f"- {s['source']}: {s['status']} ({s.get('records',s.get('error',''))})" for s in d['source_checks']]
+              if findings:
+                  lines+=['New candidates (verify listing availability and relevance):']
+                  lines += [f"- [{x['title']}]({x['url']}) — {x['source']}" for x in findings]
+              if alerts:
+                  lines+=['New source failure(s):']+[f"- {e['source']}: {e['error']}" for e in alerts]
+              lines+=['','Full machine-readable report: latest GitHub Actions artifact.']
+              title=f"{d['title']}: "+('esmakontroll' if first else 'uued leiud' if findings else 'allika tõrge')
+              subprocess.run(['gh','issue','create','--title',title[:125],'--body','\n'.join(lines)],check=True)
+          PY
+      - name: Fail if no external source could be validated
+        run: |
+          python - <<'PY'
+          import json,sys
+          from pathlib import Path
+          d=json.loads(Path('monitoring/radars/report.json').read_text())
+          if d['overall_health']=='failed':
+              print('FAIL CLOSED: no source validated; see report')
+              sys.exit(1)
+          print('Radar '+d['radar']+': '+d['overall_health'])
+          PY
