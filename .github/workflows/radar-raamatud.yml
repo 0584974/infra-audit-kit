@@ -6,7 +6,6 @@ on:
       - '.github/workflows/radar-raamatud.yml'
       - 'monitoring/radars/runner.py'
       - 'monitoring/radars/config.json'
-      - 'monitoring/radars/probe_books.py'
   schedule:
     - cron: '05 9 * * *'
 permissions:
@@ -30,8 +29,6 @@ jobs:
         run: |
           python -m py_compile monitoring/radars/runner.py
           python -m json.tool monitoring/radars/config.json > /dev/null
-      - name: Diagnose public catalogue coverage
-        run: python monitoring/radars/probe_books.py
       - name: Check book auctions and antiquarian sources
         id: scan
         continue-on-error: true
