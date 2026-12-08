@@ -6,6 +6,7 @@ on:
       - '.github/workflows/radar-raamatud.yml'
       - 'monitoring/radars/runner.py'
       - 'monitoring/radars/config.json'
+      - 'monitoring/radars/probe_books.py'
   schedule:
     - cron: '05 9 * * *'
 permissions:
