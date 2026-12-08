@@ -6,9 +6,9 @@
         "id": "maru_juuru_kastolatsi",
         "kind": "maru_pdr",
         "queries": [
-          "Juuru kirik",
+          "Juuru",
           "Kastolatsi",
-          "Juuru õigeusu",
+          "Juuru kirik",
           "kiriku müük"
         ],
         "require": "(juuru|kastolatsi).{0,180}(kirik|kogudus|õigeusu)|(kirik|kogudus|õigeusu).{0,180}(juuru|kastolatsi)"
@@ -126,38 +126,43 @@
         "id": "eesti_ajaloolised_bing",
         "kind": "rss",
         "service": "bing",
-        "query": "(site:kv.ee OR site:city24.ee OR site:oksjonikeskus.ee) kirik klooster mõis müük kinnisvara"
+        "query": "(site:kv.ee OR site:city24.ee OR site:oksjonikeskus.ee) kirik klooster mõis müük kinnisvara",
+        "require": "(?=.*(?:kirik|klooster|mõis))(?=.*(?:müük|müügis|sale|oksjon|enampakkumine))"
       },
       {
         "id": "katerini_greece_bing",
         "kind": "rss",
         "service": "bing",
-        "query": "Katerini apartment for sale Greece seaside under 100000"
+        "query": "Katerini apartment for sale Greece seaside under 100000",
+        "require": "(?=.*\\bkaterini\\b)(?=.*\\b(?:greece|greek|pieria|apartment|flat|property)\\b)(?=.*\\b(?:sale|selling|apartment|property listings?)\\b)"
       },
       {
         "id": "athens_greece_bing",
         "kind": "rss",
         "service": "bing",
-        "query": "Athens apartment for sale Greece coastal property under 150000"
+        "query": "Athens apartment for sale Greece coastal property under 150000",
+        "require": "(?=.*\\b(?:athens|glyfada|piraeus)\\b)(?=.*\\b(?:greece|greek|attica)\\b)(?=.*\\b(?:apartments?|property|flat|condo|real estate)\\b)(?=.*\\b(?:sale|selling|price|listings?)\\b)"
       },
       {
         "id": "us_river_condo_bing",
         "kind": "rss",
         "service": "bing",
-        "query": "USA river view condominium for sale 200000 HOA fees"
+        "query": "USA river view condominium for sale 200000 HOA fees",
+        "require": "(?=.*\\b(?:river|waterfront|riverside)\\b)(?=.*\\b(?:condo|condominium|apartment)\\b)(?=.*\\b(?:sale|selling|listing|price|homes)\\b)"
       },
       {
         "id": "italy_historic_bing",
         "kind": "rss",
         "service": "bing",
-        "query": "site:immobiliare.it/en/ convent monastery historic property for sale"
+        "query": "site:immobiliare.it/en/ convent monastery historic property for sale",
+        "require": "(?=.*\\b(?:convent|monastery|abbey|historical|historic)\\b)(?=.*\\b(?:sale|vendita|selling|listing)\\b)"
       },
       {
         "id": "greece_historic_news",
         "kind": "rss",
         "service": "google_news",
         "query": "Greece historic property apartment Katerini Athens listing",
-        "require": "property|sale|apartment|housing|immobiliare|katerini|athens"
+        "require": "(?=.*(?:athens|katerini|greece))(?=.*(?:apartments?|property|sale|listings?))"
       }
     ]
   },
