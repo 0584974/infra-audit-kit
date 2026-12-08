@@ -82,11 +82,28 @@
     "title": "Riigivara ja kinnisvara enampakkumiste radar",
     "sources": [
       {
-        "id": "ametlikud_teadaanded_enampakkumised",
+        "id": "ametlikud_teadaanded_rmk_myyk",
+        "kind": "official_notices",
+        "category": "enapakkumine-myyk",
+        "require": "kinnis|kinnistu|maaüksus|hoon|krunt|kinnisasi|kirik|klooster|maatükk|vara",
+        "lookback_days": 3,
+        "subcategory": "rmk-vara-voorandamise-enampakkumine"
+      },
+      {
+        "id": "ametlikud_teadaanded_kohtutaituri_kinnis",
         "kind": "official_notices",
         "category": "enapakkumine-myyk",
         "require": "kinnis|kinnistu|maaüksus|hoon|krunt|kinnisasi|kirik|klooster|maatükk",
-        "lookback_days": 3
+        "lookback_days": 3,
+        "subcategory": "taitemenetluses-kinnisasja-enampakkumine"
+      },
+      {
+        "id": "ametlikud_teadaanded_pankroti_kinnis",
+        "kind": "official_notices",
+        "category": "enapakkumine-myyk",
+        "require": "kinnis|kinnistu|maaüksus|hoon|krunt|kinnisasi|kirik|klooster|maatükk",
+        "lookback_days": 3,
+        "subcategory": "pankrotimenetluses-kinnisasja-enampakkumine"
       },
       {
         "id": "riigimaaoksjon_bing",
