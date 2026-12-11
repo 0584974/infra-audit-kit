@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_utc": "2026-12-09T23:42:13+00:00",
+  "last_checked_utc": "2026-12-11T01:59:40+00:00",
   "overall_health": "verified",
   "source_health": {
     "maru_kirikud": "verified",
@@ -10,92 +10,92 @@
   "seen": {
     "https://adr.envir.ee/et/document.html?id=d024fa06-0e0c-4172-a4bc-fd25ff27496d": {
       "title": "Vastus pöördumisele (Kanepi vald, Kiriku tee 5)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=f2055152-02ec-48b7-bb06-710a57bb4654": {
       "title": "Maareformi läbiviimine (Kanepi vald, Kiriku tee 5)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=05bce8f9-6032-4214-8999-babafd0d0f73": {
       "title": "Vastus pöördumisele (Kanepi vald, Kiriku tee 5)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=65b2b454-2eed-4d13-8fe1-6d2ac3b7cba3": {
       "title": "Valga MV korraldus/Maa andmine Otepää valla munitsipaalomandisse (Kastolatsi-Vana-Otepää tee)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=859b9e05-e788-4514-8627-fd92848bc756": {
       "title": "Valga MV korraldus/Maa andmine Otepää valla munitsipaalomandisse(Kastolatsi tee)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=8e5fa4da-e99d-4e39-bcf7-b02f77513825": {
       "title": "Riigihalduse ministri määruse eelnõu kooskõlastamiseks esitamine (Otepää, Kastolatsi, Pühajärve ja Nüpli küla lahkmejoonte määramine)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=605f6c8d-3ca1-49c1-b6fd-af01df8da516": {
       "title": "Seisukoha küsimine (Otepää vald, Kastolatsi küla)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=2dd9e561-59ad-4ded-83e6-13c31283b8c2": {
       "title": "Seisukoht maaüksuse munitsipaalomandisse andmiseks (Otepää vald, Kastolatsi küla)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=c39b113a-51c7-4abd-93ee-ab9ab093b71e": {
       "title": "Piirivaidlus (Möldre, Kastolatsi küla, Otepää vald)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=7f11d6ee-2f19-421d-bf40-eb5c9c8a8b24": {
       "title": "Kehtestatud detailplaneeringu esitamine (Otepää vald, Kastolatsi tee 25)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=be67b48d-542c-4516-a413-62f09cfc58d0": {
       "title": "Maa ostuhuvi (Servakese, Kastolatsi küla, Otepää vald)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=e3c194af-f67e-4a9c-9847-1518d974d6f2": {
       "title": "Maa ostuhuvi (Ede-Kuusiku, Kastolatsi küla, Otepää vald)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=6ac052a7-8168-4b85-b016-4a04dedc77c0": {
       "title": "Maa ostuhuvi (Ede-Kuusiku, Kastolatsi küla, Otepää vald)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=5814b876-4cad-45bd-ad7f-c6601edbdc77": {
       "title": "Päring Otepää Vallavalitsuse 17.05.2021 korralduse nr 2-3/306 kohta (Otepää vald, Kastolatsi küla, Ede-Kuusiku erastamine)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=727dbd3b-0e95-48cd-a442-c563c0171564": {
       "title": "Vaba maa ostueesõigusega erastamise toimiku edastamine (Servakese, Kastolatsi küla, Otepää vald)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=689e2450-cef2-4894-8f60-b1c7a149ff2a": {
       "title": "Vaba maa ostueesõigusega erastamise toimiku edastamine (Ede-Kuusiku, Kastolatsi küla, Otepää vald)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=fc5af2eb-dabb-42b4-a6d7-1c59eebac655": {
       "title": "Hoonestusõiguse seadmise toimiku edastamine (Otepää veevärk, Kastolatsi küla, Otepää vald)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     },
     "https://adr.envir.ee/et/document.html?id=af09adae-31de-4dd2-a29e-c4d3b44a0674": {
       "title": "Avaldus maa erastamiseks (Otepää veevärk, Kastolatsi küla, Otepää vald)",
-      "last_seen": "2026-12-09T23:42:13+00:00",
+      "last_seen": "2026-12-11T01:59:40+00:00",
       "source": "maru_kirikud"
     }
   }
