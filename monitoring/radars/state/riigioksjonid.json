@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_utc": "2026-12-09T23:34:58+00:00",
+  "last_checked_utc": "2026-12-11T01:45:25+00:00",
   "overall_health": "verified",
   "source_health": {
     "ametlikud_teadaanded_rmk_myyk": "verified",
@@ -357,52 +357,52 @@
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2685958": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2685958",
-      "last_seen": "2026-12-09T23:34:58+00:00",
+      "last_seen": "2026-12-11T01:45:25+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2685916": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2685916",
-      "last_seen": "2026-12-09T23:34:58+00:00",
+      "last_seen": "2026-12-11T01:45:25+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2685906": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2685906",
-      "last_seen": "2026-12-09T23:34:58+00:00",
+      "last_seen": "2026-12-11T01:45:25+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2685890": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2685890",
-      "last_seen": "2026-12-09T23:34:58+00:00",
+      "last_seen": "2026-12-11T01:45:25+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2685885": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2685885",
-      "last_seen": "2026-12-09T23:34:58+00:00",
+      "last_seen": "2026-12-11T01:45:25+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2685824": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2685824",
-      "last_seen": "2026-12-09T23:34:58+00:00",
+      "last_seen": "2026-12-11T01:45:25+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2685753": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2685753",
-      "last_seen": "2026-12-09T23:34:58+00:00",
+      "last_seen": "2026-12-11T01:45:25+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2685740": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2685740",
-      "last_seen": "2026-12-09T23:34:58+00:00",
+      "last_seen": "2026-12-11T01:45:25+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2685735": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2685735",
-      "last_seen": "2026-12-09T23:34:58+00:00",
+      "last_seen": "2026-12-11T01:45:25+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2685591": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2685591",
-      "last_seen": "2026-12-09T23:34:58+00:00",
+      "last_seen": "2026-12-11T01:45:25+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2685589": {
@@ -427,12 +427,82 @@
     },
     "ametlikud_teadaanded_pankroti_kinnis:2685924": {
       "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2685924",
-      "last_seen": "2026-12-09T23:34:58+00:00",
+      "last_seen": "2026-12-11T01:45:25+00:00",
       "source": "ametlikud_teadaanded_pankroti_kinnis"
     },
     "ametlikud_teadaanded_pankroti_kinnis:2685844": {
       "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2685844",
-      "last_seen": "2026-12-09T23:34:58+00:00",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_pankroti_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2686516": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2686516",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2686461": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2686461",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2686429": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2686429",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2686282": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2686282",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_pankroti_kinnis:2686549": {
+      "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2686549",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_pankroti_kinnis"
+    },
+    "ametlikud_teadaanded_pankroti_kinnis:2686548": {
+      "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2686548",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_pankroti_kinnis"
+    },
+    "ametlikud_teadaanded_pankroti_kinnis:2686547": {
+      "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2686547",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_pankroti_kinnis"
+    },
+    "ametlikud_teadaanded_pankroti_kinnis:2686546": {
+      "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2686546",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_pankroti_kinnis"
+    },
+    "ametlikud_teadaanded_pankroti_kinnis:2686545": {
+      "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2686545",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_pankroti_kinnis"
+    },
+    "ametlikud_teadaanded_pankroti_kinnis:2686544": {
+      "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2686544",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_pankroti_kinnis"
+    },
+    "ametlikud_teadaanded_pankroti_kinnis:2686543": {
+      "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2686543",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_pankroti_kinnis"
+    },
+    "ametlikud_teadaanded_pankroti_kinnis:2686503": {
+      "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2686503",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_pankroti_kinnis"
+    },
+    "ametlikud_teadaanded_pankroti_kinnis:2686424": {
+      "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2686424",
+      "last_seen": "2026-12-11T01:45:25+00:00",
+      "source": "ametlikud_teadaanded_pankroti_kinnis"
+    },
+    "ametlikud_teadaanded_pankroti_kinnis:2686087": {
+      "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2686087",
+      "last_seen": "2026-12-11T01:45:25+00:00",
       "source": "ametlikud_teadaanded_pankroti_kinnis"
     }
   }
