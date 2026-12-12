@@ -59,8 +59,8 @@ def main():
     ids=state["ids"]; windows=state["windows"]
     for i in EXTRA:ids.setdefault(str(i),["https://www.rarebookhub.com/auctions/auction_detail_report?id="+str(i)])
     today=dt.date.today()
-    # Saturday end dates; include current incomplete week and previous week on each run.
-    anchor=today+dt.timedelta(days=(5-today.weekday())%7)
+    # Saturday end dates; recheck the two most recent completed weekly windows.
+    anchor=today-dt.timedelta(days=(today.weekday()-5)%7)
     weeks=[]
     while anchor>=dt.date.fromisoformat(START):
         weeks.append(anchor.isoformat());anchor-=dt.timedelta(days=7)
