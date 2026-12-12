@@ -1,0 +1,72 @@
+name: Book auction history
+on:
+  workflow_dispatch:
+    inputs:
+      report_ids:
+        description: "Additional Rare Book Hub report IDs (space separated)"
+        required: false
+        default: ""
+      refresh:
+        description: "Refresh cached reports"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "35 5 * * 1"
+  push:
+    paths:
+      - "book_auction_history/collect.py"
+      - ".github/workflows/book-auction-history.yml"
+permissions:
+  contents: write
+concurrency:
+  group: book-auction-history
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install requests beautifulsoup4
+      - run: python book_auction_history/collect.py --self-test
+      - name: Collect public archive reports
+        id: collection
+        env:
+          EXTRA_IDS: ${{ inputs.report_ids }}
+          REFRESH: ${{ inputs.refresh }}
+        run: |
+          set -euo pipefail
+          args=()
+          if [[ -n "$EXTRA_IDS" ]]; then
+            [[ "$EXTRA_IDS" =~ ^[0-9]+([[:space:]]+[0-9]+)*$ ]] || exit 2
+            read -ra ids <<< "$EXTRA_IDS"
+            args+=(--ids "${ids[@]}")
+          fi
+          if [[ "$REFRESH" == "true" ]]; then args+=(--refresh); fi
+          python book_auction_history/collect.py "${args[@]}"
+      - name: Publish job summary
+        if: always()
+        run: |
+          if test -f book_auction_history/data/REPORT.md; then
+            cat book_auction_history/data/REPORT.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: book-auction-history
+          path: book_auction_history/data/
+          if-no-files-found: warn
+      - name: Persist collected reports and readable statistics
+        if: success() && github.ref == 'refs/heads/main'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add book_auction_history/data/reports.json book_auction_history/data/summary.json book_auction_history/data/REPORT.md book_auction_history/data/lots.csv
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update historical book auction data"
+          git pull --rebase origin main
+          git push origin HEAD:main
