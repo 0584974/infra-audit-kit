@@ -31,6 +31,9 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -88,5 +91,12 @@ jobs:
           git add book_auction_history/data/reports.json book_auction_history/data/summary.json book_auction_history/data/REPORT.md book_auction_history/data/lots.csv book_auction_history/data/discovery.json book_auction_history/data/classification.json book_auction_history/data/classified_lots.csv book_auction_history/data/normalized_lots.csv book_auction_history/data/comparisons.json book_auction_history/data/COMPARISONS.md
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Update historical book auction data"
-          git pull --rebase origin main
+          git fetch origin main
+          # Jobs share a concurrency group; checkout the current branch head at job start.
+          # If external edits nevertheless overlap generated files, retain artifacts and fail safely.
+          if ! git rebase origin/main; then
+            git rebase --abort
+            echo '::error::Concurrent update overlaps generated data; artifacts retained. Rerun from latest main.'
+            exit 1
+          fi
           git push origin HEAD:main
