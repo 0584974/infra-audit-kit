@@ -2,7 +2,7 @@
 """Public Rare Book Hub reports -> auditable Catawiki auction history."""
 import argparse, csv, datetime as dt, json, re, sqlite3, statistics, time
 from pathlib import Path
-from urllib.parse import urlparse, parse_qs
+from urllib.parse import urlparse, parse_qs, urljoin
 from urllib.robotparser import RobotFileParser
 import requests
 from bs4 import BeautifulSoup
@@ -145,13 +145,27 @@ def main():
         if key in reports and not a.refresh:continue
         url=urls.get(key,BASE+"/auctions/auction_detail_report?id="+key)
         u=urlparse(url)
-        valid=(u.scheme=="https" and u.netloc=="www.rarebookhub.com" and (u.path in ("/auctions/"+key,"/auction_reports/"+key,"/auctions/"+key+"/","/auction_reports/"+key+"/") or (u.path=="/auctions/auction_detail_report" and parse_qs(u.query).get("id")==[key])))
+        valid=(u.scheme=="https" and u.netloc=="www.rarebookhub.com" and (u.path in ("/auctions/"+key,"/auction_reports/"+key,"/auctions/"+key+"/","/auction_reports/"+key+"/") or (u.path in ("/auctions/auction_detail_report","/auctions/auction_detail") and parse_qs(u.query).get("id")==[key])))
         if not valid:
             errors.append({"source":url,"error":"invalid report URL"});continue
         if not rp.can_fetch(AGENT,url):
             errors.append({"source":url,"error":"robots denied"});continue
         try:
             resp=session.get(url,timeout=25);resp.raise_for_status()
+            # Follow an explicitly linked public report only; never synthesize an alternate access URL.
+            if u.path=="/auctions/auction_detail" and "free access to this page has expired" not in resp.text.lower():
+                soup=BeautifulSoup(resp.text,"html.parser")
+                links=[]
+                for a_link in soup.select("a[href]"):
+                    candidate=urljoin(url,a_link["href"])
+                    v=urlparse(candidate)
+                    if v.scheme=="https" and v.netloc=="www.rarebookhub.com" and v.path=="/auctions/auction_detail_report" and parse_qs(v.query).get("id")==[key]:
+                        links.append(candidate)
+                if links:
+                    target=links[0]
+                    if not rp.can_fetch(AGENT,target):raise ValueError("linked report robots denied")
+                    time.sleep(max(2,rp.crawl_delay(AGENT) or 0))
+                    resp=session.get(target,timeout=25);resp.raise_for_status();url=target
             r=parse(resp.text,url)
             # Preserve public auction aggregates, but do not attempt alternate routes around expired access.
             if "free access to this page has expired" in resp.text.lower():
