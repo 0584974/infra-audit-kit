@@ -1,6 +1,6 @@
 {
   "counts": {
-    "unverified": 1756,
+    "unverified": 1856,
     "volume_signal": 6,
     "other_or_reproduction_signal": 5,
     "complete_claim_in_title": 2
@@ -9,8 +9,8 @@
     {
       "period": "1501–1517",
       "signal": "unverified",
-      "n": 60,
-      "median_eur": 982.63,
+      "n": 63,
+      "median_eur": 984.27,
       "min_eur": 50.14,
       "max_eur": 7628.91
     },
@@ -25,8 +25,8 @@
     {
       "period": "1518–1600",
       "signal": "unverified",
-      "n": 468,
-      "median_eur": 599.5,
+      "n": 508,
+      "median_eur": 550.45,
       "min_eur": 42.51,
       "max_eur": 15805.0
     },
@@ -49,8 +49,8 @@
     {
       "period": "1601–1700",
       "signal": "unverified",
-      "n": 920,
-      "median_eur": 305.75,
+      "n": 961,
+      "median_eur": 310.65,
       "min_eur": 7.63,
       "max_eur": 8720.0
     },
@@ -65,8 +65,8 @@
     {
       "period": "1701–1799",
       "signal": "unverified",
-      "n": 92,
-      "median_eur": 335.17,
+      "n": 96,
+      "median_eur": 378.77,
       "min_eur": 38.15,
       "max_eur": 5341.0
     },
@@ -81,8 +81,8 @@
     {
       "period": "pre-1501",
       "signal": "unverified",
-      "n": 64,
-      "median_eur": 1527.09,
+      "n": 65,
+      "median_eur": 1635.0,
       "min_eur": 81.75,
       "max_eur": 13625.0
     }
