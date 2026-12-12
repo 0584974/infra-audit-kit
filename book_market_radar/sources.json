@@ -1,0 +1,131 @@
+{
+  "sources": [
+    {
+      "id": "catawiki",
+      "type": "auction",
+      "url": "https://www.catawiki.com/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "drouot",
+      "type": "auction",
+      "url": "https://drouot.com/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "lot-tissimo",
+      "type": "auction",
+      "url": "https://www.lot-tissimo.com/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "invaluable",
+      "type": "auction",
+      "url": "https://www.invaluable.com/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "auctionet",
+      "type": "auction",
+      "url": "https://auctionet.com/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "interencheres",
+      "type": "auction",
+      "url": "https://www.interencheres.com/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "bassenge",
+      "type": "auction_house",
+      "url": "https://www.bassenge.com/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "kiefer",
+      "type": "auction_house",
+      "url": "https://www.kiefer.de/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "reiss",
+      "type": "auction_house",
+      "url": "https://www.reiss-sohn.de/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "ketterer",
+      "type": "auction_house",
+      "url": "https://www.kettererkunst.de/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "biblio",
+      "type": "dealer_marketplace",
+      "url": "https://www.biblio.com/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "zvab",
+      "type": "dealer_marketplace",
+      "url": "https://www.zvab.com/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "abebooks",
+      "type": "dealer_marketplace",
+      "url": "https://www.abebooks.com/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "vialibri",
+      "type": "aggregator",
+      "url": "https://www.vialibri.net/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "livre-rare-book",
+      "type": "dealer_marketplace",
+      "url": "https://www.livre-rare-book.com/",
+      "mode": "direct_category_and_known_items"
+    },
+    {
+      "id": "ilab",
+      "type": "dealer_network",
+      "url": "https://ilab.org/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "antiquariat",
+      "type": "dealer_marketplace",
+      "url": "https://www.antiquariat.de/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "buchfreund",
+      "type": "dealer_marketplace",
+      "url": "https://www.buchfreund.de/",
+      "mode": "search_radar_only"
+    },
+    {
+      "id": "antiquechapters",
+      "type": "dealer",
+      "url": "https://antiquechapters.com/",
+      "mode": "known_items"
+    },
+    {
+      "id": "rarebookhub",
+      "type": "historical_archive",
+      "url": "https://www.rarebookhub.com/",
+      "mode": "separate_history_workflow"
+    }
+  ],
+  "category_pages": [
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/t/main/101129974-trappists/books/AUTHOR_AZ/75"
+    }
+  ],
+  "note": "Source inventory is not proof of coverage. Direct HTTP access subject to robots and site policy; no bypass. Other sources require separate search/adapters."
+}
