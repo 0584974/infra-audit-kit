@@ -1,0 +1,845 @@
+{
+  "as_of": "2026-12-12",
+  "window_start": "2021-12-12",
+  "input_rows": 22,
+  "city_targets": 17,
+  "observed_cities": 6,
+  "city_observations": 14,
+  "window_counts": {
+    "within": 5,
+    "date_unknown": 5,
+    "outside": 4
+  },
+  "groups": [
+    {
+      "city": "Thessaloniki",
+      "label": "Thessaloníki",
+      "observed": 6,
+      "sold": 6,
+      "window_counts": {
+        "date_unknown": 5,
+        "outside": 1
+      },
+      "types": [
+        {
+          "type": "cancelled_emergency_reissue",
+          "observed": 3,
+          "statuses": {
+            "sold": 3
+          },
+          "variant_candidates": [
+            {
+              "pick": "115",
+              "hellas": null,
+              "grabowski": "8a",
+              "issue_date": "1926-10-15",
+              "year": 1926,
+              "reissue_year": 1941,
+              "denomination": 1000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "450/06387"
+              ]
+            },
+            {
+              "pick": "115",
+              "hellas": null,
+              "grabowski": "9",
+              "issue_date": "1935-05-01",
+              "year": 1935,
+              "reissue_year": 1941,
+              "denomination": 1000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "454/06359"
+              ]
+            },
+            {
+              "pick": "115A",
+              "hellas": "140",
+              "grabowski": null,
+              "issue_date": "1932-09-01",
+              "year": 1932,
+              "reissue_year": 1941,
+              "denomination": 5000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "12/06772"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "occupation_handstamped_note",
+          "observed": 3,
+          "statuses": {
+            "sold": 3
+          },
+          "variant_candidates": [
+            {
+              "pick": "M20",
+              "hellas": "G.8a2",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": 1944,
+              "denomination": 5,
+              "currency": "reichpfennig",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "product-533039/06617"
+              ]
+            },
+            {
+              "pick": "M20",
+              "hellas": "G.8b2",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": 1944,
+              "denomination": 5,
+              "currency": "reichpfennig",
+              "stamp_variant": null,
+              "observed": 2,
+              "lot_refs": [
+                "product-564530/06782",
+                "product-533049/06602"
+              ]
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "sale_id": "450",
+          "lot_id": "06387",
+          "auction_house": "Karamitsos",
+          "sale_period": null,
+          "territory": "Thessaloniki",
+          "year": 1926,
+          "issue_date": "1926-10-15",
+          "reissue_year": 1941,
+          "denomination": 1000,
+          "currency": "drachmai",
+          "pick": "115",
+          "hellas": null,
+          "grabowski": "8a",
+          "grading_company": "raw",
+          "grade": "G",
+          "quality": null,
+          "status": "sold",
+          "price": 4,
+          "starting_price": null,
+          "serial": null,
+          "object_type": "cancelled_emergency_reissue",
+          "price_currency": "EUR",
+          "price_basis": "auction_house_price_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-450/page/20/",
+          "checked_date": "2026-12-13",
+          "notes": "Large box cachet; six holes; sale year 2013, exact day not checked",
+          "source_type": "auction_house_direct"
+        },
+        {
+          "sale_id": "454",
+          "lot_id": "06359",
+          "auction_house": "Karamitsos",
+          "sale_period": "2013-04-06",
+          "territory": "Thessaloniki",
+          "year": 1935,
+          "issue_date": "1935-05-01",
+          "reissue_year": 1941,
+          "denomination": 1000,
+          "currency": "drachmai",
+          "pick": "115",
+          "hellas": null,
+          "grabowski": "9",
+          "grading_company": "raw",
+          "grade": "POOR",
+          "quality": null,
+          "status": "sold",
+          "price": 6,
+          "starting_price": null,
+          "serial": null,
+          "object_type": "cancelled_emergency_reissue",
+          "price_currency": "EUR",
+          "price_basis": "auction_house_price_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-454/page/22/",
+          "checked_date": "2026-12-13",
+          "notes": "Large box cachet; nine holes",
+          "source_type": "auction_house_direct"
+        },
+        {
+          "sale_id": "12",
+          "lot_id": "06772",
+          "auction_house": "Karamitsos",
+          "sale_period": null,
+          "territory": "Thessaloniki",
+          "year": 1932,
+          "issue_date": "1932-09-01",
+          "reissue_year": 1941,
+          "denomination": 5000,
+          "currency": "drachmai",
+          "pick": "115A",
+          "hellas": "140",
+          "grabowski": null,
+          "grading_company": "raw",
+          "grade": "POOR",
+          "quality": null,
+          "status": "sold",
+          "price": 120,
+          "starting_price": null,
+          "serial": null,
+          "object_type": "cancelled_emergency_reissue",
+          "price_currency": "EUR",
+          "price_basis": "auction_house_price_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/page/794/",
+          "checked_date": "2026-12-13",
+          "notes": "Black bank box stamp Thessaloniki 1937; six holes",
+          "source_type": "auction_house_direct"
+        },
+        {
+          "sale_id": "product-533039",
+          "lot_id": "06617",
+          "auction_house": "Karamitsos",
+          "sale_period": null,
+          "territory": "Thessaloniki",
+          "year": 1944,
+          "issue_date": null,
+          "reissue_year": 1944,
+          "denomination": 5,
+          "currency": "reichpfennig",
+          "pick": "M20",
+          "hellas": "G.8a2",
+          "grabowski": null,
+          "grading_company": "PMG",
+          "grade": "55",
+          "quality": null,
+          "status": "sold",
+          "price": 35,
+          "starting_price": 35,
+          "serial": null,
+          "object_type": "occupation_handstamped_note",
+          "price_currency": "EUR",
+          "price_basis": "auction_house_price_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/el/product/lot-06617/",
+          "checked_date": "2026-12-13",
+          "notes": "German blue cachet I; Greek cachet II",
+          "source_type": "auction_house_direct"
+        },
+        {
+          "sale_id": "product-564530",
+          "lot_id": "06782",
+          "auction_house": "Karamitsos",
+          "sale_period": null,
+          "territory": "Thessaloniki",
+          "year": 1944,
+          "issue_date": null,
+          "reissue_year": 1944,
+          "denomination": 5,
+          "currency": "reichpfennig",
+          "pick": "M20",
+          "hellas": "G.8b2",
+          "grabowski": null,
+          "grading_company": "PMG",
+          "grade": "53",
+          "quality": null,
+          "status": "sold",
+          "price": 44,
+          "starting_price": 35,
+          "serial": null,
+          "object_type": "occupation_handstamped_note",
+          "price_currency": "EUR",
+          "price_basis": "auction_house_price_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/el/product/lot-6782-5/",
+          "checked_date": "2026-12-13",
+          "notes": "German blue cachet II; Greek cachet II",
+          "source_type": "auction_house_direct"
+        },
+        {
+          "sale_id": "product-533049",
+          "lot_id": "06602",
+          "auction_house": "Karamitsos",
+          "sale_period": null,
+          "territory": "Thessaloniki",
+          "year": 1944,
+          "issue_date": null,
+          "reissue_year": 1944,
+          "denomination": 5,
+          "currency": "reichpfennig",
+          "pick": "M20",
+          "hellas": "G.8b2",
+          "grabowski": null,
+          "grading_company": "PMG",
+          "grade": "55",
+          "quality": "EPQ",
+          "status": "sold",
+          "price": 65,
+          "starting_price": 45,
+          "serial": null,
+          "object_type": "occupation_handstamped_note",
+          "price_currency": "EUR",
+          "price_basis": "auction_house_price_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/el/product/lot-6602-2/",
+          "checked_date": "2026-12-13",
+          "notes": "German violet cachet II; Greek cachet II",
+          "source_type": "auction_house_direct"
+        }
+      ]
+    },
+    {
+      "city": "Xanthi",
+      "label": "Xanthi",
+      "observed": 1,
+      "sold": 1,
+      "window_counts": {
+        "outside": 1
+      },
+      "types": [
+        {
+          "type": "cancelled_emergency_reissue",
+          "observed": 1,
+          "statuses": {
+            "sold": 1
+          },
+          "variant_candidates": [
+            {
+              "pick": "115",
+              "hellas": "138a",
+              "grabowski": null,
+              "issue_date": "1926-10-15",
+              "year": 1926,
+              "reissue_year": 1941,
+              "denomination": 1000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "665/06401"
+              ]
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "sale_id": "665",
+          "lot_id": "06401",
+          "auction_house": "Karamitsos",
+          "sale_period": "2020-09-12",
+          "territory": "Xanthi",
+          "year": 1926,
+          "issue_date": "1926-10-15",
+          "reissue_year": 1941,
+          "denomination": 1000,
+          "currency": "drachmai",
+          "pick": "115",
+          "hellas": "138a",
+          "grabowski": null,
+          "grading_company": "raw",
+          "grade": "VG",
+          "quality": null,
+          "status": "sold",
+          "price": 8,
+          "starting_price": 8,
+          "serial": null,
+          "object_type": "cancelled_emergency_reissue",
+          "price_currency": "EUR",
+          "price_basis": "auction_house_price_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-665/page/26/",
+          "checked_date": "2026-12-13",
+          "notes": "Black branch cachet; six holes",
+          "source_type": "auction_house_direct"
+        }
+      ]
+    },
+    {
+      "city": "Kavala",
+      "label": "Kavala",
+      "observed": 1,
+      "sold": 1,
+      "window_counts": {
+        "outside": 1
+      },
+      "types": [
+        {
+          "type": "cancelled_emergency_reissue",
+          "observed": 1,
+          "statuses": {
+            "sold": 1
+          },
+          "variant_candidates": [
+            {
+              "pick": "115",
+              "hellas": null,
+              "grabowski": "8b",
+              "issue_date": "1926-11-04",
+              "year": 1926,
+              "reissue_year": 1941,
+              "denomination": 1000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "588/06277"
+              ]
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "sale_id": "588",
+          "lot_id": "06277",
+          "auction_house": "Karamitsos",
+          "sale_period": "2017-06-03",
+          "territory": "Kavala",
+          "year": 1926,
+          "issue_date": "1926-11-04",
+          "reissue_year": 1941,
+          "denomination": 1000,
+          "currency": "drachmai",
+          "pick": "115",
+          "hellas": null,
+          "grabowski": "8b",
+          "grading_company": "raw",
+          "grade": "G",
+          "quality": null,
+          "status": "sold",
+          "price": 10,
+          "starting_price": 10,
+          "serial": null,
+          "object_type": "cancelled_emergency_reissue",
+          "price_currency": "EUR",
+          "price_basis": "auction_house_price_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/el/auction/postal-live-internet-auction-588/page/18/",
+          "checked_date": "2026-12-13",
+          "notes": "Black branch cachet dated 12 Jan 1939; six holes",
+          "source_type": "auction_house_direct"
+        }
+      ]
+    },
+    {
+      "city": "Patras",
+      "label": "Patras",
+      "observed": 2,
+      "sold": 1,
+      "window_counts": {
+        "within": 1,
+        "outside": 1
+      },
+      "types": [
+        {
+          "type": "cancelled_emergency_reissue",
+          "observed": 1,
+          "statuses": {
+            "sold": 1
+          },
+          "variant_candidates": [
+            {
+              "pick": "113",
+              "hellas": null,
+              "grabowski": "5c",
+              "issue_date": "1927-06-14",
+              "year": 1927,
+              "reissue_year": 1941,
+              "denomination": 100,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "617/06290"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "treasury_note",
+          "observed": 1,
+          "statuses": {
+            "unsold": 1
+          },
+          "variant_candidates": [
+            {
+              "pick": null,
+              "hellas": null,
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "10623/6791"
+              ]
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "sale_id": "10623",
+          "lot_id": "6791",
+          "auction_house": "Karamitsos",
+          "sale_period": "2026-05-16/17",
+          "territory": "Patras",
+          "year": 1944,
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "pick": null,
+          "hellas": null,
+          "grading_company": null,
+          "grade": null,
+          "quality": null,
+          "status": "unsold",
+          "price": null,
+          "starting_price": 250,
+          "serial": null,
+          "object_type": "treasury_note",
+          "price_currency": "EUR",
+          "price_basis": "source_price_realized_fee_basis_unverified",
+          "url": "https://www.numisbids.com/sale/10623/lot/6791",
+          "checked_date": "2026-12-13"
+        },
+        {
+          "sale_id": "617",
+          "lot_id": "06290",
+          "auction_house": "Karamitsos",
+          "sale_period": "2018-06-02",
+          "territory": "Patras",
+          "year": 1927,
+          "issue_date": "1927-06-14",
+          "reissue_year": 1941,
+          "denomination": 100,
+          "currency": "drachmai",
+          "pick": "113",
+          "hellas": null,
+          "grabowski": "5c",
+          "grading_company": "raw",
+          "grade": "G",
+          "quality": null,
+          "status": "sold",
+          "price": 40,
+          "starting_price": 20,
+          "serial": null,
+          "object_type": "cancelled_emergency_reissue",
+          "price_currency": "EUR",
+          "price_basis": "auction_house_price_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-617/page/19/",
+          "checked_date": "2026-12-13",
+          "notes": "Black branch cachet; six holes",
+          "source_type": "auction_house_direct"
+        }
+      ]
+    },
+    {
+      "city": "Nafplio",
+      "label": "Nafplio",
+      "observed": 2,
+      "sold": 2,
+      "window_counts": {
+        "within": 2
+      },
+      "types": [
+        {
+          "type": "treasury_note",
+          "observed": 2,
+          "statuses": {
+            "sold": 2
+          },
+          "variant_candidates": [
+            {
+              "pick": "162",
+              "hellas": "259b4",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "10623/6790"
+              ]
+            },
+            {
+              "pick": "162",
+              "hellas": "259a1",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "10623/6789"
+              ]
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "sale_id": "10623",
+          "lot_id": "6790",
+          "auction_house": "Karamitsos",
+          "sale_period": "2026-05-16/17",
+          "territory": "Nafplio",
+          "year": 1944,
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "pick": "162",
+          "hellas": "259b4",
+          "grading_company": "PMG",
+          "grade": "64",
+          "quality": "EPQ",
+          "status": "sold",
+          "price": 600,
+          "starting_price": 500,
+          "serial": null,
+          "object_type": "treasury_note",
+          "price_currency": "EUR",
+          "price_basis": "source_price_realized_fee_basis_unverified",
+          "url": "https://www.numisbids.com/sale/10623/lot/6790",
+          "checked_date": "2026-12-13"
+        },
+        {
+          "sale_id": "10623",
+          "lot_id": "6789",
+          "auction_house": "Karamitsos",
+          "sale_period": "2026-05-16/17",
+          "territory": "Nafplio",
+          "year": 1944,
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "pick": "162",
+          "hellas": "259a1",
+          "grading_company": "PMG",
+          "grade": "40",
+          "quality": "EPQ",
+          "status": "sold",
+          "price": 180,
+          "starting_price": 180,
+          "serial": null,
+          "object_type": "treasury_note",
+          "price_currency": "EUR",
+          "price_basis": "source_price_realized_fee_basis_unverified",
+          "url": "https://www.numisbids.com/sale/10623/lot/6789",
+          "checked_date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "city": "Corfu",
+      "label": "Korfu",
+      "observed": 2,
+      "sold": 1,
+      "window_counts": {
+        "within": 2
+      },
+      "types": [
+        {
+          "type": "treasury_note",
+          "observed": 2,
+          "statuses": {
+            "sold": 1,
+            "unsold": 1
+          },
+          "variant_candidates": [
+            {
+              "pick": "156",
+              "hellas": "271a2",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "10623/6792"
+              ]
+            },
+            {
+              "pick": null,
+              "hellas": null,
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "10623/6793"
+              ]
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "sale_id": "10623",
+          "lot_id": "6792",
+          "auction_house": "Karamitsos",
+          "sale_period": "2026-05-16/17",
+          "territory": "Corfu",
+          "year": 1944,
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "pick": "156",
+          "hellas": "271a2",
+          "grading_company": "PMG",
+          "grade": "64",
+          "quality": null,
+          "status": "sold",
+          "price": 110,
+          "starting_price": 60,
+          "serial": null,
+          "object_type": "treasury_note",
+          "price_currency": "EUR",
+          "price_basis": "source_price_realized_fee_basis_unverified",
+          "url": "https://www.numisbids.com/sale/10623/lot/6792",
+          "checked_date": "2026-12-13"
+        },
+        {
+          "sale_id": "10623",
+          "lot_id": "6793",
+          "auction_house": "Karamitsos",
+          "sale_period": "2026-05-16/17",
+          "territory": "Corfu",
+          "year": 1944,
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "pick": null,
+          "hellas": null,
+          "grading_company": null,
+          "grade": null,
+          "quality": null,
+          "status": "unsold",
+          "price": null,
+          "starting_price": 50,
+          "serial": null,
+          "object_type": "treasury_note",
+          "price_currency": "EUR",
+          "price_basis": "source_price_realized_fee_basis_unverified",
+          "url": "https://www.numisbids.com/sale/10623/lot/6793",
+          "checked_date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "city": "Drama",
+      "label": "Drama",
+      "observed": 0,
+      "sold": 0,
+      "window_counts": {},
+      "types": [],
+      "observations": []
+    },
+    {
+      "city": "Kalamata",
+      "label": "Kalamata",
+      "observed": 0,
+      "sold": 0,
+      "window_counts": {},
+      "types": [],
+      "observations": []
+    },
+    {
+      "city": "Larissa",
+      "label": "Larissa",
+      "observed": 0,
+      "sold": 0,
+      "window_counts": {},
+      "types": [],
+      "observations": []
+    },
+    {
+      "city": "Volos",
+      "label": "Volos",
+      "observed": 0,
+      "sold": 0,
+      "window_counts": {},
+      "types": [],
+      "observations": []
+    },
+    {
+      "city": "Athens",
+      "label": "Ateena",
+      "observed": 0,
+      "sold": 0,
+      "window_counts": {},
+      "types": [],
+      "observations": []
+    },
+    {
+      "city": "Ioannina",
+      "label": "Ioannina",
+      "observed": 0,
+      "sold": 0,
+      "window_counts": {},
+      "types": [],
+      "observations": []
+    },
+    {
+      "city": "Chania",
+      "label": "Chania",
+      "observed": 0,
+      "sold": 0,
+      "window_counts": {},
+      "types": [],
+      "observations": []
+    },
+    {
+      "city": "Heraklion",
+      "label": "Heraklion",
+      "observed": 0,
+      "sold": 0,
+      "window_counts": {},
+      "types": [],
+      "observations": []
+    },
+    {
+      "city": "Rethymno",
+      "label": "Rethymno",
+      "observed": 0,
+      "sold": 0,
+      "window_counts": {},
+      "types": [],
+      "observations": []
+    },
+    {
+      "city": "Rhodes",
+      "label": "Rhodos",
+      "observed": 0,
+      "sold": 0,
+      "window_counts": {},
+      "types": [],
+      "observations": []
+    },
+    {
+      "city": "Samos",
+      "label": "Samos",
+      "observed": 0,
+      "sold": 0,
+      "window_counts": {},
+      "types": [],
+      "observations": []
+    }
+  ],
+  "warning": "City links and sale outcomes are sourced observations, not an exhaustive catalogue. Zero means no entry, not absence from market. Unknown sale dates excluded from five-year counts. Variant signatures are provisional, not authenticated varieties or unique physical copies. No pooled price medians across grades or different issues."
+}

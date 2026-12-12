@@ -1,0 +1,70 @@
+# Kreeka linnade paberrahad
+
+City links and sale outcomes are sourced observations, not an exhaustive catalogue. Zero means no entry, not absence from market. Unknown sale dates excluded from five-year counts. Variant signatures are provisional, not authenticated varieties or unique physical copies. No pooled price medians across grades or different issues.
+
+Sihtlinnu: 17; linnu vaatlustega: 6; linnavaatlusi: 14.
+Viie aasta aken: 2021-12-12 — 2026-12-12.
+
+| Linn | Vaatlusi | Müüdud | Viie aasta sees | Vanemad | Kuupäev teadmata |
+|---|---:|---:|---:|---:|---:|
+| Thessaloníki | 6 | 6 | 0 | 1 | 5 |
+| Korfu | 2 | 1 | 2 | 0 | 0 |
+| Nafplio | 2 | 2 | 2 | 0 | 0 |
+| Patras | 2 | 1 | 1 | 1 | 0 |
+| Kavala | 1 | 1 | 0 | 1 | 0 |
+| Xanthi | 1 | 1 | 0 | 1 | 0 |
+| Ateena | 0 | 0 | 0 | 0 | 0 |
+| Chania | 0 | 0 | 0 | 0 | 0 |
+| Drama | 0 | 0 | 0 | 0 | 0 |
+| Heraklion | 0 | 0 | 0 | 0 | 0 |
+| Ioannina | 0 | 0 | 0 | 0 | 0 |
+| Kalamata | 0 | 0 | 0 | 0 | 0 |
+| Larissa | 0 | 0 | 0 | 0 | 0 |
+| Rethymno | 0 | 0 | 0 | 0 | 0 |
+| Rhodos | 0 | 0 | 0 | 0 | 0 |
+| Samos | 0 | 0 | 0 | 0 | 0 |
+| Volos | 0 | 0 | 0 | 0 | 0 |
+
+## Thessaloníki
+
+| Tüüp | Emissioon | Pick / Hellas / Grabowski | Seisukord | Tulemus | Müügiperiood |
+|---|---|---|---|---|---|
+| cancelled_emergency_reissue | 1926-10-15, 1000 drachmai | 115 / — / 8a | raw G | [4 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-450/page/20/) | — |
+| cancelled_emergency_reissue | 1935-05-01, 1000 drachmai | 115 / — / 9 | raw POOR | [6 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-454/page/22/) | 2013-04-06 |
+| cancelled_emergency_reissue | 1932-09-01, 5000 drachmai | 115A / 140 / — | raw POOR | [120 EUR](https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/page/794/) | — |
+| occupation_handstamped_note | 1944, 5 reichpfennig | M20 / G.8a2 / — | PMG 55 | [35 EUR](https://www.karamitsos.com/el/product/lot-06617/) | — |
+| occupation_handstamped_note | 1944, 5 reichpfennig | M20 / G.8b2 / — | PMG 53 | [44 EUR](https://www.karamitsos.com/el/product/lot-6782-5/) | — |
+| occupation_handstamped_note | 1944, 5 reichpfennig | M20 / G.8b2 / — | PMG 55 EPQ | [65 EUR](https://www.karamitsos.com/el/product/lot-6602-2/) | — |
+
+## Xanthi
+
+| Tüüp | Emissioon | Pick / Hellas / Grabowski | Seisukord | Tulemus | Müügiperiood |
+|---|---|---|---|---|---|
+| cancelled_emergency_reissue | 1926-10-15, 1000 drachmai | 115 / 138a / — | raw VG | [8 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-665/page/26/) | 2020-09-12 |
+
+## Kavala
+
+| Tüüp | Emissioon | Pick / Hellas / Grabowski | Seisukord | Tulemus | Müügiperiood |
+|---|---|---|---|---|---|
+| cancelled_emergency_reissue | 1926-11-04, 1000 drachmai | 115 / — / 8b | raw G | [10 EUR](https://www.karamitsos.com/el/auction/postal-live-internet-auction-588/page/18/) | 2017-06-03 |
+
+## Patras
+
+| Tüüp | Emissioon | Pick / Hellas / Grabowski | Seisukord | Tulemus | Müügiperiood |
+|---|---|---|---|---|---|
+| treasury_note | 1944, 100000000 drachmai | — / — / — | — | [müümata](https://www.numisbids.com/sale/10623/lot/6791) | 2026-05-16/17 |
+| cancelled_emergency_reissue | 1927-06-14, 100 drachmai | 113 / — / 5c | raw G | [40 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-617/page/19/) | 2018-06-02 |
+
+## Nafplio
+
+| Tüüp | Emissioon | Pick / Hellas / Grabowski | Seisukord | Tulemus | Müügiperiood |
+|---|---|---|---|---|---|
+| treasury_note | 1944, 100000000 drachmai | 162 / 259b4 / — | PMG 64 EPQ | [600 EUR](https://www.numisbids.com/sale/10623/lot/6790) | 2026-05-16/17 |
+| treasury_note | 1944, 100000000 drachmai | 162 / 259a1 / — | PMG 40 EPQ | [180 EUR](https://www.numisbids.com/sale/10623/lot/6789) | 2026-05-16/17 |
+
+## Korfu
+
+| Tüüp | Emissioon | Pick / Hellas / Grabowski | Seisukord | Tulemus | Müügiperiood |
+|---|---|---|---|---|---|
+| treasury_note | 1944, 100000000 drachmai | 156 / 271a2 / — | PMG 64 | [110 EUR](https://www.numisbids.com/sale/10623/lot/6792) | 2026-05-16/17 |
+| treasury_note | 1944, 100000000 drachmai | — / — / — | — | [müümata](https://www.numisbids.com/sale/10623/lot/6793) | 2026-05-16/17 |
