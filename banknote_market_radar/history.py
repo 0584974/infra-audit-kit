@@ -15,12 +15,12 @@ def analyze(rows,targets):
         regions[r["territory"]][r["status"]]+=1
         if not r.get("pick"):continue
         # Exact comparison strata preserve variant, grade, quality and price basis.
-        k=tuple(r.get(x) for x in ("territory","pick","hellas","object_type","grading_company","grade","quality","price_currency","price_basis","year","denomination","currency","issue_date"))
+        k=tuple(r.get(x) for x in ("territory","pick","hellas","object_type","grading_company","grade","quality","price_currency","price_basis","year","denomination","currency","issue_date","grabowski","stamp_variant","lot_quantity"))
         groups[k].append(r)
     results=[]
     for k,rs in groups.items():
         sold=[r["price"] for r in rs if r["status"]=="sold"]
-        results.append({"territory":k[0],"pick":k[1],"hellas":k[2],"object_type":k[3],"grading_company":k[4],"grade":k[5],"quality":k[6],"currency":k[7],"price_basis":k[8],"year":k[9],"denomination":k[10],"denomination_currency":k[11],"issue_date":k[12],"observed":len(rs),"sold":len(sold),"median":statistics.median(sold) if len(sold)>=3 and all(k[i] is not None for i in (0,1,3,4,5,7,8,9,10,11)) else None,"min":min(sold) if sold else None,"max":max(sold) if sold else None,"observations":rs})
+        results.append({"territory":k[0],"pick":k[1],"hellas":k[2],"object_type":k[3],"grading_company":k[4],"grade":k[5],"quality":k[6],"currency":k[7],"price_basis":k[8],"year":k[9],"denomination":k[10],"denomination_currency":k[11],"issue_date":k[12],"grabowski":k[13],"stamp_variant":k[14],"lot_quantity":k[15],"observed":len(rs),"sold":len(sold),"median":statistics.median(sold) if len(sold)>=3 and all(k[i] is not None for i in (0,1,3,4,5,7,8,9,10,11)) else None,"min":min(sold) if sold else None,"max":max(sold) if sold else None,"observations":rs})
     comparisons=[]
     for t in targets:
         matches=[r for r in rows if r.get("pick") and r["pick"].casefold()==t["pick"].casefold() and r["year"]==t["year"] and r["denomination"]==t["denomination"] and r["currency"]==t["currency"] and r["territory"]=="Greece" and r["object_type"]=="issued_note"]
@@ -39,10 +39,10 @@ def main():
     out=analyze(rows,targets);d=ROOT/"data";d.mkdir(exist_ok=True)
     (d/"history_summary.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n")
     md=["# Kreeka paberrahade ajaloolised müügid","",out["warning"],"",f"Vaatlusi: {out['observations']}; müüdud: {out['statuses'].get('sold',0)}; müümata: {out['statuses'].get('unsold',0)}.","","| Piirkond | Aasta | Nimiväärtus | Pick / Hellas | Säilivus | Tulemus |","|---|---:|---|---|---|---|"]
-    for r in sorted(rows,key=lambda x:(x["territory"],x["year"],x["lot_id"])):
+    for r in sorted(rows,key=lambda x:(x["territory"],x["year"] if x["year"] is not None else 9999,x["lot_id"])):
         grade=" ".join(str(r[k]) for k in ("grading_company","grade","quality") if r.get(k)) or "—"
         price=str(r["price"])+" "+r["price_currency"] if r["status"]=="sold" else "müümata"
-        md.append(f"| {r['territory']} | {r['year']} | {r['denomination']} {r['currency']} | {r.get('pick') or '—'} / {r.get('hellas') or '—'} | {grade} | [{price}]({r['url']}) |")
+        md.append(f"| {r['territory']} | {r['year'] or '—'} | {r['denomination']} {r['currency']} | {r.get('pick') or '—'} / {r.get('hellas') or '—'} | {grade} | [{price}]({r['url']}) |")
     md+=["","## Jälgimisnimekirja võrdlused",""]
     for c in out["watchlist_comparisons"]:
         t=c["target"];md.append(f"- [{t['year']} — {t['denomination']} {t['currency']}, Pick {t['pick']}]({t['url']}): {len(c['same_catalogue_candidates'])} ajaloolist kataloogikandidaati. {c['warning']}")
