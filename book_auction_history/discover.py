@@ -9,7 +9,7 @@ from bs4 import BeautifulSoup
 from collect import BASE, AGENT, IDS, START
 
 # Independently located public report URLs; not guessed sequential IDs.
-EXTRA=[23333,42883,45132,45401,46497,50349,50668,50917,50923]
+EXTRA=[23333,42883,45132,45401,46497,50349,50668,50917,50923,52351,52014,51757,51552,52061,52348,51762,50414,51490,50920,50665]
 BOOK=re.compile(r"\b(?:books?|incunab|manuscript|bibli[ae]|bibles?|antiquarian|livres|bücher|libri|libros)\b",re.I)
 HOUSE=re.compile(r"\bCatawiki\b",re.I)
 def report_id(href):
@@ -25,7 +25,7 @@ def report_id(href):
 def parse_index(html):
     soup=BeautifulSoup(html,"html.parser")
     if not soup.find("table"):raise ValueError("archive table not found")
-    found=set();matched=0;unresolved=0
+    found=set();matched=0;unresolved=0;diagnostics=[]
     for row in soup.select("tr"):
         cells=row.find_all("td",recursive=False)
         if not cells:continue
@@ -33,9 +33,14 @@ def parse_index(html):
         if not HOUSE.search(txt) or not BOOK.search(txt):continue
         matched+=1
         ids={report_id(a.get("href","")) for a in row.select("a[href]")}-{None}
-        if len(ids)!=1:unresolved+=1;continue
+        if len(ids)!=1:
+            unresolved+=1
+            if len(diagnostics)<2:
+                # Public row metadata only; do not dump cookies, credentials or full pages.
+                diagnostics.append({"sale":cells[1].get_text(" ",strip=True) if len(cells)>1 else "", "anchors":[{"href":a.get("href","")[:300],"text":a.get_text(" ",strip=True)[:80]} for a in row.select("a")][:8], "row_attrs":{k:str(v)[:300] for k,v in row.attrs.items() if k.startswith("data-") or k=="onclick"}})
+            continue
         found.update(ids)
-    if unresolved:raise ValueError(f"{unresolved}/{matched} matching rows have missing or ambiguous report links")
+    if unresolved:raise ValueError(f"{unresolved}/{matched} matching rows have missing or ambiguous report links; public row metadata: {json.dumps(diagnostics,ensure_ascii=False)}")
     return sorted(found),matched
 
 def main():
