@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "notes": "Editorial target slots, not a holding inventory or exact edition claims. Priority reflects collecting concept; no purchase authorization. Reference lots are historical examples only. Empty matches may mean no matcher, not no sales.",
+  "annual_budget_examples_eur": [
+    3000,
+    6000,
+    12000
+  ],
+  "additional_cost_scenarios_pct": [
+    0,
+    10,
+    20
+  ],
+  "targets": [
+    {
+      "id": "novice-formation",
+      "order": "Frantsiskaanid",
+      "function": "Noviitside väljaõpe",
+      "title": "Speculum disciplinae ad novitios",
+      "priority": 1,
+      "work_keys": [
+        "novices_speculum"
+      ],
+      "reference_lot": "105722025",
+      "basket": true
+    },
+    {
+      "id": "cassian",
+      "order": "Varajane munklus",
+      "function": "Kloostrikorraldus ja vaimulik lugemine",
+      "title": "Cassianus – Collationes Patrum / De institutis",
+      "priority": 1,
+      "work_keys": [
+        "cassian_collationes",
+        "cassian_instituta"
+      ],
+      "reference_lot": "108647968",
+      "basket": true
+    },
+    {
+      "id": "cistercian-processional",
+      "order": "Tsistertslased",
+      "function": "Kirikuaasta protsessioonid",
+      "title": "Processionarium Cisterciense",
+      "priority": 1,
+      "work_keys": [
+        "cistercian_processional"
+      ],
+      "reference_lot": "107184581",
+      "basket": true
+    },
+    {
+      "id": "dominican-psalter",
+      "order": "Dominiiklased",
+      "function": "Kooripalve",
+      "title": "Psalterium chorale fratrum S. Dominici",
+      "priority": 1,
+      "work_keys": [
+        "dominican_psalter"
+      ],
+      "reference_lot": "108258014",
+      "basket": true
+    },
+    {
+      "id": "carthusian-exegesis",
+      "order": "Kartuuslased",
+      "function": "Eksegees",
+      "title": "Dionysius Carthusianus – Luuka evangeeliumi kommentaar",
+      "priority": 2,
+      "work_keys": [],
+      "reference_lot": "85890621",
+      "basket": true
+    },
+    {
+      "id": "durandus",
+      "order": "Üldkiriklik",
+      "function": "Liturgia seletused",
+      "title": "Rationale divinorum officiorum",
+      "priority": 2,
+      "work_keys": [
+        "durandus_rationale"
+      ],
+      "reference_lot": "85558701",
+      "basket": true
+    },
+    {
+      "id": "roman-breviary",
+      "order": "Üldkiriklik",
+      "function": "Tunnipalvused",
+      "title": "Breviarium Romanum",
+      "priority": 3,
+      "work_keys": [
+        "roman_breviary"
+      ],
+      "reference_lot": "108147189",
+      "basket": true
+    },
+    {
+      "id": "roman-missal",
+      "order": "Üldkiriklik",
+      "function": "Missa",
+      "title": "Missale Romanum",
+      "priority": 3,
+      "work_keys": [
+        "roman_missal"
+      ],
+      "reference_lot": "108058888",
+      "basket": true
+    },
+    {
+      "id": "bernard-opera",
+      "order": "Tsistertslased",
+      "function": "Vaimulik lugemine",
+      "title": "Bernardus Claravallensis – Opera",
+      "priority": 2,
+      "work_keys": [
+        "bernard_opera"
+      ],
+      "reference_lot": "88075773",
+      "basket": true
+    },
+    {
+      "id": "kempis-opera",
+      "order": "Augustiinlikud regulaarkanoonikud",
+      "function": "Vaimulik lugemine",
+      "title": "Thomas à Kempis – Opera",
+      "priority": 2,
+      "work_keys": [],
+      "reference_lot": "72019979",
+      "basket": true
+    },
+    {
+      "id": "benedictine-calendar",
+      "order": "Benediktiinid",
+      "function": "Kirikuaasta",
+      "title": "Calendarium annale Benedictinum",
+      "priority": 2,
+      "work_keys": [],
+      "reference_lot": "87543633",
+      "basket": false
+    },
+    {
+      "id": "benedictine-rule",
+      "order": "Benediktiinid",
+      "function": "Ordureegel",
+      "title": "Regula sancti Benedicti – varane trükk",
+      "priority": 1,
+      "work_keys": [],
+      "reference_lot": null,
+      "basket": false
+    },
+    {
+      "id": "dominican-constitutions",
+      "order": "Dominiiklased",
+      "function": "Konstitutsioonid",
+      "title": "Constitutiones Ordinis Praedicatorum – varane trükk",
+      "priority": 1,
+      "work_keys": [],
+      "reference_lot": null,
+      "basket": false
+    },
+    {
+      "id": "franciscan-constitutions",
+      "order": "Frantsiskaanid",
+      "function": "Konstitutsioonid",
+      "title": "Constitutiones Ordinis Fratrum Minorum – varane trükk",
+      "priority": 1,
+      "work_keys": [],
+      "reference_lot": null,
+      "basket": false
+    },
+    {
+      "id": "cistercian-constitutions",
+      "order": "Tsistertslased",
+      "function": "Konstitutsioonid",
+      "title": "Statuta / Constitutiones Ordinis Cisterciensis – varane trükk",
+      "priority": 1,
+      "work_keys": [],
+      "reference_lot": null,
+      "basket": false
+    }
+  ]
+}
