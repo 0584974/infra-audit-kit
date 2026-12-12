@@ -1,0 +1,22 @@
+{
+  "https://www.livre-rare-book.com/t/main/101129974-trappists/books/AUTHOR_AZ/75": {
+    "status": "request_error",
+    "at": "2026-12-12T23:34:53.355449+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R119509": {
+    "status": "parsed",
+    "at": "2026-12-12T23:34:55.916544+00:00"
+  },
+  "https://www.livre-rare-book.com/book/5472502/20069": {
+    "status": "parsed",
+    "at": "2026-12-12T23:34:58.556686+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R117693": {
+    "status": "parsed",
+    "at": "2026-12-12T23:35:01.085866+00:00"
+  },
+  "https://antiquechapters.com/books/orden-cisterciense-processionarius-totius-anni-secundum-ordinem-cisterciensem-15": {
+    "status": "http_308",
+    "at": "2026-12-12T23:35:11.203011+00:00"
+  }
+}
