@@ -15,7 +15,7 @@ HOUSE=re.compile(r"\bCatawiki\b",re.I)
 def report_id(href):
     u=urlparse(urljoin(BASE,href))
     if u.scheme!="https" or u.hostname!="www.rarebookhub.com":return None
-    if u.path=="/auctions/auction_detail_report":
+    if u.path in ("/auctions/auction_detail_report","/auctions/auction_detail"):
         v=parse_qs(u.query).get("id",[""])[0]
     else:
         m=re.fullmatch(r"/(?:auction_reports|auctions)/(\d+)/?",u.path)
@@ -57,6 +57,9 @@ def main():
         assert parse_index(html)==([123],1,{"123":BASE+"/auctions/auction_detail_report?id=123"},0,[])
         assert report_id("https://example.com/auction_reports/123") is None
         assert report_id("/auctions/44335")==44335
+        assert report_id("/auctions/auction_detail?id=52861")==52861
+        observed=html.replace("/auctions/auction_detail_report?id=123","/auctions/auction_detail?id=52861")
+        assert parse_index(observed)==([52861],1,{"52861":BASE+"/auctions/auction_detail?id=52861"},0,[])
         mixed=html.replace("</table>","<tr><td>Catawiki</td><td>Old Books</td></tr></table>")
         found,n,links,unresolved,diagnostics=parse_index(mixed)
         assert found==[123] and n==2 and unresolved==1 and diagnostics
