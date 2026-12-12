@@ -1,0 +1,147 @@
+{
+  "reports": 47,
+  "lots_reported": 3479,
+  "sold_reported": 2617,
+  "unique_lot_date_rows": 1117,
+  "coverage_counts": {
+    "all_lots": 0,
+    "all_sold_only": 8,
+    "partial_top_price_or_unknown": 39
+  },
+  "annual": {
+    "2026": {
+      "reports": 13,
+      "lots": 884,
+      "sold": 603,
+      "archive_revenue_eur": 337317.94,
+      "sell_through_pct": 68.21,
+      "archive_mean_eur": 559.4
+    },
+    "2022": {
+      "reports": 5,
+      "lots": 473,
+      "sold": 402,
+      "archive_revenue_eur": 75406.19,
+      "sell_through_pct": 84.99,
+      "archive_mean_eur": 187.58
+    },
+    "2023": {
+      "reports": 5,
+      "lots": 232,
+      "sold": 167,
+      "archive_revenue_eur": 44437.12,
+      "sell_through_pct": 71.98,
+      "archive_mean_eur": 266.09
+    },
+    "2024": {
+      "reports": 12,
+      "lots": 801,
+      "sold": 672,
+      "archive_revenue_eur": 188470.80999999997,
+      "sell_through_pct": 83.9,
+      "archive_mean_eur": 280.46
+    },
+    "2025": {
+      "reports": 12,
+      "lots": 1089,
+      "sold": 773,
+      "archive_revenue_eur": 329340.23000000004,
+      "sell_through_pct": 70.98,
+      "archive_mean_eur": 426.05
+    }
+  },
+  "observed_price_groups": {
+    "all | 1501–1517": {
+      "n": 27,
+      "min": 56.68,
+      "q1": 485.05,
+      "median": 1090.0,
+      "q3": 1717.3,
+      "max": 4959.5,
+      "mean": 1255.72
+    },
+    "all | 1518–1600": {
+      "n": 280,
+      "min": 42.51,
+      "q1": 327.0,
+      "median": 566.8,
+      "q3": 1090.55,
+      "max": 15805.0,
+      "mean": 1005.12
+    },
+    "all | 1601–1700": {
+      "n": 631,
+      "min": 7.63,
+      "q1": 163.5,
+      "median": 283.4,
+      "q3": 470.88,
+      "max": 7739.0,
+      "mean": 469.24
+    },
+    "all | 1701–1799": {
+      "n": 59,
+      "min": 4.36,
+      "q1": 207.64,
+      "median": 332.45,
+      "q3": 805.51,
+      "max": 5341.0,
+      "mean": 582.67
+    },
+    "all | pre-1501": {
+      "n": 41,
+      "min": 95.92,
+      "q1": 218.0,
+      "median": 872.0,
+      "q3": 3651.5,
+      "max": 13625.0,
+      "mean": 2234.61
+    },
+    "theology_candidate | 1501–1517": {
+      "n": 10,
+      "min": 294.3,
+      "q1": 471.43,
+      "median": 645.83,
+      "q3": 1505.56,
+      "max": 2943.0,
+      "mean": 1021.33
+    },
+    "theology_candidate | 1518–1600": {
+      "n": 35,
+      "min": 120.99,
+      "q1": 371.14,
+      "median": 599.5,
+      "q3": 995.71,
+      "max": 13189,
+      "mean": 1093.58
+    },
+    "theology_candidate | 1601–1700": {
+      "n": 35,
+      "min": 21.8,
+      "q1": 152.06,
+      "median": 218.0,
+      "q3": 335.17,
+      "max": 3597.0,
+      "mean": 349.83
+    },
+    "theology_candidate | 1701–1799": {
+      "n": 2,
+      "min": 708.5,
+      "q1": 790.25,
+      "median": 872.0,
+      "q3": 953.75,
+      "max": 1035.5,
+      "mean": 872.0
+    },
+    "theology_candidate | pre-1501": {
+      "n": 11,
+      "min": 228.9,
+      "q1": 2199.62,
+      "median": 3924.0,
+      "q3": 4878.3,
+      "max": 8175.0,
+      "mean": 3634.75
+    }
+  },
+  "errors": [],
+  "warning": "Public report detail often contains only top 25 sales. Observed price groups are descriptive, not representative market estimates. Archive prices may include fees. No inferred unsold prices. Theology classification is a keyword candidate; unknown print years excluded from price groups."
+}
