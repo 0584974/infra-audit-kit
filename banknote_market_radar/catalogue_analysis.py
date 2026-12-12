@@ -5,7 +5,7 @@ from collections import defaultdict,Counter
 from pathlib import Path
 ROOT=Path(__file__).parent
 def matches(t,r):
-    return bool(r.get("pick") and r["pick"].upper()==t["pick"].upper()
+    return bool(r.get("pick") and (r.get("pick_base") or r["pick"]).upper()==t["pick"].upper()
         and r["denomination"]==t["denomination"]
         and r["currency"]==t["currency"]
         and r["object_type"] in t["object_types"]
@@ -32,6 +32,9 @@ def main():
         assert not matches(t,dict(r,pick=None))
         assert not matches(t,dict(r,territory="Greece"))
         assert not matches(t,dict(r,object_type="specimen"))
+        assert matches(t,dict(r,pick="S153b",pick_base="S153"))
+        assert not matches(t,dict(r,pick="S153b"))
+        assert not matches(t,dict(r,pick="S153p",pick_base="S153",object_type="proof_pair"))
         assert analyze([t],[r,dict(r,pick=None)])["matched_observations"]==1
         print("Catalogue analysis self-test passed");return
     types=json.loads((ROOT/"type_catalogue.json").read_text())["types"]
