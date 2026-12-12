@@ -1,21 +1,21 @@
 {
-  "reports": 78,
-  "lots_reported": 5761,
-  "sold_reported": 4207,
-  "unique_lot_date_rows": 1869,
+  "reports": 87,
+  "lots_reported": 6120,
+  "sold_reported": 4421,
+  "unique_lot_date_rows": 2025,
   "coverage_counts": {
     "all_lots": 0,
-    "all_sold_only": 12,
-    "partial_top_price_or_unknown": 66
+    "all_sold_only": 18,
+    "partial_top_price_or_unknown": 69
   },
   "annual": {
     "2026": {
-      "reports": 32,
-      "lots": 2285,
-      "sold": 1506,
-      "archive_revenue_eur": 794842.17,
-      "sell_through_pct": 65.91,
-      "archive_mean_eur": 527.78
+      "reports": 41,
+      "lots": 2644,
+      "sold": 1720,
+      "archive_revenue_eur": 873704.7600000001,
+      "sell_through_pct": 65.05,
+      "archive_mean_eur": 507.97
     },
     "2022": {
       "reports": 5,
@@ -52,49 +52,49 @@
   },
   "observed_price_groups": {
     "all | 1501–1517": {
-      "n": 63,
+      "n": 64,
       "min": 50.14,
-      "q1": 501.4,
-      "median": 984.27,
-      "q3": 1692.22,
+      "q1": 506.85,
+      "median": 1009.88,
+      "q3": 1707.49,
       "max": 7628.91,
-      "mean": 1468.68
+      "mean": 1473.83
     },
     "all | 1518–1600": {
-      "n": 510,
+      "n": 548,
       "min": 42.51,
       "q1": 327.0,
-      "median": 550.45,
-      "q3": 1052.94,
+      "median": 545.0,
+      "q3": 1035.5,
       "max": 15805.0,
-      "mean": 944.5
+      "mean": 923.59
     },
     "all | 1601–1700": {
-      "n": 967,
+      "n": 1043,
       "min": 7.63,
-      "q1": 185.3,
-      "median": 310.65,
-      "q3": 556.44,
+      "q1": 184.75,
+      "median": 307.38,
+      "q3": 545.0,
       "max": 8720.0,
-      "mean": 536.82
+      "mean": 523.64
     },
     "all | 1701–1799": {
-      "n": 97,
+      "n": 108,
       "min": 4.36,
-      "q1": 196.2,
-      "median": 359.7,
-      "q3": 815.32,
+      "q1": 197.02,
+      "median": 386.4,
+      "q3": 800.61,
       "max": 5341.0,
-      "mean": 601.57
+      "mean": 594.61
     },
     "all | pre-1501": {
-      "n": 65,
-      "min": 81.75,
-      "q1": 219.09,
-      "median": 1635.0,
-      "q3": 3651.5,
+      "n": 66,
+      "min": 56.68,
+      "q1": 218.27,
+      "median": 1527.09,
+      "q3": 3637.88,
       "max": 13625.0,
-      "mean": 2193.15
+      "mean": 2160.78
     },
     "theology_candidate | 1501–1517": {
       "n": 17,
@@ -106,22 +106,22 @@
       "mean": 1040.18
     },
     "theology_candidate | 1518–1600": {
-      "n": 60,
+      "n": 67,
       "min": 120.99,
-      "q1": 348.25,
-      "median": 617.49,
-      "q3": 1008.52,
+      "q1": 325.91,
+      "median": 599.5,
+      "q3": 995.71,
       "max": 13189,
-      "mean": 953.04
+      "mean": 922.76
     },
     "theology_candidate | 1601–1700": {
-      "n": 75,
+      "n": 88,
       "min": 21.8,
-      "q1": 188.03,
-      "median": 283.4,
-      "q3": 448.53,
+      "q1": 177.67,
+      "median": 277.95,
+      "q3": 436.82,
       "max": 3597.0,
-      "mean": 434.18
+      "mean": 422.57
     },
     "theology_candidate | 1701–1799": {
       "n": 21,
@@ -133,15 +133,140 @@
       "mean": 468.08
     },
     "theology_candidate | pre-1501": {
-      "n": 18,
-      "min": 228.9,
-      "q1": 1747.0,
-      "median": 3515.8,
-      "q3": 3965.69,
+      "n": 19,
+      "min": 56.68,
+      "q1": 1444.25,
+      "median": 3434.59,
+      "q3": 3951.8,
       "max": 8175.0,
-      "mean": 3185.71
+      "mean": 3021.02
     }
   },
-  "errors": [],
+  "errors": [
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50011",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50013",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50014",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50015",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50018",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50019",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50020",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50022",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50023",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50025",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50091",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50092",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50094",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50096",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50346",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50347",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50352",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50411",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50412",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50416",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50418",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50420",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50421",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50476",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50477",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50479",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50481",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50566",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50569",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50570",
+      "error": "missing field Auction Date"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/auction_detail?id=50572",
+      "error": "missing field Auction Date"
+    }
+  ],
   "warning": "Public report detail often contains only top 25 sales. Observed price groups are descriptive, not representative market estimates. Archive prices may include fees. No inferred unsold prices. Theology classification is a keyword candidate; unknown print years excluded from price groups."
 }
