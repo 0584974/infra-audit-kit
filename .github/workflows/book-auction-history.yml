@@ -17,6 +17,8 @@ on:
       - "book_auction_history/collect.py"
       - "book_auction_history/discover.py"
       - "book_auction_history/classify.py"
+      - "book_auction_history/compare.py"
+      - "book_auction_history/watchlist.json"
       - ".github/workflows/book-auction-history.yml"
 permissions:
   contents: write
@@ -35,6 +37,7 @@ jobs:
       - run: python -m pip install requests beautifulsoup4
       - run: python book_auction_history/collect.py --self-test
       - run: python book_auction_history/discover.py --self-test
+      - run: python book_auction_history/compare.py --self-test
       - name: Discover public weekly archive links
         run: python book_auction_history/discover.py --weeks 12
       - name: Collect public archive reports
@@ -59,6 +62,8 @@ jobs:
           python book_auction_history/collect.py "${args[@]}"
       - name: Classify book-object signals
         run: python book_auction_history/classify.py
+      - name: Build historical comparisons
+        run: python book_auction_history/compare.py
       - name: Publish job summary
         if: always()
         run: |
@@ -80,7 +85,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add book_auction_history/data/reports.json book_auction_history/data/summary.json book_auction_history/data/REPORT.md book_auction_history/data/lots.csv book_auction_history/data/discovery.json book_auction_history/data/classification.json book_auction_history/data/classified_lots.csv
+          git add book_auction_history/data/reports.json book_auction_history/data/summary.json book_auction_history/data/REPORT.md book_auction_history/data/lots.csv book_auction_history/data/discovery.json book_auction_history/data/classification.json book_auction_history/data/classified_lots.csv book_auction_history/data/normalized_lots.csv book_auction_history/data/comparisons.json book_auction_history/data/COMPARISONS.md
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Update historical book auction data"
           git pull --rebase origin main
