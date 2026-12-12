@@ -1,0 +1,599 @@
+{
+  "input_rows": 2025,
+  "targets": [
+    {
+      "id": "novice-formation",
+      "order": "Frantsiskaanid",
+      "function": "Noviitside väljaõpe",
+      "title": "Speculum disciplinae ad novitios",
+      "priority": 1,
+      "work_keys": [
+        "novices_speculum"
+      ],
+      "reference_lot": "105722025",
+      "basket": true,
+      "matching_status": "pattern_and_reference",
+      "observed_records": 1,
+      "historical_example": {
+        "lot": "105722025",
+        "day": "2026-08-10",
+        "author": "S. Bonaventura",
+        "title": "Speculum Disciplinae ad Novitios & De Profectu Religiosorum",
+        "printed_raw": "1600",
+        "year": "1600",
+        "period": "1518–1600",
+        "theology_candidate": "True",
+        "status": "sold",
+        "archive_price_eur": "218.0",
+        "estimate_low_eur": "250.0",
+        "estimate_high_eur": "400.0",
+        "price_basis": "archive_reported_may_include_fee",
+        "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=51314",
+        "actual_raw": "EUR 218.00",
+        "catawiki_url": "https://www.catawiki.com/en/l/105722025"
+      }
+    },
+    {
+      "id": "cassian",
+      "order": "Varajane munklus",
+      "function": "Kloostrikorraldus ja vaimulik lugemine",
+      "title": "Cassianus – Collationes Patrum / De institutis",
+      "priority": 1,
+      "work_keys": [
+        "cassian_collationes",
+        "cassian_instituta"
+      ],
+      "reference_lot": "108647968",
+      "basket": true,
+      "matching_status": "pattern_and_reference",
+      "observed_records": 1,
+      "historical_example": {
+        "lot": "108647968",
+        "day": "2026-11-30",
+        "author": "John Cassian",
+        "title": "Collationes Patrum. Opus Ioannis Eremitae, qui & Cassianus dicitur",
+        "printed_raw": "1574",
+        "year": "1574",
+        "period": "1518–1600",
+        "theology_candidate": "True",
+        "status": "sold",
+        "archive_price_eur": "196.2",
+        "estimate_low_eur": "275.0",
+        "estimate_high_eur": "350.0",
+        "price_basis": "archive_reported_may_include_fee",
+        "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=52861",
+        "actual_raw": "EUR 196.20",
+        "catawiki_url": "https://www.catawiki.com/en/l/108647968"
+      }
+    },
+    {
+      "id": "cistercian-processional",
+      "order": "Tsistertslased",
+      "function": "Kirikuaasta protsessioonid",
+      "title": "Processionarium Cisterciense",
+      "priority": 1,
+      "work_keys": [
+        "cistercian_processional"
+      ],
+      "reference_lot": "107184581",
+      "basket": true,
+      "matching_status": "pattern_and_reference",
+      "observed_records": 1,
+      "historical_example": {
+        "lot": "107184581",
+        "day": "2026-10-12",
+        "author": "Orden Cisterciense",
+        "title": "Processionarius totius anni secundum ordinem Cisterciensem",
+        "printed_raw": "1550",
+        "year": "1550",
+        "period": "1518–1600",
+        "theology_candidate": "False",
+        "status": "sold",
+        "archive_price_eur": "457.8",
+        "estimate_low_eur": "200.0",
+        "estimate_high_eur": "250.0",
+        "price_basis": "archive_reported_may_include_fee",
+        "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=52061",
+        "actual_raw": "EUR 457.80",
+        "catawiki_url": "https://www.catawiki.com/en/l/107184581"
+      }
+    },
+    {
+      "id": "dominican-psalter",
+      "order": "Dominiiklased",
+      "function": "Kooripalve",
+      "title": "Psalterium chorale fratrum S. Dominici",
+      "priority": 1,
+      "work_keys": [
+        "dominican_psalter"
+      ],
+      "reference_lot": "108258014",
+      "basket": true,
+      "matching_status": "pattern_and_reference",
+      "observed_records": 1,
+      "historical_example": {
+        "lot": "108258014",
+        "day": "2026-11-27",
+        "author": "fratrum S. Dominici",
+        "title": "Psalterium chorale",
+        "printed_raw": "1551",
+        "year": "1551",
+        "period": "1518–1600",
+        "theology_candidate": "True",
+        "status": "sold",
+        "archive_price_eur": "654.0",
+        "estimate_low_eur": "700.0",
+        "estimate_high_eur": "1200.0",
+        "price_basis": "archive_reported_may_include_fee",
+        "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=52694",
+        "actual_raw": "EUR 654.00",
+        "catawiki_url": "https://www.catawiki.com/en/l/108258014"
+      }
+    },
+    {
+      "id": "carthusian-exegesis",
+      "order": "Kartuuslased",
+      "function": "Eksegees",
+      "title": "Dionysius Carthusianus – Luuka evangeeliumi kommentaar",
+      "priority": 2,
+      "work_keys": [],
+      "reference_lot": "85890621",
+      "basket": true,
+      "matching_status": "reference_only",
+      "observed_records": 1,
+      "historical_example": {
+        "lot": "85890621",
+        "day": "2024-07-15",
+        "author": "Dionysius de Kartuizer (1402/3-1471",
+        "title": "D. Dionysii Carthusiani in Evangelium Lucae enarratio",
+        "printed_raw": "1541",
+        "year": "1541",
+        "period": "1518–1600",
+        "theology_candidate": "True",
+        "status": "sold",
+        "archive_price_eur": "289.94",
+        "estimate_low_eur": "250.0",
+        "estimate_high_eur": "350.0",
+        "price_basis": "archive_reported_may_include_fee",
+        "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=28376",
+        "actual_raw": "EUR 289.94",
+        "catawiki_url": "https://www.catawiki.com/en/l/85890621"
+      }
+    },
+    {
+      "id": "durandus",
+      "order": "Üldkiriklik",
+      "function": "Liturgia seletused",
+      "title": "Rationale divinorum officiorum",
+      "priority": 2,
+      "work_keys": [
+        "durandus_rationale"
+      ],
+      "reference_lot": "85558701",
+      "basket": true,
+      "matching_status": "pattern_and_reference",
+      "observed_records": 1,
+      "historical_example": {
+        "lot": "85558701",
+        "day": "2024-07-29",
+        "author": "Guilelmus Durantus",
+        "title": "Rationale divinorum officiorum",
+        "printed_raw": "1528",
+        "year": "1528",
+        "period": "1518–1600",
+        "theology_candidate": "False",
+        "status": "sold",
+        "archive_price_eur": "403.3",
+        "estimate_low_eur": "1200.0",
+        "estimate_high_eur": "1500.0",
+        "price_basis": "archive_reported_may_include_fee",
+        "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=28511",
+        "actual_raw": "EUR 403.30",
+        "catawiki_url": "https://www.catawiki.com/en/l/85558701"
+      }
+    },
+    {
+      "id": "roman-breviary",
+      "order": "Üldkiriklik",
+      "function": "Tunnipalvused",
+      "title": "Breviarium Romanum",
+      "priority": 3,
+      "work_keys": [
+        "roman_breviary"
+      ],
+      "reference_lot": "108147189",
+      "basket": true,
+      "matching_status": "pattern_and_reference",
+      "observed_records": 2,
+      "historical_example": {
+        "lot": "108147189",
+        "day": "2026-11-13",
+        "author": "sconosciuto",
+        "title": "Breviarium Romanum, ex decreto sacrosancti Concilij Tridentini restitutum. Pii V. pont. maximi iussu",
+        "printed_raw": "1584",
+        "year": "1584",
+        "period": "1518–1600",
+        "theology_candidate": "True",
+        "status": "sold",
+        "archive_price_eur": "372.78",
+        "estimate_low_eur": "300.0",
+        "estimate_high_eur": "600.0",
+        "price_basis": "archive_reported_may_include_fee",
+        "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=52506",
+        "actual_raw": "EUR 372.78",
+        "catawiki_url": "https://www.catawiki.com/en/l/108147189"
+      }
+    },
+    {
+      "id": "roman-missal",
+      "order": "Üldkiriklik",
+      "function": "Missa",
+      "title": "Missale Romanum",
+      "priority": 3,
+      "work_keys": [
+        "roman_missal"
+      ],
+      "reference_lot": "108058888",
+      "basket": true,
+      "matching_status": "pattern_and_reference",
+      "observed_records": 6,
+      "historical_example": {
+        "lot": "108058888",
+        "day": "2026-11-14",
+        "author": "L'Eglise catholique / Papes Pie V et Clement VIII (textes liturgiques officiels).",
+        "title": "[XVIIe SIECLE - EDITION ORIGINALE] Missale Romanum (Missel Romain)",
+        "printed_raw": "1631",
+        "year": "1631",
+        "period": "1601–1700",
+        "theology_candidate": "True",
+        "status": "sold",
+        "archive_price_eur": "130.8",
+        "estimate_low_eur": "220.0",
+        "estimate_high_eur": "450.0",
+        "price_basis": "archive_reported_may_include_fee",
+        "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=52509",
+        "actual_raw": "EUR 130.80",
+        "catawiki_url": "https://www.catawiki.com/en/l/108058888"
+      }
+    },
+    {
+      "id": "bernard-opera",
+      "order": "Tsistertslased",
+      "function": "Vaimulik lugemine",
+      "title": "Bernardus Claravallensis – Opera",
+      "priority": 2,
+      "work_keys": [
+        "bernard_opera"
+      ],
+      "reference_lot": "88075773",
+      "basket": true,
+      "matching_status": "pattern_and_reference",
+      "observed_records": 2,
+      "historical_example": {
+        "lot": "88075773",
+        "day": "2024-09-24",
+        "author": "Saint Bernard de Clairvaux",
+        "title": "Opera Omnia",
+        "printed_raw": "1645",
+        "year": "1645",
+        "period": "1601–1700",
+        "theology_candidate": "False",
+        "status": "sold",
+        "archive_price_eur": "158.05",
+        "estimate_low_eur": "425.0",
+        "estimate_high_eur": "500.0",
+        "price_basis": "archive_reported_may_include_fee",
+        "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=42425",
+        "actual_raw": "EUR 158.05",
+        "catawiki_url": "https://www.catawiki.com/en/l/88075773"
+      }
+    },
+    {
+      "id": "kempis-opera",
+      "order": "Augustiinlikud regulaarkanoonikud",
+      "function": "Vaimulik lugemine",
+      "title": "Thomas à Kempis – Opera",
+      "priority": 2,
+      "work_keys": [],
+      "reference_lot": "72019979",
+      "basket": true,
+      "matching_status": "reference_only",
+      "observed_records": 1,
+      "historical_example": {
+        "lot": "72019979",
+        "day": "2023-07-10",
+        "author": "Tommaso Da Kempis",
+        "title": "Operum Thomae Malleoli a Kempis, canonici regularis ordinis d. Augustini",
+        "printed_raw": "1606",
+        "year": "1606",
+        "period": "1601–1700",
+        "theology_candidate": "True",
+        "status": "sold",
+        "archive_price_eur": "163.5",
+        "estimate_low_eur": "170.0",
+        "estimate_high_eur": "200.0",
+        "price_basis": "archive_reported_may_include_fee",
+        "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=24765",
+        "actual_raw": "EUR 163.50",
+        "catawiki_url": "https://www.catawiki.com/en/l/72019979"
+      }
+    },
+    {
+      "id": "benedictine-calendar",
+      "order": "Benediktiinid",
+      "function": "Kirikuaasta",
+      "title": "Calendarium annale Benedictinum",
+      "priority": 2,
+      "work_keys": [],
+      "reference_lot": "87543633",
+      "basket": false,
+      "matching_status": "reference_only",
+      "observed_records": 1,
+      "historical_example": {
+        "lot": "87543633",
+        "day": "2024-09-02",
+        "author": "Ranbeck",
+        "title": "Calendarium annale Benedictinum",
+        "printed_raw": "1675",
+        "year": "1675",
+        "period": "1601–1700",
+        "theology_candidate": "False",
+        "status": "sold",
+        "archive_price_eur": "381.5",
+        "estimate_low_eur": "",
+        "estimate_high_eur": "",
+        "price_basis": "archive_reported_may_include_fee",
+        "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=42211",
+        "actual_raw": "EUR 381.50",
+        "catawiki_url": "https://www.catawiki.com/en/l/87543633"
+      }
+    },
+    {
+      "id": "benedictine-rule",
+      "order": "Benediktiinid",
+      "function": "Ordureegel",
+      "title": "Regula sancti Benedicti – varane trükk",
+      "priority": 1,
+      "work_keys": [],
+      "reference_lot": null,
+      "basket": false,
+      "matching_status": "manual_search_needed",
+      "observed_records": 0,
+      "historical_example": null
+    },
+    {
+      "id": "dominican-constitutions",
+      "order": "Dominiiklased",
+      "function": "Konstitutsioonid",
+      "title": "Constitutiones Ordinis Praedicatorum – varane trükk",
+      "priority": 1,
+      "work_keys": [],
+      "reference_lot": null,
+      "basket": false,
+      "matching_status": "manual_search_needed",
+      "observed_records": 0,
+      "historical_example": null
+    },
+    {
+      "id": "franciscan-constitutions",
+      "order": "Frantsiskaanid",
+      "function": "Konstitutsioonid",
+      "title": "Constitutiones Ordinis Fratrum Minorum – varane trükk",
+      "priority": 1,
+      "work_keys": [],
+      "reference_lot": null,
+      "basket": false,
+      "matching_status": "manual_search_needed",
+      "observed_records": 0,
+      "historical_example": null
+    },
+    {
+      "id": "cistercian-constitutions",
+      "order": "Tsistertslased",
+      "function": "Konstitutsioonid",
+      "title": "Statuta / Constitutiones Ordinis Cisterciensis – varane trükk",
+      "priority": 1,
+      "work_keys": [],
+      "reference_lot": null,
+      "basket": false,
+      "matching_status": "manual_search_needed",
+      "observed_records": 0,
+      "historical_example": null
+    }
+  ],
+  "trappist_targets": [
+    {
+      "target": {
+        "id": "rance-relations-1678",
+        "title": "Relations de la mort de quelques religieux de l’abbaye de la Trappe",
+        "years": [
+          1678
+        ],
+        "category": "vaimulik praktika",
+        "priority": 2,
+        "source_urls": [
+          "https://catalogue.bnf.fr/rechercher.do?index=TOUS3&numNotice=11984990&typeNotice=p",
+          "https://coutances.bibliossimo.info/opac_css/index.php?dcote=&id=2&lcote=0&location=2&lvl=section_see&main=&nbr_lignes=7653&nc=0&page=392&plettreaut=&ssub=0"
+        ],
+        "pattern": "relations? de la mort de quelques religieux.*trappe"
+      },
+      "observations": [],
+      "observed_count": 0
+    },
+    {
+      "target": {
+        "id": "rance-devoirs-1683",
+        "title": "De la sainteté et des devoirs de la vie monastique",
+        "years": [
+          1683
+        ],
+        "category": "vaimulikud alused",
+        "priority": 1,
+        "source_urls": [
+          "https://bibliotheque.seminaire-tournai.be/index.php?id=61754&lvl=notice_display",
+          "https://www.tandfonline.com/doi/abs/10.1080/20563035.2017.1317964"
+        ],
+        "pattern": "saintete et des devoirs de la vie monastique",
+        "exclude": "eclaircissemens|eclaircissements",
+        "notes": "Two volumes; inspect both before comparing."
+      },
+      "observations": [],
+      "observed_count": 0
+    },
+    {
+      "target": {
+        "id": "rance-eclaircissements-1685",
+        "title": "Éclaircissemens de quelques difficultez ... sur le livre de la sainteté et des devoirs de la vie monastique",
+        "years": [
+          1685
+        ],
+        "category": "reformi teoloogiline põhjendus",
+        "priority": 2,
+        "source_urls": [
+          "https://tidsskrift.dk/dtt/article/view/118191",
+          "https://catalogue.bnf.fr/rechercher.do?index=TOUS3&numNotice=11984990&typeNotice=p"
+        ],
+        "pattern": "eclaircissemen[t]?s.*(?:devoirs|vie monastique)"
+      },
+      "observations": [],
+      "observed_count": 0
+    },
+    {
+      "target": {
+        "id": "rance-regle-1689",
+        "title": "La Règle de saint Benoist, nouvellement traduite et expliquée",
+        "years": [
+          1689
+        ],
+        "category": "ordureegel",
+        "priority": 1,
+        "source_urls": [
+          "https://catalogue.bnf.fr/rechercher.do?index=TOUS3&numNotice=11984990&typeNotice=p",
+          "https://www.tandfonline.com/doi/abs/10.1080/20563035.2017.1317964"
+        ],
+        "pattern": "regle de saint beno(?:it|ist).*nouvellement traduite",
+        "notes": "1689 edition, two volumes; author attribution can be anonymous."
+      },
+      "observations": [],
+      "observed_count": 0
+    },
+    {
+      "target": {
+        "id": "trappe-reglemens-1690-1698",
+        "title": "Les Règlemens de l’Abbaye de Nostre-Dame de La Trappe en forme de constitutions",
+        "years": [
+          1690,
+          1698,
+          1718
+        ],
+        "category": "konstitutsioonid",
+        "priority": 1,
+        "source_urls": [
+          "https://tidsskrift.dk/dtt/article/view/118191",
+          "https://centre-joseph-charles-tache.uqar.ca/bibliotheca/recherche/oeuvres/?o=nombre_de_volumes-desc&p=1&possesseur=4847",
+          "https://www.abbaye-timadeuc.fr/pdf/6rance.pdf"
+        ],
+        "pattern": "reglemen[t]?s.*abbaye.*trappe",
+        "notes": "Prefer lifetime editions 1690/1698; 1718 is a later reference edition, not equivalent."
+      },
+      "observations": [],
+      "observed_count": 0
+    },
+    {
+      "target": {
+        "id": "rance-instruction-muce-1690",
+        "title": "Instruction sur la mort de Dom Muce, religieux de l’abbaye de la Trappe",
+        "years": [
+          1690
+        ],
+        "category": "vaimulik praktika",
+        "priority": 2,
+        "source_urls": [
+          "https://tidsskrift.dk/dtt/article/view/118191"
+        ],
+        "pattern": "instruction sur la mort de dom muce"
+      },
+      "observations": [],
+      "observed_count": 0
+    },
+    {
+      "target": {
+        "id": "rance-conduite-1697",
+        "title": "Conduite chrétienne",
+        "years": [
+          1697
+        ],
+        "category": "vaimulik juhendamine",
+        "priority": 3,
+        "source_urls": [
+          "https://www.tandfonline.com/doi/abs/10.1080/20563035.2017.1317964"
+        ],
+        "pattern": "conduite chretienne",
+        "author_pattern": "\\b(?:rance|trappe|bouthillier)\\b"
+      },
+      "observations": [],
+      "observed_count": 0
+    }
+  ],
+  "basket": {
+    "reference_count": 10,
+    "archive_sum_eur": "3044.37",
+    "scenarios": [
+      {
+        "additional_cost_pct": 0,
+        "basket_total_eur": "3044.37",
+        "budget_examples": [
+          {
+            "annual_budget_eur": 3000,
+            "remaining_eur": "-44.37"
+          },
+          {
+            "annual_budget_eur": 6000,
+            "remaining_eur": "2955.63"
+          },
+          {
+            "annual_budget_eur": 12000,
+            "remaining_eur": "8955.63"
+          }
+        ]
+      },
+      {
+        "additional_cost_pct": 10,
+        "basket_total_eur": "3348.81",
+        "budget_examples": [
+          {
+            "annual_budget_eur": 3000,
+            "remaining_eur": "-348.81"
+          },
+          {
+            "annual_budget_eur": 6000,
+            "remaining_eur": "2651.19"
+          },
+          {
+            "annual_budget_eur": 12000,
+            "remaining_eur": "8651.19"
+          }
+        ]
+      },
+      {
+        "additional_cost_pct": 20,
+        "basket_total_eur": "3653.24",
+        "budget_examples": [
+          {
+            "annual_budget_eur": 3000,
+            "remaining_eur": "-653.24"
+          },
+          {
+            "annual_budget_eur": 6000,
+            "remaining_eur": "2346.76"
+          },
+          {
+            "annual_budget_eur": 12000,
+            "remaining_eur": "8346.76"
+          }
+        ]
+      }
+    ]
+  },
+  "warning": "Historical basket, not currently purchasable inventory. Archive prices may already include buyer fees. Extra cost scenarios are arbitrary buffers for shipping and other costs, not a fee estimate. No bid ceiling or availability inferred. Priority is editorial; collection ownership is unknown. A zero count is not evidence of rarity."
+}
