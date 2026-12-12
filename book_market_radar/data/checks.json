@@ -1,22 +1,55 @@
 {
   "https://www.livre-rare-book.com/t/main/101129974-trappists/books/AUTHOR_AZ/75": {
-    "status": "request_error",
-    "at": "2026-12-12T23:34:53.355449+00:00"
+    "status": "http_200",
+    "at": "2026-12-12T23:37:52.586506+00:00",
+    "candidate_links": 16
   },
-  "https://www.livre-rare-book.com/book/30345129/R119509": {
+  "https://www.livre-rare-book.com/book/30345129/R44441": {
     "status": "parsed",
-    "at": "2026-12-12T23:34:55.916544+00:00"
+    "at": "2026-12-12T23:37:55.067921+00:00"
   },
-  "https://www.livre-rare-book.com/book/5472502/20069": {
+  "https://www.livre-rare-book.com/book/30345129/R117134": {
     "status": "parsed",
-    "at": "2026-12-12T23:34:58.556686+00:00"
+    "at": "2026-12-12T23:37:57.424111+00:00"
   },
-  "https://www.livre-rare-book.com/book/30345129/R117693": {
+  "https://www.livre-rare-book.com/book/30345129/R117549": {
     "status": "parsed",
-    "at": "2026-12-12T23:35:01.085866+00:00"
+    "at": "2026-12-12T23:37:59.843103+00:00"
   },
-  "https://antiquechapters.com/books/orden-cisterciense-processionarius-totius-anni-secundum-ordinem-cisterciensem-15": {
-    "status": "http_308",
-    "at": "2026-12-12T23:35:11.203011+00:00"
+  "https://www.livre-rare-book.com/book/30345129/R47829": {
+    "status": "parsed",
+    "at": "2026-12-12T23:38:02.170508+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R119471": {
+    "status": "parsed",
+    "at": "2026-12-12T23:38:04.527881+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R119472": {
+    "status": "parsed",
+    "at": "2026-12-12T23:38:06.894506+00:00"
+  },
+  "https://www.livre-rare-book.com/book/5472588/21391": {
+    "status": "parsed",
+    "at": "2026-12-12T23:38:09.271573+00:00"
+  },
+  "https://www.livre-rare-book.com/book/26443896/53924": {
+    "status": "parsed",
+    "at": "2026-12-12T23:38:11.648512+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R117570": {
+    "status": "parsed",
+    "at": "2026-12-12T23:38:13.985803+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R119242": {
+    "status": "parsed",
+    "at": "2026-12-12T23:38:16.354160+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R117644": {
+    "status": "parsed",
+    "at": "2026-12-12T23:38:18.798079+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R47994": {
+    "status": "parsed",
+    "at": "2026-12-12T23:38:21.159093+00:00"
   }
 }
