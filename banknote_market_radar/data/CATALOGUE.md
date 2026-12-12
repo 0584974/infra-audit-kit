@@ -2,12 +2,12 @@
 
 Reference types only. Matches require catalogue number, denomination, currency, locality and allowed object class. Type-level evidence is not an authenticated variety. Cancelled notes, specimens and issued notes are distinct. Zero observations does not prove rarity. No ownership or availability inferred. No pooled prices across variants.
 
-Tüüpe: 58; vaatlusega tüüpe: 7; müügiga tüüpe: 7.
+Tüüpe: 58; vaatlusega tüüpe: 8; müügiga tüüpe: 8.
 
 | Rühm | Tüüpe | Vaatlusega | Müügiga |
 |---|---:|---:|---:|
 | crete | 2 | 1 | 1 |
-| epirus_thessaly | 9 | 0 | 0 |
+| epirus_thessaly | 9 | 1 | 1 |
 | ionian_bank | 13 | 0 | 0 |
 | emergency_1941 | 5 | 3 | 3 |
 | local_1944 | 19 | 2 | 2 |
@@ -19,9 +19,16 @@ Tüüpe: 58; vaatlusega tüüpe: 7; müügiga tüüpe: 7.
 
 | Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
 |---|---|---|---|---:|---:|
-| [S153](https://en.numista.com/catalogue/greece-1.html) | Crete | 25 drachmai | 1901–1917 | 2 | 2 |
+| [S153](https://en.numista.com/catalogue/greece-1.html) | Crete | 25 drachmai | 1901–1917 | 9 | 9 |
 | | cancelled_note | raw VG | 2026-05-16/17 | [70 EUR](https://www.numisbids.com/sale/10623/lot/6643) | |
 | | cancelled_note | raw VF | 2026-05-16/17 | [75 EUR](https://www.numisbids.com/sale/10623/lot/6644) | |
+| | issued_note | PMG 15 | — | [1100 EUR](https://www.karamitsos.com/product/lot-06456-47/) | |
+| | issued_note | PMG 30 | — | [440 EUR](https://www.karamitsos.com/product/lot-06617-12/) | |
+| | issued_note | raw F | — | [70 EUR](https://www.karamitsos.com/el/product/lot-6496/) | |
+| | issued_note | PCGS 30 | — | [100 EUR](https://www.karamitsos.com/el/product/lot-06462/) | |
+| | cancelled_note | raw F | — | [19 EUR](https://www.karamitsos.com/product/lot-06553-40/) | |
+| | issued_note | PMG 25 | — | [80 EUR](https://www.karamitsos.com/product/lot-06458-47/) | |
+| | issued_note | PMG 63 | — | [1300 EUR](https://www.karamitsos.com/product/lot-06457-47/) | |
 | [S154](https://en.numista.com/catalogue/greece-1.html) | Crete | 100 drachmai | 1901–1917 | 0 | 0 |
 
 ## epirus_thessaly
@@ -32,7 +39,8 @@ Tüüpe: 58; vaatlusega tüüpe: 7; müügiga tüüpe: 7.
 | [S102](https://www.atsnotes.com/catalog/banknotes/greece.html) | Epirus and Thessaly | 25 drachmai | 1882 | 0 | 0 |
 | [S103](https://www.atsnotes.com/catalog/banknotes/greece.html) | Epirus and Thessaly | 100 drachmai | 1882 | 0 | 0 |
 | [S104](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 1 drachmai | 1885 | 0 | 0 |
-| [S105](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 2 drachmai | 1885 | 0 | 0 |
+| [S105](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 2 drachmai | 1885 | 1 | 1 |
+| | issued_note | PMG 20 | 2024-06-11 | [312 USD](https://currency.ha.com/itm/world-currency/greece-privileged-bank-of-epirus-and-thessaly-2-drachmai-1885-pick-s105-pmg-very-fine-20/a/282424-87061.s) | |
 | [S106](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 1 drachmai | 1885 | 0 | 0 |
 | [S107](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 2 drachmai | 1885 | 0 | 0 |
 | [S108](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 25 drachmai | 1887 | 0 | 0 |
