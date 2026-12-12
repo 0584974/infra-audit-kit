@@ -1,9 +1,9 @@
 {
   "initialized": true,
-  "last_checked_utc": "2026-12-11T01:59:40+00:00",
-  "overall_health": "verified",
+  "last_checked_utc": "2026-12-12T01:54:31+00:00",
+  "overall_health": "partial_verified",
   "source_health": {
-    "maru_kirikud": "verified",
+    "maru_kirikud": "failed",
     "dokumendiregister_index": "verified",
     "muinsuskaitse_index": "verified"
   },
