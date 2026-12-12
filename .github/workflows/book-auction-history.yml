@@ -22,6 +22,7 @@ on:
       - "book_auction_history/work_recurrence.py"
       - "book_auction_history/bibliographic_matches.py"
       - "book_auction_history/bibliography.json"
+      - "book_auction_history/trappist_targets.json"
       - "book_auction_history/watchlist.json"
       - ".github/workflows/book-auction-history.yml"
 permissions:
