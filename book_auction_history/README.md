@@ -21,7 +21,7 @@ python book_auction_history/collect.py
 python book_auction_history/collect.py --ids 48181 --refresh
 ```
 
-The weekly GitHub Actions workflow runs Monday at 05:35 UTC (07:35 EET / 08:35 EEST) and can be launched manually. It also triggers when collector or workflow code changes. Successfully collected reports and generated CSV/JSON/Markdown are committed to main; the SQLite database is distributed as an artifact. If source access is blocked, the workflow exposes the error and does not fabricate transactions. The initial seed is the 18 sold lots from report 48181, dated 2026-01-04, entered from the public archive; the remaining 12 unsold lots are known only in aggregate.
+The daily GitHub Actions workflow runs at 05:35 UTC (07:35 EET / 08:35 EEST) and can be launched manually. It also triggers when collector or workflow code changes. Successfully collected reports and generated CSV/JSON/Markdown are committed to main; the SQLite database is distributed as an artifact. If source access is blocked, the workflow exposes the error and does not fabricate transactions. The initial seed is the 18 sold lots from report 48181, dated 2026-01-04, entered from the public archive; the remaining 12 unsold lots are known only in aggregate.
 
 ## Examples
 
@@ -34,4 +34,8 @@ ORDER BY archive_price_eur;
 
 ## Next steps
 
-Discover additional archive report IDs, validate older report formats, build separate hammer-price import and edition/condition normalization, and connect the live book radar to the historical comparison layer. No automatic purchase or paid API usage. No claim of complete five-year data coverage.
+Validate archive discovery on real historical index pages, validate older report formats, build separate hammer-price import and edition/condition normalization, and connect the live book radar to the historical comparison layer. No automatic purchase or paid API usage. No claim of complete five-year data coverage.
+
+## Incremental discovery and classification
+
+`discover.py` scans completed weekly public archive index windows, remembers successful windows and retries unsuccessful ones. It rechecks the latest two completed weeks, scans up to 12 unprocessed windows per invocation and queues up to 40 previously uncollected report IDs. Nine additional independently located report IDs are seeded. `data/discovery.json` records source links, coverage and errors. The weekly index's completeness and pagination are not assumed. `classify.py` writes `classified_lots.csv` and `classification.json` with conservative title-based fragment, incomplete, volume, other/reproduction, complete-claim and unverified signals. These are not verified physical condition or completeness. The daily workflow persists the new outputs after a successful run. No paid API is used.
