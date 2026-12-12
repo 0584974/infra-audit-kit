@@ -1,0 +1,37 @@
+# Bibliograafilised väljaandekandidaadid
+
+Bibliographic records are reference candidates, not authenticated Catawiki copies. Never assign a catalogue ID as confirmed from title and year alone.
+
+Viiteväljaandeid: 3; seotud oksjonikirjeid: 4; kinnitatud identifikatsioone: 0.
+
+| Oksjon | Arhiivihind € | Viiteväljaanne | Kataloogiviited | Staatus |
+|---|---:|---|---|---|
+| [87543321](https://www.catawiki.com/en/l/87543321) | 294.3 | Sanctius de Porta — Opus concionatorium, parts I–II (winter and summer sermons), Hagenau 1514,1515 | VD16 S 1649; VD16 S 1650 | kandidaat |
+| [89082135](https://www.catawiki.com/en/l/89082135) | 512.3 | Sanctius de Porta — Opus concionatorium, parts I–II (winter and summer sermons), Hagenau 1514,1515 | VD16 S 1649; VD16 S 1650 | kandidaat |
+| [106789566](https://www.catawiki.com/en/l/106789566) | 4632.5 | Michael de Carcano — Sermonarium per quadragesimam de commendatione virtutum et reprobatione vitiorum, Milan 1495 | ISTC ic00198000; GW 6128 | kandidaat |
+| [105720835](https://www.catawiki.com/en/l/105720835) | 3760.5 | Michael de Carcano — Sermonarium de poenitentia per adventum et quadragesimam, Venice 1496 | ISTC ic00197000; GW 6132 | kandidaat |
+
+## porta-hagenau-1514-1515-i-ii
+Reference copies are parts I–II of four; exact collation differs by blank leaves.
+
+- https://auctionet.com/en/events/904-the-rare-books-maps-manuscripts-sale/6054-collection-of-sermons-by-saint-de-porta-1514
+- https://www.bassenge.com/kataloge/117/WB?limit=15&page=31&view=list
+
+## carcano-milan-1495
+11 July 1495; last leaf blank.
+
+- https://polyomics.gla.ac.uk/myglasgow/incunabula/a-zofauthorsa-j/c23/
+
+## carcano-venice-1496
+28 September 1496; distinct title from 1495 reference.
+
+- https://idus.us.es/items/de34540c-df9e-4db0-9277-1edea2f3fc2b
+- https://www.cervantesvirtual.com/obra/sermonarium-de-poenitentia-per-adventum-et-per-quadragesimam-fratris-michaelis-mediolanensis-0/
+- https://www.bibliotecapanizzi.it/wp-content/uploads/2022/12/Catalogo_Incunaboli.pdf
+
+## Teiste oksjonimajade vaatlused
+
+Hinnad eraldi Catawiki andmetest; kuupäevata vaatlusi ei loeta viie aasta müügistatistikasse.
+
+- [Bassenge / 585](https://www.bassenge.com/kataloge/117/WB?limit=15&page=31&view=list): 750 EUR. Parts I–II; sale date not verified; kept separate from Catawiki archive totals.
+- [Auctionet / Stockholms Auktionsverk / 4609939](https://auctionet.com/en/events/904-the-rare-books-maps-manuscripts-sale/6054-collection-of-sermons-by-saint-de-porta-1514): hind kinnitamata. Closed auction; no confirmed sale or price.

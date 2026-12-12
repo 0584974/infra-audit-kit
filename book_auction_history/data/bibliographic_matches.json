@@ -1,0 +1,188 @@
+{
+  "input_rows": 2025,
+  "reference_editions": 3,
+  "candidate_lot_links": 4,
+  "confirmed_lot_links": 0,
+  "matches": [
+    {
+      "lot": "87543321",
+      "day": "2024-09-02",
+      "archive_title": "Opus concionatorium",
+      "archive_printed_raw": "1514",
+      "archive_price_eur": "294.3",
+      "lot_url": "https://www.catawiki.com/en/l/87543321",
+      "candidate_status": "candidate",
+      "basis": "Archive author/title/year only; actual parts unknown.",
+      "reference_edition": {
+        "id": "porta-hagenau-1514-1515-i-ii",
+        "author": "Sanctius de Porta",
+        "title": "Opus concionatorium, parts I–II (winter and summer sermons)",
+        "years": [
+          1514,
+          1515
+        ],
+        "place": "Hagenau",
+        "printer": "Heinrich Gran for Johann Rynmann",
+        "format": "folio",
+        "catalogue_refs": [
+          {
+            "scheme": "VD16",
+            "id": "S 1649",
+            "status": "reported_by_auction_house"
+          },
+          {
+            "scheme": "VD16",
+            "id": "S 1650",
+            "status": "reported_by_auction_house"
+          }
+        ],
+        "sources": [
+          "https://auctionet.com/en/events/904-the-rare-books-maps-manuscripts-sale/6054-collection-of-sermons-by-saint-de-porta-1514",
+          "https://www.bassenge.com/kataloge/117/WB?limit=15&page=31&view=list"
+        ],
+        "notes": "Reference copies are parts I–II of four; exact collation differs by blank leaves."
+      }
+    },
+    {
+      "lot": "89082135",
+      "day": "2024-10-21",
+      "archive_title": "Opus Concionatorium",
+      "archive_printed_raw": "1514",
+      "archive_price_eur": "512.3",
+      "lot_url": "https://www.catawiki.com/en/l/89082135",
+      "candidate_status": "candidate",
+      "basis": "Archive author/title/year only; actual parts unknown.",
+      "reference_edition": {
+        "id": "porta-hagenau-1514-1515-i-ii",
+        "author": "Sanctius de Porta",
+        "title": "Opus concionatorium, parts I–II (winter and summer sermons)",
+        "years": [
+          1514,
+          1515
+        ],
+        "place": "Hagenau",
+        "printer": "Heinrich Gran for Johann Rynmann",
+        "format": "folio",
+        "catalogue_refs": [
+          {
+            "scheme": "VD16",
+            "id": "S 1649",
+            "status": "reported_by_auction_house"
+          },
+          {
+            "scheme": "VD16",
+            "id": "S 1650",
+            "status": "reported_by_auction_house"
+          }
+        ],
+        "sources": [
+          "https://auctionet.com/en/events/904-the-rare-books-maps-manuscripts-sale/6054-collection-of-sermons-by-saint-de-porta-1514",
+          "https://www.bassenge.com/kataloge/117/WB?limit=15&page=31&view=list"
+        ],
+        "notes": "Reference copies are parts I–II of four; exact collation differs by blank leaves."
+      }
+    },
+    {
+      "lot": "106789566",
+      "day": "2026-09-24",
+      "archive_title": "[Incunable] Sermonarium",
+      "archive_printed_raw": "1495",
+      "archive_price_eur": "4632.5",
+      "lot_url": "https://www.catawiki.com/en/l/106789566",
+      "candidate_status": "candidate",
+      "basis": "Archive generic title and year; colophon not inspected.",
+      "reference_edition": {
+        "id": "carcano-milan-1495",
+        "author": "Michael de Carcano",
+        "title": "Sermonarium per quadragesimam de commendatione virtutum et reprobatione vitiorum",
+        "years": [
+          1495
+        ],
+        "place": "Milan",
+        "printer": "Uldericus Scinzenzeler for Raphael Peragallus",
+        "format": "4to",
+        "leaves": 266,
+        "catalogue_refs": [
+          {
+            "scheme": "ISTC",
+            "id": "ic00198000",
+            "status": "reported_by_library"
+          },
+          {
+            "scheme": "GW",
+            "id": "6128",
+            "status": "reported_by_library"
+          }
+        ],
+        "sources": [
+          "https://polyomics.gla.ac.uk/myglasgow/incunabula/a-zofauthorsa-j/c23/"
+        ],
+        "notes": "11 July 1495; last leaf blank."
+      }
+    },
+    {
+      "lot": "105720835",
+      "day": "2026-09-16",
+      "archive_title": "Sermonarium",
+      "archive_printed_raw": "1496",
+      "archive_price_eur": "3760.5",
+      "lot_url": "https://www.catawiki.com/en/l/105720835",
+      "candidate_status": "candidate",
+      "basis": "Archive generic title and year; colophon not inspected.",
+      "reference_edition": {
+        "id": "carcano-venice-1496",
+        "author": "Michael de Carcano",
+        "title": "Sermonarium de poenitentia per adventum et quadragesimam",
+        "years": [
+          1496
+        ],
+        "place": "Venice",
+        "printer": "Giorgio Arrivabene",
+        "format": "4to",
+        "leaves": 258,
+        "catalogue_refs": [
+          {
+            "scheme": "ISTC",
+            "id": "ic00197000",
+            "status": "reported_by_library_catalogue"
+          },
+          {
+            "scheme": "GW",
+            "id": "6132",
+            "status": "reported_by_library_catalogue"
+          }
+        ],
+        "sources": [
+          "https://idus.us.es/items/de34540c-df9e-4db0-9277-1edea2f3fc2b",
+          "https://www.cervantesvirtual.com/obra/sermonarium-de-poenitentia-per-adventum-et-per-quadragesimam-fratris-michaelis-mediolanensis-0/",
+          "https://www.bibliotecapanizzi.it/wp-content/uploads/2022/12/Catalogo_Incunaboli.pdf"
+        ],
+        "notes": "28 September 1496; distinct title from 1495 reference."
+      }
+    }
+  ],
+  "external_observations": [
+    {
+      "platform": "Bassenge",
+      "lot": "585",
+      "auction": "117",
+      "edition_id": "porta-hagenau-1514-1515-i-ii",
+      "hammer_eur": 750,
+      "price_basis": "hammer_excludes_buyer_fees",
+      "source": "https://www.bassenge.com/kataloge/117/WB?limit=15&page=31&view=list",
+      "sale_date": null,
+      "notes": "Parts I–II; sale date not verified; kept separate from Catawiki archive totals."
+    },
+    {
+      "platform": "Auctionet / Stockholms Auktionsverk",
+      "lot": "4609939",
+      "edition_id": "porta-hagenau-1514-1515-i-ii",
+      "hammer_eur": null,
+      "price_basis": "unknown",
+      "source": "https://auctionet.com/en/events/904-the-rare-books-maps-manuscripts-sale/6054-collection-of-sermons-by-saint-de-porta-1514",
+      "sale_date": null,
+      "notes": "Closed auction; no confirmed sale or price."
+    }
+  ],
+  "warning": "Bibliographic records are reference candidates, not authenticated Catawiki copies. Never assign a catalogue ID as confirmed from title and year alone."
+}

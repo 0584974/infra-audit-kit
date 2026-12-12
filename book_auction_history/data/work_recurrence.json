@@ -1,0 +1,633 @@
+{
+  "input_rows": 2025,
+  "archive_reports": 87,
+  "coverage_counts": {
+    "all_lots": 0,
+    "all_sold_only": 18,
+    "partial_top_price_or_unknown": 69
+  },
+  "weeks_attempted": 85,
+  "weeks_total": 261,
+  "groups": [
+    {
+      "key": "cassian_collationes",
+      "label": "Cassianus – Collationes Patrum",
+      "group_kind": "work_candidate",
+      "observed_lot_dates": 1,
+      "unique_lot_ids": 1,
+      "sold_observations": 1,
+      "sale_years": {
+        "2026": 1
+      },
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 1,
+      "median_archive_eur": 196.2,
+      "observations": [
+        {
+          "lot": "108647968",
+          "day": "2026-11-30",
+          "author": "John Cassian",
+          "title": "Collationes Patrum. Opus Ioannis Eremitae, qui & Cassianus dicitur",
+          "printed_raw": "1574",
+          "year": "1574",
+          "status": "sold",
+          "archive_price_eur": "196.2",
+          "catawiki_url": "https://www.catawiki.com/en/l/108647968",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=52861"
+        }
+      ]
+    },
+    {
+      "key": "cassian_instituta",
+      "label": "Cassianus – De institutis coenobiorum",
+      "group_kind": "work_candidate",
+      "observed_lot_dates": 0,
+      "unique_lot_ids": 0,
+      "sold_observations": 0,
+      "sale_years": {},
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 0,
+      "median_archive_eur": null,
+      "observations": []
+    },
+    {
+      "key": "novices_speculum",
+      "label": "Speculum disciplinae ad novitios",
+      "group_kind": "work_candidate",
+      "observed_lot_dates": 1,
+      "unique_lot_ids": 1,
+      "sold_observations": 1,
+      "sale_years": {
+        "2026": 1
+      },
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 1,
+      "median_archive_eur": 218.0,
+      "observations": [
+        {
+          "lot": "105722025",
+          "day": "2026-08-10",
+          "author": "S. Bonaventura",
+          "title": "Speculum Disciplinae ad Novitios & De Profectu Religiosorum",
+          "printed_raw": "1600",
+          "year": "1600",
+          "status": "sold",
+          "archive_price_eur": "218.0",
+          "catawiki_url": "https://www.catawiki.com/en/l/105722025",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=51314"
+        }
+      ]
+    },
+    {
+      "key": "kempis_imitation",
+      "label": "Thomas à Kempis – De imitatione Christi",
+      "group_kind": "work_candidate",
+      "observed_lot_dates": 1,
+      "unique_lot_ids": 1,
+      "sold_observations": 1,
+      "sale_years": {
+        "2024": 1
+      },
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 1,
+      "median_archive_eur": 392.4,
+      "observations": [
+        {
+          "lot": "88239063",
+          "day": "2024-09-24",
+          "author": "Thomas a Kempis / Paulus Chimarraeus / Ioannes Saestrovianus",
+          "title": "Opus Aureum de Imitatione Christi (1623) / Elementa Pietatis (circa 16e eeuw) / Epistola Elegis ad",
+          "printed_raw": "1546/1623",
+          "year": "",
+          "status": "sold",
+          "archive_price_eur": "392.4",
+          "catawiki_url": "https://www.catawiki.com/en/l/88239063",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=42425"
+        }
+      ]
+    },
+    {
+      "key": "bernard_consideratione",
+      "label": "Bernardus – De consideratione",
+      "group_kind": "work_candidate",
+      "observed_lot_dates": 2,
+      "unique_lot_ids": 2,
+      "sold_observations": 2,
+      "sale_years": {
+        "2025": 2
+      },
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 2,
+      "median_archive_eur": 2583.3,
+      "observations": [
+        {
+          "lot": "94626237",
+          "day": "2025-04-14",
+          "author": "Bernard di Clairvaux",
+          "title": "Sancti Bernardi Abbatis Claraevallis De Consideratione ad Eugenium Papam Tertium libri quinque",
+          "printed_raw": "1653/1655",
+          "year": "",
+          "status": "sold",
+          "archive_price_eur": "425.1",
+          "catawiki_url": "https://www.catawiki.com/en/l/94626237",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=44874"
+        },
+        {
+          "lot": "92621491",
+          "day": "2025-01-28",
+          "author": "Bernardus Claravallensis",
+          "title": "[2 Early Incunables] Ad Eugenium Papam [bound w:] De Conflictu Babilonis & Iherusalem",
+          "printed_raw": "1475/1477",
+          "year": "",
+          "status": "sold",
+          "archive_price_eur": "4741.5",
+          "catawiki_url": "https://www.catawiki.com/en/l/92621491",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=43940"
+        }
+      ]
+    },
+    {
+      "key": "bernard_opera",
+      "label": "Bernardus – Opera (kogutud teoste rühm)",
+      "group_kind": "title_family",
+      "observed_lot_dates": 2,
+      "unique_lot_ids": 2,
+      "sold_observations": 2,
+      "sale_years": {
+        "2024": 1,
+        "2025": 1
+      },
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 2,
+      "median_archive_eur": 285.58,
+      "observations": [
+        {
+          "lot": "94589443",
+          "day": "2025-04-14",
+          "author": "S. Patris Bernardi Claravallensis",
+          "title": "Operum",
+          "printed_raw": "1679",
+          "year": "1679",
+          "status": "sold",
+          "archive_price_eur": "413.11",
+          "catawiki_url": "https://www.catawiki.com/en/l/94589443",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=44874"
+        },
+        {
+          "lot": "88075773",
+          "day": "2024-09-24",
+          "author": "Saint Bernard de Clairvaux",
+          "title": "Opera Omnia",
+          "printed_raw": "1645",
+          "year": "1645",
+          "status": "sold",
+          "archive_price_eur": "158.05",
+          "catawiki_url": "https://www.catawiki.com/en/l/88075773",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=42425"
+        }
+      ]
+    },
+    {
+      "key": "durandus_rationale",
+      "label": "Durandus – Rationale divinorum officiorum",
+      "group_kind": "work_candidate",
+      "observed_lot_dates": 1,
+      "unique_lot_ids": 1,
+      "sold_observations": 1,
+      "sale_years": {
+        "2024": 1
+      },
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 1,
+      "median_archive_eur": 403.3,
+      "observations": [
+        {
+          "lot": "85558701",
+          "day": "2024-07-29",
+          "author": "Guilelmus Durantus",
+          "title": "Rationale divinorum officiorum",
+          "printed_raw": "1528",
+          "year": "1528",
+          "status": "sold",
+          "archive_price_eur": "403.3",
+          "catawiki_url": "https://www.catawiki.com/en/l/85558701",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=28511"
+        }
+      ]
+    },
+    {
+      "key": "voragine_legenda",
+      "label": "Jacobus de Voragine – Legenda aurea",
+      "group_kind": "work_candidate",
+      "observed_lot_dates": 2,
+      "unique_lot_ids": 2,
+      "sold_observations": 2,
+      "sale_years": {
+        "2024": 1,
+        "2025": 1
+      },
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 2,
+      "median_archive_eur": 3707.09,
+      "observations": [
+        {
+          "lot": "99003593",
+          "day": "2025-12-22",
+          "author": "Jacobus de Voragine",
+          "title": "[Incunable] Lombardica Historia ... Aurea Legenda",
+          "printed_raw": "1496",
+          "year": "1496",
+          "status": "sold",
+          "archive_price_eur": "3979.59",
+          "catawiki_url": "https://www.catawiki.com/en/l/99003593",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=47847"
+        },
+        {
+          "lot": "86677663",
+          "day": "2024-08-12",
+          "author": "Jacobus de Voragine",
+          "title": "Legende de Sancti",
+          "printed_raw": "1481",
+          "year": "1481",
+          "status": "sold",
+          "archive_price_eur": "3434.59",
+          "catawiki_url": "https://www.catawiki.com/en/l/86677663",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=39750"
+        }
+      ]
+    },
+    {
+      "key": "voragine_sermons",
+      "label": "Jacobus de Voragine – jutlused (teoserühm)",
+      "group_kind": "title_family",
+      "observed_lot_dates": 3,
+      "unique_lot_ids": 3,
+      "sold_observations": 3,
+      "sale_years": {
+        "2025": 1,
+        "2026": 2
+      },
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 3,
+      "median_archive_eur": 1689.5,
+      "observations": [
+        {
+          "lot": "106188014",
+          "day": "2026-09-16",
+          "author": "[Incunable] Jacobus de Voragine",
+          "title": "Sermones de Tempore et de Sanctis et Quadragesimales",
+          "printed_raw": "1500",
+          "year": "1500",
+          "status": "sold",
+          "archive_price_eur": "1689.5",
+          "catawiki_url": "https://www.catawiki.com/en/l/106188014",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=51757"
+        },
+        {
+          "lot": "105763890",
+          "day": "2026-08-14",
+          "author": "Jacobus de Voragine (Jacopo di Varazze)",
+          "title": "Sermones Quadragesimales (Lenten Sermons) RARE Only 3 copies",
+          "printed_raw": "1533",
+          "year": "1533",
+          "status": "sold",
+          "archive_price_eur": "1111.8",
+          "catawiki_url": "https://www.catawiki.com/en/l/105763890",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=51317"
+        },
+        {
+          "lot": "95629995",
+          "day": "2025-06-02",
+          "author": "[Incunable] Jacques de Voragine ; Johann Gruninger",
+          "title": "Sermones [Sermons] de sanctis Jacobi Voragine",
+          "printed_raw": "1484",
+          "year": "1484",
+          "status": "sold",
+          "archive_price_eur": "3815.0",
+          "catawiki_url": "https://www.catawiki.com/en/l/95629995",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=45401"
+        }
+      ]
+    },
+    {
+      "key": "carcano_sermons",
+      "label": "Michael de Carcano – Sermonarium",
+      "group_kind": "work_candidate",
+      "observed_lot_dates": 2,
+      "unique_lot_ids": 2,
+      "sold_observations": 2,
+      "sale_years": {
+        "2026": 2
+      },
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 2,
+      "median_archive_eur": 4196.5,
+      "observations": [
+        {
+          "lot": "106789566",
+          "day": "2026-09-24",
+          "author": "Michele de Carcano",
+          "title": "[Incunable] Sermonarium",
+          "printed_raw": "1495",
+          "year": "1495",
+          "status": "sold",
+          "archive_price_eur": "4632.5",
+          "catawiki_url": "https://www.catawiki.com/en/l/106789566",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=52012"
+        },
+        {
+          "lot": "105720835",
+          "day": "2026-09-16",
+          "author": "[Incunable] - Carcano, Michael Mediolanensis",
+          "title": "Sermonarium",
+          "printed_raw": "1496",
+          "year": "1496",
+          "status": "sold",
+          "archive_price_eur": "3760.5",
+          "catawiki_url": "https://www.catawiki.com/en/l/105720835",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=51757"
+        }
+      ]
+    },
+    {
+      "key": "porta_concionatorium",
+      "label": "Sanctius de Porta – Opus concionatorium",
+      "group_kind": "work_candidate",
+      "observed_lot_dates": 2,
+      "unique_lot_ids": 2,
+      "sold_observations": 2,
+      "sale_years": {
+        "2024": 2
+      },
+      "same_print_year_candidates": [
+        {
+          "print_year": "1514",
+          "observed_lot_dates": 2,
+          "unique_lots": 2,
+          "lots": [
+            "87543321",
+            "89082135"
+          ]
+        }
+      ],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 2,
+      "median_archive_eur": 403.3,
+      "observations": [
+        {
+          "lot": "89082135",
+          "day": "2024-10-21",
+          "author": "[Post Incunable] - de Porta",
+          "title": "Opus Concionatorium",
+          "printed_raw": "1514",
+          "year": "1514",
+          "status": "sold",
+          "archive_price_eur": "512.3",
+          "catawiki_url": "https://www.catawiki.com/en/l/89082135",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=42840"
+        },
+        {
+          "lot": "87543321",
+          "day": "2024-09-02",
+          "author": "Sanctius de Porta",
+          "title": "Opus concionatorium",
+          "printed_raw": "1514",
+          "year": "1514",
+          "status": "sold",
+          "archive_price_eur": "294.3",
+          "catawiki_url": "https://www.catawiki.com/en/l/87543321",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=42211"
+        }
+      ]
+    },
+    {
+      "key": "rance_devoirs",
+      "label": "Rancé – De la sainteté et des devoirs de la vie monastique",
+      "group_kind": "work_candidate",
+      "observed_lot_dates": 0,
+      "unique_lot_ids": 0,
+      "sold_observations": 0,
+      "sale_years": {},
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 0,
+      "median_archive_eur": null,
+      "observations": []
+    },
+    {
+      "key": "trappe_reglements",
+      "label": "La Trappe – Règlemens (teoserühm)",
+      "group_kind": "title_family",
+      "observed_lot_dates": 0,
+      "unique_lot_ids": 0,
+      "sold_observations": 0,
+      "sale_years": {},
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 0,
+      "median_archive_eur": null,
+      "observations": []
+    },
+    {
+      "key": "roman_missal",
+      "label": "Missale Romanum (liturgiline teoserühm)",
+      "group_kind": "title_family",
+      "observed_lot_dates": 6,
+      "unique_lot_ids": 6,
+      "sold_observations": 6,
+      "sale_years": {
+        "2022": 2,
+        "2025": 1,
+        "2026": 3
+      },
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 6,
+      "median_archive_eur": 228.9,
+      "observations": [
+        {
+          "lot": "108058888",
+          "day": "2026-11-14",
+          "author": "L'Eglise catholique / Papes Pie V et Clement VIII (textes liturgiques officiels).",
+          "title": "[XVIIe SIECLE - EDITION ORIGINALE] Missale Romanum (Missel Romain)",
+          "printed_raw": "1631",
+          "year": "1631",
+          "status": "sold",
+          "archive_price_eur": "130.8",
+          "catawiki_url": "https://www.catawiki.com/en/l/108058888",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=52509"
+        },
+        {
+          "lot": "106045820",
+          "day": "2026-08-24",
+          "author": "",
+          "title": "Missale Romanum",
+          "printed_raw": "1632",
+          "year": "1632",
+          "status": "sold",
+          "archive_price_eur": "414.2",
+          "catawiki_url": "https://www.catawiki.com/en/l/106045820",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=51433"
+        },
+        {
+          "lot": "101121622",
+          "day": "2026-02-23",
+          "author": "Unbekannt",
+          "title": "MISSALE ROMANUM, ex decreto Sacrosancti Concilii Tridentini restitutum",
+          "printed_raw": "1623",
+          "year": "1623",
+          "status": "sold",
+          "archive_price_eur": "239.8",
+          "catawiki_url": "https://www.catawiki.com/en/l/101121622",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=48814"
+        },
+        {
+          "lot": "95623868",
+          "day": "2025-05-31",
+          "author": "Pie V",
+          "title": "Missale Romanum in-folio",
+          "printed_raw": "1868",
+          "year": "1868",
+          "status": "sold",
+          "archive_price_eur": "218.0",
+          "catawiki_url": "https://www.catawiki.com/en/l/95623868",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=45397"
+        },
+        {
+          "lot": "61239857",
+          "day": "2022-08-29",
+          "author": "",
+          "title": "Missale Romanum ex decreto sacrosancti.. MDCXCVIII",
+          "printed_raw": "1698",
+          "year": "1698",
+          "status": "sold",
+          "archive_price_eur": "190.75",
+          "catawiki_url": "https://www.catawiki.com/en/l/61239857",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=22402"
+        },
+        {
+          "lot": "58260761",
+          "day": "2022-05-23",
+          "author": "Plantin Press",
+          "title": "Missale romanum ex decreto sacro Sancti Concilii Tridenti restitutum Pii V P. M.",
+          "printed_raw": "1745/1620",
+          "year": "",
+          "status": "sold",
+          "archive_price_eur": "780.44",
+          "catawiki_url": "https://www.catawiki.com/en/l/58260761",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=21805"
+        }
+      ]
+    },
+    {
+      "key": "roman_breviary",
+      "label": "Breviarium Romanum (liturgiline teoserühm)",
+      "group_kind": "title_family",
+      "observed_lot_dates": 2,
+      "unique_lot_ids": 2,
+      "sold_observations": 2,
+      "sale_years": {
+        "2026": 2
+      },
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 2,
+      "median_archive_eur": 287.21,
+      "observations": [
+        {
+          "lot": "108147189",
+          "day": "2026-11-13",
+          "author": "sconosciuto",
+          "title": "Breviarium Romanum, ex decreto sacrosancti Concilij Tridentini restitutum. Pii V. pont. maximi iussu",
+          "printed_raw": "1584",
+          "year": "1584",
+          "status": "sold",
+          "archive_price_eur": "372.78",
+          "catawiki_url": "https://www.catawiki.com/en/l/108147189",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=52506"
+        },
+        {
+          "lot": "107232179",
+          "day": "2026-10-12",
+          "author": ",",
+          "title": "Breviarium Romanum Ex Decreto Sacrosancti Concilij Trid. Restitutum PII V. Pontificis Max.Jussu",
+          "printed_raw": "1694",
+          "year": "1694",
+          "status": "sold",
+          "archive_price_eur": "201.65",
+          "catawiki_url": "https://www.catawiki.com/en/l/107232179",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=52061"
+        }
+      ]
+    },
+    {
+      "key": "cistercian_processional",
+      "label": "Tsistertslaste protsessiooniraamat (teoserühm)",
+      "group_kind": "title_family",
+      "observed_lot_dates": 1,
+      "unique_lot_ids": 1,
+      "sold_observations": 1,
+      "sale_years": {
+        "2026": 1
+      },
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 1,
+      "median_archive_eur": 457.8,
+      "observations": [
+        {
+          "lot": "107184581",
+          "day": "2026-10-12",
+          "author": "Orden Cisterciense",
+          "title": "Processionarius totius anni secundum ordinem Cisterciensem",
+          "printed_raw": "1550",
+          "year": "1550",
+          "status": "sold",
+          "archive_price_eur": "457.8",
+          "catawiki_url": "https://www.catawiki.com/en/l/107184581",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=52061"
+        }
+      ]
+    },
+    {
+      "key": "dominican_psalter",
+      "label": "Dominiiklaste kooripsalter (teoserühm)",
+      "group_kind": "title_family",
+      "observed_lot_dates": 1,
+      "unique_lot_ids": 1,
+      "sold_observations": 1,
+      "sale_years": {
+        "2026": 1
+      },
+      "same_print_year_candidates": [],
+      "same_lot_id_multiple_dates": [],
+      "price_n": 1,
+      "median_archive_eur": 654.0,
+      "observations": [
+        {
+          "lot": "108258014",
+          "day": "2026-11-27",
+          "author": "fratrum S. Dominici",
+          "title": "Psalterium chorale",
+          "printed_raw": "1551",
+          "year": "1551",
+          "status": "sold",
+          "archive_price_eur": "654.0",
+          "catawiki_url": "https://www.catawiki.com/en/l/108258014",
+          "source": "https://www.rarebookhub.com/auctions/auction_detail_report?id=52694"
+        }
+      ]
+    }
+  ],
+  "warning": "Curated title patterns only; incomplete archive coverage. A title family is not a single edition or necessarily a single work. Same title/print year is only a candidate, not an identified edition. Distinct lot IDs may still be the same physical copy. Counts are observed records, not annualized market frequency. Archive prices may include fees."
+}
