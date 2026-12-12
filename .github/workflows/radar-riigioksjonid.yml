@@ -6,6 +6,7 @@ on:
       - '.github/workflows/radar-riigioksjonid.yml'
       - 'monitoring/radars/runner.py'
       - 'monitoring/radars/config.json'
+      - 'monitoring/radars/property_enrichment.py'
   schedule:
     - cron: '25 8 * * *'
 permissions:
@@ -33,12 +34,19 @@ jobs:
         id: scan
         continue-on-error: true
         run: python monitoring/radars/runner.py riigioksjonid
+      - name: Enrich auction candidates
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python monitoring/radars/property_enrichment.py
       - name: Publish complete source health and candidate records
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: radar-riigioksjonid-report
-          path: monitoring/radars/report.json
+          path: |
+            monitoring/radars/report.json
+            monitoring/radars/property-details.json
+            monitoring/radars/property-details.csv
           if-no-files-found: warn
           retention-days: 30
       - name: Commit state, retry if another radar updated main
@@ -68,7 +76,7 @@ jobs:
           import json,subprocess
           from pathlib import Path
           d=json.loads(Path('monitoring/radars/report.json').read_text())
-          findings=d.get('new',[])[:12]
+          findings=d.get('new',[])
           alerts=d.get('health_alerts',[])
           first=d.get('first_run')
           if not (findings or alerts or first):
@@ -81,6 +89,8 @@ jobs:
               if findings:
                   lines+=['New candidates (verify listing availability and relevance):']
                   lines += [f"- [{x['title']}]({x['url']}) — {x['source']}" for x in findings]
+              if findings:
+                  lines+=['', '### Objektide põhiandmed', Path('monitoring/radars/property-summary.md').read_text()]
               if alerts:
                   lines+=['New source failure(s):']+[f"- {e['source']}: {e['error']}" for e in alerts]
               lines+=['','Full machine-readable report: latest GitHub Actions artifact.']

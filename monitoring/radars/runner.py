@@ -158,6 +158,7 @@ def official_notices(session,source):
             rec=item(title,link,source['id'],number+' '+text[:160],day.isoformat())
             key=source['id']+':'+(number or hashlib.sha256(text.encode()).hexdigest()[:20])
             rec['key']=key
+            rec['notice_text']=text
             results[key]=rec
     return list(results.values())[:150],{'result_count':len(results)}
 
@@ -199,7 +200,7 @@ def run(radar,session,before):
     state={'initialized':True,'last_checked_utc':now,'overall_health':overall,'source_health':health,'seen':seen}
     report={'radar':radar,'title':CONFIG[radar]['title'],'time_utc':now,
             'overall_health':overall,'source_checks':results,
-            'new_count':len(new),'new':new[:20],'health_alerts':alerts,
+            'new_count':len(new),'new':new,'health_alerts':alerts,
             'first_run':not before.get('initialized',False)}
     return report,state
 
