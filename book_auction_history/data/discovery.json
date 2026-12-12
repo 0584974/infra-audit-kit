@@ -1,0 +1,144 @@
+{
+  "windows": {
+    "2026-12-12": {
+      "status": "error",
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-12-12",
+      "error": "5/5 matching rows have missing or ambiguous report links"
+    },
+    "2026-12-05": {
+      "status": "error",
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-12-05",
+      "error": "4/4 matching rows have missing or ambiguous report links"
+    },
+    "2026-11-28": {
+      "status": "error",
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-11-28",
+      "error": "4/4 matching rows have missing or ambiguous report links"
+    },
+    "2026-11-21": {
+      "status": "ok",
+      "matching_rows": 0,
+      "ids": [],
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-11-21"
+    },
+    "2026-11-14": {
+      "status": "error",
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-11-14",
+      "error": "7/7 matching rows have missing or ambiguous report links"
+    },
+    "2026-11-07": {
+      "status": "error",
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-11-07",
+      "error": "4/4 matching rows have missing or ambiguous report links"
+    },
+    "2026-10-31": {
+      "status": "error",
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-31",
+      "error": "4/4 matching rows have missing or ambiguous report links"
+    },
+    "2026-10-24": {
+      "status": "error",
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-24",
+      "error": "5/5 matching rows have missing or ambiguous report links"
+    },
+    "2026-10-17": {
+      "status": "error",
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-17",
+      "error": "4/4 matching rows have missing or ambiguous report links"
+    },
+    "2026-10-10": {
+      "status": "error",
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-10",
+      "error": "12/12 matching rows have missing or ambiguous report links"
+    },
+    "2026-10-03": {
+      "status": "error",
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-03",
+      "error": "3/3 matching rows have missing or ambiguous report links"
+    },
+    "2026-09-26": {
+      "status": "error",
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-09-26",
+      "error": "5/5 matching rows have missing or ambiguous report links"
+    }
+  },
+  "ids": {
+    "23333": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=23333"
+    ],
+    "42883": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=42883"
+    ],
+    "45132": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=45132"
+    ],
+    "45401": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=45401"
+    ],
+    "46497": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=46497"
+    ],
+    "50349": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=50349"
+    ],
+    "50668": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=50668"
+    ],
+    "50917": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=50917"
+    ],
+    "50923": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=50923"
+    ]
+  },
+  "last_run_utc": "2026-12-12T22:23:10.371795+00:00",
+  "windows_total": 261,
+  "windows_ok": 1,
+  "last_errors": [
+    {
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-12-12",
+      "error": "5/5 matching rows have missing or ambiguous report links"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-12-05",
+      "error": "4/4 matching rows have missing or ambiguous report links"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-11-28",
+      "error": "4/4 matching rows have missing or ambiguous report links"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-11-14",
+      "error": "7/7 matching rows have missing or ambiguous report links"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-11-07",
+      "error": "4/4 matching rows have missing or ambiguous report links"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-31",
+      "error": "4/4 matching rows have missing or ambiguous report links"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-24",
+      "error": "5/5 matching rows have missing or ambiguous report links"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-17",
+      "error": "4/4 matching rows have missing or ambiguous report links"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-10",
+      "error": "12/12 matching rows have missing or ambiguous report links"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-03",
+      "error": "3/3 matching rows have missing or ambiguous report links"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-09-26",
+      "error": "5/5 matching rows have missing or ambiguous report links"
+    }
+  ],
+  "blocked": false
+}
