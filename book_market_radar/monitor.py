@@ -104,7 +104,9 @@ def main():
             events.append({"url":key,"at":stamp,"event":"first_seen" if old is None else "observed_change","before":{k:old.get(k) for k in ("price","currency","status")} if old else None,"after":{k:new.get(k) for k in ("price","currency","status")}})
         state[key]=new
     for row in seeds:
-        if row["url"] not in state:observe(row,row["observed_date"])
+        previous=state.get(row["url"])
+        if previous is None or row.get("seed_revision",0)>previous.get("seed_revision",0):
+            observe(row,row["observed_date"])
     session=requests.Session();session.headers.update({"User-Agent":UA,"Accept-Language":"en"})
     robots={};blocked=set()
     if not a.offline:
@@ -125,11 +127,11 @@ def main():
                 if parsed:observe(dict(url=url,**parsed),utc());checks[url]["status"]="parsed"
                 else:checks[url]["status"]="parse_unverified"
     save(out/"state.json",state);save(out/"events.json",events);save(out/"checks.json",checks)
-    md=["# Vanaraamatute turuseire","","Hinnad on pakkumised, mitte müügitehingud. Viimane vaadeldud hind võib olla aegunud. HTTP viga ei tähenda müüki. Kategooria leide ei ole bibliograafiliselt kinnitatud.","","| Teos | Aasta | Viimane hind | Staatus | Viimati vaadeldud |","|---|---:|---|---|---|"]
+    md=["# Vanaraamatute turuseire","","Hinnaliik eristab müüja pakkumisi, oksjoni hetkepakkumisi ja kinnitatud lõpphindu. Viimane vaadeldud hind võib olla aegunud. HTTP viga ei tähenda müüki. Kategooria leide ei ole bibliograafiliselt kinnitatud.","","| Teos | Aasta | Viimane hind | Hinnaliik | Staatus | Viimati vaadeldud |","|---|---:|---|---|---|---|"]
     for row in sorted(state.values(),key=lambda r:(r.get("year") or 9999,r["title"])):
         title=row["title"].replace("|","/")
         price=f"{row['price']} {row['currency']}" if row.get("price") else "—"
-        md.append(f"| [{title}]({row['url']}) | {row.get('year') or '—'} | {price} | {row['status']} | {row['last_observed']} |")
+        md.append(f"| [{title}]({row['url']}) | {row.get('year') or '—'} | {price} | {row['price_type']} | {row['status']} | {row['last_observed']} |")
     md+=["","## Allikad","","| Allikas | Režiim |","|---|---|"]
     for s in config["sources"]:md.append(f"| [{s['id']}]({s['url']}) | {s['mode']} |")
     md+=["","## Viimase käivituse kontrollid",""]
