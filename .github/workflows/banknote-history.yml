@@ -5,6 +5,8 @@ on:
     paths:
       - "banknote_market_radar/history.py"
       - "banknote_market_radar/city_analysis.py"
+      - "banknote_market_radar/type_catalogue.json"
+      - "banknote_market_radar/catalogue_analysis.py"
       - "banknote_market_radar/city_targets.json"
       - "banknote_market_radar/historical_sales.json"
       - "banknote_market_radar/sources_and_targets.json"
@@ -29,7 +31,9 @@ jobs:
       - run: python banknote_market_radar/history.py
       - run: python banknote_market_radar/city_analysis.py --self-test
       - run: python banknote_market_radar/city_analysis.py
-      - run: cat banknote_market_radar/data/HISTORY.md banknote_market_radar/data/CITY_HISTORY.md >> "$GITHUB_STEP_SUMMARY"
+      - run: python banknote_market_radar/catalogue_analysis.py --self-test
+      - run: python banknote_market_radar/catalogue_analysis.py
+      - run: cat banknote_market_radar/data/HISTORY.md banknote_market_radar/data/CITY_HISTORY.md banknote_market_radar/data/CATALOGUE.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with:
           name: banknote-history
