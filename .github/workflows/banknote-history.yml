@@ -1,0 +1,47 @@
+name: Banknote historical analysis
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "banknote_market_radar/history.py"
+      - "banknote_market_radar/historical_sales.json"
+      - "banknote_market_radar/sources_and_targets.json"
+      - ".github/workflows/banknote-history.yml"
+permissions:
+  contents: write
+concurrency:
+  group: banknote-history
+  cancel-in-progress: false
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python banknote_market_radar/history.py --self-test
+      - run: python banknote_market_radar/history.py
+      - run: cat banknote_market_radar/data/HISTORY.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: banknote-history
+          path: banknote_market_radar/data/
+      - name: Persist generated report
+        if: github.ref == 'refs/heads/main'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add banknote_market_radar/data/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update banknote historical report"
+          git fetch origin main
+          if ! git rebase origin/main; then
+            git rebase --abort
+            exit 1
+          fi
+          git push origin HEAD:main
