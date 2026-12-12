@@ -14,8 +14,8 @@
     "notes": "Seller describes complete 4 volumes; shipping extra.",
     "observed_date": "2026-12-13",
     "first_seen": "2026-12-13",
-    "last_observed": "2026-12-12T23:34:55.948288+00:00",
-    "last_attempt": "2026-12-12T23:34:55.916527+00:00"
+    "last_observed": "2026-12-12T23:38:41.910466+00:00",
+    "last_attempt": "2026-12-12T23:38:41.890645+00:00"
   },
   "https://www.livre-rare-book.com/book/5472502/20069": {
     "source": "livre-rare-book",
@@ -31,8 +31,8 @@
     "evidence": "direct_http_listing",
     "observed_date": "2026-12-13",
     "first_seen": "2026-12-13",
-    "last_observed": "2026-12-12T23:34:58.576251+00:00",
-    "last_attempt": "2026-12-12T23:34:58.556668+00:00"
+    "last_observed": "2026-12-12T23:38:44.417649+00:00",
+    "last_attempt": "2026-12-12T23:38:44.391703+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R117693": {
     "source": "livre-rare-book",
@@ -48,8 +48,8 @@
     "evidence": "direct_http_listing",
     "observed_date": "2026-12-13",
     "first_seen": "2026-12-13",
-    "last_observed": "2026-12-12T23:35:01.102500+00:00",
-    "last_attempt": "2026-12-12T23:35:01.085852+00:00"
+    "last_observed": "2026-12-12T23:38:46.858291+00:00",
+    "last_attempt": "2026-12-12T23:38:46.837889+00:00"
   },
   "https://antiquechapters.com/books/orden-cisterciense-processionarius-totius-anni-secundum-ordinem-cisterciensem-15": {
     "source": "antiquechapters",
@@ -67,7 +67,7 @@
     "observed_date": "2026-12-13",
     "first_seen": "2026-12-13",
     "last_observed": "2026-12-13",
-    "last_attempt": "2026-12-12T23:35:11.202996+00:00"
+    "last_attempt": "2026-12-12T23:38:49.709563+00:00"
   },
   "https://www.buchfreund.de/de/d/p/114350107/les-reglemens-de-l-abbaye-nostre-dame-la-trappe": {
     "source": "buchfreund",
@@ -138,8 +138,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723541+00:00",
-    "last_observed": "2026-12-12T23:37:55.080229+00:00",
-    "last_attempt": "2026-12-12T23:37:55.067903+00:00"
+    "last_observed": "2026-12-12T23:38:52.197201+00:00",
+    "last_attempt": "2026-12-12T23:38:52.175951+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R117134": {
     "source": "livre-rare-book",
@@ -152,8 +152,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723564+00:00",
-    "last_observed": "2026-12-12T23:37:57.436746+00:00",
-    "last_attempt": "2026-12-12T23:37:57.424093+00:00"
+    "last_observed": "2026-12-12T23:38:54.671544+00:00",
+    "last_attempt": "2026-12-12T23:38:54.648384+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R117549": {
     "source": "livre-rare-book",
@@ -166,8 +166,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723568+00:00",
-    "last_observed": "2026-12-12T23:37:59.856582+00:00",
-    "last_attempt": "2026-12-12T23:37:59.843085+00:00"
+    "last_observed": "2026-12-12T23:38:57.244883+00:00",
+    "last_attempt": "2026-12-12T23:38:57.213107+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R47829": {
     "source": "livre-rare-book",
@@ -180,8 +180,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723572+00:00",
-    "last_observed": "2026-12-12T23:38:02.182780+00:00",
-    "last_attempt": "2026-12-12T23:38:02.170489+00:00"
+    "last_observed": "2026-12-12T23:38:59.804254+00:00",
+    "last_attempt": "2026-12-12T23:38:59.781841+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R119471": {
     "source": "livre-rare-book",
@@ -194,8 +194,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723575+00:00",
-    "last_observed": "2026-12-12T23:38:04.542241+00:00",
-    "last_attempt": "2026-12-12T23:38:04.527861+00:00"
+    "last_observed": "2026-12-12T23:39:02.319989+00:00",
+    "last_attempt": "2026-12-12T23:39:02.295909+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R119472": {
     "source": "livre-rare-book",
@@ -208,8 +208,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723577+00:00",
-    "last_observed": "2026-12-12T23:38:06.908223+00:00",
-    "last_attempt": "2026-12-12T23:38:06.894485+00:00"
+    "last_observed": "2026-12-12T23:39:04.786169+00:00",
+    "last_attempt": "2026-12-12T23:39:04.760966+00:00"
   },
   "https://www.livre-rare-book.com/book/5472588/21391": {
     "source": "livre-rare-book",
@@ -222,8 +222,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723579+00:00",
-    "last_observed": "2026-12-12T23:38:09.296937+00:00",
-    "last_attempt": "2026-12-12T23:38:09.271555+00:00"
+    "last_observed": "2026-12-12T23:39:07.255540+00:00",
+    "last_attempt": "2026-12-12T23:39:07.232863+00:00"
   },
   "https://www.livre-rare-book.com/book/26443896/53924": {
     "source": "livre-rare-book",
@@ -300,12 +300,13 @@
     "url": "https://www.livre-rare-book.com/book/30345129/R118163",
     "title": "‎Histoire de la Stricte Observance de l'Ordre Cistercien depuis ses débuts jusqu'au généralat du cardinal de Richelieu (1606-1635)‎",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "100.00",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723593+00:00",
-    "last_observed": "2026-12-12T23:37:52.723593+00:00"
+    "last_observed": "2026-12-12T23:38:39.447730+00:00",
+    "last_attempt": "2026-12-12T23:38:39.427085+00:00"
   }
 }
