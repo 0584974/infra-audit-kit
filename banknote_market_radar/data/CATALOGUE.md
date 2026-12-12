@@ -2,11 +2,11 @@
 
 Reference types only. Matches require catalogue number, denomination, currency, locality and allowed object class. Type-level evidence is not an authenticated variety. Cancelled notes, specimens and issued notes are distinct. Zero observations does not prove rarity. No ownership or availability inferred. No pooled prices across variants.
 
-Tüüpe: 58; vaatlusega tüüpe: 8; müügiga tüüpe: 8.
+Tüüpe: 58; vaatlusega tüüpe: 9; müügiga tüüpe: 9.
 
 | Rühm | Tüüpe | Vaatlusega | Müügiga |
 |---|---:|---:|---:|
-| crete | 2 | 1 | 1 |
+| crete | 2 | 2 | 2 |
 | epirus_thessaly | 9 | 1 | 1 |
 | ionian_bank | 13 | 0 | 0 |
 | emergency_1941 | 5 | 3 | 3 |
@@ -29,7 +29,11 @@ Tüüpe: 58; vaatlusega tüüpe: 8; müügiga tüüpe: 8.
 | | cancelled_note | raw F | — | [19 EUR](https://www.karamitsos.com/product/lot-06553-40/) | |
 | | issued_note | PMG 25 | — | [80 EUR](https://www.karamitsos.com/product/lot-06458-47/) | |
 | | issued_note | PMG 63 | — | [1300 EUR](https://www.karamitsos.com/product/lot-06457-47/) | |
-| [S154](https://en.numista.com/catalogue/greece-1.html) | Crete | 100 drachmai | 1901–1917 | 0 | 0 |
+| [S154](https://en.numista.com/catalogue/greece-1.html) | Crete | 100 drachmai | 1901–1917 | 4 | 4 |
+| | issued_note | PCGS 30 | — | [213 EUR](https://www.karamitsos.com/el/product/lot-06464/) | |
+| | issued_note | raw VF | — | [260 EUR](https://www.karamitsos.com/el/product/lot-6425-2/) | |
+| | issued_note | PMG 35 | — | [250 EUR](https://www.karamitsos.com/product/lot-06459-49/) | |
+| | issued_note | raw XF | — | [360 EUR](https://www.karamitsos.com/el/product/lot-6426-2/) | |
 
 ## epirus_thessaly
 
