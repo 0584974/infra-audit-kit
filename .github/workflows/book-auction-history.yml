@@ -20,6 +20,8 @@ on:
       - "book_auction_history/compare.py"
       - "book_auction_history/monastic_frequency.py"
       - "book_auction_history/work_recurrence.py"
+      - "book_auction_history/bibliographic_matches.py"
+      - "book_auction_history/bibliography.json"
       - "book_auction_history/watchlist.json"
       - ".github/workflows/book-auction-history.yml"
 permissions:
@@ -45,6 +47,7 @@ jobs:
       - run: python book_auction_history/compare.py --self-test
       - run: python book_auction_history/monastic_frequency.py --self-test
       - run: python book_auction_history/work_recurrence.py --self-test
+      - run: python book_auction_history/bibliographic_matches.py --self-test
       - name: Discover public weekly archive links
         run: python book_auction_history/discover.py --weeks 12
       - name: Collect public archive reports
@@ -75,6 +78,8 @@ jobs:
         run: python book_auction_history/monastic_frequency.py
       - name: Identify repeated work and edition candidates
         run: python book_auction_history/work_recurrence.py
+      - name: Join bibliographic reference candidates
+        run: python book_auction_history/bibliographic_matches.py
       - name: Publish job summary
         if: always()
         run: |
@@ -96,7 +101,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add book_auction_history/data/reports.json book_auction_history/data/summary.json book_auction_history/data/REPORT.md book_auction_history/data/lots.csv book_auction_history/data/discovery.json book_auction_history/data/attempts.json book_auction_history/data/classification.json book_auction_history/data/classified_lots.csv book_auction_history/data/normalized_lots.csv book_auction_history/data/comparisons.json book_auction_history/data/COMPARISONS.md book_auction_history/data/monastic_frequency.json book_auction_history/data/monastic_lots.csv book_auction_history/data/MONASTIC_FREQUENCY.md book_auction_history/data/work_recurrence.json book_auction_history/data/WORK_RECURRENCE.md
+          git add book_auction_history/data/reports.json book_auction_history/data/summary.json book_auction_history/data/REPORT.md book_auction_history/data/lots.csv book_auction_history/data/discovery.json book_auction_history/data/attempts.json book_auction_history/data/classification.json book_auction_history/data/classified_lots.csv book_auction_history/data/normalized_lots.csv book_auction_history/data/comparisons.json book_auction_history/data/COMPARISONS.md book_auction_history/data/monastic_frequency.json book_auction_history/data/monastic_lots.csv book_auction_history/data/MONASTIC_FREQUENCY.md book_auction_history/data/work_recurrence.json book_auction_history/data/WORK_RECURRENCE.md book_auction_history/data/bibliographic_matches.json book_auction_history/data/BIBLIOGRAPHIC_MATCHES.md
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Update historical book auction data"
           git fetch origin main
