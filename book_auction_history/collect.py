@@ -2,7 +2,7 @@
 """Public Rare Book Hub reports -> auditable Catawiki auction history."""
 import argparse, csv, datetime as dt, json, re, sqlite3, statistics, time
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, parse_qs
 from urllib.robotparser import RobotFileParser
 import requests
 from bs4 import BeautifulSoup
@@ -128,6 +128,8 @@ def main():
     cache=a.out/"reports.json"
     reports=json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else {}
     errors=[]
+    discovery=a.out/"discovery.json"
+    urls=json.loads(discovery.read_text(encoding="utf-8")).get("report_urls",{}) if discovery.exists() else {}
     session=requests.Session();session.headers["User-Agent"]=AGENT
     # Respect robots and access restrictions; no login, CAPTCHA solving or evasion.
     rp=RobotFileParser()
@@ -141,12 +143,19 @@ def main():
     for i in sorted(set(IDS+a.ids)):
         key=str(i)
         if key in reports and not a.refresh:continue
-        url=BASE+"/auctions/auction_detail_report?id="+key
+        url=urls.get(key,BASE+"/auctions/auction_detail_report?id="+key)
+        u=urlparse(url)
+        valid=(u.scheme=="https" and u.netloc=="www.rarebookhub.com" and (u.path in ("/auctions/"+key,"/auction_reports/"+key,"/auctions/"+key+"/","/auction_reports/"+key+"/") or (u.path=="/auctions/auction_detail_report" and parse_qs(u.query).get("id")==[key])))
+        if not valid:
+            errors.append({"source":url,"error":"invalid report URL"});continue
         if not rp.can_fetch(AGENT,url):
             errors.append({"source":url,"error":"robots denied"});continue
         try:
             resp=session.get(url,timeout=25);resp.raise_for_status()
             r=parse(resp.text,url)
+            # Preserve public auction aggregates, but do not attempt alternate routes around expired access.
+            if "free access to this page has expired" in resp.text.lower():
+                r["coverage"]="partial_top_price_or_unknown"
             if r["day"]>=START and r["day"]<=dt.date.today().isoformat():reports[key]=r
             cache.write_text(json.dumps(reports,ensure_ascii=False,indent=2),encoding="utf-8")
         except Exception as e:
