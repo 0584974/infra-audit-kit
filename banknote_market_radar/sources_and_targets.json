@@ -125,7 +125,9 @@
       "name": "NumisBids",
       "url": "https://www.numisbids.com/",
       "kind": "auction aggregator",
-      "mode": "search_radar_only"
+      "mode": "manual_reference_only",
+      "policy_url": "https://www.numisbids.com/terms",
+      "notes": "No automated harvesting or storage from service; no HTTP adapter."
     },
     {
       "name": "Heritage",
