@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - "banknote_market_radar/history.py"
+      - "banknote_market_radar/city_analysis.py"
+      - "banknote_market_radar/city_targets.json"
       - "banknote_market_radar/historical_sales.json"
       - "banknote_market_radar/sources_and_targets.json"
       - ".github/workflows/banknote-history.yml"
@@ -25,7 +27,9 @@ jobs:
           python-version: "3.12"
       - run: python banknote_market_radar/history.py --self-test
       - run: python banknote_market_radar/history.py
-      - run: cat banknote_market_radar/data/HISTORY.md >> "$GITHUB_STEP_SUMMARY"
+      - run: python banknote_market_radar/city_analysis.py --self-test
+      - run: python banknote_market_radar/city_analysis.py
+      - run: cat banknote_market_radar/data/HISTORY.md banknote_market_radar/data/CITY_HISTORY.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with:
           name: banknote-history
