@@ -1,0 +1,1917 @@
+{
+  "types": 58,
+  "types_observed": 7,
+  "types_with_sale": 7,
+  "matched_observations": 14,
+  "unmatched_observations": [
+    {
+      "sale_id": "6970",
+      "lot_id": "462",
+      "auction_house": "Katz",
+      "sale_period": "2023-07-10/11",
+      "territory": "Greece",
+      "year": 1939,
+      "denomination": 1000,
+      "currency": "drachmai",
+      "pick": "110a",
+      "hellas": null,
+      "grading_company": "PMG",
+      "grade": "65",
+      "quality": "EPQ",
+      "status": "sold",
+      "price": 28,
+      "starting_price": 5,
+      "serial": "H028 131531",
+      "object_type": "issued_note",
+      "price_currency": "EUR",
+      "price_basis": "source_price_realized_fee_basis_unverified",
+      "url": "https://www.numisbids.com/sale/6970/lot/462",
+      "checked_date": "2026-12-13"
+    },
+    {
+      "sale_id": "6970",
+      "lot_id": "463",
+      "auction_house": "Katz",
+      "sale_period": "2023-07-10/11",
+      "territory": "Greece",
+      "year": 1939,
+      "denomination": 1000,
+      "currency": "drachmai",
+      "pick": "110a",
+      "hellas": null,
+      "grading_company": "raw",
+      "grade": "XF",
+      "quality": null,
+      "status": "sold",
+      "price": 5,
+      "starting_price": 5,
+      "serial": "A-104 305727",
+      "object_type": "issued_note",
+      "price_currency": "EUR",
+      "price_basis": "source_price_realized_fee_basis_unverified",
+      "url": "https://www.numisbids.com/sale/6970/lot/463",
+      "checked_date": "2026-12-13"
+    },
+    {
+      "sale_id": "6970",
+      "lot_id": "464",
+      "auction_house": "Katz",
+      "sale_period": "2023-07-10/11",
+      "territory": "Greece",
+      "year": 1939,
+      "denomination": 1000,
+      "currency": "drachmai",
+      "pick": "110a",
+      "hellas": null,
+      "grading_company": "raw",
+      "grade": "XF",
+      "quality": null,
+      "status": "sold",
+      "price": 5,
+      "starting_price": 5,
+      "serial": "B0-016 707633",
+      "object_type": "issued_note",
+      "price_currency": "EUR",
+      "price_basis": "source_price_realized_fee_basis_unverified",
+      "url": "https://www.numisbids.com/sale/6970/lot/464",
+      "checked_date": "2026-12-13"
+    },
+    {
+      "sale_id": "8576",
+      "lot_id": "227",
+      "auction_house": "Katz",
+      "sale_period": "2024-10-22/23",
+      "territory": "Greece",
+      "year": 1939,
+      "denomination": 1000,
+      "currency": "drachmai",
+      "pick": "110a",
+      "hellas": null,
+      "grading_company": "raw",
+      "grade": "UNC",
+      "quality": null,
+      "status": "sold",
+      "price": 17,
+      "starting_price": 15,
+      "serial": "B1-001 497156",
+      "object_type": "issued_note",
+      "price_currency": "EUR",
+      "price_basis": "source_price_realized_fee_basis_unverified",
+      "url": "https://www.numisbids.com/sale/8576/lot/227",
+      "checked_date": "2026-12-13"
+    },
+    {
+      "sale_id": "10585",
+      "lot_id": "2267",
+      "auction_house": "Katz",
+      "sale_period": "2026-04-17/19",
+      "territory": "Greece",
+      "year": 1939,
+      "denomination": 1000,
+      "currency": "drachmai",
+      "pick": "110a",
+      "hellas": null,
+      "grading_company": "PMG",
+      "grade": "58",
+      "quality": null,
+      "status": "sold",
+      "price": 38,
+      "starting_price": 5,
+      "serial": "B-071 950664",
+      "object_type": "issued_note",
+      "price_currency": "EUR",
+      "price_basis": "source_price_realized_fee_basis_unverified",
+      "url": "https://www.numisbids.com/sale/10585/lot/2267",
+      "checked_date": "2026-12-13"
+    },
+    {
+      "sale_id": "10623",
+      "lot_id": "6793",
+      "auction_house": "Karamitsos",
+      "sale_period": "2026-05-16/17",
+      "territory": "Corfu",
+      "year": 1944,
+      "denomination": 100000000,
+      "currency": "drachmai",
+      "pick": null,
+      "hellas": null,
+      "grading_company": null,
+      "grade": null,
+      "quality": null,
+      "status": "unsold",
+      "price": null,
+      "starting_price": 50,
+      "serial": null,
+      "object_type": "treasury_note",
+      "price_currency": "EUR",
+      "price_basis": "source_price_realized_fee_basis_unverified",
+      "url": "https://www.numisbids.com/sale/10623/lot/6793",
+      "checked_date": "2026-12-13"
+    },
+    {
+      "sale_id": "10623",
+      "lot_id": "6791",
+      "auction_house": "Karamitsos",
+      "sale_period": "2026-05-16/17",
+      "territory": "Patras",
+      "year": 1944,
+      "denomination": 100000000,
+      "currency": "drachmai",
+      "pick": null,
+      "hellas": null,
+      "grading_company": null,
+      "grade": null,
+      "quality": null,
+      "status": "unsold",
+      "price": null,
+      "starting_price": 250,
+      "serial": null,
+      "object_type": "treasury_note",
+      "price_currency": "EUR",
+      "price_basis": "source_price_realized_fee_basis_unverified",
+      "url": "https://www.numisbids.com/sale/10623/lot/6791",
+      "checked_date": "2026-12-13"
+    },
+    {
+      "sale_id": "10623",
+      "lot_id": "6794",
+      "auction_house": "Karamitsos",
+      "sale_period": "2026-05-16/17",
+      "territory": "Greece",
+      "year": 1944,
+      "denomination": 25,
+      "currency": "okas",
+      "pick": null,
+      "hellas": null,
+      "grading_company": null,
+      "grade": null,
+      "quality": null,
+      "status": "unsold",
+      "price": null,
+      "starting_price": 650,
+      "serial": null,
+      "object_type": "partisan_note",
+      "price_currency": "EUR",
+      "price_basis": "source_price_realized_fee_basis_unverified",
+      "url": "https://www.numisbids.com/sale/10623/lot/6794",
+      "checked_date": "2026-12-13"
+    }
+  ],
+  "groups": [
+    {
+      "group": "crete",
+      "types": 2,
+      "types_observed": 1,
+      "types_with_sale": 1,
+      "details": [
+        {
+          "id": "crete-s153",
+          "group": "crete",
+          "territory": "Crete",
+          "issuer": "Bank of Crete",
+          "pick": "S153",
+          "denomination": 25,
+          "currency": "drachmai",
+          "period": "1901–1917",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-1.html"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Type-level reference; dates vary by denomination and variant.",
+          "observations": [
+            {
+              "sale_id": "10623",
+              "lot_id": "6643",
+              "auction_house": "Karamitsos",
+              "sale_period": "2026-05-16/17",
+              "territory": "Crete",
+              "year": 1910,
+              "issue_date": "1910-10-04",
+              "denomination": 25,
+              "currency": "drachmai",
+              "pick": "S153",
+              "hellas": "CB.1b",
+              "grading_company": "raw",
+              "grade": "VG",
+              "quality": null,
+              "status": "sold",
+              "price": 70,
+              "starting_price": 5,
+              "serial": null,
+              "object_type": "cancelled_note",
+              "price_currency": "EUR",
+              "price_basis": "source_price_realized_fee_basis_unverified",
+              "url": "https://www.numisbids.com/sale/10623/lot/6643",
+              "checked_date": "2026-12-13",
+              "notes": "Printed date; cancellation overprints; margin damage"
+            },
+            {
+              "sale_id": "10623",
+              "lot_id": "6644",
+              "auction_house": "Karamitsos",
+              "sale_period": "2026-05-16/17",
+              "territory": "Crete",
+              "year": 1915,
+              "issue_date": "1915-03-26",
+              "denomination": 25,
+              "currency": "drachmai",
+              "pick": "S153",
+              "hellas": "CB.1b",
+              "grading_company": "raw",
+              "grade": "VF",
+              "quality": null,
+              "status": "sold",
+              "price": 75,
+              "starting_price": 30,
+              "serial": null,
+              "object_type": "cancelled_note",
+              "price_currency": "EUR",
+              "price_basis": "source_price_realized_fee_basis_unverified",
+              "url": "https://www.numisbids.com/sale/10623/lot/6644",
+              "checked_date": "2026-12-13",
+              "notes": "Printed date; cancellation perfin; pressed"
+            }
+          ],
+          "observed": 2,
+          "sold": 2,
+          "object_type_counts": {
+            "cancelled_note": 2
+          }
+        },
+        {
+          "id": "crete-s154",
+          "group": "crete",
+          "territory": "Crete",
+          "issuer": "Bank of Crete",
+          "pick": "S154",
+          "denomination": 100,
+          "currency": "drachmai",
+          "period": "1901–1917",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-1.html"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Type-level reference; dates vary by denomination and variant.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        }
+      ]
+    },
+    {
+      "group": "epirus_thessaly",
+      "types": 9,
+      "types_observed": 0,
+      "types_with_sale": 0,
+      "details": [
+        {
+          "id": "epirus_thessaly-s101",
+          "group": "epirus_thessaly",
+          "territory": "Epirus and Thessaly",
+          "issuer": "Privileged Bank of Epirus and Thessaly",
+          "pick": "S101",
+          "denomination": 10,
+          "currency": "drachmai",
+          "period": "1882",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Type reference only; issued/specimen/proof distinctions require item evidence.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "epirus_thessaly-s102",
+          "group": "epirus_thessaly",
+          "territory": "Epirus and Thessaly",
+          "issuer": "Privileged Bank of Epirus and Thessaly",
+          "pick": "S102",
+          "denomination": 25,
+          "currency": "drachmai",
+          "period": "1882",
+          "source_urls": [
+            "https://www.atsnotes.com/catalog/banknotes/greece.html"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Type reference only; issued/specimen/proof distinctions require item evidence.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "epirus_thessaly-s103",
+          "group": "epirus_thessaly",
+          "territory": "Epirus and Thessaly",
+          "issuer": "Privileged Bank of Epirus and Thessaly",
+          "pick": "S103",
+          "denomination": 100,
+          "currency": "drachmai",
+          "period": "1882",
+          "source_urls": [
+            "https://www.atsnotes.com/catalog/banknotes/greece.html"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Type reference only; issued/specimen/proof distinctions require item evidence.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "epirus_thessaly-s104",
+          "group": "epirus_thessaly",
+          "territory": "Epirus and Thessaly",
+          "issuer": "Privileged Bank of Epirus and Thessaly",
+          "pick": "S104",
+          "denomination": 1,
+          "currency": "drachmai",
+          "period": "1885",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Type reference only; issued/specimen/proof distinctions require item evidence.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "epirus_thessaly-s105",
+          "group": "epirus_thessaly",
+          "territory": "Epirus and Thessaly",
+          "issuer": "Privileged Bank of Epirus and Thessaly",
+          "pick": "S105",
+          "denomination": 2,
+          "currency": "drachmai",
+          "period": "1885",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Type reference only; issued/specimen/proof distinctions require item evidence.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "epirus_thessaly-s106",
+          "group": "epirus_thessaly",
+          "territory": "Epirus and Thessaly",
+          "issuer": "Privileged Bank of Epirus and Thessaly",
+          "pick": "S106",
+          "denomination": 1,
+          "currency": "drachmai",
+          "period": "1885",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Type reference only; issued/specimen/proof distinctions require item evidence.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "epirus_thessaly-s107",
+          "group": "epirus_thessaly",
+          "territory": "Epirus and Thessaly",
+          "issuer": "Privileged Bank of Epirus and Thessaly",
+          "pick": "S107",
+          "denomination": 2,
+          "currency": "drachmai",
+          "period": "1885",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Type reference only; issued/specimen/proof distinctions require item evidence.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "epirus_thessaly-s108",
+          "group": "epirus_thessaly",
+          "territory": "Epirus and Thessaly",
+          "issuer": "Privileged Bank of Epirus and Thessaly",
+          "pick": "S108",
+          "denomination": 25,
+          "currency": "drachmai",
+          "period": "1887",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Type reference only; issued/specimen/proof distinctions require item evidence.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "epirus_thessaly-s109",
+          "group": "epirus_thessaly",
+          "territory": "Epirus and Thessaly",
+          "issuer": "Privileged Bank of Epirus and Thessaly",
+          "pick": "S109",
+          "denomination": 100,
+          "currency": "drachmai",
+          "period": "1888",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Type reference only; issued/specimen/proof distinctions require item evidence.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        }
+      ]
+    },
+    {
+      "group": "ionian_bank",
+      "types": 13,
+      "types_observed": 0,
+      "types_with_sale": 0,
+      "details": [
+        {
+          "id": "ionian_bank-s111",
+          "group": "ionian_bank",
+          "territory": "Cephalonia",
+          "issuer": "Ionian Bank",
+          "pick": "S111",
+          "denomination": 1,
+          "currency": "pound",
+          "period": "1840s",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s112",
+          "group": "ionian_bank",
+          "territory": "Cephalonia",
+          "issuer": "Ionian Bank",
+          "pick": "S112",
+          "denomination": 2,
+          "currency": "pounds",
+          "period": "1840s",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s130",
+          "group": "ionian_bank",
+          "territory": "Zakynthos",
+          "issuer": "Ionian Bank",
+          "pick": "S130",
+          "denomination": 10,
+          "currency": "shillings",
+          "period": "1840s",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s131",
+          "group": "ionian_bank",
+          "territory": "Zakynthos",
+          "issuer": "Ionian Bank",
+          "pick": "S131",
+          "denomination": 1,
+          "currency": "pound",
+          "period": "1840s",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s134",
+          "group": "ionian_bank",
+          "territory": "Zakynthos",
+          "issuer": "Ionian Bank",
+          "pick": "S134",
+          "denomination": 2,
+          "currency": "kolonata",
+          "period": "1843–1869",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s135",
+          "group": "ionian_bank",
+          "territory": "Zakynthos",
+          "issuer": "Ionian Bank",
+          "pick": "S135",
+          "denomination": 5,
+          "currency": "kolonata",
+          "period": "1844–1869",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s139",
+          "group": "ionian_bank",
+          "territory": "Zakynthos",
+          "issuer": "Ionian Bank",
+          "pick": "S139",
+          "denomination": 100,
+          "currency": "kolonata",
+          "period": "1843–1844",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s140",
+          "group": "ionian_bank",
+          "territory": "Ionian Islands",
+          "issuer": "Ionian Bank",
+          "pick": "S140",
+          "denomination": 10,
+          "currency": "drachmai",
+          "period": "1876–1883",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s141",
+          "group": "ionian_bank",
+          "territory": "Ionian Islands",
+          "issuer": "Ionian Bank",
+          "pick": "S141",
+          "denomination": 25,
+          "currency": "drachmai",
+          "period": "1876–1883",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s143",
+          "group": "ionian_bank",
+          "territory": "Ionian Islands",
+          "issuer": "Ionian Bank",
+          "pick": "S143",
+          "denomination": 10,
+          "currency": "drachmai",
+          "period": "1884–1907",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s149",
+          "group": "ionian_bank",
+          "territory": "Ionian Islands",
+          "issuer": "Ionian Bank",
+          "pick": "S149",
+          "denomination": 25,
+          "currency": "drachmai",
+          "period": "1889–1898",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s151",
+          "group": "ionian_bank",
+          "territory": "Ionian Islands",
+          "issuer": "Ionian Bank",
+          "pick": "S151",
+          "denomination": 25,
+          "currency": "drachmai",
+          "period": "1900–1920",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s152",
+          "group": "ionian_bank",
+          "territory": "Ionian Islands",
+          "issuer": "Ionian Bank",
+          "pick": "S152",
+          "denomination": 100,
+          "currency": "drachmai",
+          "period": "1903–1919",
+          "source_urls": [
+            "https://kaheido.com/catalogue/europe/greece/greece-regional-banks/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        }
+      ]
+    },
+    {
+      "group": "emergency_1941",
+      "types": 5,
+      "types_observed": 3,
+      "types_with_sale": 3,
+      "details": [
+        {
+          "id": "emergency_1941-112",
+          "group": "emergency_1941",
+          "territory": null,
+          "issuer": "Bank of Greece",
+          "pick": "112",
+          "denomination": 50,
+          "currency": "drachmai",
+          "period": "1941 reissue",
+          "source_urls": [
+            "https://kaheido.com/catalogue-issuer/trapeza-tis-ellados/"
+          ],
+          "object_types": [
+            "cancelled_emergency_reissue"
+          ],
+          "notes": "City stamp and original printed date are separate variant dimensions.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "emergency_1941-113",
+          "group": "emergency_1941",
+          "territory": null,
+          "issuer": "Bank of Greece",
+          "pick": "113",
+          "denomination": 100,
+          "currency": "drachmai",
+          "period": "1941 reissue",
+          "source_urls": [
+            "https://kaheido.com/catalogue-issuer/trapeza-tis-ellados/"
+          ],
+          "object_types": [
+            "cancelled_emergency_reissue"
+          ],
+          "notes": "City stamp and original printed date are separate variant dimensions.",
+          "observations": [
+            {
+              "sale_id": "617",
+              "lot_id": "06290",
+              "auction_house": "Karamitsos",
+              "sale_period": "2018-06-02",
+              "territory": "Patras",
+              "year": 1927,
+              "issue_date": "1927-06-14",
+              "reissue_year": 1941,
+              "denomination": 100,
+              "currency": "drachmai",
+              "pick": "113",
+              "hellas": null,
+              "grabowski": "5c",
+              "grading_company": "raw",
+              "grade": "G",
+              "quality": null,
+              "status": "sold",
+              "price": 40,
+              "starting_price": 20,
+              "serial": null,
+              "object_type": "cancelled_emergency_reissue",
+              "price_currency": "EUR",
+              "price_basis": "auction_house_price_realized_fee_basis_unverified",
+              "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-617/page/19/",
+              "checked_date": "2026-12-13",
+              "notes": "Black branch cachet; six holes",
+              "source_type": "auction_house_direct"
+            }
+          ],
+          "observed": 1,
+          "sold": 1,
+          "object_type_counts": {
+            "cancelled_emergency_reissue": 1
+          }
+        },
+        {
+          "id": "emergency_1941-114",
+          "group": "emergency_1941",
+          "territory": null,
+          "issuer": "Bank of Greece",
+          "pick": "114",
+          "denomination": 500,
+          "currency": "drachmai",
+          "period": "1941 reissue",
+          "source_urls": [
+            "https://kaheido.com/catalogue-issuer/trapeza-tis-ellados/"
+          ],
+          "object_types": [
+            "cancelled_emergency_reissue"
+          ],
+          "notes": "City stamp and original printed date are separate variant dimensions.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "emergency_1941-115",
+          "group": "emergency_1941",
+          "territory": null,
+          "issuer": "Bank of Greece",
+          "pick": "115",
+          "denomination": 1000,
+          "currency": "drachmai",
+          "period": "1941 reissue",
+          "source_urls": [
+            "https://kaheido.com/catalogue-issuer/trapeza-tis-ellados/"
+          ],
+          "object_types": [
+            "cancelled_emergency_reissue"
+          ],
+          "notes": "City stamp and original printed date are separate variant dimensions.",
+          "observations": [
+            {
+              "sale_id": "450",
+              "lot_id": "06387",
+              "auction_house": "Karamitsos",
+              "sale_period": null,
+              "territory": "Thessaloniki",
+              "year": 1926,
+              "issue_date": "1926-10-15",
+              "reissue_year": 1941,
+              "denomination": 1000,
+              "currency": "drachmai",
+              "pick": "115",
+              "hellas": null,
+              "grabowski": "8a",
+              "grading_company": "raw",
+              "grade": "G",
+              "quality": null,
+              "status": "sold",
+              "price": 4,
+              "starting_price": null,
+              "serial": null,
+              "object_type": "cancelled_emergency_reissue",
+              "price_currency": "EUR",
+              "price_basis": "auction_house_price_realized_fee_basis_unverified",
+              "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-450/page/20/",
+              "checked_date": "2026-12-13",
+              "notes": "Large box cachet; six holes; sale year 2013, exact day not checked",
+              "source_type": "auction_house_direct"
+            },
+            {
+              "sale_id": "454",
+              "lot_id": "06359",
+              "auction_house": "Karamitsos",
+              "sale_period": "2013-04-06",
+              "territory": "Thessaloniki",
+              "year": 1935,
+              "issue_date": "1935-05-01",
+              "reissue_year": 1941,
+              "denomination": 1000,
+              "currency": "drachmai",
+              "pick": "115",
+              "hellas": null,
+              "grabowski": "9",
+              "grading_company": "raw",
+              "grade": "POOR",
+              "quality": null,
+              "status": "sold",
+              "price": 6,
+              "starting_price": null,
+              "serial": null,
+              "object_type": "cancelled_emergency_reissue",
+              "price_currency": "EUR",
+              "price_basis": "auction_house_price_realized_fee_basis_unverified",
+              "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-454/page/22/",
+              "checked_date": "2026-12-13",
+              "notes": "Large box cachet; nine holes",
+              "source_type": "auction_house_direct"
+            },
+            {
+              "sale_id": "665",
+              "lot_id": "06401",
+              "auction_house": "Karamitsos",
+              "sale_period": "2020-09-12",
+              "territory": "Xanthi",
+              "year": 1926,
+              "issue_date": "1926-10-15",
+              "reissue_year": 1941,
+              "denomination": 1000,
+              "currency": "drachmai",
+              "pick": "115",
+              "hellas": "138a",
+              "grabowski": null,
+              "grading_company": "raw",
+              "grade": "VG",
+              "quality": null,
+              "status": "sold",
+              "price": 8,
+              "starting_price": 8,
+              "serial": null,
+              "object_type": "cancelled_emergency_reissue",
+              "price_currency": "EUR",
+              "price_basis": "auction_house_price_realized_fee_basis_unverified",
+              "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-665/page/26/",
+              "checked_date": "2026-12-13",
+              "notes": "Black branch cachet; six holes",
+              "source_type": "auction_house_direct"
+            },
+            {
+              "sale_id": "588",
+              "lot_id": "06277",
+              "auction_house": "Karamitsos",
+              "sale_period": "2017-06-03",
+              "territory": "Kavala",
+              "year": 1926,
+              "issue_date": "1926-11-04",
+              "reissue_year": 1941,
+              "denomination": 1000,
+              "currency": "drachmai",
+              "pick": "115",
+              "hellas": null,
+              "grabowski": "8b",
+              "grading_company": "raw",
+              "grade": "G",
+              "quality": null,
+              "status": "sold",
+              "price": 10,
+              "starting_price": 10,
+              "serial": null,
+              "object_type": "cancelled_emergency_reissue",
+              "price_currency": "EUR",
+              "price_basis": "auction_house_price_realized_fee_basis_unverified",
+              "url": "https://www.karamitsos.com/el/auction/postal-live-internet-auction-588/page/18/",
+              "checked_date": "2026-12-13",
+              "notes": "Black branch cachet dated 12 Jan 1939; six holes",
+              "source_type": "auction_house_direct"
+            }
+          ],
+          "observed": 4,
+          "sold": 4,
+          "object_type_counts": {
+            "cancelled_emergency_reissue": 4
+          }
+        },
+        {
+          "id": "emergency_1941-115a",
+          "group": "emergency_1941",
+          "territory": null,
+          "issuer": "Bank of Greece",
+          "pick": "115A",
+          "denomination": 5000,
+          "currency": "drachmai",
+          "period": "1941 reissue",
+          "source_urls": [
+            "https://kaheido.com/catalogue-issuer/trapeza-tis-ellados/"
+          ],
+          "object_types": [
+            "cancelled_emergency_reissue"
+          ],
+          "notes": "City stamp and original printed date are separate variant dimensions.",
+          "observations": [
+            {
+              "sale_id": "12",
+              "lot_id": "06772",
+              "auction_house": "Karamitsos",
+              "sale_period": null,
+              "territory": "Thessaloniki",
+              "year": 1932,
+              "issue_date": "1932-09-01",
+              "reissue_year": 1941,
+              "denomination": 5000,
+              "currency": "drachmai",
+              "pick": "115A",
+              "hellas": "140",
+              "grabowski": null,
+              "grading_company": "raw",
+              "grade": "POOR",
+              "quality": null,
+              "status": "sold",
+              "price": 120,
+              "starting_price": null,
+              "serial": null,
+              "object_type": "cancelled_emergency_reissue",
+              "price_currency": "EUR",
+              "price_basis": "auction_house_price_realized_fee_basis_unverified",
+              "url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/page/794/",
+              "checked_date": "2026-12-13",
+              "notes": "Black bank box stamp Thessaloniki 1937; six holes",
+              "source_type": "auction_house_direct"
+            }
+          ],
+          "observed": 1,
+          "sold": 1,
+          "object_type_counts": {
+            "cancelled_emergency_reissue": 1
+          }
+        }
+      ]
+    },
+    {
+      "group": "local_1944",
+      "types": 19,
+      "types_observed": 2,
+      "types_with_sale": 2,
+      "details": [
+        {
+          "id": "local_1944-145",
+          "group": "local_1944",
+          "territory": "Agrinio",
+          "issuer": "Bank of Greece",
+          "pick": "145",
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-146",
+          "group": "local_1944",
+          "territory": "Agrinio",
+          "issuer": "Bank of Greece",
+          "pick": "146",
+          "denomination": 200000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-147",
+          "group": "local_1944",
+          "territory": "Agrinio",
+          "issuer": "Bank of Greece",
+          "pick": "147",
+          "denomination": 300000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-148",
+          "group": "local_1944",
+          "territory": "Agrinio",
+          "issuer": "Bank of Greece",
+          "pick": "148",
+          "denomination": 500000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-149",
+          "group": "local_1944",
+          "territory": "Agrinio",
+          "issuer": "Bank of Greece",
+          "pick": "149",
+          "denomination": 1000000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-151",
+          "group": "local_1944",
+          "territory": "Cephalonia and Ithaca",
+          "issuer": "Bank of Greece",
+          "pick": "151",
+          "denomination": 50000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-152",
+          "group": "local_1944",
+          "territory": "Cephalonia and Ithaca",
+          "issuer": "Bank of Greece",
+          "pick": "152",
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-156",
+          "group": "local_1944",
+          "territory": "Corfu",
+          "issuer": "Bank of Greece",
+          "pick": "156",
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [
+            {
+              "sale_id": "10623",
+              "lot_id": "6792",
+              "auction_house": "Karamitsos",
+              "sale_period": "2026-05-16/17",
+              "territory": "Corfu",
+              "year": 1944,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "pick": "156",
+              "hellas": "271a2",
+              "grading_company": "PMG",
+              "grade": "64",
+              "quality": null,
+              "status": "sold",
+              "price": 110,
+              "starting_price": 60,
+              "serial": null,
+              "object_type": "treasury_note",
+              "price_currency": "EUR",
+              "price_basis": "source_price_realized_fee_basis_unverified",
+              "url": "https://www.numisbids.com/sale/10623/lot/6792",
+              "checked_date": "2026-12-13"
+            }
+          ],
+          "observed": 1,
+          "sold": 1,
+          "object_type_counts": {
+            "treasury_note": 1
+          }
+        },
+        {
+          "id": "local_1944-157",
+          "group": "local_1944",
+          "territory": "Kalamata",
+          "issuer": "Bank of Greece",
+          "pick": "157",
+          "denomination": 25000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-158",
+          "group": "local_1944",
+          "territory": "Kalamata",
+          "issuer": "Bank of Greece",
+          "pick": "158",
+          "denomination": 50000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-159",
+          "group": "local_1944",
+          "territory": "Kalamata",
+          "issuer": "Bank of Greece",
+          "pick": "159",
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-160",
+          "group": "local_1944",
+          "territory": "Kalamata",
+          "issuer": "Bank of Greece",
+          "pick": "160",
+          "denomination": 500000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-161",
+          "group": "local_1944",
+          "territory": "Kalamata",
+          "issuer": "Bank of Greece",
+          "pick": "161",
+          "denomination": 200000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-162",
+          "group": "local_1944",
+          "territory": "Nafplio",
+          "issuer": "Bank of Greece",
+          "pick": "162",
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [
+            {
+              "sale_id": "10623",
+              "lot_id": "6790",
+              "auction_house": "Karamitsos",
+              "sale_period": "2026-05-16/17",
+              "territory": "Nafplio",
+              "year": 1944,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "pick": "162",
+              "hellas": "259b4",
+              "grading_company": "PMG",
+              "grade": "64",
+              "quality": "EPQ",
+              "status": "sold",
+              "price": 600,
+              "starting_price": 500,
+              "serial": null,
+              "object_type": "treasury_note",
+              "price_currency": "EUR",
+              "price_basis": "source_price_realized_fee_basis_unverified",
+              "url": "https://www.numisbids.com/sale/10623/lot/6790",
+              "checked_date": "2026-12-13"
+            },
+            {
+              "sale_id": "10623",
+              "lot_id": "6789",
+              "auction_house": "Karamitsos",
+              "sale_period": "2026-05-16/17",
+              "territory": "Nafplio",
+              "year": 1944,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "pick": "162",
+              "hellas": "259a1",
+              "grading_company": "PMG",
+              "grade": "40",
+              "quality": "EPQ",
+              "status": "sold",
+              "price": 180,
+              "starting_price": 180,
+              "serial": null,
+              "object_type": "treasury_note",
+              "price_currency": "EUR",
+              "price_basis": "source_price_realized_fee_basis_unverified",
+              "url": "https://www.numisbids.com/sale/10623/lot/6789",
+              "checked_date": "2026-12-13"
+            }
+          ],
+          "observed": 2,
+          "sold": 2,
+          "object_type_counts": {
+            "treasury_note": 2
+          }
+        },
+        {
+          "id": "local_1944-163",
+          "group": "local_1944",
+          "territory": "Nafplio",
+          "issuer": "Bank of Greece",
+          "pick": "163",
+          "denomination": 500000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-164",
+          "group": "local_1944",
+          "territory": "Patras",
+          "issuer": "Bank of Greece",
+          "pick": "164",
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-165",
+          "group": "local_1944",
+          "territory": "Patras",
+          "issuer": "Bank of Greece",
+          "pick": "165",
+          "denomination": 500000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-166",
+          "group": "local_1944",
+          "territory": "Trikala",
+          "issuer": "Bank of Greece",
+          "pick": "166",
+          "denomination": 10000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "local_1944-167",
+          "group": "local_1944",
+          "territory": "Trikala",
+          "issuer": "Bank of Greece",
+          "pick": "167",
+          "denomination": 200000000,
+          "currency": "drachmai",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-8.html"
+          ],
+          "object_types": [
+            "treasury_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        }
+      ]
+    },
+    {
+      "group": "german_occupation",
+      "types": 4,
+      "types_observed": 1,
+      "types_with_sale": 1,
+      "details": [
+        {
+          "id": "german_occupation-m19",
+          "group": "german_occupation",
+          "territory": null,
+          "issuer": "German military authorities",
+          "pick": "M19",
+          "denomination": 1,
+          "currency": "reichpfennig",
+          "period": "1941–1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-1.html"
+          ],
+          "object_types": [
+            "occupation_handstamped_note"
+          ],
+          "notes": "Only locally linked specimens qualify; catalogued base issue date differs from later stamp date.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "german_occupation-m20",
+          "group": "german_occupation",
+          "territory": null,
+          "issuer": "German military authorities",
+          "pick": "M20",
+          "denomination": 5,
+          "currency": "reichpfennig",
+          "period": "1941–1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-1.html"
+          ],
+          "object_types": [
+            "occupation_handstamped_note"
+          ],
+          "notes": "Only locally linked specimens qualify; catalogued base issue date differs from later stamp date.",
+          "observations": [
+            {
+              "sale_id": "product-533039",
+              "lot_id": "06617",
+              "auction_house": "Karamitsos",
+              "sale_period": null,
+              "territory": "Thessaloniki",
+              "year": 1944,
+              "issue_date": null,
+              "reissue_year": 1944,
+              "denomination": 5,
+              "currency": "reichpfennig",
+              "pick": "M20",
+              "hellas": "G.8a2",
+              "grabowski": null,
+              "grading_company": "PMG",
+              "grade": "55",
+              "quality": null,
+              "status": "sold",
+              "price": 35,
+              "starting_price": 35,
+              "serial": null,
+              "object_type": "occupation_handstamped_note",
+              "price_currency": "EUR",
+              "price_basis": "auction_house_price_realized_fee_basis_unverified",
+              "url": "https://www.karamitsos.com/el/product/lot-06617/",
+              "checked_date": "2026-12-13",
+              "notes": "German blue cachet I; Greek cachet II",
+              "source_type": "auction_house_direct"
+            },
+            {
+              "sale_id": "product-564530",
+              "lot_id": "06782",
+              "auction_house": "Karamitsos",
+              "sale_period": null,
+              "territory": "Thessaloniki",
+              "year": 1944,
+              "issue_date": null,
+              "reissue_year": 1944,
+              "denomination": 5,
+              "currency": "reichpfennig",
+              "pick": "M20",
+              "hellas": "G.8b2",
+              "grabowski": null,
+              "grading_company": "PMG",
+              "grade": "53",
+              "quality": null,
+              "status": "sold",
+              "price": 44,
+              "starting_price": 35,
+              "serial": null,
+              "object_type": "occupation_handstamped_note",
+              "price_currency": "EUR",
+              "price_basis": "auction_house_price_realized_fee_basis_unverified",
+              "url": "https://www.karamitsos.com/el/product/lot-6782-5/",
+              "checked_date": "2026-12-13",
+              "notes": "German blue cachet II; Greek cachet II",
+              "source_type": "auction_house_direct"
+            },
+            {
+              "sale_id": "product-533049",
+              "lot_id": "06602",
+              "auction_house": "Karamitsos",
+              "sale_period": null,
+              "territory": "Thessaloniki",
+              "year": 1944,
+              "issue_date": null,
+              "reissue_year": 1944,
+              "denomination": 5,
+              "currency": "reichpfennig",
+              "pick": "M20",
+              "hellas": "G.8b2",
+              "grabowski": null,
+              "grading_company": "PMG",
+              "grade": "55",
+              "quality": "EPQ",
+              "status": "sold",
+              "price": 65,
+              "starting_price": 45,
+              "serial": null,
+              "object_type": "occupation_handstamped_note",
+              "price_currency": "EUR",
+              "price_basis": "auction_house_price_realized_fee_basis_unverified",
+              "url": "https://www.karamitsos.com/el/product/lot-6602-2/",
+              "checked_date": "2026-12-13",
+              "notes": "German violet cachet II; Greek cachet II",
+              "source_type": "auction_house_direct"
+            }
+          ],
+          "observed": 3,
+          "sold": 3,
+          "object_type_counts": {
+            "occupation_handstamped_note": 3
+          }
+        },
+        {
+          "id": "german_occupation-m21",
+          "group": "german_occupation",
+          "territory": null,
+          "issuer": "German military authorities",
+          "pick": "M21",
+          "denomination": 10,
+          "currency": "reichpfennig",
+          "period": "1941–1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-1.html"
+          ],
+          "object_types": [
+            "occupation_handstamped_note"
+          ],
+          "notes": "Only locally linked specimens qualify; catalogued base issue date differs from later stamp date.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "german_occupation-m22",
+          "group": "german_occupation",
+          "territory": null,
+          "issuer": "German military authorities",
+          "pick": "M22",
+          "denomination": 50,
+          "currency": "reichpfennig",
+          "period": "1941–1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-1.html"
+          ],
+          "object_types": [
+            "occupation_handstamped_note"
+          ],
+          "notes": "Only locally linked specimens qualify; catalogued base issue date differs from later stamp date.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        }
+      ]
+    },
+    {
+      "group": "partisan_1944",
+      "types": 4,
+      "types_observed": 0,
+      "types_with_sale": 0,
+      "details": [
+        {
+          "id": "partisan_1944-s161",
+          "group": "partisan_1944",
+          "territory": "Greece",
+          "issuer": "Civilian Committee of National Liberation",
+          "pick": "S161",
+          "denomination": 5,
+          "currency": "okas",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-1.html"
+          ],
+          "object_types": [
+            "partisan_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "partisan_1944-s162",
+          "group": "partisan_1944",
+          "territory": "Greece",
+          "issuer": "Civilian Committee of National Liberation",
+          "pick": "S162",
+          "denomination": 25,
+          "currency": "okas",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-1.html"
+          ],
+          "object_types": [
+            "partisan_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "partisan_1944-s163",
+          "group": "partisan_1944",
+          "territory": "Greece",
+          "issuer": "Civilian Committee of National Liberation",
+          "pick": "S163",
+          "denomination": 100,
+          "currency": "okas",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-1.html"
+          ],
+          "object_types": [
+            "partisan_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "partisan_1944-s164",
+          "group": "partisan_1944",
+          "territory": "Greece",
+          "issuer": "Civilian Committee of National Liberation",
+          "pick": "S164",
+          "denomination": 500,
+          "currency": "okas",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-1.html"
+          ],
+          "object_types": [
+            "partisan_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        }
+      ]
+    },
+    {
+      "group": "aegean_occupation",
+      "types": 2,
+      "types_observed": 0,
+      "types_with_sale": 0,
+      "details": [
+        {
+          "id": "aegean_occupation-m24",
+          "group": "aegean_occupation",
+          "territory": "Aegean Islands",
+          "issuer": "Italian occupation authorities",
+          "pick": "M24",
+          "denomination": 50,
+          "currency": "lire",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-1.html"
+          ],
+          "object_types": [
+            "issued_note",
+            "occupation_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "aegean_occupation-m25",
+          "group": "aegean_occupation",
+          "territory": "Aegean Islands",
+          "issuer": "Italian occupation authorities",
+          "pick": "M25",
+          "denomination": 100,
+          "currency": "lire",
+          "period": "1944",
+          "source_urls": [
+            "https://en.numista.com/catalogue/greece-1.html"
+          ],
+          "object_types": [
+            "issued_note",
+            "occupation_note"
+          ],
+          "notes": "",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        }
+      ]
+    }
+  ],
+  "warning": "Reference types only. Matches require catalogue number, denomination, currency, locality and allowed object class. Type-level evidence is not an authenticated variety. Cancelled notes, specimens and issued notes are distinct. Zero observations does not prove rarity. No ownership or availability inferred. No pooled prices across variants."
+}

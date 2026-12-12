@@ -1,0 +1,128 @@
+# Kreeka piirkondlike paberrahade tüübikataloog
+
+Reference types only. Matches require catalogue number, denomination, currency, locality and allowed object class. Type-level evidence is not an authenticated variety. Cancelled notes, specimens and issued notes are distinct. Zero observations does not prove rarity. No ownership or availability inferred. No pooled prices across variants.
+
+Tüüpe: 58; vaatlusega tüüpe: 7; müügiga tüüpe: 7.
+
+| Rühm | Tüüpe | Vaatlusega | Müügiga |
+|---|---:|---:|---:|
+| crete | 2 | 1 | 1 |
+| epirus_thessaly | 9 | 0 | 0 |
+| ionian_bank | 13 | 0 | 0 |
+| emergency_1941 | 5 | 3 | 3 |
+| local_1944 | 19 | 2 | 2 |
+| german_occupation | 4 | 1 | 1 |
+| partisan_1944 | 4 | 0 | 0 |
+| aegean_occupation | 2 | 0 | 0 |
+
+## crete
+
+| Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
+|---|---|---|---|---:|---:|
+| [S153](https://en.numista.com/catalogue/greece-1.html) | Crete | 25 drachmai | 1901–1917 | 2 | 2 |
+| | cancelled_note | raw VG | 2026-05-16/17 | [70 EUR](https://www.numisbids.com/sale/10623/lot/6643) | |
+| | cancelled_note | raw VF | 2026-05-16/17 | [75 EUR](https://www.numisbids.com/sale/10623/lot/6644) | |
+| [S154](https://en.numista.com/catalogue/greece-1.html) | Crete | 100 drachmai | 1901–1917 | 0 | 0 |
+
+## epirus_thessaly
+
+| Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
+|---|---|---|---|---:|---:|
+| [S101](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 10 drachmai | 1882 | 0 | 0 |
+| [S102](https://www.atsnotes.com/catalog/banknotes/greece.html) | Epirus and Thessaly | 25 drachmai | 1882 | 0 | 0 |
+| [S103](https://www.atsnotes.com/catalog/banknotes/greece.html) | Epirus and Thessaly | 100 drachmai | 1882 | 0 | 0 |
+| [S104](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 1 drachmai | 1885 | 0 | 0 |
+| [S105](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 2 drachmai | 1885 | 0 | 0 |
+| [S106](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 1 drachmai | 1885 | 0 | 0 |
+| [S107](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 2 drachmai | 1885 | 0 | 0 |
+| [S108](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 25 drachmai | 1887 | 0 | 0 |
+| [S109](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 100 drachmai | 1888 | 0 | 0 |
+
+## ionian_bank
+
+| Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
+|---|---|---|---|---:|---:|
+| [S111](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Cephalonia | 1 pound | 1840s | 0 | 0 |
+| [S112](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Cephalonia | 2 pounds | 1840s | 0 | 0 |
+| [S130](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Zakynthos | 10 shillings | 1840s | 0 | 0 |
+| [S131](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Zakynthos | 1 pound | 1840s | 0 | 0 |
+| [S134](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Zakynthos | 2 kolonata | 1843–1869 | 0 | 0 |
+| [S135](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Zakynthos | 5 kolonata | 1844–1869 | 0 | 0 |
+| [S139](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Zakynthos | 100 kolonata | 1843–1844 | 0 | 0 |
+| [S140](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 10 drachmai | 1876–1883 | 0 | 0 |
+| [S141](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 25 drachmai | 1876–1883 | 0 | 0 |
+| [S143](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 10 drachmai | 1884–1907 | 0 | 0 |
+| [S149](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 25 drachmai | 1889–1898 | 0 | 0 |
+| [S151](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 25 drachmai | 1900–1920 | 0 | 0 |
+| [S152](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 100 drachmai | 1903–1919 | 0 | 0 |
+
+## emergency_1941
+
+| Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
+|---|---|---|---|---:|---:|
+| [112](https://kaheido.com/catalogue-issuer/trapeza-tis-ellados/) | kohalik tempel eraldi | 50 drachmai | 1941 reissue | 0 | 0 |
+| [113](https://kaheido.com/catalogue-issuer/trapeza-tis-ellados/) | kohalik tempel eraldi | 100 drachmai | 1941 reissue | 1 | 1 |
+| | cancelled_emergency_reissue | raw G | 2018-06-02 | [40 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-617/page/19/) | |
+| [114](https://kaheido.com/catalogue-issuer/trapeza-tis-ellados/) | kohalik tempel eraldi | 500 drachmai | 1941 reissue | 0 | 0 |
+| [115](https://kaheido.com/catalogue-issuer/trapeza-tis-ellados/) | kohalik tempel eraldi | 1000 drachmai | 1941 reissue | 4 | 4 |
+| | cancelled_emergency_reissue | raw G | — | [4 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-450/page/20/) | |
+| | cancelled_emergency_reissue | raw POOR | 2013-04-06 | [6 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-454/page/22/) | |
+| | cancelled_emergency_reissue | raw VG | 2020-09-12 | [8 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-665/page/26/) | |
+| | cancelled_emergency_reissue | raw G | 2017-06-03 | [10 EUR](https://www.karamitsos.com/el/auction/postal-live-internet-auction-588/page/18/) | |
+| [115A](https://kaheido.com/catalogue-issuer/trapeza-tis-ellados/) | kohalik tempel eraldi | 5000 drachmai | 1941 reissue | 1 | 1 |
+| | cancelled_emergency_reissue | raw POOR | — | [120 EUR](https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/page/794/) | |
+
+## local_1944
+
+| Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
+|---|---|---|---|---:|---:|
+| [145](https://en.numista.com/catalogue/greece-8.html) | Agrinio | 100000000 drachmai | 1944 | 0 | 0 |
+| [146](https://en.numista.com/catalogue/greece-8.html) | Agrinio | 200000000 drachmai | 1944 | 0 | 0 |
+| [147](https://en.numista.com/catalogue/greece-8.html) | Agrinio | 300000000 drachmai | 1944 | 0 | 0 |
+| [148](https://en.numista.com/catalogue/greece-8.html) | Agrinio | 500000000 drachmai | 1944 | 0 | 0 |
+| [149](https://en.numista.com/catalogue/greece-8.html) | Agrinio | 1000000000 drachmai | 1944 | 0 | 0 |
+| [151](https://en.numista.com/catalogue/greece-8.html) | Cephalonia and Ithaca | 50000000 drachmai | 1944 | 0 | 0 |
+| [152](https://en.numista.com/catalogue/greece-8.html) | Cephalonia and Ithaca | 100000000 drachmai | 1944 | 0 | 0 |
+| [156](https://en.numista.com/catalogue/greece-8.html) | Corfu | 100000000 drachmai | 1944 | 1 | 1 |
+| | treasury_note | PMG 64 | 2026-05-16/17 | [110 EUR](https://www.numisbids.com/sale/10623/lot/6792) | |
+| [157](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 25000000 drachmai | 1944 | 0 | 0 |
+| [158](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 50000000 drachmai | 1944 | 0 | 0 |
+| [159](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 100000000 drachmai | 1944 | 0 | 0 |
+| [160](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 500000000 drachmai | 1944 | 0 | 0 |
+| [161](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 200000000 drachmai | 1944 | 0 | 0 |
+| [162](https://en.numista.com/catalogue/greece-8.html) | Nafplio | 100000000 drachmai | 1944 | 2 | 2 |
+| | treasury_note | PMG 64 EPQ | 2026-05-16/17 | [600 EUR](https://www.numisbids.com/sale/10623/lot/6790) | |
+| | treasury_note | PMG 40 EPQ | 2026-05-16/17 | [180 EUR](https://www.numisbids.com/sale/10623/lot/6789) | |
+| [163](https://en.numista.com/catalogue/greece-8.html) | Nafplio | 500000000 drachmai | 1944 | 0 | 0 |
+| [164](https://en.numista.com/catalogue/greece-8.html) | Patras | 100000000 drachmai | 1944 | 0 | 0 |
+| [165](https://en.numista.com/catalogue/greece-8.html) | Patras | 500000000 drachmai | 1944 | 0 | 0 |
+| [166](https://en.numista.com/catalogue/greece-8.html) | Trikala | 10000000 drachmai | 1944 | 0 | 0 |
+| [167](https://en.numista.com/catalogue/greece-8.html) | Trikala | 200000000 drachmai | 1944 | 0 | 0 |
+
+## german_occupation
+
+| Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
+|---|---|---|---|---:|---:|
+| [M19](https://en.numista.com/catalogue/greece-1.html) | kohalik tempel eraldi | 1 reichpfennig | 1941–1944 | 0 | 0 |
+| [M20](https://en.numista.com/catalogue/greece-1.html) | kohalik tempel eraldi | 5 reichpfennig | 1941–1944 | 3 | 3 |
+| | occupation_handstamped_note | PMG 55 | — | [35 EUR](https://www.karamitsos.com/el/product/lot-06617/) | |
+| | occupation_handstamped_note | PMG 53 | — | [44 EUR](https://www.karamitsos.com/el/product/lot-6782-5/) | |
+| | occupation_handstamped_note | PMG 55 EPQ | — | [65 EUR](https://www.karamitsos.com/el/product/lot-6602-2/) | |
+| [M21](https://en.numista.com/catalogue/greece-1.html) | kohalik tempel eraldi | 10 reichpfennig | 1941–1944 | 0 | 0 |
+| [M22](https://en.numista.com/catalogue/greece-1.html) | kohalik tempel eraldi | 50 reichpfennig | 1941–1944 | 0 | 0 |
+
+## partisan_1944
+
+| Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
+|---|---|---|---|---:|---:|
+| [S161](https://en.numista.com/catalogue/greece-1.html) | Greece | 5 okas | 1944 | 0 | 0 |
+| [S162](https://en.numista.com/catalogue/greece-1.html) | Greece | 25 okas | 1944 | 0 | 0 |
+| [S163](https://en.numista.com/catalogue/greece-1.html) | Greece | 100 okas | 1944 | 0 | 0 |
+| [S164](https://en.numista.com/catalogue/greece-1.html) | Greece | 500 okas | 1944 | 0 | 0 |
+
+## aegean_occupation
+
+| Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
+|---|---|---|---|---:|---:|
+| [M24](https://en.numista.com/catalogue/greece-1.html) | Aegean Islands | 50 lire | 1944 | 0 | 0 |
+| [M25](https://en.numista.com/catalogue/greece-1.html) | Aegean Islands | 100 lire | 1944 | 0 | 0 |
