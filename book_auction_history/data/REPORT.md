@@ -35,4 +35,4 @@ Aruandeid: 87; oksjoniobjekte koondandmetes: 6120; müüdud: 4421; üksikobjekte
 
 Public report detail often contains only top 25 sales. Observed price groups are descriptive, not representative market estimates. Archive prices may include fees. No inferred unsold prices. Theology classification is a keyword candidate; unknown print years excluded from price groups.
 
-Päringuvead: 31. Täpsem info summary.json.
+Päringuvead: 40. Täpsem info summary.json.
