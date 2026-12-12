@@ -111,6 +111,12 @@ def report(root,reports,errors):
     for k,s in summary["observed_price_groups"].items():md.append(f"| {k.replace(' | ',' / ')} | {s['n']} | {s['q1']} | {s['median']} | {s['q3']} | {s['mean']} |")
     md+=["","## Katvus", "",str(summary["coverage_counts"]), "",summary["warning"],"",f"Päringuvead: {len(errors)}. Täpsem info summary.json."]
     (root/"REPORT.md").write_text("\n".join(md)+"\n",encoding="utf-8")
+def page_diagnostics(html):
+    """Only public structural signals; no full HTML, cookies or credentials."""
+    soup=BeautifulSoup(html,"html.parser")
+    labels=[norm(x.get_text(" ",strip=True))[:100] for x in soup.select("th,dt")][:25]
+    return {"title":norm(soup.title.get_text(" ",strip=True))[:150] if soup.title else "", "table_headers":labels, "tables":len(soup.find_all("table")), "expired_access_notice":"free access to this page has expired" in html.lower()}
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--out",type=Path,default=Path("book_auction_history/data"))
@@ -123,11 +129,19 @@ def main():
         r=parse(fixture,BASE)
         assert r["coverage"]=="all_lots" and r["rows"][0]["archive_price_eur"]==1415.91 and r["rows"][0]["estimate_high_eur"]==4500
         assert r["rows"][1]["archive_price_eur"] is None and r["rows"][0]["theology_candidate"]
+        assert page_diagnostics("<title>Archive</title><p>Free access to this page has expired</p>")["expired_access_notice"]
         print("Parser self-test passed");return
     a.out.mkdir(parents=True,exist_ok=True)
     cache=a.out/"reports.json"
     reports=json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else {}
     errors=[]
+    ledger_path=a.out/"attempts.json"
+    ledger=json.loads(ledger_path.read_text(encoding="utf-8")) if ledger_path.exists() else {}
+    def record(key,status,url,detail=None,diagnostics=None):
+        entry=ledger.get(key,{})
+        ledger[key]={"attempts":entry.get("attempts",0)+1,"last_attempt_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"status":status,"source":url,"error":detail,"diagnostics":diagnostics or {}}
+        ledger_path.write_text(json.dumps(ledger,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    if not ledger_path.exists():ledger_path.write_text("{}\n",encoding="utf-8")
     discovery=a.out/"discovery.json"
     urls=json.loads(discovery.read_text(encoding="utf-8")).get("report_urls",{}) if discovery.exists() else {}
     session=requests.Session();session.headers["User-Agent"]=AGENT
@@ -147,9 +161,10 @@ def main():
         u=urlparse(url)
         valid=(u.scheme=="https" and u.netloc=="www.rarebookhub.com" and (u.path in ("/auctions/"+key,"/auction_reports/"+key,"/auctions/"+key+"/","/auction_reports/"+key+"/") or (u.path in ("/auctions/auction_detail_report","/auctions/auction_detail") and parse_qs(u.query).get("id")==[key])))
         if not valid:
-            errors.append({"source":url,"error":"invalid report URL"});continue
+            errors.append({"source":url,"error":"invalid report URL"});record(key,"invalid_url",url,"invalid report URL");continue
         if not rp.can_fetch(AGENT,url):
-            errors.append({"source":url,"error":"robots denied"});continue
+            errors.append({"source":url,"error":"robots denied"});record(key,"access_restricted",url,"robots denied");break
+        resp=None
         try:
             resp=session.get(url,timeout=25);resp.raise_for_status()
             # Follow an explicitly linked public report only; never synthesize an alternate access URL.
@@ -170,11 +185,22 @@ def main():
             # Preserve public auction aggregates, but do not attempt alternate routes around expired access.
             if "free access to this page has expired" in resp.text.lower():
                 r["coverage"]="partial_top_price_or_unknown"
-            if r["day"]>=START and r["day"]<=dt.date.today().isoformat():reports[key]=r
+            if not START<=r["day"]<=dt.date.today().isoformat():
+                record(key,"outside_period",url);continue
+            old=reports.get(key)
+            if old and (len(r["rows"])<len(old["rows"]) or (r["day"],r["total"],r["sold"])!=(old["day"],old["total"],old["sold"])):
+                msg="new report has fewer visible rows or conflicting aggregate metadata; retained previous snapshot"
+                errors.append({"source":url,"error":msg});record(key,"retained_previous",url,msg);continue
+            reports[key]=r
             cache.write_text(json.dumps(reports,ensure_ascii=False,indent=2),encoding="utf-8")
+            record(key,"collected",url)
         except Exception as e:
-            errors.append({"source":url,"error":str(e)})
-            if isinstance(e,requests.HTTPError) and e.response is not None and e.response.status_code in (401,403,429):break
+            diagnostics=page_diagnostics(resp.text) if resp is not None and resp.ok else {}
+            blocked=isinstance(e,requests.HTTPError) and e.response is not None and e.response.status_code in (401,403,429)
+            restricted=blocked or diagnostics.get("expired_access_notice",False) or "robots denied" in str(e)
+            errors.append({"source":url,"error":str(e),"diagnostics":diagnostics})
+            record(key,"access_restricted" if restricted else "retryable_error",url,str(e),diagnostics)
+            if blocked or "robots denied" in str(e):break
         time.sleep(max(2,rp.crawl_delay(AGENT) or 0))
     report(a.out,reports,errors)
     if not reports:raise SystemExit("No usable reports; see summary.json")
