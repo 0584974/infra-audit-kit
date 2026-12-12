@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Discover Catawiki archive reports using public weekly index links."""
+import argparse, datetime as dt, json, re, time
+from pathlib import Path
+from urllib.parse import urljoin, urlparse, parse_qs
+from urllib.robotparser import RobotFileParser
+import requests
+from bs4 import BeautifulSoup
+from collect import BASE, AGENT, IDS, START
+
+# Independently located public report URLs; not guessed sequential IDs.
+EXTRA=[23333,42883,45132,45401,46497,50349,50668,50917,50923]
+BOOK=re.compile(r"\b(?:books?|incunab|manuscript|bibli[ae]|bibles?|antiquarian|livres|bücher|libri|libros)\b",re.I)
+HOUSE=re.compile(r"\bCatawiki\b",re.I)
+def report_id(href):
+    u=urlparse(urljoin(BASE,href))
+    if u.scheme!="https" or u.hostname!="www.rarebookhub.com":return None
+    if u.path=="/auctions/auction_detail_report":
+        v=parse_qs(u.query).get("id",[""])[0]
+    else:
+        m=re.fullmatch(r"/auction_reports/(\d+)/?",u.path)
+        v=m[1] if m else ""
+    return int(v) if re.fullmatch(r"\d{1,8}",v) else None
+
+def parse_index(html):
+    soup=BeautifulSoup(html,"html.parser")
+    if not soup.find("table"):raise ValueError("archive table not found")
+    found=set();matched=0;unresolved=0
+    for row in soup.select("tr"):
+        cells=row.find_all("td",recursive=False)
+        if not cells:continue
+        txt=" ".join(c.get_text(" ",strip=True) for c in cells)
+        if not HOUSE.search(txt) or not BOOK.search(txt):continue
+        matched+=1
+        ids={report_id(a.get("href","")) for a in row.select("a[href]")}-{None}
+        if len(ids)!=1:unresolved+=1;continue
+        found.update(ids)
+    if unresolved:raise ValueError(f"{unresolved}/{matched} matching rows have missing or ambiguous report links")
+    return sorted(found),matched
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--out",type=Path,default=Path("book_auction_history/data"))
+    p.add_argument("--weeks",type=int,default=12)
+    p.add_argument("--self-test",action="store_true")
+    a=p.parse_args()
+    if a.self_test:
+        html='<table><tr><td>Catawiki B. V.</td><td>Old Books <a href="/auctions/auction_detail_report?id=123">report</a></td></tr><tr><td>Other house</td><td>Books <a href="/auction_reports/999">report</a></td></tr><tr><td>Catawiki</td><td>Coins <a href="/auction_reports/456">report</a></td></tr></table>'
+        assert parse_index(html)==([123],1)
+        assert report_id("https://example.com/auction_reports/123") is None
+        try:parse_index("<table><tr><td>Catawiki</td><td>Old Books</td></tr></table>")
+        except ValueError:pass
+        else:raise AssertionError("unresolved row silently discarded")
+        print("Discovery self-test passed");return
+    if not 1<=a.weeks<=24:p.error("--weeks must be 1..24")
+    a.out.mkdir(parents=True,exist_ok=True)
+    statefile=a.out/"discovery.json"
+    state=json.loads(statefile.read_text(encoding="utf-8")) if statefile.exists() else {"windows":{},"ids":{}}
+    ids=state["ids"]; windows=state["windows"]
+    for i in EXTRA:ids.setdefault(str(i),["https://www.rarebookhub.com/auctions/auction_detail_report?id="+str(i)])
+    today=dt.date.today()
+    # Saturday end dates; include current incomplete week and previous week on each run.
+    anchor=today+dt.timedelta(days=(5-today.weekday())%7)
+    weeks=[]
+    while anchor>=dt.date.fromisoformat(START):
+        weeks.append(anchor.isoformat());anchor-=dt.timedelta(days=7)
+    targets=list(dict.fromkeys(weeks[:2]+[w for w in weeks if windows.get(w,{}).get("status")!="ok"][:a.weeks]))
+    session=requests.Session();session.headers["User-Agent"]=AGENT
+    errors=[];blocked=False
+    rp=RobotFileParser()
+    try:
+        rob=session.get(BASE+"/robots.txt",timeout=20)
+        if rob.status_code==404:rp.parse([])
+        else:rob.raise_for_status();rp.parse(rob.text.splitlines())
+    except Exception as e:
+        errors.append({"source":BASE+"/robots.txt","error":str(e)});blocked=True
+    for w in ([] if blocked else targets):
+        url=BASE+"/auctions/archived_auctions?date_range=7&end="+w
+        if not rp.can_fetch(AGENT,url):
+            errors.append({"source":url,"error":"robots denied"});blocked=True;break
+        try:
+            resp=session.get(url,timeout=25);resp.raise_for_status()
+            found,n=parse_index(resp.text)
+            for i in found:
+                origins=ids.setdefault(str(i),[])
+                if url not in origins:origins.append(url)
+            windows[w]={"status":"ok","matching_rows":n,"ids":found,"source":url}
+        except Exception as e:
+            errors.append({"source":url,"error":str(e)})
+            windows[w]={"status":"error","source":url,"error":str(e)}
+            if isinstance(e,requests.HTTPError) and e.response is not None and e.response.status_code in (401,403,429):
+                blocked=True;break
+        time.sleep(max(2,rp.crawl_delay(AGENT) or 0))
+    state.update({"last_run_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"windows_total":len(weeks),"windows_ok":sum(windows.get(w,{}).get("status")=="ok" for w in weeks),"last_errors":errors,"blocked":blocked})
+    statefile.write_text(json.dumps(state,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    cache=a.out/"reports.json"
+    cached=json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else {}
+    pending=sorted(set(map(int,ids))-set(map(int,cached))-set(IDS),reverse=True)
+    # Never fetch detail reports after explicit access denial or throttling.
+    (a.out/"pending_ids.txt").write_text(" ".join(map(str,pending[:40]))+"\n",encoding="utf-8")
+    print(f"Archive windows: {state['windows_ok']}/{len(weeks)}; known new report IDs: {len(ids)}; pending: {len(pending)}; errors: {len(errors)}")
+    if blocked:raise SystemExit("Discovery access blocked; see discovery.json")
+if __name__=="__main__":main()
