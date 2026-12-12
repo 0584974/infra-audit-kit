@@ -9,7 +9,7 @@ from bs4 import BeautifulSoup
 from collect import BASE, AGENT, IDS, START
 
 # Independently located public report URLs; not guessed sequential IDs.
-EXTRA=[23333,42883,45132,45401,46497,50349,50668,50917,50923,52351,52014,51757,51552,52061,52348,51762,50414,51490,50920,50665,48534,48814,48906,49593,43940,45397,26423]
+EXTRA=[23333,42883,45132,45401,46497,50349,50668,50917,50923,52351,52014,51757,51552,52061,52348,51762,50414,51490,50920,50665,48534,48814,48906,49593,43940,45397,26423,44190,44874,44723,44475]
 BOOK=re.compile(r"\b(?:books?|incunab|manuscript|bibli[ae]|bibles?|antiquarian|livres|bücher|libri|libros)\b",re.I)
 HOUSE=re.compile(r"\bCatawiki\b",re.I)
 def report_id(href):
@@ -44,8 +44,7 @@ def parse_index(html):
             href=link.get("href","")
             i=report_id(href)
             if i in ids:links.setdefault(str(i),urljoin(BASE,href))
-    if unresolved:raise ValueError(f"{unresolved}/{matched} matching rows have missing or ambiguous report links; public row metadata: {json.dumps(diagnostics,ensure_ascii=False)}")
-    return sorted(found),matched,links
+    return sorted(found),matched,links,unresolved,diagnostics
 
 def main():
     p=argparse.ArgumentParser()
@@ -55,12 +54,12 @@ def main():
     a=p.parse_args()
     if a.self_test:
         html='<table><tr><td>Catawiki B. V.</td><td>Old Books <a href="/auctions/auction_detail_report?id=123">report</a></td></tr><tr><td>Other house</td><td>Books <a href="/auction_reports/999">report</a></td></tr><tr><td>Catawiki</td><td>Coins <a href="/auction_reports/456">report</a></td></tr></table>'
-        assert parse_index(html)==([123],1,{"123":BASE+"/auctions/auction_detail_report?id=123"})
+        assert parse_index(html)==([123],1,{"123":BASE+"/auctions/auction_detail_report?id=123"},0,[])
         assert report_id("https://example.com/auction_reports/123") is None
         assert report_id("/auctions/44335")==44335
-        try:parse_index("<table><tr><td>Catawiki</td><td>Old Books</td></tr></table>")
-        except ValueError:pass
-        else:raise AssertionError("unresolved row silently discarded")
+        mixed=html.replace("</table>","<tr><td>Catawiki</td><td>Old Books</td></tr></table>")
+        found,n,links,unresolved,diagnostics=parse_index(mixed)
+        assert found==[123] and n==2 and unresolved==1 and diagnostics
         print("Discovery self-test passed");return
     if not 1<=a.weeks<=24:p.error("--weeks must be 1..24")
     a.out.mkdir(parents=True,exist_ok=True)
@@ -74,7 +73,10 @@ def main():
     weeks=[]
     while anchor>=dt.date.fromisoformat(START):
         weeks.append(anchor.isoformat());anchor-=dt.timedelta(days=7)
-    targets=list(dict.fromkeys(weeks[:2]+[w for w in weeks if windows.get(w,{}).get("status")!="ok"][:a.weeks]))
+    # Give never-attempted weeks priority over failed windows to avoid starvation.
+    todo=[w for w in weeks[2:] if windows.get(w,{}).get("status")!="ok"]
+    todo.sort(key=lambda w:(windows.get(w,{}).get("attempts",1 if w in windows else 0),windows.get(w,{}).get("attempted_at","")))
+    targets=list(dict.fromkeys(weeks[:2]+todo[:a.weeks]))
     session=requests.Session();session.headers["User-Agent"]=AGENT
     errors=[];blocked=False
     rp=RobotFileParser()
@@ -88,21 +90,25 @@ def main():
         url=BASE+"/auctions/archived_auctions?date_range=7&end="+w
         if not rp.can_fetch(AGENT,url):
             errors.append({"source":url,"error":"robots denied"});blocked=True;break
+        attempts=windows.get(w,{}).get("attempts",1 if w in windows else 0)+1
+        attempted_at=dt.datetime.now(dt.timezone.utc).isoformat()
         try:
             resp=session.get(url,timeout=25);resp.raise_for_status()
-            found,n,links=parse_index(resp.text)
+            found,n,links,unresolved,diagnostics=parse_index(resp.text)
             state.setdefault("report_urls",{}).update(links)
             for i in found:
                 origins=ids.setdefault(str(i),[])
                 if url not in origins:origins.append(url)
-            windows[w]={"status":"ok","matching_rows":n,"ids":found,"source":url}
+            windows[w]={"status":"partial" if unresolved else "ok","matching_rows":n,"unresolved_rows":unresolved,"ids":found,"source":url,"attempts":attempts,"attempted_at":attempted_at}
+            if unresolved:
+                errors.append({"source":url,"error":f"{unresolved}/{n} matching rows have missing or ambiguous report links","public_row_metadata":diagnostics})
         except Exception as e:
             errors.append({"source":url,"error":str(e)})
-            windows[w]={"status":"error","source":url,"error":str(e)}
+            windows[w]={"status":"error","source":url,"error":str(e),"attempts":attempts,"attempted_at":attempted_at}
             if isinstance(e,requests.HTTPError) and e.response is not None and e.response.status_code in (401,403,429):
                 blocked=True;break
         time.sleep(max(2,rp.crawl_delay(AGENT) or 0))
-    state.update({"last_run_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"windows_total":len(weeks),"windows_ok":sum(windows.get(w,{}).get("status")=="ok" for w in weeks),"last_errors":errors,"blocked":blocked})
+    state.update({"last_run_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"windows_total":len(weeks),"windows_ok":sum(windows.get(w,{}).get("status")=="ok" for w in weeks),"windows_attempted":sum(w in windows for w in weeks),"windows_partial":sum(windows.get(w,{}).get("status")=="partial" for w in weeks),"last_errors":errors,"blocked":blocked})
     statefile.write_text(json.dumps(state,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     cache=a.out/"reports.json"
     cached=json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else {}
