@@ -9,7 +9,7 @@ from bs4 import BeautifulSoup
 from collect import BASE, AGENT, IDS, START
 
 # Independently located public report URLs; not guessed sequential IDs.
-EXTRA=[23333,42883,45132,45401,46497,50349,50668,50917,50923,52351,52014,51757,51552,52061,52348,51762,50414,51490,50920,50665]
+EXTRA=[23333,42883,45132,45401,46497,50349,50668,50917,50923,52351,52014,51757,51552,52061,52348,51762,50414,51490,50920,50665,48534,48814,48906,49593,43940,45397,26423]
 BOOK=re.compile(r"\b(?:books?|incunab|manuscript|bibli[ae]|bibles?|antiquarian|livres|bücher|libri|libros)\b",re.I)
 HOUSE=re.compile(r"\bCatawiki\b",re.I)
 def report_id(href):
@@ -18,14 +18,14 @@ def report_id(href):
     if u.path=="/auctions/auction_detail_report":
         v=parse_qs(u.query).get("id",[""])[0]
     else:
-        m=re.fullmatch(r"/auction_reports/(\d+)/?",u.path)
+        m=re.fullmatch(r"/(?:auction_reports|auctions)/(\d+)/?",u.path)
         v=m[1] if m else ""
     return int(v) if re.fullmatch(r"\d{1,8}",v) else None
 
 def parse_index(html):
     soup=BeautifulSoup(html,"html.parser")
     if not soup.find("table"):raise ValueError("archive table not found")
-    found=set();matched=0;unresolved=0;diagnostics=[]
+    found=set();matched=0;unresolved=0;diagnostics=[];links={}
     for row in soup.select("tr"):
         cells=row.find_all("td",recursive=False)
         if not cells:continue
@@ -40,8 +40,12 @@ def parse_index(html):
                 diagnostics.append({"sale":cells[1].get_text(" ",strip=True) if len(cells)>1 else "", "anchors":[{"href":a.get("href","")[:300],"text":a.get_text(" ",strip=True)[:80]} for a in row.select("a")][:8], "row_attrs":{k:str(v)[:300] for k,v in row.attrs.items() if k.startswith("data-") or k=="onclick"}})
             continue
         found.update(ids)
+        for link in row.select("a[href]"):
+            href=link.get("href","")
+            i=report_id(href)
+            if i in ids:links.setdefault(str(i),urljoin(BASE,href))
     if unresolved:raise ValueError(f"{unresolved}/{matched} matching rows have missing or ambiguous report links; public row metadata: {json.dumps(diagnostics,ensure_ascii=False)}")
-    return sorted(found),matched
+    return sorted(found),matched,links
 
 def main():
     p=argparse.ArgumentParser()
@@ -51,8 +55,9 @@ def main():
     a=p.parse_args()
     if a.self_test:
         html='<table><tr><td>Catawiki B. V.</td><td>Old Books <a href="/auctions/auction_detail_report?id=123">report</a></td></tr><tr><td>Other house</td><td>Books <a href="/auction_reports/999">report</a></td></tr><tr><td>Catawiki</td><td>Coins <a href="/auction_reports/456">report</a></td></tr></table>'
-        assert parse_index(html)==([123],1)
+        assert parse_index(html)==([123],1,{"123":BASE+"/auctions/auction_detail_report?id=123"})
         assert report_id("https://example.com/auction_reports/123") is None
+        assert report_id("/auctions/44335")==44335
         try:parse_index("<table><tr><td>Catawiki</td><td>Old Books</td></tr></table>")
         except ValueError:pass
         else:raise AssertionError("unresolved row silently discarded")
@@ -85,7 +90,8 @@ def main():
             errors.append({"source":url,"error":"robots denied"});blocked=True;break
         try:
             resp=session.get(url,timeout=25);resp.raise_for_status()
-            found,n=parse_index(resp.text)
+            found,n,links=parse_index(resp.text)
+            state.setdefault("report_urls",{}).update(links)
             for i in found:
                 origins=ids.setdefault(str(i),[])
                 if url not in origins:origins.append(url)
