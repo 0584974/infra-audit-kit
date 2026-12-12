@@ -3,17 +3,17 @@
     "2026-12-12": {
       "status": "error",
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-12-12",
-      "error": "5/5 matching rows have missing or ambiguous report links"
+      "error": "5/5 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#113026\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52861\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#112826\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52697\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     },
     "2026-12-05": {
       "status": "error",
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-12-05",
-      "error": "4/4 matching rows have missing or ambiguous report links"
+      "error": "4/4 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#112226a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52690\", \"text\": \"Science & Nature Books Auction\"}], \"row_attrs\": {}}, {\"sale\": \"#111426\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52509\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     },
     "2026-11-28": {
       "status": "error",
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-11-28",
-      "error": "4/4 matching rows have missing or ambiguous report links"
+      "error": "4/4 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#110926\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52504\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#110826\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52353\", \"text\": \"Photography Books Auction\"}], \"row_attrs\": {}}]"
     },
     "2026-11-21": {
       "status": "ok",
@@ -24,42 +24,47 @@
     "2026-11-14": {
       "status": "error",
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-11-14",
-      "error": "7/7 matching rows have missing or ambiguous report links"
+      "error": "7/7 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#110426a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52349\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#110226\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52348\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     },
     "2026-11-07": {
       "status": "error",
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-11-07",
-      "error": "4/4 matching rows have missing or ambiguous report links"
+      "error": "4/4 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#102626\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52264\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#102526a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52261\", \"text\": \"Science & Nature Books Auction\"}], \"row_attrs\": {}}]"
     },
     "2026-10-31": {
       "status": "error",
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-31",
-      "error": "4/4 matching rows have missing or ambiguous report links"
+      "error": "4/4 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#101926\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52209\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#101726\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52065\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     },
     "2026-10-24": {
       "status": "error",
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-24",
-      "error": "5/5 matching rows have missing or ambiguous report links"
+      "error": "5/5 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#101226\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52061\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#101126a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52059\", \"text\": \"Science & Nature Books Auction\"}], \"row_attrs\": {}}]"
     },
     "2026-10-17": {
       "status": "error",
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-17",
-      "error": "4/4 matching rows have missing or ambiguous report links"
+      "error": "4/4 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#100526\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52035\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#100326\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52034\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     },
     "2026-10-10": {
       "status": "error",
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-10",
-      "error": "12/12 matching rows have missing or ambiguous report links"
+      "error": "12/12 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#100126\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52029\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#93026a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52027\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     },
     "2026-10-03": {
       "status": "error",
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-03",
-      "error": "3/3 matching rows have missing or ambiguous report links"
+      "error": "3/3 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#91926\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=51762\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#91826b\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=51760\", \"text\": \"Literature & Illustrated Books Auction\"}], \"row_attrs\": {}}]"
     },
     "2026-09-26": {
       "status": "error",
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-09-26",
-      "error": "5/5 matching rows have missing or ambiguous report links"
+      "error": "5/5 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#91626a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=51757\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#91426\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=51756\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
+    },
+    "2026-09-19": {
+      "status": "error",
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-09-19",
+      "error": "4/4 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#90926a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=51550\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#90726\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=51549\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     }
   },
   "ids": {
@@ -89,55 +94,92 @@
     ],
     "50923": [
       "https://www.rarebookhub.com/auctions/auction_detail_report?id=50923"
+    ],
+    "52351": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=52351"
+    ],
+    "52014": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=52014"
+    ],
+    "51757": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=51757"
+    ],
+    "51552": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=51552"
+    ],
+    "52061": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=52061"
+    ],
+    "52348": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=52348"
+    ],
+    "51762": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=51762"
+    ],
+    "50414": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=50414"
+    ],
+    "51490": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=51490"
+    ],
+    "50920": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=50920"
+    ],
+    "50665": [
+      "https://www.rarebookhub.com/auctions/auction_detail_report?id=50665"
     ]
   },
-  "last_run_utc": "2026-12-12T22:23:10.371795+00:00",
+  "last_run_utc": "2026-12-12T22:30:11.199054+00:00",
   "windows_total": 261,
   "windows_ok": 1,
   "last_errors": [
     {
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-12-12",
-      "error": "5/5 matching rows have missing or ambiguous report links"
+      "error": "5/5 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#113026\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52861\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#112826\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52697\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     },
     {
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-12-05",
-      "error": "4/4 matching rows have missing or ambiguous report links"
+      "error": "4/4 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#112226a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52690\", \"text\": \"Science & Nature Books Auction\"}], \"row_attrs\": {}}, {\"sale\": \"#111426\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52509\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     },
     {
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-11-28",
-      "error": "4/4 matching rows have missing or ambiguous report links"
+      "error": "4/4 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#110926\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52504\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#110826\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52353\", \"text\": \"Photography Books Auction\"}], \"row_attrs\": {}}]"
     },
     {
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-11-14",
-      "error": "7/7 matching rows have missing or ambiguous report links"
+      "error": "7/7 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#110426a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52349\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#110226\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52348\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     },
     {
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-11-07",
-      "error": "4/4 matching rows have missing or ambiguous report links"
+      "error": "4/4 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#102626\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52264\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#102526a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52261\", \"text\": \"Science & Nature Books Auction\"}], \"row_attrs\": {}}]"
     },
     {
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-31",
-      "error": "4/4 matching rows have missing or ambiguous report links"
+      "error": "4/4 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#101926\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52209\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#101726\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52065\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     },
     {
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-24",
-      "error": "5/5 matching rows have missing or ambiguous report links"
+      "error": "5/5 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#101226\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52061\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#101126a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52059\", \"text\": \"Science & Nature Books Auction\"}], \"row_attrs\": {}}]"
     },
     {
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-17",
-      "error": "4/4 matching rows have missing or ambiguous report links"
+      "error": "4/4 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#100526\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52035\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#100326\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52034\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     },
     {
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-10",
-      "error": "12/12 matching rows have missing or ambiguous report links"
+      "error": "12/12 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#100126\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52029\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#93026a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=52027\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     },
     {
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-10-03",
-      "error": "3/3 matching rows have missing or ambiguous report links"
+      "error": "3/3 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#91926\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=51762\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#91826b\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=51760\", \"text\": \"Literature & Illustrated Books Auction\"}], \"row_attrs\": {}}]"
     },
     {
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-09-26",
-      "error": "5/5 matching rows have missing or ambiguous report links"
+      "error": "5/5 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#91626a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=51757\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#91426\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=51756\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
+    },
+    {
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-09-19",
+      "error": "4/4 matching rows have missing or ambiguous report links; public row metadata: [{\"sale\": \"#90926a\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=51550\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}, {\"sale\": \"#90726\", \"anchors\": [{\"href\": \"/auctions/auction_detail?id=51549\", \"text\": \"Old & Rare Books Auction Pre-1700\"}], \"row_attrs\": {}}]"
     }
   ],
   "blocked": false

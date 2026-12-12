@@ -1,21 +1,21 @@
 {
-  "reports": 56,
-  "lots_reported": 3973,
-  "sold_reported": 2946,
-  "unique_lot_date_rows": 1339,
+  "reports": 67,
+  "lots_reported": 4791,
+  "sold_reported": 3465,
+  "unique_lot_date_rows": 1594,
   "coverage_counts": {
     "all_lots": 0,
-    "all_sold_only": 9,
-    "partial_top_price_or_unknown": 47
+    "all_sold_only": 12,
+    "partial_top_price_or_unknown": 55
   },
   "annual": {
     "2026": {
-      "reports": 17,
-      "lots": 1135,
-      "sold": 752,
-      "archive_revenue_eur": 439821.54000000004,
-      "sell_through_pct": 66.26,
-      "archive_mean_eur": 584.87
+      "reports": 28,
+      "lots": 1953,
+      "sold": 1271,
+      "archive_revenue_eur": 721185.42,
+      "sell_through_pct": 65.08,
+      "archive_mean_eur": 567.42
     },
     "2022": {
       "reports": 5,
@@ -52,94 +52,94 @@
   },
   "observed_price_groups": {
     "all | 1501–1517": {
-      "n": 41,
+      "n": 49,
       "min": 50.14,
-      "q1": 305.2,
-      "median": 926.5,
-      "q3": 1635.0,
-      "max": 4959.5,
-      "mean": 1087.58
+      "q1": 403.3,
+      "median": 1046.4,
+      "q3": 1745.09,
+      "max": 7628.91,
+      "mean": 1508.16
     },
     "all | 1518–1600": {
-      "n": 341,
+      "n": 429,
       "min": 42.51,
       "q1": 327.0,
-      "median": 607.13,
-      "q3": 1133.6,
+      "median": 621.3,
+      "q3": 1090.0,
       "max": 15805.0,
-      "mean": 1026.55
+      "mean": 994.05
     },
     "all | 1601–1700": {
-      "n": 728,
+      "n": 839,
       "min": 7.63,
-      "q1": 164.59,
-      "median": 294.3,
-      "q3": 523.75,
+      "q1": 174.4,
+      "median": 305.2,
+      "q3": 566.8,
       "max": 8720.0,
-      "mean": 506.4
+      "mean": 531.24
     },
     "all | 1701–1799": {
-      "n": 69,
+      "n": 83,
       "min": 4.36,
-      "q1": 178.76,
-      "median": 305.2,
-      "q3": 763.0,
+      "q1": 196.75,
+      "median": 332.45,
+      "q3": 805.51,
       "max": 5341.0,
-      "mean": 548.3
+      "mean": 572.01
     },
     "all | pre-1501": {
-      "n": 52,
+      "n": 60,
       "min": 81.75,
-      "q1": 210.37,
-      "median": 670.89,
-      "q3": 3488.82,
+      "q1": 217.45,
+      "median": 1363.59,
+      "q3": 3665.67,
       "max": 13625.0,
-      "mean": 2036.71
+      "mean": 2125.97
     },
     "theology_candidate | 1501–1517": {
-      "n": 13,
+      "n": 15,
       "min": 294.3,
-      "q1": 512.3,
+      "q1": 555.9,
       "median": 926.5,
-      "q3": 1308.0,
+      "q3": 1362.5,
       "max": 2943.0,
-      "mean": 1038.02
+      "mean": 1044.22
     },
     "theology_candidate | 1518–1600": {
-      "n": 45,
+      "n": 55,
       "min": 120.99,
-      "q1": 359.7,
-      "median": 654.0,
-      "q3": 999.53,
+      "q1": 346.62,
+      "median": 599.5,
+      "q3": 995.71,
       "max": 13189,
-      "mean": 1017.91
+      "mean": 959.32
     },
     "theology_candidate | 1601–1700": {
-      "n": 44,
+      "n": 56,
       "min": 21.8,
-      "q1": 162.41,
-      "median": 228.9,
-      "q3": 381.5,
+      "q1": 173.58,
+      "median": 239.8,
+      "q3": 419.65,
       "max": 3597.0,
-      "mean": 447.25
+      "mean": 426.7
     },
     "theology_candidate | 1701–1799": {
-      "n": 10,
+      "n": 16,
       "min": 65.4,
-      "q1": 100.83,
-      "median": 386.95,
-      "q3": 653.73,
+      "q1": 185.84,
+      "median": 295.94,
+      "q3": 544.18,
       "max": 1635.0,
-      "mean": 501.51
+      "mean": 435.45
     },
     "theology_candidate | pre-1501": {
-      "n": 12,
+      "n": 16,
       "min": 228.9,
-      "q1": 2339.68,
-      "median": 3869.5,
-      "q3": 4755.4,
+      "q1": 1861.99,
+      "median": 3597.55,
+      "q3": 4142.82,
       "max": 8175.0,
-      "mean": 3649.77
+      "mean": 3304.27
     }
   },
   "errors": [],
