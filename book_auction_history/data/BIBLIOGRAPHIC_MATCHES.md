@@ -49,3 +49,21 @@ Hinnad eraldi Catawiki andmetest; kuupäevata vaatlusi ei loeta viie aasta müü
 
 - [Bassenge / 585](https://www.bassenge.com/kataloge/117/WB?limit=15&page=31&view=list): 750 EUR. Parts I–II; sale date not verified; kept separate from Catawiki archive totals.
 - [Auctionet / Stockholms Auktionsverk / 4609939](https://auctionet.com/en/events/904-the-rare-books-maps-manuscripts-sale/6054-collection-of-sermons-by-saint-de-porta-1514): hind kinnitamata. Closed auction; no confirmed sale or price.
+
+## Trappistide sihtnimekiri
+
+Null leidu ei tähenda turult puudumist. Ajaloolised teosevaatlused, mitte kinnitatud väljaanded.
+
+| Prioriteet | Teos | Sihtaastad | Vaatlusi |
+|---:|---|---|---:|
+| 2 | Relations de la mort de quelques religieux de l’abbaye de la Trappe | 1678 | 0 |
+| 1 | De la sainteté et des devoirs de la vie monastique | 1683 | 0 |
+| 2 | Éclaircissemens de quelques difficultez ... sur le livre de la sainteté et des devoirs de la vie monastique | 1685 | 0 |
+| 1 | La Règle de saint Benoist, nouvellement traduite et expliquée | 1689 | 0 |
+| 1 | Les Règlemens de l’Abbaye de Nostre-Dame de La Trappe en forme de constitutions | 1690, 1698, 1718 | 0 |
+| 2 | Instruction sur la mort de Dom Muce, religieux de l’abbaye de la Trappe | 1690 | 0 |
+| 3 | Conduite chrétienne | 1697 | 0 |
+
+## Müügipakkumised (mitte tehingud)
+
+- [Processionarius totius anni secundum ordinem Cisterciensem](https://antiquechapters.com/books/orden-cisterciense-processionarius-totius-anni-secundum-ordinem-cisterciensem-15): 499 EUR; indexed_offer_unverified_current_stock. Not a sold observation. Possible same physical copy as Catawiki; imprint and current availability not verified.
