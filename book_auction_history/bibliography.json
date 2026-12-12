@@ -89,6 +89,44 @@
         "https://www.bibliotecapanizzi.it/wp-content/uploads/2022/12/Catalogo_Incunaboli.pdf"
       ],
       "notes": "28 September 1496; distinct title from 1495 reference."
+    },
+    {
+      "id": "dominican-psalter-venice-1551",
+      "author": "Ordo Praedicatorum",
+      "title": "Psalterium chorale fratrum S. Dominici",
+      "years": [
+        1551
+      ],
+      "place": "Venice",
+      "printer": "Heirs of Lucantonio Giunta",
+      "catalogue_refs": [
+        {
+          "scheme": "SBN/Braidense",
+          "id": "RMLE016246",
+          "status": "library_catalogue_indexed"
+        }
+      ],
+      "sources": [
+        "https://opac.braidense.it/bid/RMLE016246",
+        "https://www.catawiki.com/en/l/108258014-fratrum-s-dominici-psalterium-chorale-1551"
+      ],
+      "notes": "January 1551. Auction description agrees on imprint; seller reports 16 + 291 pages, repaired title page and detached board. Catalogue page inaccessible directly; indexed metadata available."
+    },
+    {
+      "id": "cistercian-processional-zaragoza-1550",
+      "author": "Ordo Cisterciensis",
+      "title": "Processionarius secundum ordinem Cisterciensem noviter impressus",
+      "years": [
+        1550
+      ],
+      "place": "Zaragoza",
+      "printer": null,
+      "catalogue_refs": [],
+      "sources": [
+        "https://ilab.org/assets/catalogues/2021octobre.pdf",
+        "https://www.textmanuscripts.com/curatorial-services/manuscripts/processional-cistercian-60481"
+      ],
+      "notes": "Reference edition documented in dealer bibliography; actual Catawiki imprint not established. Do not equate exact titles or editions on date alone."
     }
   ],
   "lot_links": [
@@ -115,6 +153,18 @@
       "edition_id": "carcano-venice-1496",
       "status": "candidate",
       "basis": "Archive generic title and year; colophon not inspected."
+    },
+    {
+      "lot": "108258014",
+      "edition_id": "dominican-psalter-venice-1551",
+      "status": "candidate",
+      "basis": "Strong candidate: seller's title, place, printer and January 1551 agree with indexed library record; no independent collation."
+    },
+    {
+      "lot": "107184581",
+      "edition_id": "cistercian-processional-zaragoza-1550",
+      "status": "candidate",
+      "basis": "Weak candidate: same order, year and book type; imprint and title variant unverified."
     }
   ],
   "external_observations": [
@@ -138,6 +188,17 @@
       "source": "https://auctionet.com/en/events/904-the-rare-books-maps-manuscripts-sale/6054-collection-of-sermons-by-saint-de-porta-1514",
       "sale_date": null,
       "notes": "Closed auction; no confirmed sale or price."
+    }
+  ],
+  "market_offers": [
+    {
+      "edition_id": "cistercian-processional-zaragoza-1550",
+      "title": "Processionarius totius anni secundum ordinem Cisterciensem",
+      "asking_eur": 499,
+      "checked_date": "2026-12-13",
+      "source": "https://antiquechapters.com/books/orden-cisterciense-processionarius-totius-anni-secundum-ordinem-cisterciensem-15",
+      "status": "indexed_offer_unverified_current_stock",
+      "notes": "Not a sold observation. Possible same physical copy as Catawiki; imprint and current availability not verified."
     }
   ]
 }
