@@ -11,6 +11,7 @@ on:
       - "book_market_radar/priority_report.py"
       - "book_market_radar/edition_targets.py"
       - "book_auction_history/order_edition_targets.json"
+      - "book_auction_history/order_edition_sales.json"
       - "book_market_radar/offer_rules.json"
       - "book_market_radar/offer_metadata.json"
       - "book_auction_history/collection_targets.json"
