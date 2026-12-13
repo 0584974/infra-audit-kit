@@ -1,0 +1,95 @@
+#!/usr/bin/env python3
+"""Low-rate, read-only catalogue pilot. Candidate evidence is never auto-imported into sales."""
+import argparse,datetime,json,re,time
+from pathlib import Path
+from urllib.parse import urlparse,urljoin
+from urllib.robotparser import RobotFileParser
+from decimal import Decimal
+import requests
+from bs4 import BeautifulSoup
+ROOT=Path(__file__).parent
+UA="BanknoteMarketResearch/1.0"
+BASE="https://www.karamitsos.com"
+def now():return datetime.datetime.now(datetime.timezone.utc).isoformat()
+def load(p,default):return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
+def save(p,v):p.write_text(json.dumps(v,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+def samehost(url):return urlparse(url).scheme=="https" and urlparse(url).netloc=="www.karamitsos.com"
+def discover(html,url):
+    soup=BeautifulSoup(html,"html.parser");out={}
+    for a in soup.select("a[href]"):
+        target=urljoin(url,a["href"]);u=urlparse(target)
+        if not samehost(target) or not re.fullmatch(r"/(?:el/)?product/lot-[a-zA-Z0-9-]+/?",u.path):continue
+        target=u._replace(query="",fragment="").geturl()
+        # Do not infer price from adjacent catalogue cards.
+        out[target]={"url":target,"category_url":url}
+    return list(out.values())
+def parse(html,url):
+    soup=BeautifulSoup(html,"html.parser")
+    headings=[h.get_text(" ",strip=True) for h in soup.select("h1")]
+    lots={m.group(1) for h in headings for m in re.finditer(r"\bLot\s+(\d+)\b",h,re.I)}
+    if len(lots)!=1:return None
+    t=soup.get_text(" ",strip=True)
+    # Strictly require type number and denomination, not category label alone.
+    picks=set(re.findall(r"\bPick\s+(S15[34][a-z]?)\b",t,re.I))
+    ds=set(re.findall(r"\b(25|100)\s+Drachm(?:as|ai)\b",t,re.I))
+    if len(picks)!=1 or len(ds)!=1:return None
+    pick=next(iter(picks)).upper();den=int(next(iter(ds)))
+    if (pick.startswith("S153") and den!=25) or (pick.startswith("S154") and den!=100):return None
+    # Match the entire US-style EUR monetary token, reject malformed or ambiguous values.
+    prices=set(re.findall(r"Price realized\s*:\s*€\s*((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{2})?)(?![\d.,])",t,re.I))
+    if len(prices)!=1:return {"lot_id":next(iter(lots)),"pick":pick,"denomination":den,"status":"price_unverified"}
+    price=Decimal(next(iter(prices)).replace(",",""))
+    if not price.is_finite() or price<=0:return {"lot_id":next(iter(lots)),"pick":pick,"denomination":den,"status":"zero_or_uncertain_no_sale_inferred"}
+    return {"lot_id":next(iter(lots)),"pick":pick,"denomination":den,"currency":"drachmai","price":str(price),"price_currency":"EUR","price_basis":"reported_realized_fee_basis_unverified","status":"positive_realized_price_candidate","object_type":"unverified_review_required"}
+def request(session,url,policy):
+    if not samehost(url) or not policy.can_fetch(UA,url):return None,"robots_disallowed"
+    delay=max(3,policy.crawl_delay(UA) or policy.crawl_delay("*") or 0)
+    if delay>30:return None,"crawl_delay_exceeds_budget"
+    time.sleep(delay)
+    try:r=session.get(url,timeout=20,allow_redirects=False)
+    except requests.RequestException:return None,"request_error"
+    return (r.text,"http_200") if r.status_code==200 else (None,"http_"+str(r.status_code))
+def main():
+    p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");a=p.parse_args()
+    if a.self_test:
+        html='<h1>Lot 01234</h1><p>25 Drachmas (Pick S153b)</p><p>Price realized: €1,300.00</p>'
+        assert parse(html,BASE)["price"]=="1300.00"
+        assert parse(html.replace("€1,300.00","€0.00"),BASE)["status"]=="zero_or_uncertain_no_sale_inferred"
+        assert parse(html.replace("S153b","97a"),BASE) is None
+        assert parse(html.replace("€1,300.00","€1,30"),BASE)["status"]=="price_unverified"
+        assert len(discover('<a href="/product/lot-123-4/">A</a><a href="https://other.invalid/product/lot-4/">B</a>',BASE))==1
+        print("Banknote collector self-test passed");return
+    cfg=load(ROOT/"collector_config.json",{});d=ROOT/"data";d.mkdir(exist_ok=True)
+    state=load(d/"collector_candidates.json",{});checks=[];stamp=now()
+    session=requests.Session();session.headers.update({"User-Agent":UA,"Accept-Language":"en"})
+    # Fail closed if policy unavailable. No login, redirects, or bypass.
+    allowed=False;policy=RobotFileParser()
+    if cfg.get("enabled") and cfg.get("policy_reviewed"):
+        try:
+            r=session.get(BASE+"/robots.txt",timeout=15,allow_redirects=False)
+            if r.status_code==200:policy.parse(r.text.splitlines());allowed=True
+            checks.append({"url":BASE+"/robots.txt","status":"http_"+str(r.status_code)})
+        except requests.RequestException:checks.append({"url":BASE+"/robots.txt","status":"request_error"})
+    if allowed:
+        pages=cfg["category_pages"];rotation=load(d/"collector_rotation.json",{})
+        page=min(pages,key=lambda u:rotation.get(u,""))
+        html,status=request(session,page,policy);checks.append({"url":page,"status":status})
+        if html:
+            rotation[page]=stamp
+            found=discover(html,page);checks[-1]["discovered"]=len(found)
+            for x in found:state.setdefault(x["url"],dict(x,first_seen=stamp,status="discovered_unverified"))
+            save(d/"collector_rotation.json",rotation)
+            for x in sorted(state.values(),key=lambda x:(x.get("last_attempt",""),x["url"]))[:cfg.get("max_detail_checks",3)]:
+                html,status=request(session,x["url"],policy);x["last_attempt"]=now()
+                checks.append({"url":x["url"],"status":status})
+                if status in ("http_401","http_403","http_429","request_error","http_502","http_503","http_504"):break
+                if html:
+                    parsed=parse(html,x["url"])
+                    if parsed:x.update(parsed,last_observed=now());checks[-1]["status"]=parsed["status"]
+                    else:checks[-1]["status"]="parse_unverified"
+    save(d/"collector_candidates.json",state);save(d/"collector_checks.json",{"at":stamp,"checks":checks,"policy_available":allowed})
+    md=["# Paberrahade sõltumatu andmekogumise piloot","","Kandidaadid, mitte kinnitatud müügid. Ühtegi kirjet ei impordita automaatselt ajaloolisse hinnaregistrisse.","",f"Kandidaate: {len(state)}; robotipoliitika loetav: {allowed}.","","| Lot | Pick | Hind EUR | Staatus |","|---|---|---:|---|"]
+    for x in state.values():md.append(f"| [{x.get('lot_id','—')}]({x['url']}) | {x.get('pick','—')} | {x.get('price','—')} | {x['status']} |")
+    md+=["","## Viimased päringud",""]+[f"- [{c['status']}]({c['url']})" for c in checks]
+    (d/"COLLECTOR.md").write_text("\n".join(md)+"\n",encoding="utf-8")
+if __name__=="__main__":main()
