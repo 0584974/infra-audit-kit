@@ -1,0 +1,107 @@
+[
+  {
+    "id": "novice-formation",
+    "label": "Speculum disciplinae ad novitios",
+    "priority": 1,
+    "pattern": "speculum disciplinae.*novitios"
+  },
+  {
+    "id": "cassian",
+    "label": "Cassianus – Collationes / Instituta",
+    "priority": 1,
+    "pattern": "collationes patrum|de institutis coenobiorum"
+  },
+  {
+    "id": "cistercian-processional",
+    "label": "Tsistertslaste protsessionaal",
+    "priority": 1,
+    "pattern": "procession(?:arium|arius|ale|al).*cisterci|cisterci.*procession"
+  },
+  {
+    "id": "dominican-psalter",
+    "label": "Dominiiklaste psalter",
+    "priority": 1,
+    "pattern": "psalterium.*(?:dominici|praedicatorum)"
+  },
+  {
+    "id": "carthusian-exegesis",
+    "label": "Dionysius Carthusianus – Luuka kommentaar",
+    "priority": 2,
+    "pattern": "(?:lucam|lucae|lucas|luke)",
+    "author_pattern": "(?:dionys|denis).*cart[h]?us"
+  },
+  {
+    "id": "durandus",
+    "label": "Rationale divinorum officiorum",
+    "priority": 2,
+    "pattern": "rationale divinorum officiorum"
+  },
+  {
+    "id": "roman-breviary",
+    "label": "Breviarium Romanum",
+    "priority": 3,
+    "pattern": "breviarium romanum"
+  },
+  {
+    "id": "roman-missal",
+    "label": "Missale Romanum",
+    "priority": 3,
+    "pattern": "missale romanum"
+  },
+  {
+    "id": "bernard-opera",
+    "label": "Bernardus Claravallensis – Opera",
+    "priority": 2,
+    "pattern": "opera|operum",
+    "author_pattern": "bernard.*(?:claraevall|clairvaux|claravall)"
+  },
+  {
+    "id": "kempis-opera",
+    "label": "Thomas à Kempis – Opera",
+    "priority": 2,
+    "pattern": "opera|operum",
+    "author_pattern": "(?:thomas|t[h]?oma).*kemp"
+  },
+  {
+    "id": "benedictine-calendar",
+    "label": "Calendarium annale Benedictinum",
+    "priority": 2,
+    "pattern": "calendarium annale benedictinum"
+  },
+  {
+    "id": "benedictine-rule",
+    "label": "Regula sancti Benedicti",
+    "priority": 1,
+    "pattern": "regula (?:sancti|s) benedicti|regle de saint beno(?:it|ist)"
+  },
+  {
+    "id": "dominican-constitutions",
+    "label": "Dominiiklaste konstitutsioonid",
+    "priority": 1,
+    "pattern": "constitutiones.*(?:praedicatorum|dominici)"
+  },
+  {
+    "id": "franciscan-constitutions",
+    "label": "Frantsiskaanide konstitutsioonid",
+    "priority": 1,
+    "pattern": "constitutiones.*(?:fratrum minorum|franciscan)"
+  },
+  {
+    "id": "cistercian-constitutions",
+    "label": "Tsistertslaste konstitutsioonid",
+    "priority": 1,
+    "pattern": "nomasticon cisterciense|(?:statuta|constitutiones).*cisterci"
+  },
+  {
+    "id": "felibien-trappe",
+    "label": "Félibien – La Trappe kirjeldus",
+    "priority": 2,
+    "pattern": "description de l abbaye de la trappe"
+  },
+  {
+    "id": "rance-later-relations",
+    "label": "Rancé – Relation de la vie et de la mort",
+    "priority": 2,
+    "pattern": "relations? de la vie et de la mort.*religieux.*trappe"
+  }
+]
