@@ -2,7 +2,7 @@
 
 Pealkiri ja trükiaasta annavad üksnes kandidaadi, mitte kinnitatud väljaande. Sama aasta kirjed võivad tähistada erinevaid trükke või eksemplare. Puuduvad leiud ei tõenda haruldust. Ei võrrelda kontrollimata eksemplare hinnanguna.
 
-Sihte: 88; teoserühmi: 38; aktiivse pakkumise kandidaadiga: 1; ajaloolise müügi kandidaadiga: 0.
+Sihte: 100; teoserühmi: 42; aktiivse pakkumise kandidaadiga: 1; ajaloolise müügi kandidaadiga: 0.
 
 | Ordu | Väljaanne | Aasta(d) | Trükikoht | Pakkumised | Ajaloolised |
 |---|---|---|---|---:|---:|
@@ -94,6 +94,18 @@ Sihte: 88; teoserühmi: 38; aktiivse pakkumise kandidaadiga: 1; ajaloolise müü
 | Tsistertslased | [Missale consummatissimum secundum usum ac ritum sacratissimi ordinis Cisterciensis](https://usuarium.elte.hu/book/4891/view) | 1519 | — | 0 | 0 |
 | Tsistertslased | [Missale ad usum Cisterciensis ordinis](https://usuarium.elte.hu/book/5099/view) | 1516 | — | 0 | 0 |
 | Karmeliidid | [Missale Fratrum Carmelitarum](https://usuarium.elte.hu/book/8358/view) | 1621 | — | 0 | 0 |
+| Kartuuslased | [Manuale Carthusiense](https://usuarium.elte.hu/book/9962/view) | 1604 | Valencia | 0 | 0 |
+| Paljasjalgsed karmeliidid | [Breviarium Romanum ad usum Ordinis Carmelitarum Discalceatorum (pars hiemalis)](https://usuarium.elte.hu/book/419/view) | 1702 | Antwerp | 0 | 0 |
+| Mertsedaarid | [Missale secundum ordinem Fratrum Beatae Mariae de Mercede](https://usuarium.elte.hu/book/8574/view) | 1560 | Barcelona | 0 | 0 |
+| Vallombrosalased | [Missale monasticum secundum consuetudinem Ordinis Vallis Umbrosae](https://usuarium.elte.hu/book/5835/view) | 1503 | Venice | 0 | 0 |
+| Dominiiklased | [Diurnum secundum consuetudinem sancti Dominici](https://usuarium.elte.hu/book/3656/view) | 1509 | — | 0 | 0 |
+| Dominiiklased | [Processionarium ordinis fratrum predicatorum](https://usuarium.elte.hu/book/5381/view) | 1509 | — | 0 | 0 |
+| Tsistertslased | [Breviarium Cisterciense](https://www.huntington.org/collections/lib-85658) | 1484 | — | 0 | 0 |
+| Tsistertslased | [Breviarium Cisterciense](https://www.themorgan.org/incunables/133847) | 1494 | Venice | 0 | 0 |
+| Tsistertslased | [Missale ad usum sacri ordinis Cisterciensis](https://www.themorgan.org/bindings/111894) | 1584 | Paris | 0 | 0 |
+| Tsistertslased | [Breviarium ad usum Cisterciensis ordinis](https://bp16.bnf.fr/13369771/breviaire_cisterciens/) | 1503 | — | 0 | 0 |
+| Tsistertslased | [Breviarium ad usum ordinis Cisterciensis](https://bp16.bnf.fr/13369771/breviaire_cisterciens/) | 1506 | — | 0 | 0 |
+| Tsistertslased | [Breviarium ad usum Cisterciensis ordinis](https://bp16.bnf.fr/13369771/breviaire_cisterciens/) | 1515 | — | 0 | 0 |
 
 ## ocart-statuta-1510
 - [Repertorium statutorum ordinis cartusiensis; Statuta antiqua, nova, Tertia compilatio, Statuta a domno Guigone, Repertorium privilegiorum](https://www.abebooks.com/signed/Repertorium-statutorum-ordinis-cartusiensis-ordinem-alphabeti/32399561404/bd) — 9538.69 USD, indexed_unverified; asking.

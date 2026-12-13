@@ -12,7 +12,7 @@ Kirjeid: 179; struktuurivigu: 0.
 | candidate_year_unverified | 88 |
 | stock_reference_missing | 49 |
 | author_missing | 39 |
-| availability_unverified | 23 |
+| availability_unverified | 22 |
 | cached_metadata_review | 5 |
 | stock_claim_evidence_review | 4 |
 | metadata_from_other_listing | 2 |
@@ -192,7 +192,7 @@ Kirjeid: 179; struktuurivigu: 0.
 | [The best Syriac New Testament, with the Lexicon and extensive notes made to accompany it](https://www.forumrarebooks.com/item/_bible_new_testament_syriac_gutbier_aegidius__novum_testamentum_syriac_egrave_hamburg_aegidius_gutbier_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [One of the most beautifully illustrated editions of the Leuven Vulgate](https://www.forumrarebooks.com/item/_henten_johannes_editor_and_jost_amman_illustrator__sacra_biblia_ad_vetustissima_exemplaria_castigata_frankfurt_am.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [A very rare critical edition of an almost unknown Samaritan Pentateuch manuscript](https://www.forumrarebooks.com/item/hwiid_andreas_christian__specimen_ineditae_versionis_arabico_samaritanae_pentateuchi_e.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
-| [ca. 1493/97 Cologne edition of The art of dying, with a woodcut of Gregory the Great teaching in a classroom](https://www.forumrarebooks.com/item/_incunable_cologne_edition_of_the_ars_moriendi__speculu_m_artis_bene_morie_n_di_ars_moriendi_cologne_heinrich.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [ca. 1493/97 Cologne edition of The art of dying, with a woodcut of Gregory the Great teaching in a classroom](https://www.forumrarebooks.com/item/_incunable_cologne_edition_of_the_ars_moriendi__speculu_m_artis_bene_morie_n_di_ars_moriendi_cologne_heinrich.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [One of the last Carolingian codices before 850 in private hands](https://www.forumrarebooks.com/item/jerome_hieronymus_saint__explanationum_in_esaiam_prophetam_libri_ix_xvi_southwestern_germany_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Processionale Cisterciense](https://www.abebooks.com/Processionale-Cisterciense-Authoritate-Reverendissimi-Abbatis-Cisterciensis/30647822384/bd) | cached_metadata_review, author_missing, availability_unverified |
 | [Antiphonale diurnum dispositum iuxta breviarium monasticum](https://www.buchfreund.de/de/d/p/87577356/antiphonale-diurnum-dispositum-iuxta-breviarium) | cached_metadata_review, author_missing, availability_unverified |

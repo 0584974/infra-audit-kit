@@ -1,14 +1,14 @@
 {
-  "reference_targets": 88,
-  "work_groups": 38,
+  "reference_targets": 100,
+  "work_groups": 42,
   "orders": {
     "Benediktiinid": 8,
-    "Dominiiklased": 29,
+    "Dominiiklased": 31,
     "Frantsiskaanid": 6,
     "Birgitiinid": 8,
-    "Tsistertslased": 7,
+    "Tsistertslased": 13,
     "Premonstratensid": 3,
-    "Kartuuslased": 6,
+    "Kartuuslased": 7,
     "Augustiinlased (eremiidid)": 2,
     "Karmeliidid": 7,
     "Saksa ordu": 2,
@@ -17,7 +17,10 @@
     "Humiliaadid": 1,
     "Benediktiinid (Cassinese)": 1,
     "Hieronymiidid": 1,
-    "Trinitaarid": 1
+    "Trinitaarid": 1,
+    "Paljasjalgsed karmeliidid": 1,
+    "Mertsedaarid": 1,
+    "Vallombrosalased": 1
   },
   "targets_with_offer_candidate": 1,
   "targets_with_sale_candidate": 0,
@@ -2390,6 +2393,306 @@
         }
       ],
       "notes": "Digital copy referenced",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ocart-manuale-1604",
+      "order": "Kartuuslased",
+      "work": "carthusian-manuale",
+      "title": "Manuale Carthusiense",
+      "years": [
+        1604
+      ],
+      "place": "Valencia",
+      "printer": "Petrus Patricius Mey",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/9962/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "9962"
+        }
+      ],
+      "notes": "USTC 5026457; Univ. Barcelona M-8495",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ocd-breviary-1702",
+      "order": "Paljasjalgsed karmeliidid",
+      "work": "carmelite-breviary",
+      "title": "Breviarium Romanum ad usum Ordinis Carmelitarum Discalceatorum (pars hiemalis)",
+      "years": [
+        1702
+      ],
+      "place": "Antwerp",
+      "printer": "Widow of Balthasar Moretus III",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/419/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "419"
+        }
+      ],
+      "notes": "UB Gent A 25546",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "odem-missal-1560",
+      "order": "Mertsedaarid",
+      "work": "mercedarian-missal",
+      "title": "Missale secundum ordinem Fratrum Beatae Mariae de Mercede",
+      "years": [
+        1560
+      ],
+      "place": "Barcelona",
+      "printer": "Ioannes et Damianus Baies",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/8574/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "8574"
+        }
+      ],
+      "notes": "Arxiu Corona Aragó XXVI.1.1",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "vallombrosa-missal-1503",
+      "order": "Vallombrosalased",
+      "work": "vallombrosan-missal",
+      "title": "Missale monasticum secundum consuetudinem Ordinis Vallis Umbrosae",
+      "years": [
+        1503
+      ],
+      "place": "Venice",
+      "printer": "Lucantonius Giunta",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/5835/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "5835"
+        }
+      ],
+      "notes": "UC Berkeley M2148.1.M5 V4 1503",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "op-diurnal-1509",
+      "order": "Dominiiklased",
+      "work": "dominican-diurnal",
+      "title": "Diurnum secundum consuetudinem sancti Dominici",
+      "years": [
+        1509
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/3656/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "3656"
+        }
+      ],
+      "notes": "BSB Res/Liturg. 0297; Bohatta 1661",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "op-processional-1509",
+      "order": "Dominiiklased",
+      "work": "dominican-processional",
+      "title": "Processionarium ordinis fratrum predicatorum",
+      "years": [
+        1509
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/5381/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "5381"
+        }
+      ],
+      "notes": "ZB Zürich Ro 52; USTC 827211",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ocist-breviary-1484",
+      "order": "Tsistertslased",
+      "work": "cistercian-breviary",
+      "title": "Breviarium Cisterciense",
+      "years": [
+        1484
+      ],
+      "place": null,
+      "printer": "Peter Kollicker and Johannes Meister",
+      "source_urls": [
+        "https://www.huntington.org/collections/lib-85658"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Huntington",
+          "id": "85658"
+        }
+      ],
+      "notes": "4 November 1484",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ocist-breviary-1494",
+      "order": "Tsistertslased",
+      "work": "cistercian-breviary",
+      "title": "Breviarium Cisterciense",
+      "years": [
+        1494
+      ],
+      "place": "Venice",
+      "printer": "Andreas Torresanus",
+      "source_urls": [
+        "https://www.themorgan.org/incunables/133847"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Morgan",
+          "id": "PML 18222"
+        }
+      ],
+      "notes": "16 December 1494",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ocist-missal-1584",
+      "order": "Tsistertslased",
+      "work": "cistercian-missal",
+      "title": "Missale ad usum sacri ordinis Cisterciensis",
+      "years": [
+        1584
+      ],
+      "place": "Paris",
+      "printer": "Hieronymus de Marnef",
+      "source_urls": [
+        "https://www.themorgan.org/bindings/111894"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Morgan",
+          "id": "PML 18696"
+        }
+      ],
+      "notes": "Imprint from colophon",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ocist-breviary-1503",
+      "order": "Tsistertslased",
+      "work": "cistercian-breviary",
+      "title": "Breviarium ad usum Cisterciensis ordinis",
+      "years": [
+        1503
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://bp16.bnf.fr/13369771/breviaire_cisterciens/"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "BnF BP16",
+          "id": "cb41873257p"
+        }
+      ],
+      "notes": "Edition listed on BnF work index; individual detail not retrieved",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ocist-breviary-1506",
+      "order": "Tsistertslased",
+      "work": "cistercian-breviary",
+      "title": "Breviarium ad usum ordinis Cisterciensis",
+      "years": [
+        1506
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://bp16.bnf.fr/13369771/breviaire_cisterciens/"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "BnF BP16",
+          "id": "cb41873687q"
+        }
+      ],
+      "notes": "Edition listed on BnF work index; individual detail not retrieved",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ocist-breviary-1515",
+      "order": "Tsistertslased",
+      "work": "cistercian-breviary",
+      "title": "Breviarium ad usum Cisterciensis ordinis",
+      "years": [
+        1515
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://bp16.bnf.fr/13369771/breviaire_cisterciens/"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "BnF BP16",
+          "id": "cb41875709p"
+        }
+      ],
+      "notes": "Edition listed on BnF work index; individual detail not retrieved",
       "verification": "reference_metadata_only",
       "offer_candidates": [],
       "history_candidates": [],
