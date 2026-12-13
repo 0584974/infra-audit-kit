@@ -27,7 +27,7 @@ Allikaid: 100.
 | [zvab](https://www.zvab.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [abebooks](https://www.abebooks.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [vialibri](https://www.vialibri.net/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-13T11:16:46.406671+00:00 | 34 | parse_unverified: 3 |
+| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-13T11:17:56.124672+00:00 | 86 | request_error: 5 |
 | [ilab](https://ilab.org/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [antiquariat](https://www.antiquariat.de/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [buchfreund](https://www.buchfreund.de/) | search_radar_only | search_coverage_unmeasured | — | 1 | — |
