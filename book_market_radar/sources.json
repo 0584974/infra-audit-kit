@@ -245,13 +245,13 @@
       "country": "GB",
       "url": "https://www.quaritch.com/",
       "type": "dealer",
-      "mode": "known_items",
+      "mode": "manual_reference_only",
       "priority": 1,
       "discovered_via": "https://ilab.org/page/affiliate-search-results/p2?specialty=early-printing",
       "verification": "directory_listed_site_not_tested",
       "policy_url": "https://www.quaritch.com/terms-and-conditions/",
       "policy_checked": "2026-12-13",
-      "policy_note": "Low-volume factual known-item checks only; respect robots and copyright. No descriptions or images copied.",
+      "policy_note": "Website materials use subject to permission; automation authorization unclear. Keep factual individual references only; no HTTP collector. Known-item parser remains inactive pending authorization.",
       "catalogue_candidates": [
         {
           "url": "https://www.quaritch.com/departments/continental/theology/",
