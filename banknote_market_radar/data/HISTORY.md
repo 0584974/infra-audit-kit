@@ -2,10 +2,11 @@
 
 Curated sample, not market coverage. Missing grade, quality or variety is unknown, not equivalent. Reported realized prices may include fees; no currency conversion. No automation retrieves data from NumisBids.
 
-Vaatlusi: 71; müüdud: 67; müümata: 4.
+Vaatlusi: 80; müüdud: 76; müümata: 4.
 
 | Piirkond | Aasta | Nimiväärtus | Pick / Hellas | Säilivus | Tulemus |
 |---|---:|---|---|---|---|
+| Agrinio | 1944 | 300000000 drachmai | 147 / 276c | PMG 25 NET; repaired; tears | [750 EUR](https://www.karamitsos.com/product/lot-6680/) |
 | Corfu | 1868 | 5 kolonata | S125r / — | PMG 62 Printer annotations | [10500 GBP](https://spink.com/lot/25009000038) |
 | Corfu | 1869 | 2 kolonata | S124r / — | PMG 53 Minor edge damage | [7500 GBP](https://spink.com/lot/25009000037) |
 | Corfu | 1944 | 100000000 drachmai | 156 / 271a2 | PMG 64 | [110 EUR](https://www.numisbids.com/sale/10623/lot/6792) |
@@ -63,6 +64,9 @@ Vaatlusi: 71; müüdud: 67; müümata: 4.
 | Ionian Islands | — | 100 kolonata | — / — | PMG 55 EPQ / 63 | [6000 USD](https://currency.ha.com/itm/world-currency/greece-ionian-bank-no-branch-100-colonata-pick-unl-pitidis-220b-220c-face-and-back-proofs-total-2-notes-/a/4003-28228.s?ic16=ViewItem-Auction-Open-ActionBar-PreviousLot-090315) |
 | Ionian Islands | — | 100 drachmai | S152s / — | PMG 63 Previously mounted | [8500 GBP](https://www.spink.com/lot/23123000550) |
 | Ionian Islands | — | 100 kolonata | — / — | raw XF | [1600 GBP](https://spink.com/lot/14009000718) |
+| Kalamata | 1944 | 25000000 drachmai | 157 / — | PMG 63 EPQ | [190 EUR](https://www.karamitsos.com/product/lot-03419-4/) |
+| Kalamata | 1944 | 100000000 drachmai | 159 / — | PMG 63 EPQ | [190 EUR](https://www.karamitsos.com/product/lot-03420-4/) |
+| Kalamata | 1944 | 200000000 drachmai | 161a / — | PMG 30 NET; corner missing | [45 EUR](https://www.karamitsos.com/product/lot-03422-3/) |
 | Kavala | 1926 | 1000 drachmai | 115 / — | raw G | [10 EUR](https://www.karamitsos.com/el/auction/postal-live-internet-auction-588/page/18/) |
 | Nafplio | 1944 | 100000000 drachmai | 162 / 259a1 | PMG 40 EPQ | [180 EUR](https://www.numisbids.com/sale/10623/lot/6789) |
 | Nafplio | 1944 | 100000000 drachmai | 162 / 259b4 | PMG 64 EPQ | [600 EUR](https://www.numisbids.com/sale/10623/lot/6790) |
@@ -74,7 +78,12 @@ Vaatlusi: 71; müüdud: 67; müümata: 4.
 | Thessaloniki | 1944 | 5 reichpfennig | M20 / G.8b2 | PMG 55 EPQ | [65 EUR](https://www.karamitsos.com/el/product/lot-6602-2/) |
 | Thessaloniki | 1944 | 5 reichpfennig | M20 / G.8a2 | PMG 55 | [35 EUR](https://www.karamitsos.com/el/product/lot-06617/) |
 | Thessaloniki | 1944 | 5 reichpfennig | M20 / G.8b2 | PMG 53 | [44 EUR](https://www.karamitsos.com/el/product/lot-6782-5/) |
+| Trikala | 1944 | 200000000 drachmai | 167 / — | PMG 25 NET; tears; pinholes | [1100 EUR](https://www.karamitsos.com/product/lot-03428-3/) |
 | Xanthi | 1926 | 1000 drachmai | 115 / 138a | raw VG | [8 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-665/page/26/) |
+| Zagora | 1945 | 50000 drachmai | — / 298b | PMG 63 EPQ | [100 EUR](https://www.karamitsos.com/el/product/lot-6765-3/) |
+| Zagora | 1945 | None drachmai | — / — | raw gEF | [260 GBP](https://www.spink.com/lot/17009001783) |
+| Zagora | 1945 | None drachmai | — / — | raw gEF | [950 GBP](https://www.spink.com/lot/17013002809) |
+| Zagora | 1945 | 50000 drachmai | — / — | raw gEF | [4000 GBP](https://www.spink.com/lot/17013002810) |
 | Zakynthos | — | 2 kolonata | S134fp/S134bp / — | PMG 63 Net / 63 Net | [9600 USD](https://currency.ha.com/itm/world-currency/greece-ionian-bank-zante-branch-2-colonata-pick-s134fp-134bp-pitidis-229c-229d-face-and-back-proofs-total/a/4003-28227.s) |
 | Zakynthos | — | 100 kolonata | S139s / — | PMG 50 | [12500 GBP](https://spink.com/lot/25009000040) |
 

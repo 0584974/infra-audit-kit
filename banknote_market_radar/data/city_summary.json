@@ -1,13 +1,13 @@
 {
   "as_of": "2026-12-13",
   "window_start": "2021-12-13",
-  "input_rows": 71,
+  "input_rows": 80,
   "city_targets": 17,
-  "observed_cities": 6,
-  "city_observations": 14,
+  "observed_cities": 7,
+  "city_observations": 17,
   "window_counts": {
     "within": 5,
-    "date_unknown": 5,
+    "date_unknown": 8,
     "outside": 4
   },
   "groups": [
@@ -753,11 +753,157 @@
     {
       "city": "Kalamata",
       "label": "Kalamata",
-      "observed": 0,
-      "sold": 0,
-      "window_counts": {},
-      "types": [],
-      "observations": []
+      "observed": 3,
+      "sold": 3,
+      "window_counts": {
+        "date_unknown": 3
+      },
+      "types": [
+        {
+          "type": "treasury_note",
+          "observed": 3,
+          "statuses": {
+            "sold": 3
+          },
+          "variant_candidates": [
+            {
+              "pick": "161a",
+              "hellas": null,
+              "grabowski": null,
+              "issue_date": "1944-10-05",
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 200000000,
+              "currency": "drachmai",
+              "stamp_variant": "Greek black cachet",
+              "observed": 1,
+              "lot_refs": [
+                "product-494413/03422"
+              ]
+            },
+            {
+              "pick": "159",
+              "hellas": null,
+              "grabowski": null,
+              "issue_date": "1944-09-20",
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "stamp_variant": "violet checked cachet",
+              "observed": 1,
+              "lot_refs": [
+                "product-501837/03420"
+              ]
+            },
+            {
+              "pick": "157",
+              "hellas": null,
+              "grabowski": null,
+              "issue_date": "1944-09-20",
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 25000000,
+              "currency": "drachmai",
+              "stamp_variant": "violet checked cachet",
+              "observed": 1,
+              "lot_refs": [
+                "product-501836/03419"
+              ]
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "auction_house": "Karamitsos",
+          "sale_period": null,
+          "year": 1944,
+          "currency": "drachmai",
+          "status": "sold",
+          "price_currency": "EUR",
+          "price_basis": "auction_house_price_realized_fee_basis_unverified",
+          "source_type": "auction_house_direct",
+          "checked_date": "2026-12-13",
+          "grading_company": "PMG",
+          "lot_quantity": 1,
+          "issuer": "Bank of Greece",
+          "object_type": "treasury_note",
+          "sale_id": "product-494413",
+          "lot_id": "03422",
+          "territory": "Kalamata",
+          "issue_date": "1944-10-05",
+          "denomination": 200000000,
+          "pick": "161a",
+          "pick_base": "161",
+          "reference_catalogue": "Stratoudakis/Pitidis 419",
+          "grade": "30",
+          "quality": "NET; corner missing",
+          "serial": "B 053158",
+          "price": 45,
+          "starting_price": 45,
+          "stamp_variant": "Greek black cachet",
+          "url": "https://www.karamitsos.com/product/lot-03422-3/"
+        },
+        {
+          "auction_house": "Karamitsos",
+          "sale_period": null,
+          "year": 1944,
+          "currency": "drachmai",
+          "status": "sold",
+          "price_currency": "EUR",
+          "price_basis": "auction_house_price_realized_fee_basis_unverified",
+          "source_type": "auction_house_direct",
+          "checked_date": "2026-12-13",
+          "grading_company": "PMG",
+          "lot_quantity": 1,
+          "issuer": "Bank of Greece",
+          "object_type": "treasury_note",
+          "sale_id": "product-501837",
+          "lot_id": "03420",
+          "territory": "Kalamata",
+          "issue_date": "1944-09-20",
+          "denomination": 100000000,
+          "pick": "159",
+          "reference_catalogue": "Stratoudakis/Pitidis 417",
+          "grade": "63",
+          "quality": "EPQ",
+          "serial": "A 15192",
+          "price": 190,
+          "starting_price": 190,
+          "stamp_variant": "violet checked cachet",
+          "url": "https://www.karamitsos.com/product/lot-03420-4/"
+        },
+        {
+          "auction_house": "Karamitsos",
+          "sale_period": null,
+          "year": 1944,
+          "currency": "drachmai",
+          "status": "sold",
+          "price_currency": "EUR",
+          "price_basis": "auction_house_price_realized_fee_basis_unverified",
+          "source_type": "auction_house_direct",
+          "checked_date": "2026-12-13",
+          "grading_company": "PMG",
+          "lot_quantity": 1,
+          "issuer": "Bank of Greece",
+          "object_type": "treasury_note",
+          "sale_id": "product-501836",
+          "lot_id": "03419",
+          "territory": "Kalamata",
+          "issue_date": "1944-09-20",
+          "denomination": 25000000,
+          "pick": "157",
+          "reference_catalogue": "Stratoudakis/Pitidis 415",
+          "grade": "63",
+          "quality": "EPQ",
+          "serial": "A 10092",
+          "price": 190,
+          "starting_price": 190,
+          "stamp_variant": "violet checked cachet",
+          "url": "https://www.karamitsos.com/product/lot-03419-4/"
+        }
+      ]
     },
     {
       "city": "Larissa",

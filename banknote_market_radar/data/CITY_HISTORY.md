@@ -2,12 +2,13 @@
 
 City links and sale outcomes are sourced observations, not an exhaustive catalogue. Zero means no entry, not absence from market. Unknown sale dates excluded from five-year counts. Variant signatures are provisional, not authenticated varieties or unique physical copies. No pooled price medians across grades or different issues.
 
-Sihtlinnu: 17; linnu vaatlustega: 6; linnavaatlusi: 14.
+Sihtlinnu: 17; linnu vaatlustega: 7; linnavaatlusi: 17.
 Viie aasta aken: 2021-12-13 — 2026-12-13.
 
 | Linn | Vaatlusi | Müüdud | Viie aasta sees | Vanemad | Kuupäev teadmata |
 |---|---:|---:|---:|---:|---:|
 | Thessaloníki | 6 | 6 | 0 | 1 | 5 |
+| Kalamata | 3 | 3 | 0 | 0 | 3 |
 | Korfu | 2 | 1 | 2 | 0 | 0 |
 | Nafplio | 2 | 2 | 2 | 0 | 0 |
 | Patras | 2 | 1 | 1 | 1 | 0 |
@@ -18,7 +19,6 @@ Viie aasta aken: 2021-12-13 — 2026-12-13.
 | Drama | 0 | 0 | 0 | 0 | 0 |
 | Heraklion | 0 | 0 | 0 | 0 | 0 |
 | Ioannina | 0 | 0 | 0 | 0 | 0 |
-| Kalamata | 0 | 0 | 0 | 0 | 0 |
 | Larissa | 0 | 0 | 0 | 0 | 0 |
 | Rethymno | 0 | 0 | 0 | 0 | 0 |
 | Rhodos | 0 | 0 | 0 | 0 | 0 |
@@ -68,3 +68,11 @@ Viie aasta aken: 2021-12-13 — 2026-12-13.
 |---|---|---|---|---|---|
 | treasury_note | 1944, 100000000 drachmai | 156 / 271a2 / — | PMG 64 | [110 EUR](https://www.numisbids.com/sale/10623/lot/6792) | 2026-05-16/17 |
 | treasury_note | 1944, 100000000 drachmai | — / — / — | — | [müümata](https://www.numisbids.com/sale/10623/lot/6793) | 2026-05-16/17 |
+
+## Kalamata
+
+| Tüüp | Emissioon | Pick / Hellas / Grabowski | Seisukord | Tulemus | Müügiperiood |
+|---|---|---|---|---|---|
+| treasury_note | 1944-10-05, 200000000 drachmai | 161a / — / — | PMG 30 NET; corner missing | [45 EUR](https://www.karamitsos.com/product/lot-03422-3/) | — |
+| treasury_note | 1944-09-20, 100000000 drachmai | 159 / — / — | PMG 63 EPQ | [190 EUR](https://www.karamitsos.com/product/lot-03420-4/) | — |
+| treasury_note | 1944-09-20, 25000000 drachmai | 157 / — / — | PMG 63 EPQ | [190 EUR](https://www.karamitsos.com/product/lot-03419-4/) | — |

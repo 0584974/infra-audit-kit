@@ -2,7 +2,7 @@
 
 Reference types only. Matches require catalogue number, denomination, currency, locality and allowed object class. Type-level evidence is not an authenticated variety. Cancelled notes, specimens and issued notes are distinct. Zero observations does not prove rarity. No ownership or availability inferred. No pooled prices across variants.
 
-Tüüpe: 62; vaatlusega tüüpe: 14; müügiga tüüpe: 13.
+Tüüpe: 62; vaatlusega tüüpe: 19; müügiga tüüpe: 18.
 
 | Rühm | Tüüpe | Vaatlusega | Müügiga |
 |---|---:|---:|---:|
@@ -10,7 +10,7 @@ Tüüpe: 62; vaatlusega tüüpe: 14; müügiga tüüpe: 13.
 | epirus_thessaly | 9 | 2 | 2 |
 | ionian_bank | 17 | 4 | 3 |
 | emergency_1941 | 5 | 3 | 3 |
-| local_1944 | 19 | 2 | 2 |
+| local_1944 | 19 | 7 | 7 |
 | german_occupation | 4 | 1 | 1 |
 | partisan_1944 | 4 | 0 | 0 |
 | aegean_occupation | 2 | 0 | 0 |
@@ -116,18 +116,22 @@ Tüüpe: 62; vaatlusega tüüpe: 14; müügiga tüüpe: 13.
 |---|---|---|---|---:|---:|
 | [145](https://en.numista.com/catalogue/greece-8.html) | Agrinio | 100000000 drachmai | 1944 | 0 | 0 |
 | [146](https://en.numista.com/catalogue/greece-8.html) | Agrinio | 200000000 drachmai | 1944 | 0 | 0 |
-| [147](https://en.numista.com/catalogue/greece-8.html) | Agrinio | 300000000 drachmai | 1944 | 0 | 0 |
+| [147](https://en.numista.com/catalogue/greece-8.html) | Agrinio | 300000000 drachmai | 1944 | 1 | 1 |
+| | treasury_note | PMG 25 NET; repaired; tears | — | [750 EUR](https://www.karamitsos.com/product/lot-6680/) | |
 | [148](https://en.numista.com/catalogue/greece-8.html) | Agrinio | 500000000 drachmai | 1944 | 0 | 0 |
 | [149](https://en.numista.com/catalogue/greece-8.html) | Agrinio | 1000000000 drachmai | 1944 | 0 | 0 |
 | [151](https://en.numista.com/catalogue/greece-8.html) | Cephalonia and Ithaca | 50000000 drachmai | 1944 | 0 | 0 |
 | [152](https://en.numista.com/catalogue/greece-8.html) | Cephalonia and Ithaca | 100000000 drachmai | 1944 | 0 | 0 |
 | [156](https://en.numista.com/catalogue/greece-8.html) | Corfu | 100000000 drachmai | 1944 | 1 | 1 |
 | | treasury_note | PMG 64 | 2026-05-16/17 | [110 EUR](https://www.numisbids.com/sale/10623/lot/6792) | |
-| [157](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 25000000 drachmai | 1944 | 0 | 0 |
+| [157](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 25000000 drachmai | 1944 | 1 | 1 |
+| | treasury_note | PMG 63 EPQ | — | [190 EUR](https://www.karamitsos.com/product/lot-03419-4/) | |
 | [158](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 50000000 drachmai | 1944 | 0 | 0 |
-| [159](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 100000000 drachmai | 1944 | 0 | 0 |
+| [159](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 100000000 drachmai | 1944 | 1 | 1 |
+| | treasury_note | PMG 63 EPQ | — | [190 EUR](https://www.karamitsos.com/product/lot-03420-4/) | |
 | [160](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 500000000 drachmai | 1944 | 0 | 0 |
-| [161](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 200000000 drachmai | 1944 | 0 | 0 |
+| [161](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 200000000 drachmai | 1944 | 1 | 1 |
+| | treasury_note | PMG 30 NET; corner missing | — | [45 EUR](https://www.karamitsos.com/product/lot-03422-3/) | |
 | [162](https://en.numista.com/catalogue/greece-8.html) | Nafplio | 100000000 drachmai | 1944 | 2 | 2 |
 | | treasury_note | PMG 64 EPQ | 2026-05-16/17 | [600 EUR](https://www.numisbids.com/sale/10623/lot/6790) | |
 | | treasury_note | PMG 40 EPQ | 2026-05-16/17 | [180 EUR](https://www.numisbids.com/sale/10623/lot/6789) | |
@@ -135,7 +139,8 @@ Tüüpe: 62; vaatlusega tüüpe: 14; müügiga tüüpe: 13.
 | [164](https://en.numista.com/catalogue/greece-8.html) | Patras | 100000000 drachmai | 1944 | 0 | 0 |
 | [165](https://en.numista.com/catalogue/greece-8.html) | Patras | 500000000 drachmai | 1944 | 0 | 0 |
 | [166](https://en.numista.com/catalogue/greece-8.html) | Trikala | 10000000 drachmai | 1944 | 0 | 0 |
-| [167](https://en.numista.com/catalogue/greece-8.html) | Trikala | 200000000 drachmai | 1944 | 0 | 0 |
+| [167](https://en.numista.com/catalogue/greece-8.html) | Trikala | 200000000 drachmai | 1944 | 1 | 1 |
+| | treasury_note | PMG 25 NET; tears; pinholes | — | [1100 EUR](https://www.karamitsos.com/product/lot-03428-3/) | |
 
 ## german_occupation
 
