@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_utc": "2026-12-12T10:44:06+00:00",
+  "last_checked_utc": "2026-12-13T14:18:13+00:00",
   "overall_health": "verified",
   "source_health": {
     "maru_juuru_kastolatsi": "verified",
@@ -8,5 +8,11 @@
     "kirikud_bing_kastolatsi": "verified",
     "kirikud_news": "verified"
   },
+  "baselined_sources": [
+    "kirikud_bing_juuru",
+    "kirikud_bing_kastolatsi",
+    "kirikud_news",
+    "maru_juuru_kastolatsi"
+  ],
   "seen": {}
 }
