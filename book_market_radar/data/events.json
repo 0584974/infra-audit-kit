@@ -3242,5 +3242,20 @@
       "currency": "EUR",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris_.html?c=0953FE2C125A",
+    "at": "2026-12-13T12:36:11.233497+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "1500",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

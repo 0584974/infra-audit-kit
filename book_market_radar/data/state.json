@@ -434,8 +434,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:15:57.518101+00:00",
-    "last_observed": "2026-12-13T11:16:30.767142+00:00",
-    "last_attempt": "2026-12-13T11:16:30.753505+00:00"
+    "last_observed": "2026-12-13T12:36:17.785177+00:00",
+    "last_attempt": "2026-12-13T12:36:17.760335+00:00",
+    "seller_ref": "R117500",
+    "listing_author": "NN‎ ‎De cura infirmorum et mortuorum secundum Ritum Cisterciensem",
+    "year_candidate": 1965,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/30345129/R119402": {
     "source": "livre-rare-book",
@@ -448,8 +452,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:15:57.518104+00:00",
-    "last_observed": "2026-12-13T11:16:33.316622+00:00",
-    "last_attempt": "2026-12-13T11:16:33.302096+00:00"
+    "last_observed": "2026-12-13T12:36:20.102045+00:00",
+    "last_attempt": "2026-12-13T12:36:20.090287+00:00",
+    "seller_ref": "R119402",
+    "listing_author": "NN‎ ‎Diurnale Cisterciense, auctoritate rr. Domini Sebastiani abbatis generalis Cisterciensium Reformatorum B.M.V. de Trappa editum",
+    "year_candidate": 1894,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/30345129/R119588": {
     "source": "livre-rare-book",
@@ -462,8 +470,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:15:57.518107+00:00",
-    "last_observed": "2026-12-13T11:16:35.873048+00:00",
-    "last_attempt": "2026-12-13T11:16:35.859231+00:00"
+    "last_observed": "2026-12-13T12:36:22.445530+00:00",
+    "last_attempt": "2026-12-13T12:36:22.432406+00:00",
+    "seller_ref": "R119588",
+    "listing_author": "NN‎ ‎Epistolae totius anni e praescripto Missalis Cisterciensis, auctoritate Capituli Generalis Ordinis Cisterciensium Strictioris Observantiae editae",
+    "year_candidate": 1955,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472562/108205": {
     "source": "livre-rare-book",
@@ -476,8 +488,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:16:03.320816+00:00",
-    "last_observed": "2026-12-13T11:16:38.488819+00:00",
-    "last_attempt": "2026-12-13T11:16:38.473344+00:00"
+    "last_observed": "2026-12-13T12:36:24.804131+00:00",
+    "last_attempt": "2026-12-13T12:36:24.791581+00:00",
+    "seller_ref": "108205",
+    "listing_author": "Leroquais, Abbé V.‎ ‎Les Sacramentaires et les Missels Manuscrits. des bibliothèques publiques de France. Tome III",
+    "year_candidate": 1924,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472320/14175": {
     "source": "livre-rare-book",
@@ -490,8 +506,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:16:03.320833+00:00",
-    "last_observed": "2026-12-13T11:16:41.171574+00:00",
-    "last_attempt": "2026-12-13T11:16:41.156248+00:00"
+    "last_observed": "2026-12-13T12:36:27.156835+00:00",
+    "last_attempt": "2026-12-13T12:36:27.142919+00:00",
+    "seller_ref": "14175",
+    "listing_author": "MISSEL.‎ ‎Missel de la France Chrétienne.",
+    "year_candidate": 1895,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472524/18174": {
     "source": "livre-rare-book",
@@ -504,8 +524,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:16:06.306924+00:00",
-    "last_observed": "2026-12-13T11:16:43.799743+00:00",
-    "last_attempt": "2026-12-13T11:16:43.785226+00:00"
+    "last_observed": "2026-12-13T12:36:29.520188+00:00",
+    "last_attempt": "2026-12-13T12:36:29.507045+00:00",
+    "seller_ref": "18174",
+    "listing_author": "Bulletin de la Bibliothèque nationale de France‎ ‎Bulletin de la Bibliothèque nationale de France - N° 1 de 1981 Une affiche de Steinlen entre à la Bibliothèque Nationale - La restauration à la BN - La réforme bénédictine au XVIIème siècle en Franche-Comté - Flaubert et le monde des images - Bernard Villemot, peintre-affichiste - Henri Matisse, gravures et monotypes ( donation de Madame Jean Matisse ) - Nicolas Evreïnoff ( Moscou, 1879 - Paris, 1953 )",
+    "year_candidate": 1981,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472459/37615": {
     "source": "livre-rare-book",
@@ -518,8 +542,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:16:12.193412+00:00",
-    "last_observed": "2026-12-13T11:16:46.422525+00:00",
-    "last_attempt": "2026-12-13T11:16:46.406656+00:00"
+    "last_observed": "2026-12-13T12:36:31.915862+00:00",
+    "last_attempt": "2026-12-13T12:36:31.901147+00:00",
+    "seller_ref": "37615",
+    "listing_author": "FURGOLE (Jean-Baptiste)‎ ‎ORDONNANCE DE LOUIS XV, Roi de France et de Navarre, POUR FIXER LA JURISPRUDENCE sur la nature, la forme, les charges & les conditions des Donations, donnée à Versailles au mois de Février 1731, avec des OBSERVATIONS, autorisées par les Ordonnances, le Droit Romain, & les Arrêts des Parlemens, suivi des QUESTIONS REMARQUABLES SUR LA MATIÈRE DES DONATIONS AVEC PLUSIEURS ARRÊTS DU PARLEMENT DE TOULOUSE, pour servir de Supplément aux Observations su l’Ordonnance du mois de février 1731, 2nde éd. revue, corrigée, & considérablement augmentée",
+    "year_candidate": 1761,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472459/42530": {
     "source": "livre-rare-book",
@@ -532,8 +560,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:16:12.193425+00:00",
-    "last_observed": "2026-12-13T11:17:19.239572+00:00",
-    "last_attempt": "2026-12-13T11:17:19.222253+00:00"
+    "last_observed": "2026-12-13T12:36:34.274673+00:00",
+    "last_attempt": "2026-12-13T12:36:34.260472+00:00",
+    "seller_ref": "42530",
+    "listing_author": "FURGOLE (Jean-Baptiste)‎ ‎ORDONNANCE DE LOUIS XV, Roi de France et de Navarre, POUR FIXER LA JURISPRUDENCE SUR LA NATURE, LA FORME, LES CHARGES & LES CONDITIONS DES DONATIONS, Donnée à Versailles au mois de Février 1731 ; Avec des observations, Autorisées par les Ordonnances, le Droit Romain, & les Arrêts des Parlemens, Seconde éd., revue, corrigée, & considérablement augmentée",
+    "year_candidate": 1761,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472459/53747": {
     "source": "livre-rare-book",
@@ -546,8 +578,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:16:12.193429+00:00",
-    "last_observed": "2026-12-13T11:17:21.856532+00:00",
-    "last_attempt": "2026-12-13T11:17:21.839933+00:00"
+    "last_observed": "2026-12-13T12:36:36.658213+00:00",
+    "last_attempt": "2026-12-13T12:36:36.643025+00:00",
+    "seller_ref": "53747",
+    "listing_author": "GALLON‎ ‎CONFÉRENCE DE L’ORDONNANCE DE LOUIS XIV DU MOIS D’AOUT 1669, SUR LE FAIT DES EAUX ET FORESTS, Avec les Édits, Déclarations, Coutumes, Arrêts, Réglemens, & autres Jugemens, rendus avant & en intérprétation de ladite Ordonnance, depuis l’an 1115 jusqu’à présent. CONTENANT LES LOIS FORESTIÈRES DE FRANCE, Nouvelle éd., augmentée des Observations de M. Simon, Avocat général, & M. Ségauld, Procureur Général à la Table de Marbre de Dijon.",
+    "year_candidate": 1752,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472524/96553": {
     "source": "livre-rare-book",
@@ -560,8 +596,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:16:12.193432+00:00",
-    "last_observed": "2026-12-13T11:17:24.502369+00:00",
-    "last_attempt": "2026-12-13T11:17:24.484832+00:00"
+    "last_observed": "2026-12-13T12:36:39.039757+00:00",
+    "last_attempt": "2026-12-13T12:36:39.024873+00:00",
+    "seller_ref": "96553",
+    "listing_author": "GAURET, Mr, Sécrétaire de Monsieur Le Camus, Conseiller du Roi en tous les Conseils, Maître des requêtes & Lieutenant civil‎ ‎Stile Universel de toutes les cours et jurisdictions du Royaume, pour l'instruction des matières civiles suivant l'Ordonance de Louis XIV Roi de France et de Navarre du mois d'Avril 1667. Tome II seul",
+    "year_candidate": 1693,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472524/96554": {
     "source": "livre-rare-book",
@@ -574,8 +614,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:16:12.193435+00:00",
-    "last_observed": "2026-12-13T11:17:27.118050+00:00",
-    "last_attempt": "2026-12-13T11:17:27.101357+00:00"
+    "last_observed": "2026-12-13T12:36:41.529786+00:00",
+    "last_attempt": "2026-12-13T12:36:41.515334+00:00",
+    "seller_ref": "96554",
+    "listing_author": "GAURET, Mr, Sécrétaire de Monsieur Le Camus, Conseiller du Roi en tous les Conseils, Maître des requêtes & Lieutenant civil‎ ‎Stile Universel de toutes les cours et jurisdictions du Royaume, pour l'instruction des matières civiles suivant l'Ordonance de Louis XIV Roi de France et de Navarre du mois d'Avril 1667. Tome III seul",
+    "year_candidate": 1694,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472391/43294": {
     "source": "livre-rare-book",
@@ -588,8 +632,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:16:15.167839+00:00",
-    "last_observed": "2026-12-13T11:17:29.740758+00:00",
-    "last_attempt": "2026-12-13T11:17:29.723091+00:00"
+    "last_observed": "2026-12-13T12:36:43.901665+00:00",
+    "last_attempt": "2026-12-13T12:36:43.886251+00:00",
+    "seller_ref": "43294",
+    "listing_author": " ‎[Bretagne. Quimper. Loctudy. Moëlo (abbé)]. La Bonne Nouvelle, c'est-à-dire la Nouvelle de la Délivrance prochaine de l'Église par la Fin du Monde.",
+    "year_candidate": 1841,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5473185/92375-C1965": {
     "source": "livre-rare-book",
@@ -602,8 +650,10 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:16:15.167856+00:00",
-    "last_observed": "2026-12-13T11:17:32.387903+00:00",
-    "last_attempt": "2026-12-13T11:17:32.369105+00:00"
+    "last_observed": "2026-12-13T12:36:46.366338+00:00",
+    "last_attempt": "2026-12-13T12:36:46.352037+00:00",
+    "seller_ref": "92375-C1965",
+    "listing_author": " ‎Causeries du Dimanche. Les contemporains. Echos de Notre-Dame de France."
   },
   "https://www.livre-rare-book.com/book/30345129/R101068": {
     "source": "livre-rare-book",
@@ -623,8 +673,11 @@
     "object_type": "printed_book",
     "notes": "Seller describes 588 pages, contemporary binding, Latin; Franciscan ceremonial; 19th-century supporting collection, not an early print.",
     "first_seen": "2026-12-13",
-    "last_observed": "2026-12-13T11:17:35.039316+00:00",
-    "last_attempt": "2026-12-13T11:17:35.021690+00:00"
+    "last_observed": "2026-12-13T12:36:48.738717+00:00",
+    "last_attempt": "2026-12-13T12:36:48.723765+00:00",
+    "listing_author": "NN‎ ‎Caeremoniale juxta Ritum Romanum ad usum Fratrum Minorum de Observantia Recollectorum provinciae Belgii Sancti Joseph",
+    "year_candidate": 1869,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472444/7709": {
     "source": "livre-rare-book",
@@ -639,8 +692,12 @@
     "discovery_topic": "trappistid",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129974-trappists/books/AUTHOR_AZ/75",
     "first_seen": "2026-12-13T11:17:04.607342+00:00",
-    "last_observed": "2026-12-13T11:17:37.693415+00:00",
-    "last_attempt": "2026-12-13T11:17:37.672442+00:00"
+    "last_observed": "2026-12-13T12:36:51.145218+00:00",
+    "last_attempt": "2026-12-13T12:36:51.128966+00:00",
+    "seller_ref": "7709",
+    "listing_author": "[SEPT-FONS] - [BENOIT (Père)].‎ ‎Sept-Fons. Etude historique sur l'abbaye N.-D. de Saint-Lieu Sept-Fons, depuis sa fondation jusqu'à ce jour, par un religieux de ce monastère.",
+    "year_candidate": 1873,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/21332054/LCI-6069": {
     "source": "livre-rare-book",
@@ -656,7 +713,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T11:17:07.608791+00:00",
     "last_observed": "2026-12-13T11:17:40.317530+00:00",
-    "last_attempt": "2026-12-13T11:17:40.299099+00:00"
+    "last_attempt": "2026-12-13T12:36:53.231956+00:00"
   },
   "https://www.livre-rare-book.com/book/19759748/CZC-13327": {
     "source": "livre-rare-book",
@@ -672,7 +729,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T11:17:07.608812+00:00",
     "last_observed": "2026-12-13T11:17:42.938397+00:00",
-    "last_attempt": "2026-12-13T11:17:42.917323+00:00"
+    "last_attempt": "2026-12-13T12:36:55.317753+00:00"
   },
   "https://www.livre-rare-book.com/book/5472787/3944": {
     "source": "livre-rare-book",
@@ -688,7 +745,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T11:17:07.608816+00:00",
     "last_observed": "2026-12-13T11:17:45.585201+00:00",
-    "last_attempt": "2026-12-13T11:17:45.565120+00:00"
+    "last_attempt": "2026-12-13T12:36:57.403555+00:00"
   },
   "https://www.livre-rare-book.com/book/25133082/P2-7B-7": {
     "source": "livre-rare-book",
@@ -704,7 +761,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T11:17:07.608820+00:00",
     "last_observed": "2026-12-13T11:17:48.201193+00:00",
-    "last_attempt": "2026-12-13T11:17:48.179938+00:00"
+    "last_attempt": "2026-12-13T12:36:57.403610+00:00"
   },
   "https://www.livre-rare-book.com/book/5472266/R42": {
     "source": "livre-rare-book",
@@ -720,7 +777,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T11:17:07.608823+00:00",
     "last_observed": "2026-12-13T11:17:50.866435+00:00",
-    "last_attempt": "2026-12-13T11:17:50.845549+00:00"
+    "last_attempt": "2026-12-13T12:36:57.403622+00:00"
   },
   "https://www.livre-rare-book.com/book/5472431/24499": {
     "source": "livre-rare-book",
@@ -1772,7 +1829,7 @@
     "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion.html",
     "first_seen": "2026-12-13T12:04:26.432344+00:00",
     "last_observed": "2026-12-13T12:04:26.432344+00:00",
-    "last_attempt": "2026-12-13T12:04:48.082997+00:00"
+    "last_attempt": "2026-12-13T12:36:15.421613+00:00"
   },
   "https://www.forumrarebooks.com/item/agricola_daniel_and_urs_graf_illustrator__passio_domini_nostri_jesu_christi_s_ecundu_m_serie_m_q_ua_ttuor.html?c=0953FE2C125A": {
     "source": "dealer-antiquariaat-forum",
@@ -1828,15 +1885,17 @@
     "url": "https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris_.html?c=0953FE2C125A",
     "title": "Parables, patristics, and humanist scholarship",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "1500",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "discovery_topic": "religioon",
     "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion.html",
     "first_seen": "2026-12-13T12:04:26.432431+00:00",
-    "last_observed": "2026-12-13T12:04:26.432431+00:00"
+    "last_observed": "2026-12-13T12:36:11.233497+00:00",
+    "last_attempt": "2026-12-13T12:36:11.221801+00:00",
+    "listing_heading": "Parables, patristics, and humanist scholarship"
   },
   "https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A": {
     "source": "dealer-antiquariaat-forum",
@@ -1851,7 +1910,8 @@
     "discovery_topic": "religioon",
     "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion.html",
     "first_seen": "2026-12-13T12:04:26.432454+00:00",
-    "last_observed": "2026-12-13T12:04:26.432454+00:00"
+    "last_observed": "2026-12-13T12:04:26.432454+00:00",
+    "last_attempt": "2026-12-13T12:36:13.319089+00:00"
   },
   "https://www.forumrarebooks.com/item/algerus_and_desiderius_erasmus_editor__de_veritate_corporis_amp_sanguinis_d_ominici_in_eucharistia_.html?c=0953FE2C125A": {
     "source": "dealer-antiquariaat-forum",
