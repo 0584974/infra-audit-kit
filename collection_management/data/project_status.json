@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:25:37.432808+00:00",
+  "generated_at": "2026-12-13T14:28:45.665569+00:00",
   "metrics": [
     {
       "label": "Orduraamatute müügitulemused",
@@ -8,61 +8,61 @@
     },
     {
       "label": "Raamatute väljaandesihtmärgid",
-      "value": 77,
+      "value": 88,
       "target": 100
     },
     {
       "label": "Automaatsed raamatuallikad vähemalt ühe õnnestunud kontrolliga",
-      "value": 2,
+      "value": 3,
       "target": 10
     },
     {
       "label": "Paberrahade ajaloolised vaatlused",
-      "value": 104,
+      "value": 112,
       "target": 500
     },
     {
       "label": "Raamatute tururegistri kirjed (sobivus veel kontrollimata)",
-      "value": 152,
+      "value": 179,
       "target": 500
     }
   ],
   "books": {
     "registered_sources": 100,
-    "sources_with_registry_records": 5,
+    "sources_with_registry_records": 6,
     "manual_or_cached_seed_sources": 6,
-    "raw_registry_rows": 152,
+    "raw_registry_rows": 179,
     "unmeasured_search_sources": 94,
-    "publication_year_recorded": 17,
+    "publication_year_recorded": 26,
     "year_candidates": 88,
-    "priority_report_rows": 152,
-    "edition_report_rows": 76,
+    "priority_report_rows": 179,
+    "edition_report_rows": 77,
     "historical_detail_rows": 2025,
-    "evidence_audit_rows": 152,
+    "evidence_audit_rows": 179,
     "evidence_audit_errors": 0
   },
   "banknotes": {
-    "history_report_rows": 104,
+    "history_report_rows": 112,
     "history_report_in_sync": true,
     "types": 62,
-    "collector_candidates": 109,
-    "catalogue_price_candidates": 76,
+    "collector_candidates": 125,
+    "catalogue_price_candidates": 90,
     "detail_price_candidates": 0,
     "collector_reconciliation": {
-      "needs_individual_lot_validation": 39,
-      "no_positive_catalogue_evidence": 33,
-      "already_registered": 35,
+      "needs_individual_lot_validation": 52,
+      "no_positive_catalogue_evidence": 35,
+      "already_registered": 36,
       "possible_cross_archive_duplicate": 2
     },
-    "collector_last_check": "2026-12-13T14:24:19.093984+00:00",
-    "quality_audit_rows": 104,
+    "collector_last_check": "2026-12-13T14:25:37.201862+00:00",
+    "quality_audit_rows": 112,
     "quality_audit_errors": 0
   },
   "changes": {
     "baseline_exists": true,
     "baseline_created_this_run": false,
-    "new_events": 32,
-    "total_events": 67,
+    "new_events": 43,
+    "total_events": 110,
     "possible_book_duplicate_groups": 0
   },
   "warning": "Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded."

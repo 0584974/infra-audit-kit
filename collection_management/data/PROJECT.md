@@ -2,46 +2,46 @@
 
 Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded.
 
-Genereeritud: 2026-12-13T14:25:37.432808+00:00
+Genereeritud: 2026-12-13T14:28:45.665569+00:00
 
 | Näitaja | Praegu | Siht |
 |---|---:|---:|
 | Orduraamatute müügitulemused | 13 | 100 |
-| Raamatute väljaandesihtmärgid | 77 | 100 |
-| Automaatsed raamatuallikad vähemalt ühe õnnestunud kontrolliga | 2 | 10 |
-| Paberrahade ajaloolised vaatlused | 104 | 500 |
-| Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 152 | 500 |
+| Raamatute väljaandesihtmärgid | 88 | 100 |
+| Automaatsed raamatuallikad vähemalt ühe õnnestunud kontrolliga | 3 | 10 |
+| Paberrahade ajaloolised vaatlused | 112 | 500 |
+| Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 179 | 500 |
 
 ## Raamatute andmekvaliteet
 
 | Näitaja | Väärtus |
 |---|---|
 | registered_sources | 100 |
-| sources_with_registry_records | 5 |
+| sources_with_registry_records | 6 |
 | manual_or_cached_seed_sources | 6 |
-| raw_registry_rows | 152 |
+| raw_registry_rows | 179 |
 | unmeasured_search_sources | 94 |
-| publication_year_recorded | 17 |
+| publication_year_recorded | 26 |
 | year_candidates | 88 |
-| priority_report_rows | 152 |
-| edition_report_rows | 76 |
+| priority_report_rows | 179 |
+| edition_report_rows | 77 |
 | historical_detail_rows | 2025 |
-| evidence_audit_rows | 152 |
+| evidence_audit_rows | 179 |
 | evidence_audit_errors | 0 |
 
 ## Paberrahade andmekvaliteet
 
 | Näitaja | Väärtus |
 |---|---|
-| history_report_rows | 104 |
+| history_report_rows | 112 |
 | history_report_in_sync | True |
 | types | 62 |
-| collector_candidates | 109 |
-| catalogue_price_candidates | 76 |
+| collector_candidates | 125 |
+| catalogue_price_candidates | 90 |
 | detail_price_candidates | 0 |
-| collector_reconciliation | {'needs_individual_lot_validation': 39, 'no_positive_catalogue_evidence': 33, 'already_registered': 35, 'possible_cross_archive_duplicate': 2} |
-| collector_last_check | 2026-12-13T14:24:19.093984+00:00 |
-| quality_audit_rows | 104 |
+| collector_reconciliation | {'needs_individual_lot_validation': 52, 'no_positive_catalogue_evidence': 35, 'already_registered': 36, 'possible_cross_archive_duplicate': 2} |
+| collector_last_check | 2026-12-13T14:25:37.201862+00:00 |
+| quality_audit_rows | 112 |
 | quality_audit_errors | 0 |
 
 ## Turumuutused
@@ -50,8 +50,8 @@ Genereeritud: 2026-12-13T14:25:37.432808+00:00
 |---|---|
 | baseline_exists | True |
 | baseline_created_this_run | False |
-| new_events | 32 |
-| total_events | 67 |
+| new_events | 43 |
+| total_events | 110 |
 | possible_book_duplicate_groups | 0 |
 
 ## Kõikide radarite kvaliteet ja katvus
@@ -71,7 +71,7 @@ Maaritsa: partial_verified; {'kanepi': 'blocked_antibot', 'maru': 'verified'}; 2
 
 ### Raamatute kontrollijärjekord
 
-Trükiaasta kinnitamata: 140/152. Esimesed 25 kirjet all; aastaarvu ei tuletata automaatselt.
+Trükiaasta kinnitamata: 158/179. Esimesed 25 kirjet all; aastaarvu ei tuletata automaatselt.
 
 | Teos | Allikas |
 |---|---|
@@ -81,6 +81,7 @@ Trükiaasta kinnitamata: 140/152. Esimesed 25 kirjet all; aastaarvu ei tuletata 
 | [Christianity and children's education intertwined: a very rare Italian ABC book](https://www.forumrarebooks.com/item/_abc_book__correttissima_santa_croce_per_facilissima_istruzzione_de_39_.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [Collected Humanist and other scholarly disputations, a sammelband of Agricola and Fugmann](https://www.forumrarebooks.com/item/agricola_rodolphus__de_inventione_dialectica_libri_omnes_et_integri_amp_recogniti_.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [Early Erasmus edition of Arnobius, bound in a contemporary Cologne armorial binding](https://www.forumrarebooks.com/item/arnobius_and_desiderius_erasmus_editor__arnobii_aphri_vetusti_pariter_ac_laudatissimi_scriptoris_in.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
+| [Johannes Nider, Praeceptorium divinae legis](https://www.forumrarebooks.com/item/nider_johannes__preceptorium_divine_legis_preceded_by_prologus_in_expositionem.html?c=KCRG291IIT91&sc=KCRG36P9OEHF) | dealer-antiquariaat-forum |
 | [Nice set of 3 well-preserved altarcards, calligraphed in red and black and profusely illustrated from around 1850](https://www.forumrarebooks.com/item/_19th_century_altar_cards___3_altar_cards_ca_1850_central_altar_card_47_x_69_5_cm_with.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [Parables, patristics, and humanist scholarship](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris_.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [Rare devotional work with a fixed price](https://www.forumrarebooks.com/item/_andries_josse__perpetua_crux_sive_passio_iesu_christi_a_puncto_incarnationis.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
@@ -99,7 +100,6 @@ Trükiaasta kinnitamata: 140/152. Esimesed 25 kirjet all; aastaarvu ei tuletata 
 | [‎Bon lot de livres anciens religieux, missel et divers.‎](https://www.livre-rare-book.com/book/19759748/CZC-13327) | livre-rare-book |
 | [‎Breviarium romanum ex decreto sacrosancti concilii tridentini restitutum...Pars hiemalis.‎](https://www.livre-rare-book.com/book/5473185/90356-C939) | livre-rare-book |
 | [‎Bréviaire tiré du romain, accomodé à l'usage des religieuses Ursulines... rare livre illustré.‎](https://www.livre-rare-book.com/book/5472275/27660) | livre-rare-book |
-| [‎Bulletin de la Bibliothèque nationale de France - N° 1 de 1981 Une affiche de Steinlen entre à la Bibliothèque Nationale - La restauration à la BN - La réforme bénédictine au XVIIème siècle en Franche-Comté - Flaubert et le monde des images - Bernard Villemot, peintre-affichiste - Henri Matisse, gravures et monotypes ( donation de Madame Jean Matisse ) - Nicolas Evreïnoff ( Moscou, 1879 - Paris, 1953 )‎](https://www.livre-rare-book.com/book/5472524/18174) | livre-rare-book |
 
 ### Järgmised allikaadapterid ja otsingud
 
