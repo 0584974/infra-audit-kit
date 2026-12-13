@@ -2,7 +2,7 @@
 
 Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded.
 
-Genereeritud: 2026-12-13T14:49:14.219259+00:00
+Genereeritud: 2026-12-13T14:50:08.818302+00:00
 
 | Näitaja | Praegu | Siht |
 |---|---:|---:|
@@ -18,7 +18,7 @@ Genereeritud: 2026-12-13T14:49:14.219259+00:00
 |---|---|
 | registered_sources | 100 |
 | sources_with_registry_records | 6 |
-| manual_or_cached_seed_sources | 6 |
+| manual_or_cached_seed_sources | 7 |
 | raw_registry_rows | 179 |
 | unmeasured_search_sources | 94 |
 | publication_year_recorded | 26 |
@@ -50,7 +50,7 @@ Genereeritud: 2026-12-13T14:49:14.219259+00:00
 |---|---|
 | baseline_exists | True |
 | baseline_created_this_run | False |
-| new_events | 7 |
+| new_events | 0 |
 | total_events | 117 |
 | possible_book_duplicate_groups | 0 |
 
@@ -128,6 +128,15 @@ Kandidaadid, mitte ühendatud automaatsed allikad. Enne HTTP adapterit kontrolli
 ### Orduraamatute täiendav müügitõend
 
 - [Reiss & Sohn, 28.10.2025, lot 381](https://www.reiss-sohn.de/en/lots/9454-A226-381/): Guigo, Privilegia ordinis Cartusiensis, Basel 1510, üksnes VI osa, puuduvad lehed. Märgitud müüduks, hind puudub; ei loeta hinnavaatlusena ega tervikkomplekti müügiks.
+
+### Käsitsi kontrollitud kinnisvaraobjektid
+
+Ei loeta automaatse allikakatte hulka.
+
+| Objekt | Pakkumishind EUR | Staatus |
+|---|---:|---|
+| [Saint-Amour, Jura – former convent](https://www.patrice-besse.co.uk/ads/castles-for-sale-france-for-sale-in-france-in-the-middle-of-the-Jura-department--pb363625) | 180000 | indexed_listing_manual_review |
+| [Périgord – former priory](https://www.patrice-besse.co.uk/ads/residences-and-character-houses-france-for-sale-in-france-in-the-Perigord-countryside-20-minutes-from-Bergerac--pb844638) | 1390000 | indexed_listing_manual_review |
 
 ## Raportid
 
