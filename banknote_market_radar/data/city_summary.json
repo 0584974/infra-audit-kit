@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-13",
   "window_start": "2021-12-13",
-  "input_rows": 48,
+  "input_rows": 61,
   "city_targets": 17,
   "observed_cities": 6,
   "city_observations": 14,

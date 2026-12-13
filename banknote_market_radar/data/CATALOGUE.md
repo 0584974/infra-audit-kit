@@ -2,13 +2,13 @@
 
 Reference types only. Matches require catalogue number, denomination, currency, locality and allowed object class. Type-level evidence is not an authenticated variety. Cancelled notes, specimens and issued notes are distinct. Zero observations does not prove rarity. No ownership or availability inferred. No pooled prices across variants.
 
-Tüüpe: 58; vaatlusega tüüpe: 9; müügiga tüüpe: 9.
+Tüüpe: 58; vaatlusega tüüpe: 10; müügiga tüüpe: 9.
 
 | Rühm | Tüüpe | Vaatlusega | Müügiga |
 |---|---:|---:|---:|
 | crete | 2 | 2 | 2 |
 | epirus_thessaly | 9 | 1 | 1 |
-| ionian_bank | 13 | 0 | 0 |
+| ionian_bank | 13 | 1 | 0 |
 | emergency_1941 | 5 | 3 | 3 |
 | local_1944 | 19 | 2 | 2 |
 | german_occupation | 4 | 1 | 1 |
@@ -73,7 +73,8 @@ Tüüpe: 58; vaatlusega tüüpe: 9; müügiga tüüpe: 9.
 | [S140](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 10 drachmai | 1876–1883 | 0 | 0 |
 | [S141](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 25 drachmai | 1876–1883 | 0 | 0 |
 | [S143](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 10 drachmai | 1884–1907 | 0 | 0 |
-| [S149](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 25 drachmai | 1889–1898 | 0 | 0 |
+| [S149](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 25 drachmai | 1889–1898 | 1 | 0 |
+| | issued_note | PMG 12 Annotation | 2019-12-07 | [müümata](https://www.karamitsos.com/el/product/lot-08588-14/) | |
 | [S151](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 25 drachmai | 1900–1920 | 0 | 0 |
 | [S152](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 100 drachmai | 1903–1919 | 0 | 0 |
 
