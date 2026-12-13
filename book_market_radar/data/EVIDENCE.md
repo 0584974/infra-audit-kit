@@ -2,20 +2,20 @@
 
 Flags are review signals, not proof of false data. Seller-reported year and availability do not authenticate an edition or physical copy.
 
-Kirjeid: 152; struktuurivigu: 0.
+Kirjeid: 174; struktuurivigu: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| seller_missing | 136 |
-| publication_year_missing | 135 |
+| publication_year_missing | 153 |
+| seller_missing | 153 |
 | listing_heading_not_verified_author | 123 |
 | candidate_year_unverified | 88 |
-| stock_reference_missing | 25 |
-| author_missing | 19 |
-| availability_unverified | 5 |
+| stock_reference_missing | 47 |
+| author_missing | 36 |
+| availability_unverified | 23 |
+| stock_claim_evidence_review | 4 |
 | cached_metadata_review | 2 |
 | metadata_from_other_listing | 2 |
-| stock_claim_evidence_review | 1 |
 
 ## Kontrollijärjekord
 
@@ -172,3 +172,25 @@ Kirjeid: 152; struktuurivigu: 0.
 | [Benedictus, Den regel van den Heyligen Vader Benedictus](https://www.livre-rare-book.com/book/31522965/120535) | publication_year_missing, candidate_year_unverified |
 | [Jacobus de Voragine, Legenda aurea](https://www.forumrarebooks.com/item/voragine_jacobus_de__legenda_sanctorum_al_ia_s_lombardica_historia_legenda_aurea.html?c=KCRG291IIT91) | stock_reference_missing |
 | [De essentia divinatis / Thomas Aquinas, De articulis fidei et ecclesiae sacramentis](https://www.forumrarebooks.com/item/jerome_hieronymus_saint_pseudo_eucherius_of_lyon_attributed__de_essentia_divinatis_including_aquinas_thomas_de_articulis.html?c=KCRG291IIT91) | publication_year_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Dionysius Carthusiensis, Vita sacerdotum](https://www.forumrarebooks.com/item/dionysius_carthusiensis_denys_van_rijkel__vita_sacerdotum_colophon_antwerp_willem_vorsterman_may_1532_.html?c=KCRG291IIT91&sc=KCRG36P9OEHF) | stock_reference_missing, stock_claim_evidence_review |
+| [Gregory of Nazianzus, De theologia libri quinque](https://www.forumrarebooks.com/item/gregory_saint_of_nazianzus_and_petrus_mosellanus_translator__de_theologia_libri_quinque_nuper_egrave_graeco_sermone_in.html?c=0953FE2C125A) | stock_reference_missing, availability_unverified |
+| [Basil of Caesarea (attributed), De spiritu sancto ad Amphilochium](https://www.forumrarebooks.com/item/caesarea_basil_of_saint_basil_attributed_and_desiderius_erasmus_translator__opus_argutum_ac_pium_de_spiritu_sancto_ad_amphilochium_paris_.html?c=KCRG291IIT91&sc=KCRG36P9OEHF) | stock_reference_missing, stock_claim_evidence_review |
+| [Johannes Nider, Praeceptorium divinae legis](https://www.forumrarebooks.com/item/nider_johannes__preceptorium_divine_legis_preceded_by_prologus_in_expositionem.html?c=KCRG291IIT91&sc=KCRG36P9OEHF) | publication_year_missing, stock_reference_missing, stock_claim_evidence_review |
+| [Konrad Braun, De seditionibus libri sex](https://www.forumrarebooks.com/item/braun_konrad_and_johannes_cochlaeus_editor__de_seditionibus_libri_sex_rationibus_et_exemplis_ex_omni_doctrinarum.html?c=0953FE2C125A&sc=G21IZ5T53226) | stock_reference_missing |
+| [6th edition (the last in the authors lifetime) of sermons by a rabble-rousing preacher of 15th-century Italy in richly blind-tooled Bavarian pigskin (ca. 1500), the 5th known binding by this workshop](https://www.forumrarebooks.com/item/caracciolo_roberto__sermones_per_adventu_m_domini_cu_m_multis_aliis_inclusis_sermocionanti.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Very rare and beautiful, with wide margins, incunable copy of one of the earliest Dutch editions of De ludo scachorum printed in 1479 by Geraert Leeu in Gouda](https://www.forumrarebooks.com/item/_cessolis_jacobus_de_and_franco_translator___drop_title_a1v_boeck_dat_men_hiet_dat_scaecspel_incipit.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Promissory note for Venetian customs taxes in Damascus in 1488](https://www.forumrarebooks.com/item/_damascus_venetian_taxes___promissory_note_for_venetian_customs_taxes_on_goods_from_damascus_venice_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Incunable edition of an influential second century description of the antique world, including early mentions of China and Arabia](https://www.forumrarebooks.com/item/dionysius_periegetes___incipit_de_situ_orbis_habitabilis_colophon_venice_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [1486 edition of the most influential work about Mediaeval liturgy in contemporary blind-tooled pigskin for Georg Waser, a patron of the Scheyern Abbey](https://www.forumrarebooks.com/item/durand_guillaume_guillelmus_durandus_or_duranti__rationale_divinorum_officiorum_strasbourg_johann_pr_uuml_ss_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Satire in exile: Filelfo’s politically charged Satyrae](https://www.forumrarebooks.com/item/filelfo_francesco__satyrarum_hecatostichon_prima_decas_colophon_milan_christophorus.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [All the world is a chessboard: the first mention of chess in a printed work](https://www.forumrarebooks.com/item/gallensis_johannes_john_of_wales__co_m_muniloquium_sive_su_m_ma_collationu_m_colophon_strasbourg_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [The early medieval papacy in nearly 700 letters](https://www.forumrarebooks.com/item/gregorius_i_pope_gregory_i__epistolae_augsburg_g_uuml_nther_zainer_1474_76_folio_with.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Early edition of a bestseller of the incunable period, throwing light on the popular understanding of the Epistles and Gospels](https://www.forumrarebooks.com/item/_herolt_johannes_edited_by_guillermus_parisiensis__postilla_super_epistolas_et_evangelia_cologne_ulrich_zell_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [A medieval bestseller in print](https://www.forumrarebooks.com/item/hieronymus_eusebius_sophronius_saint_jerome__vitae_sanctorum_patrum_sive_vitas_patrum_colophon_venice_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Saint Augustine's biblical commentaries in a fine Louvain Spes panel binding](https://www.forumrarebooks.com/item/gast_johann_and_saint_augustine__d_aurelii_augustini_commentariorum_ex_omnibus_eiusdem_lucubrationibus.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Honouring Duke Theodosius II, who fought in the Battle of Alcacér Quibir](https://www.forumrarebooks.com/item/guerreiro_bartolomeo__sermam_que_fez_o_r_p_bertolameu_guerreiro_da_companhia_de_iesu_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [The best Syriac New Testament, with the Lexicon and extensive notes made to accompany it](https://www.forumrarebooks.com/item/_bible_new_testament_syriac_gutbier_aegidius__novum_testamentum_syriac_egrave_hamburg_aegidius_gutbier_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [One of the most beautifully illustrated editions of the Leuven Vulgate](https://www.forumrarebooks.com/item/_henten_johannes_editor_and_jost_amman_illustrator__sacra_biblia_ad_vetustissima_exemplaria_castigata_frankfurt_am.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [A very rare critical edition of an almost unknown Samaritan Pentateuch manuscript](https://www.forumrarebooks.com/item/hwiid_andreas_christian__specimen_ineditae_versionis_arabico_samaritanae_pentateuchi_e.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [ca. 1493/97 Cologne edition of The art of dying, with a woodcut of Gregory the Great teaching in a classroom](https://www.forumrarebooks.com/item/_incunable_cologne_edition_of_the_ars_moriendi__speculu_m_artis_bene_morie_n_di_ars_moriendi_cologne_heinrich.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [One of the last Carolingian codices before 850 in private hands](https://www.forumrarebooks.com/item/jerome_hieronymus_saint__explanationum_in_esaiam_prophetam_libri_ix_xvi_southwestern_germany_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |

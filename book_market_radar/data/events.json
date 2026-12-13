@@ -3811,5 +3811,286 @@
       "price_type": "asking",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/dionysius_carthusiensis_denys_van_rijkel__vita_sacerdotum_colophon_antwerp_willem_vorsterman_may_1532_.html?c=KCRG291IIT91&sc=KCRG36P9OEHF",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "4950",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/gregory_saint_of_nazianzus_and_petrus_mosellanus_translator__de_theologia_libri_quinque_nuper_egrave_graeco_sermone_in.html?c=0953FE2C125A",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/caesarea_basil_of_saint_basil_attributed_and_desiderius_erasmus_translator__opus_argutum_ac_pium_de_spiritu_sancto_ad_amphilochium_paris_.html?c=KCRG291IIT91&sc=KCRG36P9OEHF",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "3500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/nider_johannes__preceptorium_divine_legis_preceded_by_prologus_in_expositionem.html?c=KCRG291IIT91&sc=KCRG36P9OEHF",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "35000",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/braun_konrad_and_johannes_cochlaeus_editor__de_seditionibus_libri_sex_rationibus_et_exemplis_ex_omni_doctrinarum.html?c=0953FE2C125A&sc=G21IZ5T53226",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/caracciolo_roberto__sermones_per_adventu_m_domini_cu_m_multis_aliis_inclusis_sermocionanti.html?c=KCRG291IIT91&sc=KCRG29QJ1311",
+    "at": "2026-12-13T14:23:56.524946+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_cessolis_jacobus_de_and_franco_translator___drop_title_a1v_boeck_dat_men_hiet_dat_scaecspel_incipit.html?c=KCRG291IIT91&sc=KCRG29QJ1311",
+    "at": "2026-12-13T14:23:56.525047+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_damascus_venetian_taxes___promissory_note_for_venetian_customs_taxes_on_goods_from_damascus_venice_.html?c=KCRG291IIT91&sc=KCRG29QJ1311",
+    "at": "2026-12-13T14:23:56.525130+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/dionysius_periegetes___incipit_de_situ_orbis_habitabilis_colophon_venice_.html?c=KCRG291IIT91&sc=KCRG29QJ1311",
+    "at": "2026-12-13T14:23:56.525212+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/durand_guillaume_guillelmus_durandus_or_duranti__rationale_divinorum_officiorum_strasbourg_johann_pr_uuml_ss_.html?c=KCRG291IIT91&sc=KCRG29QJ1311",
+    "at": "2026-12-13T14:23:56.525296+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/filelfo_francesco__satyrarum_hecatostichon_prima_decas_colophon_milan_christophorus.html?c=KCRG291IIT91&sc=KCRG29QJ1311",
+    "at": "2026-12-13T14:23:56.525391+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/gallensis_johannes_john_of_wales__co_m_muniloquium_sive_su_m_ma_collationu_m_colophon_strasbourg_.html?c=KCRG291IIT91&sc=KCRG29QJ1311",
+    "at": "2026-12-13T14:23:56.525482+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/gregorius_i_pope_gregory_i__epistolae_augsburg_g_uuml_nther_zainer_1474_76_folio_with.html?c=KCRG291IIT91&sc=KCRG29QJ1311",
+    "at": "2026-12-13T14:23:56.525573+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_herolt_johannes_edited_by_guillermus_parisiensis__postilla_super_epistolas_et_evangelia_cologne_ulrich_zell_.html?c=KCRG291IIT91&sc=KCRG29QJ1311",
+    "at": "2026-12-13T14:23:56.525666+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/hieronymus_eusebius_sophronius_saint_jerome__vitae_sanctorum_patrum_sive_vitas_patrum_colophon_venice_.html?c=KCRG291IIT91&sc=KCRG29QJ1311",
+    "at": "2026-12-13T14:23:56.525762+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/gast_johann_and_saint_augustine__d_aurelii_augustini_commentariorum_ex_omnibus_eiusdem_lucubrationibus.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T14:24:00.831707+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/guerreiro_bartolomeo__sermam_que_fez_o_r_p_bertolameu_guerreiro_da_companhia_de_iesu_.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T14:24:00.831824+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_bible_new_testament_syriac_gutbier_aegidius__novum_testamentum_syriac_egrave_hamburg_aegidius_gutbier_.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T14:24:00.831924+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_henten_johannes_editor_and_jost_amman_illustrator__sacra_biblia_ad_vetustissima_exemplaria_castigata_frankfurt_am.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T14:24:00.832025+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/hwiid_andreas_christian__specimen_ineditae_versionis_arabico_samaritanae_pentateuchi_e.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T14:24:00.832321+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_incunable_cologne_edition_of_the_ars_moriendi__speculu_m_artis_bene_morie_n_di_ars_moriendi_cologne_heinrich.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T14:24:00.832429+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/jerome_hieronymus_saint__explanationum_in_esaiam_prophetam_libri_ix_xvi_southwestern_germany_.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T14:24:00.832535+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/braun_konrad_and_johannes_cochlaeus_editor__de_seditionibus_libri_sex_rationibus_et_exemplis_ex_omni_doctrinarum.html?c=0953FE2C125A&sc=G21IZ5T53226",
+    "at": "2026-12-13T14:24:19.494856+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    },
+    "after": {
+      "price": "2000",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

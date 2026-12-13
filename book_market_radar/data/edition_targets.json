@@ -1,8 +1,8 @@
 {
-  "reference_targets": 76,
-  "work_groups": 37,
+  "reference_targets": 77,
+  "work_groups": 38,
   "orders": {
-    "Benediktiinid": 7,
+    "Benediktiinid": 8,
     "Dominiiklased": 23,
     "Frantsiskaanid": 6,
     "Birgitiinid": 8,
@@ -46,7 +46,25 @@
       "verification": "reference_metadata_only",
       "offer_candidates": [],
       "history_candidates": [],
-      "external_observations": []
+      "external_observations": [
+        {
+          "house": "Swann Galleries",
+          "sale": "2018-10-16",
+          "lot": "78",
+          "date": "2018-10-16",
+          "edition_id": "benedict-venice-1489-90",
+          "year": 1490,
+          "price": "7500",
+          "currency": "USD",
+          "price_basis": "includes_buyer_premium",
+          "status": "sold",
+          "scope": "two_works_bound_together",
+          "match_level": "imprint_and_year_reported",
+          "evidence": "auction_house_lot",
+          "url": "https://www.swanngalleries.com/auction-lot/incunabula-benedictus-saint.-regula.-1489-90-g_5C9423B9D3",
+          "note": "Rule dated 21 January 1489/90, bound with Gregory's Dialogorum, dated 17 February 1490. Price covers both works; not a standalone Rule price."
+        }
+      ]
     },
     {
       "id": "benedict-milan-1490-95",
@@ -2048,13 +2066,51 @@
           "note": "Processional Paris 1707 bound with Holy Week office Paris 1711; title-page and upper-margin defects reported. Price is for both."
         }
       ]
+    },
+    {
+      "id": "osb-antiphonale-toul-1625",
+      "order": "Benediktiinid",
+      "work": "benedictine-antiphonale",
+      "title": "Antiphonale diurnum dispositum iuxta breviarium monasticum",
+      "years": [
+        1625
+      ],
+      "place": "Toul",
+      "printer": "S. Belgrand",
+      "source_urls": [
+        "https://www.kettererkunst.com/result.php?limit_von_details=34582&objsei=1&shw=1"
+      ],
+      "catalogue_refs": [],
+      "notes": "Monastic antiphonal for Benedictine rule; auction-house metadata.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": [
+        {
+          "house": "Ketterer Kunst",
+          "sale": "516",
+          "lot": "118",
+          "date": "2021-05-31",
+          "edition_id": "osb-antiphonale-toul-1625",
+          "year": 1625,
+          "price": "2000",
+          "currency": "EUR",
+          "price_basis": "includes_buyer_premium",
+          "status": "sold",
+          "scope": "one_volume_reported",
+          "match_level": "imprint_and_year_reported",
+          "evidence": "auction_house_lot",
+          "url": "https://www.kettererkunst.com/result.php?limit_von_details=34582&objsei=1&shw=1",
+          "note": "Monastic antiphonal; buyer surcharge included; 16 leaves of manuscript additions."
+        }
+      ]
     }
   ],
   "warning": "Pealkiri ja trükiaasta annavad üksnes kandidaadi, mitte kinnitatud väljaande. Sama aasta kirjed võivad tähistada erinevaid trükke või eksemplare. Puuduvad leiud ei tõenda haruldust. Ei võrrelda kontrollimata eksemplare hinnanguna.",
-  "external_observations": 12,
-  "external_sold_observations": 11,
-  "external_targets_with_sales": 5,
-  "external_targets_with_imprint_reported_sales": 4,
+  "external_observations": 14,
+  "external_sold_observations": 13,
+  "external_targets_with_sales": 7,
+  "external_targets_with_imprint_reported_sales": 6,
   "external_note": "Separate manually checked external observations; original currencies, fee bases and lot scope retained. No pooling into Catawiki totals or price estimates.",
   "source_attributions": [
     "Data retrieved from USUARIUM: A Digital Library and Database for the Study of Latin Liturgical History in the Middle Ages and Early Modern Period (http://usuarium.elte.hu) built by Miklós István Földváry et al. at Eötvös Loránd University (Budapest, Hungary), Research Group of Liturgical History—from 2015 onwards."
