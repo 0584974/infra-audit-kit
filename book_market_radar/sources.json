@@ -140,7 +140,7 @@
       "mode": "pilot_direct_category_and_items",
       "priority": 1,
       "discovered_via": "https://ilab.org/page/affiliate-search-results?specialty=early-printing",
-      "verification": "public_catalogue_viewed_robots_and_collector_not_yet_verified",
+      "verification": "collector_category_and_one_item_parsed_2026-12-13",
       "policy_url": "https://www.forumrarebooks.com/terms.html",
       "adapter": "forum"
     },
@@ -242,12 +242,21 @@
       "id": "dealer-bernard-quaritch",
       "name": "Bernard Quaritch",
       "country": "GB",
-      "url": "http://www.quaritch.com",
+      "url": "https://www.quaritch.com/",
       "type": "dealer",
-      "mode": "search_radar_only",
+      "mode": "manual_reference_only",
       "priority": 1,
       "discovered_via": "https://ilab.org/page/affiliate-search-results/p2?specialty=early-printing",
-      "verification": "directory_listed_site_not_tested"
+      "verification": "directory_listed_site_not_tested",
+      "policy_url": "https://www.quaritch.com/terms-and-conditions/",
+      "policy_checked": "2026-12-13",
+      "policy_note": "Website materials use subject to permission; automation authorization unclear. Keep factual individual references only; no HTTP collector.",
+      "catalogue_candidates": [
+        {
+          "url": "https://www.quaritch.com/departments/continental/theology/",
+          "status": "web_catalogue_viewed"
+        }
+      ]
     },
     {
       "id": "dealer-bryars-and-bryars",
@@ -977,12 +986,23 @@
       "id": "sokol",
       "name": "Sokol Books",
       "country": "GB",
-      "url": "http://www.sokol.co.uk",
+      "url": "https://www.sokol.co.uk/",
       "type": "dealer",
-      "mode": "search_radar_only",
+      "mode": "manual_reference_only",
       "priority": 1,
       "discovered_via": "https://ilab.org/page/affiliate-search-results/p8?specialty=early-printing",
-      "verification": "directory_listed_site_not_tested"
+      "verification": "directory_listed_site_not_tested",
+      "policy_url": "https://www.sokol.co.uk/policies/terms-of-service",
+      "policy_checked": "2026-12-13",
+      "policy_note": "Sections 13–14 restrict automated extraction and agent access; no unattended collector without explicit authorization.",
+      "catalogue_candidates": [
+        {
+          "url": "https://www.sokol.co.uk/collections/religion"
+        },
+        {
+          "url": "https://www.sokol.co.uk/collections/philosophy-theology"
+        }
+      ]
     },
     {
       "id": "stephen-butler",
@@ -1072,6 +1092,27 @@
       "topic": "liturgia",
       "adapter": "forum",
       "pilot": true
+    },
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/search/results?ageFilter=ALL&author=&century=SEVENTEENTH&currentFairFilter=false&description=&resultsPerPage=25&sorting=AUTHOR_AZ&title=&topic=101129957",
+      "topic": "liturgia 17. saj",
+      "verification": "observed_filter_link_direct_access_unverified",
+      "priority_discovery": true
+    },
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/search/results?ageFilter=ALL&author=&century=EITHEENTH&currentFairFilter=false&description=&resultsPerPage=25&sorting=AUTHOR_AZ&title=&topic=101129957",
+      "topic": "liturgia 18. saj",
+      "verification": "observed_filter_link_direct_access_unverified",
+      "priority_discovery": true
+    },
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/search/results?ageFilter=ALL&author=&century=SEVENTEENTH&currentFairFilter=false&description=&resultsPerPage=25&sorting=AUTHOR_AZ&title=&topic=101127386",
+      "topic": "benediktiinid 17. saj",
+      "verification": "observed_filter_link_direct_access_unverified",
+      "priority_discovery": true
     }
   ],
   "note": "Directory-listed URLs are candidates, not checked endpoints. Direct HTTP access only after site policy/robots review. Search radar mode does not imply actual search coverage.",
