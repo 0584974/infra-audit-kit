@@ -1608,6 +1608,252 @@
       "catalogue_refs": [],
       "notes": "Monastic antiphonal for Benedictine rule; auction-house metadata.",
       "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-missal-1497",
+      "order": "Dominiiklased",
+      "work": "dominican-missal",
+      "title": "Missale secundum ordinem fratrum predicatorum",
+      "years": [
+        1497
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/4730/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "4730"
+        }
+      ],
+      "notes": "Ossolineum XV.257",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-missal-1687",
+      "order": "Dominiiklased",
+      "work": "dominican-missal",
+      "title": "Missale sacri Ordinis Praedicatorum",
+      "years": [
+        1687
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/7100/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "7100"
+        }
+      ],
+      "notes": "BM Lyon SJ L 013/11; later additions in described copy",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-missal-1726",
+      "order": "Dominiiklased",
+      "work": "dominican-missal",
+      "title": "Missale sacri Ordinis Praedicatorum",
+      "years": [
+        1726
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/8322/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "8322"
+        }
+      ],
+      "notes": "BM Lyon",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-missal-armenian-1728",
+      "order": "Dominiiklased",
+      "work": "dominican-missal",
+      "title": "Missale sacri Ordinis Praedicatorum (Armenian translation)",
+      "years": [
+        1728
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/8323/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "8323"
+        }
+      ],
+      "notes": "Armenian translation; not Latin edition",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-processional-1519",
+      "order": "Dominiiklased",
+      "work": "dominican-processional",
+      "title": "Processionarium secundum morem almi ordinis predicatorum",
+      "years": [
+        1519
+      ],
+      "place": "Seville",
+      "printer": "Jacobus Cromberger",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/8963/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "8963"
+        }
+      ],
+      "notes": "BNE R/35353; HPB SpMaBN.01.a5789011",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-processional-1736",
+      "order": "Dominiiklased",
+      "work": "dominican-processional",
+      "title": "Processionarium sacri Ordinis Praedicatorum",
+      "years": [
+        1736
+      ],
+      "place": "Rome",
+      "printer": "Hieronymus Maynard",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/9007/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "9007"
+        }
+      ],
+      "notes": "StaBi Regensburg 999/Liturg.216; BVB BV013584965",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocart-missal-1603",
+      "order": "Kartuuslased",
+      "work": "carthusian-missal",
+      "title": "Missale Carthusiani Ordinis",
+      "years": [
+        1603
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/8356/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "8356"
+        }
+      ],
+      "notes": "Digital copy referenced",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocart-missal-1627",
+      "order": "Kartuuslased",
+      "work": "carthusian-missal",
+      "title": "Missale Carthusiani Ordinis",
+      "years": [
+        1627
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/8357/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "8357"
+        }
+      ],
+      "notes": "Digital copy referenced",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocist-missal-1519",
+      "order": "Tsistertslased",
+      "work": "cistercian-missal",
+      "title": "Missale consummatissimum secundum usum ac ritum sacratissimi ordinis Cisterciensis",
+      "years": [
+        1519
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/4891/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "4891"
+        }
+      ],
+      "notes": "StaBi Berlin 2° Dq 6937",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocist-missal-1516",
+      "order": "Tsistertslased",
+      "work": "cistercian-missal",
+      "title": "Missale ad usum Cisterciensis ordinis",
+      "years": [
+        1516
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/5099/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "5099"
+        },
+        {
+          "scheme": "USTC",
+          "id": "144612"
+        }
+      ],
+      "notes": "UB Gent BIB.TH.000813; USTC 144612",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocarm-missal-1621",
+      "order": "Karmeliidid",
+      "work": "carmelite-missal",
+      "title": "Missale Fratrum Carmelitarum",
+      "years": [
+        1621
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/8358/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "8358"
+        }
+      ],
+      "notes": "Digital copy referenced",
+      "verification": "reference_metadata_only"
     }
   ],
   "source_attributions": [
