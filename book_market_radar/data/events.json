@@ -4092,5 +4092,99 @@
       "price_type": "asking",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://www.abebooks.com/Processionale-Cisterciense-Authoritate-Reverendissimi-Abbatis-Cisterciensis/30647822384/bd",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "162.26",
+      "currency": "USD",
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    }
+  },
+  {
+    "url": "https://www.buchfreund.de/de/d/p/87577356/antiphonale-diurnum-dispositum-iuxta-breviarium",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "900",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    }
+  },
+  {
+    "url": "https://www.abebooks.com/signed/Repertorium-statutorum-ordinis-cartusiensis-ordinem-alphabeti/32399561404/bd",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "9538.69",
+      "currency": "USD",
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    }
+  },
+  {
+    "url": "https://antiquechapters.com/books/eglise-catholique-pape-pie-v-et-clement-viii-urbain-viii-missale-romanum-ex-typo",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "not_listed_as_in_stock"
+    }
+  },
+  {
+    "url": "https://antiquechapters.com/books/theologie-xviie-constantin-de-barbancon-secrets-sentiers-de-l-amour-divin-1634",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "499.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/gregory_saint_of_nazianzus_and_petrus_mosellanus_translator__de_theologia_libri_quinque_nuper_egrave_graeco_sermone_in.html?c=0953FE2C125A",
+    "at": "2026-12-13T14:26:40.210821+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    },
+    "after": {
+      "price": "3500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://antiquechapters.com/books/eglise-catholique-pape-pie-v-et-clement-viii-urbain-viii-missale-romanum-ex-typo",
+    "at": "2026-12-13T14:26:52.013253+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "not_listed_as_in_stock"
+    },
+    "after": {
+      "price": "399.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "not_listed_as_in_stock"
+    }
   }
 ]

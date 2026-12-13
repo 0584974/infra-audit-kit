@@ -2,7 +2,7 @@
 
 Pealkiri ja trükiaasta annavad üksnes kandidaadi, mitte kinnitatud väljaande. Sama aasta kirjed võivad tähistada erinevaid trükke või eksemplare. Puuduvad leiud ei tõenda haruldust. Ei võrrelda kontrollimata eksemplare hinnanguna.
 
-Sihte: 77; teoserühmi: 38; aktiivse pakkumise kandidaadiga: 0; ajaloolise müügi kandidaadiga: 0.
+Sihte: 77; teoserühmi: 38; aktiivse pakkumise kandidaadiga: 1; ajaloolise müügi kandidaadiga: 0.
 
 | Ordu | Väljaanne | Aasta(d) | Trükikoht | Pakkumised | Ajaloolised |
 |---|---|---|---|---:|---:|
@@ -32,7 +32,7 @@ Sihte: 77; teoserühmi: 38; aktiivse pakkumise kandidaadiga: 0; ajaloolise müü
 | Premonstratensid | [Missale Praemonstratense](https://usuarium.elte.hu/indexlabel/174/view) | 1530 | — | 0 | 0 |
 | Premonstratensid | [Missale Praemonstratense](https://usuarium.elte.hu/indexlabel/174/view) | 1578 | — | 0 | 0 |
 | Premonstratensid | [Breviarium Praemonstratense](https://usuarium.elte.hu/indexlabel/174/view) | 1490 | — | 0 | 0 |
-| Kartuuslased | [Statuta ordinis cartusiensis a domno Guigone priore Cartusie edita](https://www.ustc.ac.uk/editions/694589) | 1510 | Basel | 0 | 0 |
+| Kartuuslased | [Statuta ordinis cartusiensis a domno Guigone priore Cartusie edita](https://www.ustc.ac.uk/editions/694589) | 1510 | Basel | 1 | 0 |
 | Augustiinlased (eremiidid) | [Regula beati Augustini ... Constitutiones fratrum heremitarum sancti Augustini](https://catalogue.bnf.fr/ark:/12148/cb42069062q) | 1508 | Venice | 0 | 0 |
 | Augustiinlased (eremiidid) | [Constitutiones ordinis fratrum eremitarum sancti Augustini](https://books.google.com/books?id=b-hWhNEQzUwC) | 1581 | Rome | 0 | 0 |
 | Karmeliidid | [Missale secundum ordinem Fratrum Carmelitarum](https://usuarium.elte.hu/book/409/view) | 1490 | Brescia | 0 | 0 |
@@ -83,6 +83,9 @@ Sihte: 77; teoserühmi: 38; aktiivse pakkumise kandidaadiga: 0; ajaloolise müü
 | Dominiiklased | [Processionarium secundum usum Fratrum Praedicatorum](https://usuarium.elte.hu/book/8973/view) | 1569 | Salamanca | 0 | 0 |
 | Dominiiklased | [Processionale Sacri Ordinis Fratrum Praedicatorum](https://www.lotsearch.net/lot/processionale-sacri-ordonis-ff-praedicatorum-jussur-p-f-antonini-29568148) | 1707 | Paris | 0 | 0 |
 | Benediktiinid | [Antiphonale diurnum dispositum iuxta breviarium monasticum](https://www.kettererkunst.com/result.php?limit_von_details=34582&objsei=1&shw=1) | 1625 | Toul | 0 | 0 |
+
+## ocart-statuta-1510
+- [Repertorium statutorum ordinis cartusiensis; Statuta antiqua, nova, Tertia compilatio, Statuta a domno Guigone, Repertorium privilegiorum](https://www.abebooks.com/signed/Repertorium-statutorum-ordinis-cartusiensis-ordinem-alphabeti/32399561404/bd) — 9538.69 USD, indexed_unverified; asking.
 
 ## Välised ajaloolised müügivaatlused
 

@@ -19,7 +19,7 @@
     "Hieronymiidid": 1,
     "Trinitaarid": 1
   },
-  "targets_with_offer_candidate": 0,
+  "targets_with_offer_candidate": 1,
   "targets_with_sale_candidate": 0,
   "entries": [
     {
@@ -618,7 +618,18 @@
       ],
       "notes": "USTC imprint also names Freiburg Kartause.",
       "verification": "reference_metadata_only",
-      "offer_candidates": [],
+      "offer_candidates": [
+        {
+          "title": "Repertorium statutorum ordinis cartusiensis; Statuta antiqua, nova, Tertia compilatio, Statuta a domno Guigone, Repertorium privilegiorum",
+          "year": 1510,
+          "url": "https://www.abebooks.com/signed/Repertorium-statutorum-ordinis-cartusiensis-ordinem-alphabeti/32399561404/bd",
+          "status": "indexed_unverified",
+          "price": "9538.69",
+          "currency": "USD",
+          "price_type": "asking",
+          "last_observed": "2026-12-13"
+        }
+      ],
       "history_candidates": [],
       "external_observations": [
         {

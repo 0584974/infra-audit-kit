@@ -2,8 +2,7 @@
   "sources": 100,
   "statuses": {
     "search_coverage_unmeasured": 94,
-    "partial_success": 2,
-    "not_checked_this_run": 1,
+    "partial_success": 3,
     "separate_workflow": 1,
     "manual_only_policy": 2
   },
@@ -212,7 +211,7 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0,
+      "registered_items": 2,
       "policy_url": null,
       "policy_note": null
     },
@@ -239,13 +238,14 @@
       "country": null,
       "mode": "direct_category_and_known_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:26:08.443873+00:00",
-      "last_success": "2026-12-13T14:25:02.362446+00:00",
-      "checks_this_run": 30,
-      "successful_checks": 21,
+      "last_attempt": "2026-12-13T14:28:38.154097+00:00",
+      "last_success": "2026-12-13T14:27:32.072549+00:00",
+      "checks_this_run": 27,
+      "successful_checks": 17,
       "failure_counts": {
-        "request_error": 3,
-        "host_error_cooldown": 6
+        "request_error": 4,
+        "robots_unavailable_or_disallowed": 3,
+        "host_error_cooldown": 3
       },
       "registered_items": 127,
       "policy_url": null,
@@ -295,7 +295,7 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 1,
+      "registered_items": 2,
       "policy_url": null,
       "policy_note": null
     },
@@ -305,13 +305,15 @@
       "url": "https://antiquechapters.com/",
       "country": null,
       "mode": "known_items",
-      "status": "not_checked_this_run",
-      "last_attempt": "2026-12-13T14:06:16.167729+00:00",
-      "last_success": null,
-      "checks_this_run": 0,
-      "successful_checks": 0,
-      "failure_counts": {},
-      "registered_items": 1,
+      "status": "partial_success",
+      "last_attempt": "2026-12-13T14:27:16.907577+00:00",
+      "last_success": "2026-12-13T14:26:52.008354+00:00",
+      "checks_this_run": 3,
+      "successful_checks": 2,
+      "failure_counts": {
+        "http_502": 1
+      },
+      "registered_items": 3,
       "policy_url": null,
       "policy_note": null
     },
@@ -354,8 +356,8 @@
       "country": "NL",
       "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:24:25.799700+00:00",
-      "last_success": "2026-12-13T14:24:19.478215+00:00",
+      "last_attempt": "2026-12-13T14:26:46.611475+00:00",
+      "last_success": "2026-12-13T14:26:40.199771+00:00",
       "checks_this_run": 6,
       "successful_checks": 3,
       "failure_counts": {

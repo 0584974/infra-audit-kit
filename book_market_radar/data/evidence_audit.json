@@ -1,16 +1,16 @@
 {
   "as_of": "2026-12-13",
-  "observations": 174,
+  "observations": 179,
   "errors": [],
   "flag_counts": {
     "listing_heading_not_verified_author": 123,
-    "stock_reference_missing": 47,
-    "author_missing": 36,
-    "availability_unverified": 23,
+    "stock_reference_missing": 49,
+    "author_missing": 39,
+    "availability_unverified": 25,
     "seller_missing": 153,
     "publication_year_missing": 153,
     "candidate_year_unverified": 88,
-    "cached_metadata_review": 2,
+    "cached_metadata_review": 5,
     "metadata_from_other_listing": 2,
     "stock_claim_evidence_review": 4
   },
@@ -1469,8 +1469,7 @@
       "url": "https://www.forumrarebooks.com/item/gregory_saint_of_nazianzus_and_petrus_mosellanus_translator__de_theologia_libri_quinque_nuper_egrave_graeco_sermone_in.html?c=0953FE2C125A",
       "title": "Gregory of Nazianzus, De theologia libri quinque",
       "flags": [
-        "stock_reference_missing",
-        "availability_unverified"
+        "stock_reference_missing"
       ]
     },
     {
@@ -1682,6 +1681,47 @@
         "stock_reference_missing",
         "author_missing",
         "availability_unverified"
+      ]
+    },
+    {
+      "url": "https://www.abebooks.com/Processionale-Cisterciense-Authoritate-Reverendissimi-Abbatis-Cisterciensis/30647822384/bd",
+      "title": "Processionale Cisterciense",
+      "flags": [
+        "cached_metadata_review",
+        "author_missing",
+        "availability_unverified"
+      ]
+    },
+    {
+      "url": "https://www.buchfreund.de/de/d/p/87577356/antiphonale-diurnum-dispositum-iuxta-breviarium",
+      "title": "Antiphonale diurnum dispositum iuxta breviarium monasticum",
+      "flags": [
+        "cached_metadata_review",
+        "author_missing",
+        "availability_unverified"
+      ]
+    },
+    {
+      "url": "https://www.abebooks.com/signed/Repertorium-statutorum-ordinis-cartusiensis-ordinem-alphabeti/32399561404/bd",
+      "title": "Repertorium statutorum ordinis cartusiensis; Statuta antiqua, nova, Tertia compilatio, Statuta a domno Guigone, Repertorium privilegiorum",
+      "flags": [
+        "cached_metadata_review",
+        "availability_unverified"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/eglise-catholique-pape-pie-v-et-clement-viii-urbain-viii-missale-romanum-ex-typo",
+      "title": "Missale Romanum",
+      "flags": [
+        "stock_reference_missing",
+        "author_missing"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/theologie-xviie-constantin-de-barbancon-secrets-sentiers-de-l-amour-divin-1634",
+      "title": "Secrets sentiers de l’amour divin",
+      "flags": [
+        "stock_reference_missing"
       ]
     }
   ],
