@@ -12,6 +12,14 @@ UA="BookMarketResearch/1.0"
 def utc():return datetime.datetime.now(datetime.timezone.utc).isoformat()
 def load(p,default):return json.loads(p.read_text()) if p.exists() else default
 def save(p,v):p.write_text(json.dumps(v,ensure_ascii=False,indent=2)+"\n")
+def parse_money_token(raw):
+    """Recognize plain and explicitly grouped amounts; reject ambiguous punctuation."""
+    raw=raw.strip().replace("\u00a0"," ").replace("\u202f"," ")
+    if re.fullmatch(r"\d+(?:[.,]\d{2})?",raw):return Decimal(raw.replace(",","."))
+    if re.fullmatch(r"\d{1,3}(?:,\d{3})+(?:\.\d{2})?",raw):return Decimal(raw.replace(",",""))
+    if re.fullmatch(r"\d{1,3}(?:\.\d{3})+(?:,\d{2})?",raw):return Decimal(raw.replace(".","").replace(",","."))
+    if re.fullmatch(r"\d{1,3}(?: \d{3})+(?:[.,]\d{2})?",raw):return Decimal(raw.replace(" ","").replace(",","."))
+    return None
 def parse_lrb(html,url):
     soup=BeautifulSoup(html,"html.parser")
     h=soup.find("h1")
@@ -20,15 +28,15 @@ def parse_lrb(html,url):
     # Price must occur in the listing before the seller contact section.
     main=t.split("Bookseller's contact details")[0].split("Contact bookseller")[0]
     # Prefer the explicitly labelled native price, not a parenthesized FX estimate.
-    native=set(re.findall(r"\b(EUR|CHF|GBP|USD)\s*([0-9][0-9,]*\.\d{2})\b",main))
-    euros=set(re.findall(r"€\s*(\d+(?:[.,]\d{2})?)\b",main))
+    native=set(re.findall(r"\b(EUR|CHF|GBP|USD)\s*([0-9]+(?:[.,\u00a0\u202f ]\d+)*)(?![\d.,])",main))
+    euros=set(re.findall(r"€\s*([0-9]+(?:[.,\u00a0\u202f ]\d+)*)(?![\d.,])",main))
     if not re.search(r"Add to cart|Ajouter au panier",main,re.I):return None
     if len(native)==1:
-        currency,amount=next(iter(native));price=Decimal(amount.replace(",",""))
+        currency,amount=next(iter(native));price=parse_money_token(amount)
     elif not native and len(euros)==1:
-        currency="EUR";price=Decimal(next(iter(euros)).replace(",","."))
+        currency="EUR";price=parse_money_token(next(iter(euros)))
     else:return None
-    if not price.is_finite() or price<=0:return None
+    if price is None or not price.is_finite() or price<=0:return None
     return {"price":str(price),"currency":currency,"price_type":"asking","status":"listed_subject_to_prior_sale","evidence":"direct_http_listing",**lrb_metadata(soup,url)}
 def parse_dealer(html,url):
     s=BeautifulSoup(html,"html.parser")
@@ -88,9 +96,9 @@ def parse_forum(html,url):
     if not re.search(r"\bOrder\b",t,re.I) or not re.search(r"\bInquire\b",t,re.I):return None
     # Ignore cart zero and refuse ambiguous multiple positive prices.
     prices=set()
-    for raw in re.findall(r"€\s*([0-9][0-9,]*(?:\.\d{2})?)",t):
-        try:p=Decimal(raw.replace(",",""))
-        except Exception:continue
+    for raw in re.findall(r"€\s*([0-9]+(?:[.,\u00a0\u202f ]\d+)*)(?![\d.,])",t):
+        p=parse_money_token(raw)
+        if p is None:return None
         if p.is_finite() and p>0:prices.add(p)
     if len(prices)!=1:return None
     h=soup.find("h2") or soup.find("h1")
@@ -171,6 +179,12 @@ def main():
         meta=lrb_metadata(BeautifulSoup('<h1>Author</h1><a>PDF</a><p>Paris, Printer 1596 200pp.</p><p>Reference : ABC123</p>',"html.parser"),"https://www.livre-rare-book.com/book/1/ABC123")
         assert meta["year_candidate"]==1596 and meta["seller_ref"]=="ABC123"
         assert len(pick_items([{"url":"a"},{"url":"b","last_attempt":"2025-01-01"}],2))==2
+        assert parse_money_token("1.450,00")==Decimal("1450")
+        assert parse_money_token("1,50")==Decimal("1.50")
+        assert parse_money_token("1,4,50") is None
+        assert parse_money_token("1 450,00")==Decimal("1450")
+        assert parse_lrb("<h1>Author</h1><p>€1.450,00</p><p>Add to cart</p>","")["price"]=="1450.00"
+        assert parse_forum("<p>€ 1,50 Order Inquire</p>","")["price"]=="1.50"
         print("Market radar self-test passed");return
     config=load(ROOT/"sources.json",{});seeds=load(ROOT/"seeds.json",[])
     out=ROOT/"data";out.mkdir(exist_ok=True)
