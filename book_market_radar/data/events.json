@@ -4186,5 +4186,39 @@
       "price_type": "asking",
       "status": "not_listed_as_in_stock"
     }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_damascus_venetian_taxes___promissory_note_for_venetian_customs_taxes_on_goods_from_damascus_venice_.html?c=KCRG291IIT91&sc=KCRG29QJ1311",
+    "at": "2026-12-13T14:29:17.556636+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "7500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_henten_johannes_editor_and_jost_amman_illustrator__sacra_biblia_ad_vetustissima_exemplaria_castigata_frankfurt_am.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T14:29:19.655015+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "7500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

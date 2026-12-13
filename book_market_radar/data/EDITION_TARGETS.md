@@ -2,7 +2,7 @@
 
 Pealkiri ja trükiaasta annavad üksnes kandidaadi, mitte kinnitatud väljaande. Sama aasta kirjed võivad tähistada erinevaid trükke või eksemplare. Puuduvad leiud ei tõenda haruldust. Ei võrrelda kontrollimata eksemplare hinnanguna.
 
-Sihte: 77; teoserühmi: 38; aktiivse pakkumise kandidaadiga: 1; ajaloolise müügi kandidaadiga: 0.
+Sihte: 88; teoserühmi: 38; aktiivse pakkumise kandidaadiga: 1; ajaloolise müügi kandidaadiga: 0.
 
 | Ordu | Väljaanne | Aasta(d) | Trükikoht | Pakkumised | Ajaloolised |
 |---|---|---|---|---:|---:|
@@ -83,6 +83,17 @@ Sihte: 77; teoserühmi: 38; aktiivse pakkumise kandidaadiga: 1; ajaloolise müü
 | Dominiiklased | [Processionarium secundum usum Fratrum Praedicatorum](https://usuarium.elte.hu/book/8973/view) | 1569 | Salamanca | 0 | 0 |
 | Dominiiklased | [Processionale Sacri Ordinis Fratrum Praedicatorum](https://www.lotsearch.net/lot/processionale-sacri-ordonis-ff-praedicatorum-jussur-p-f-antonini-29568148) | 1707 | Paris | 0 | 0 |
 | Benediktiinid | [Antiphonale diurnum dispositum iuxta breviarium monasticum](https://www.kettererkunst.com/result.php?limit_von_details=34582&objsei=1&shw=1) | 1625 | Toul | 0 | 0 |
+| Dominiiklased | [Missale secundum ordinem fratrum predicatorum](https://usuarium.elte.hu/book/4730/view) | 1497 | — | 0 | 0 |
+| Dominiiklased | [Missale sacri Ordinis Praedicatorum](https://usuarium.elte.hu/book/7100/view) | 1687 | — | 0 | 0 |
+| Dominiiklased | [Missale sacri Ordinis Praedicatorum](https://usuarium.elte.hu/book/8322/view) | 1726 | — | 0 | 0 |
+| Dominiiklased | [Missale sacri Ordinis Praedicatorum (Armenian translation)](https://usuarium.elte.hu/book/8323/view) | 1728 | — | 0 | 0 |
+| Dominiiklased | [Processionarium secundum morem almi ordinis predicatorum](https://usuarium.elte.hu/book/8963/view) | 1519 | Seville | 0 | 0 |
+| Dominiiklased | [Processionarium sacri Ordinis Praedicatorum](https://usuarium.elte.hu/book/9007/view) | 1736 | Rome | 0 | 0 |
+| Kartuuslased | [Missale Carthusiani Ordinis](https://usuarium.elte.hu/book/8356/view) | 1603 | — | 0 | 0 |
+| Kartuuslased | [Missale Carthusiani Ordinis](https://usuarium.elte.hu/book/8357/view) | 1627 | — | 0 | 0 |
+| Tsistertslased | [Missale consummatissimum secundum usum ac ritum sacratissimi ordinis Cisterciensis](https://usuarium.elte.hu/book/4891/view) | 1519 | — | 0 | 0 |
+| Tsistertslased | [Missale ad usum Cisterciensis ordinis](https://usuarium.elte.hu/book/5099/view) | 1516 | — | 0 | 0 |
+| Karmeliidid | [Missale Fratrum Carmelitarum](https://usuarium.elte.hu/book/8358/view) | 1621 | — | 0 | 0 |
 
 ## ocart-statuta-1510
 - [Repertorium statutorum ordinis cartusiensis; Statuta antiqua, nova, Tertia compilatio, Statuta a domno Guigone, Repertorium privilegiorum](https://www.abebooks.com/signed/Repertorium-statutorum-ordinis-cartusiensis-ordinem-alphabeti/32399561404/bd) — 9538.69 USD, indexed_unverified; asking.
