@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:18:12.589429+00:00",
+  "generated_at": "2026-12-13T14:22:47.607612+00:00",
   "metrics": [
     {
       "label": "Orduraamatute müügitulemused",
@@ -18,46 +18,47 @@
     },
     {
       "label": "Paberrahade ajaloolised vaatlused",
-      "value": 93,
+      "value": 104,
       "target": 500
     },
     {
       "label": "Raamatute tururegistri kirjed (sobivus veel kontrollimata)",
-      "value": 149,
+      "value": 152,
       "target": 500
     }
   ],
   "books": {
     "registered_sources": 100,
     "unmeasured_search_sources": 94,
-    "publication_year_recorded": 15,
-    "year_candidates": 87,
-    "priority_report_rows": 149,
+    "publication_year_recorded": 17,
+    "year_candidates": 88,
+    "priority_report_rows": 152,
     "edition_report_rows": 76,
     "historical_detail_rows": 2025,
-    "evidence_audit_rows": 149,
+    "evidence_audit_rows": 152,
     "evidence_audit_errors": 0
   },
   "banknotes": {
-    "history_report_rows": 90,
+    "history_report_rows": 93,
     "types": 62,
-    "collector_candidates": 48,
-    "catalogue_price_candidates": 26,
+    "collector_candidates": 77,
+    "catalogue_price_candidates": 54,
     "detail_price_candidates": 0,
     "collector_reconciliation": {
-      "no_positive_catalogue_evidence": 22,
-      "already_registered": 24,
+      "no_positive_catalogue_evidence": 23,
+      "needs_individual_lot_validation": 17,
+      "already_registered": 35,
       "possible_cross_archive_duplicate": 2
     },
-    "collector_last_check": "2026-12-13T13:48:57.096077+00:00",
-    "quality_audit_rows": 90,
+    "collector_last_check": "2026-12-13T14:20:36.676275+00:00",
+    "quality_audit_rows": 93,
     "quality_audit_errors": 0
   },
   "changes": {
     "baseline_exists": true,
     "baseline_created_this_run": false,
-    "new_events": 1,
-    "total_events": 1,
+    "new_events": 34,
+    "total_events": 35,
     "possible_book_duplicate_groups": 0
   },
   "warning": "Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded."

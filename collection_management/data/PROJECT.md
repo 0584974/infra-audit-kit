@@ -2,15 +2,15 @@
 
 Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded.
 
-Genereeritud: 2026-12-13T14:18:12.589429+00:00
+Genereeritud: 2026-12-13T14:22:47.607612+00:00
 
 | Näitaja | Praegu | Siht |
 |---|---:|---:|
 | Orduraamatute müügitulemused | 11 | 100 |
 | Raamatute väljaandesihtmärgid | 76 | 100 |
 | Automaatsed raamatuallikad vähemalt ühe õnnestunud kontrolliga | 2 | 10 |
-| Paberrahade ajaloolised vaatlused | 93 | 500 |
-| Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 149 | 500 |
+| Paberrahade ajaloolised vaatlused | 104 | 500 |
+| Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 152 | 500 |
 
 ## Raamatute andmekvaliteet
 
@@ -18,26 +18,26 @@ Genereeritud: 2026-12-13T14:18:12.589429+00:00
 |---|---|
 | registered_sources | 100 |
 | unmeasured_search_sources | 94 |
-| publication_year_recorded | 15 |
-| year_candidates | 87 |
-| priority_report_rows | 149 |
+| publication_year_recorded | 17 |
+| year_candidates | 88 |
+| priority_report_rows | 152 |
 | edition_report_rows | 76 |
 | historical_detail_rows | 2025 |
-| evidence_audit_rows | 149 |
+| evidence_audit_rows | 152 |
 | evidence_audit_errors | 0 |
 
 ## Paberrahade andmekvaliteet
 
 | Näitaja | Väärtus |
 |---|---|
-| history_report_rows | 90 |
+| history_report_rows | 93 |
 | types | 62 |
-| collector_candidates | 48 |
-| catalogue_price_candidates | 26 |
+| collector_candidates | 77 |
+| catalogue_price_candidates | 54 |
 | detail_price_candidates | 0 |
-| collector_reconciliation | {'no_positive_catalogue_evidence': 22, 'already_registered': 24, 'possible_cross_archive_duplicate': 2} |
-| collector_last_check | 2026-12-13T13:48:57.096077+00:00 |
-| quality_audit_rows | 90 |
+| collector_reconciliation | {'no_positive_catalogue_evidence': 23, 'needs_individual_lot_validation': 17, 'already_registered': 35, 'possible_cross_archive_duplicate': 2} |
+| collector_last_check | 2026-12-13T14:20:36.676275+00:00 |
+| quality_audit_rows | 93 |
 | quality_audit_errors | 0 |
 
 ## Turumuutused
@@ -46,8 +46,8 @@ Genereeritud: 2026-12-13T14:18:12.589429+00:00
 |---|---|
 | baseline_exists | True |
 | baseline_created_this_run | False |
-| new_events | 1 |
-| total_events | 1 |
+| new_events | 34 |
+| total_events | 35 |
 | possible_book_duplicate_groups | 0 |
 
 ## Kõikide radarite kvaliteet ja katvus
@@ -56,24 +56,24 @@ Olek pärineb salvestatud failidest. Edukas päring ei tõenda müügikuulutuse 
 
 | Radar | Viimane vaatlus UTC | Edukad päringud / kõik | Registrikirjed | Ilmsed kõrvalised viited |
 |---|---|---:|---:|---:|
-| dokumendid | 2026-12-12T10:44:04+00:00 | 3/3 | 18 | 0 |
-| kinnisvara | 2026-12-13T00:30:16+00:00 | 6/6 | 62 | 28 |
-| kirikud | 2026-12-12T10:44:06+00:00 | 4/4 | 0 | 0 |
-| kloostrid | 2026-12-13T00:10:18+00:00 | 6/6 | 53 | 30 |
-| raamatud | 2026-12-13T01:04:54+00:00 | 9/9 | 97 | 0 |
-| riigioksjonid | 2026-12-13T00:20:49+00:00 | 5/5 | 111 | 0 |
+| dokumendid | 2026-12-13T14:18:15+00:00 | 3/3 | 18 | 0 |
+| kinnisvara | 2026-12-13T14:18:12+00:00 | 6/6 | 62 | 28 |
+| kirikud | 2026-12-13T14:18:13+00:00 | 4/4 | 0 | 0 |
+| kloostrid | 2026-12-13T14:18:14+00:00 | 6/6 | 53 | 30 |
+| raamatud | 2026-12-13T14:18:14+00:00 | 9/9 | 97 | 0 |
+| riigioksjonid | 2026-12-13T14:18:14+00:00 | 5/5 | 114 | 0 |
 
-Maaritsa: unverified; {'kanepi': 'blocked_antibot', 'maru': 'request_failed'}; 2026-12-12T00:26:30+00:00.
+Maaritsa: partial_verified; {'kanepi': 'blocked_antibot', 'maru': 'verified'}; 2026-12-13T14:18:28+00:00.
 
 ### Raamatute kontrollijärjekord
 
-Trükiaasta kinnitamata: 139/149. Esimesed 25 kirjet all; aastaarvu ei tuletata automaatselt.
+Trükiaasta kinnitamata: 140/152. Esimesed 25 kirjet all; aastaarvu ei tuletata automaatselt.
 
 | Teos | Allikas |
 |---|---|
 | [A Humanist Christmas: Rodolphus Agricola's oration on the nativity](https://www.forumrarebooks.com/item/agricola_rodolphus_and_caspar_volland_editor__longe_elegantissima_oratio_de_nativitate_christi_heydelbergae.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
-| [A Venetian incunable of one of Aquinas’ most substantial early works](https://www.forumrarebooks.com/item/aquinas_thomas__super_quarto_libro_sententiarum_petri_lombardi_colophon_venice_.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
 | [A landmark of 16th-century Northern Renaissance scholarship by one of the first and most important Dutch humanists](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
+| [Benedictus, Den regel van den Heyligen Vader Benedictus](https://www.livre-rare-book.com/book/31522965/120535) | livre-rare-book |
 | [Christianity and children's education intertwined: a very rare Italian ABC book](https://www.forumrarebooks.com/item/_abc_book__correttissima_santa_croce_per_facilissima_istruzzione_de_39_.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [Collected Humanist and other scholarly disputations, a sammelband of Agricola and Fugmann](https://www.forumrarebooks.com/item/agricola_rodolphus__de_inventione_dialectica_libri_omnes_et_integri_amp_recogniti_.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [Early Erasmus edition of Arnobius, bound in a contemporary Cologne armorial binding](https://www.forumrarebooks.com/item/arnobius_and_desiderius_erasmus_editor__arnobii_aphri_vetusti_pariter_ac_laudatissimi_scriptoris_in.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
@@ -84,6 +84,7 @@ Trükiaasta kinnitamata: 139/149. Esimesed 25 kirjet all; aastaarvu ei tuletata 
 | [Richly illustrated manuscript teaching religion to deaf-mutes](https://www.forumrarebooks.com/item/_assarotti_ottavio_giovanno_battista__dottrina_christiana_manuscript_in_italian_genoa_ca_1815_20_.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
 | [The legendary book of Abraham the Jew that allegedly taught Nicolas Flamel the art of alchemy](https://www.forumrarebooks.com/item/abraham_eleazar_rabbi_julius_gervasius_von_schwarzburg_attributed__uraltes_chymisches_werk_including_idem_donum_dei_samuelis.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [Two major Catholic polemics addressing Eucharistic and Christological controversies](https://www.forumrarebooks.com/item/algerus_and_desiderius_erasmus_editor__de_veritate_corporis_amp_sanguinis_d_ominici_in_eucharistia_.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
+| [Very rare and exceptionally fine engraved print-series depicting the "Life of Jesus"](https://www.forumrarebooks.com/item/allard_abraham__de_groote_herschepper_der_waereld_ofte_de_monarch_des_levens_.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [Well-produced gospel harmony illustrated by Urs Graf](https://www.forumrarebooks.com/item/agricola_daniel_and_urs_graf_illustrator__passio_domini_nostri_jesu_christi_s_ecundu_m_serie_m_q_ua_ttuor.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [‎ Livre d'église à l'usage des Laïques Contenant l'Office du matin et de l'après midi. Pour tous les dimanches et fêtes de l'année, selon le nouveau Bréviaire et Missel du Mans.‎](https://www.livre-rare-book.com/book/5472898/8320) | livre-rare-book |
 | [‎1884-1909 Vijf en twintigjarig bestaan van het klooster O. L. Vrouw Onbevlekt Ontvangen der Orde der Hervormde Cisterciënzers (Trappisten) te Tegelen (Nederland-Limburg)‎](https://www.livre-rare-book.com/book/30345129/R119242) | livre-rare-book |
@@ -95,7 +96,6 @@ Trükiaasta kinnitamata: 139/149. Esimesed 25 kirjet all; aastaarvu ei tuletata 
 | [‎Breviarium romanum ex decreto sacrosancti concilii tridentini restitutum...Pars hiemalis.‎](https://www.livre-rare-book.com/book/5473185/90356-C939) | livre-rare-book |
 | [‎Bréviaire tiré du romain, accomodé à l'usage des religieuses Ursulines... rare livre illustré.‎](https://www.livre-rare-book.com/book/5472275/27660) | livre-rare-book |
 | [‎Bulletin de la Bibliothèque nationale de France - N° 1 de 1981 Une affiche de Steinlen entre à la Bibliothèque Nationale - La restauration à la BN - La réforme bénédictine au XVIIème siècle en Franche-Comté - Flaubert et le monde des images - Bernard Villemot, peintre-affichiste - Henri Matisse, gravures et monotypes ( donation de Madame Jean Matisse ) - Nicolas Evreïnoff ( Moscou, 1879 - Paris, 1953 )‎](https://www.livre-rare-book.com/book/5472524/18174) | livre-rare-book |
-| [‎Bulletin de la Société d'Etudes Scientifiques de l'Aude Padern et ses mines (Docteur Courrent) - L'Atlantide et les Langues des riverains de l'Atlantique (H. Mesnard) - Les mesures audoises. 2me partie : Les mesures de volumes (R. Hyvert) - Etudes sur les phosphates Noirs des Pyrénées, de la Montagne-Noire et des Corbières (R. Esparseil) - Les noms de lieux gaulois de l'Aude (Jacques Lemoine) - Histoire abrégée de la Ville et de l'Abbaye Bénédictine de Caunes-Minervois (Paul Doumerg) - Peintres audois (Jean Girou)‎](https://www.livre-rare-book.com/book/5472524/71819) | livre-rare-book |
 
 ### Järgmised allikaadapterid ja otsingud
 
