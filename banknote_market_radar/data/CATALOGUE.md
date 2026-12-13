@@ -2,13 +2,13 @@
 
 Reference types only. Matches require catalogue number, denomination, currency, locality and allowed object class. Type-level evidence is not an authenticated variety. Cancelled notes, specimens and issued notes are distinct. Zero observations does not prove rarity. No ownership or availability inferred. No pooled prices across variants.
 
-Tüüpe: 62; vaatlusega tüüpe: 12; müügiga tüüpe: 11.
+Tüüpe: 62; vaatlusega tüüpe: 14; müügiga tüüpe: 13.
 
 | Rühm | Tüüpe | Vaatlusega | Müügiga |
 |---|---:|---:|---:|
 | crete | 2 | 2 | 2 |
-| epirus_thessaly | 9 | 1 | 1 |
-| ionian_bank | 17 | 3 | 2 |
+| epirus_thessaly | 9 | 2 | 2 |
+| ionian_bank | 17 | 4 | 3 |
 | emergency_1941 | 5 | 3 | 3 |
 | local_1944 | 19 | 2 | 2 |
 | german_occupation | 4 | 1 | 1 |
@@ -19,7 +19,7 @@ Tüüpe: 62; vaatlusega tüüpe: 12; müügiga tüüpe: 11.
 
 | Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
 |---|---|---|---|---:|---:|
-| [S153](https://en.numista.com/catalogue/greece-1.html) | Crete | 25 drachmai | 1901–1917 | 18 | 18 |
+| [S153](https://en.numista.com/catalogue/greece-1.html) | Crete | 25 drachmai | 1901–1917 | 21 | 21 |
 | | cancelled_note | raw VG | 2026-05-16/17 | [70 EUR](https://www.numisbids.com/sale/10623/lot/6643) | |
 | | cancelled_note | raw VF | 2026-05-16/17 | [75 EUR](https://www.numisbids.com/sale/10623/lot/6644) | |
 | | issued_note | PMG 15 | — | [1100 EUR](https://www.karamitsos.com/product/lot-06456-47/) | |
@@ -38,17 +38,23 @@ Tüüpe: 62; vaatlusega tüüpe: 12; müügiga tüüpe: 11.
 | | issued_note | raw F | 2024-06-08/09 | [35 EUR](https://www.karamitsos.com/el/product/lot-6498-2/) | |
 | | issued_note | raw F-VF | 2014-11-04 | [111.63 USD](https://currency.ha.com/itm/world-currency/greece-bank-of-crete-25-drachmai-1915-pick-s153/a/141444-81083.s) | |
 | | issued_note | raw F | 2014-11-04 | [66 USD](https://currency.ha.com/itm/world-currency/greece-bank-of-crete-25-drachmai-1915-pick-s153/a/141444-81084.s) | |
-| [S154](https://en.numista.com/catalogue/greece-1.html) | Crete | 100 drachmai | 1901–1917 | 4 | 4 |
+| | issued_note | raw XF | 2017-04-27 | [220 GBP](https://spink.com/lot/17013002630) | |
+| | issued_note | raw VF | 2017-04-27 | [100 GBP](https://spink.com/lot/17013002631) | |
+| | issued_note | raw VF | 2017-04-27 | [110 GBP](https://spink.com/lot/17013002632) | |
+| [S154](https://en.numista.com/catalogue/greece-1.html) | Crete | 100 drachmai | 1901–1917 | 6 | 6 |
 | | issued_note | PCGS 30 | — | [213 EUR](https://www.karamitsos.com/el/product/lot-06464/) | |
 | | issued_note | raw VF | 2023-12-09 | [260 EUR](https://www.karamitsos.com/el/product/lot-6425-2/) | |
 | | issued_note | PMG 35 | — | [250 EUR](https://www.karamitsos.com/product/lot-06459-49/) | |
 | | issued_note | raw XF | 2023-12-09 | [360 EUR](https://www.karamitsos.com/el/product/lot-6426-2/) | |
+| | issued_note | raw gVF | 2017-04-27 | [190 GBP](https://spink.com/lot/17013002635) | |
+| | issued_note | raw gVF | 2017-04-27 | [180 GBP](https://spink.com/lot/17013002636) | |
 
 ## epirus_thessaly
 
 | Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
 |---|---|---|---|---:|---:|
-| [S101](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 10 drachmai | 1882 | 0 | 0 |
+| [S101](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 10 drachmai | 1882 | 1 | 1 |
+| | issued_note | raw VG | 2017-04-27 | [2500 GBP](https://spink.com/lot/17013002601) | |
 | [S102](https://www.atsnotes.com/catalog/banknotes/greece.html) | Epirus and Thessaly | 25 drachmai | 1882 | 0 | 0 |
 | [S103](https://www.atsnotes.com/catalog/banknotes/greece.html) | Epirus and Thessaly | 100 drachmai | 1882 | 0 | 0 |
 | [S104](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Epirus and Thessaly | 1 drachmai | 1885 | 0 | 0 |
@@ -76,15 +82,17 @@ Tüüpe: 62; vaatlusega tüüpe: 12; müügiga tüüpe: 11.
 | [S149](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 25 drachmai | 1889–1898 | 1 | 0 |
 | | issued_note | PMG 12 Annotation | 2019-12-07 | [müümata](https://www.karamitsos.com/el/product/lot-08588-14/) | |
 | [S151](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 25 drachmai | 1900–1920 | 0 | 0 |
-| [S152](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 100 drachmai | 1903–1919 | 0 | 0 |
+| [S152](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 100 drachmai | 1903–1919 | 1 | 1 |
+| | issued_note | raw F | 2017-04-27 | [1600 GBP](https://spink.com/lot/17013002626) | |
 | [S124](https://spink.com/lot/25009000037) | Corfu | 2 kolonata | 1869 | 0 | 0 |
 | [S125](https://spink.com/lot/25009000038) | Corfu | 5 kolonata | 1868 | 0 | 0 |
 | [S147](https://www.karamitsos.com/el/product/lot-08587-16/) | Ionian Islands | 1 drachmai | Law 1885; second type ND 1887 | 3 | 3 |
 | | issued_note | PMG 63 Previously Mounted | 2019-12-07 | [400 EUR](https://www.karamitsos.com/el/product/lot-08586-15/) | |
 | | issued_note | PMG 35 EPQ | 2019-12-07 | [160 EUR](https://www.karamitsos.com/el/product/lot-08587-16/) | |
 | | issued_note | raw aVF | — | [180 GBP](https://spink.com/lot/13004507) | |
-| [S148](https://spink.com/lot/17013002623) | Ionian Islands | 2 drachmai | 1885 | 1 | 1 |
-| | issued_note | raw VF / F | — | [250 GBP](https://spink.com/lot/17013002623) | |
+| [S148](https://spink.com/lot/17013002623) | Ionian Islands | 2 drachmai | 1885 | 2 | 2 |
+| | issued_note | raw VF / F | 2017-04-27 | [250 GBP](https://spink.com/lot/17013002623) | |
+| | issued_note | raw gEF | 2017-04-27 | [320 GBP](https://spink.com/lot/17013002624) | |
 
 ## emergency_1941
 

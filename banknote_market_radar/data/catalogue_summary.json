@@ -1,8 +1,8 @@
 {
   "types": 62,
-  "types_observed": 12,
-  "types_with_sale": 11,
-  "matched_observations": 40,
+  "types_observed": 14,
+  "types_with_sale": 13,
+  "matched_observations": 48,
   "unmatched_observations": [
     {
       "sale_id": "6970",
@@ -463,7 +463,7 @@
       "lot_quantity": 1,
       "source_type": "auction_house_direct",
       "checked_date": "2026-12-13",
-      "sale_period": null,
+      "sale_period": "2025-09-23",
       "auction_house": "Spink",
       "price_currency": "GBP",
       "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
@@ -478,7 +478,10 @@
       "price": 12500,
       "object_type": "specimen",
       "url": "https://spink.com/lot/25009000040",
-      "notes": "Zante, ND 1844–69; sale date unverified."
+      "notes": "Zante, ND 1844–69; sale date unverified.",
+      "sale_date_sources": [
+        "https://www.spink.com/auction/25009"
+      ]
     },
     {
       "issuer": "Ionian Bank",
@@ -493,7 +496,7 @@
       "lot_quantity": 1,
       "source_type": "auction_house_direct",
       "checked_date": "2026-12-13",
-      "sale_period": null,
+      "sale_period": "2025-09-23",
       "auction_house": "Spink",
       "price_currency": "GBP",
       "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
@@ -508,7 +511,10 @@
       "price": 7500,
       "object_type": "remainder",
       "url": "https://spink.com/lot/25009000037",
-      "notes": "Kerkyra; remainder with selvage."
+      "notes": "Kerkyra; remainder with selvage.",
+      "sale_date_sources": [
+        "https://www.spink.com/auction/25009"
+      ]
     },
     {
       "issuer": "Ionian Bank",
@@ -523,7 +529,7 @@
       "lot_quantity": 1,
       "source_type": "auction_house_direct",
       "checked_date": "2026-12-13",
-      "sale_period": null,
+      "sale_period": "2025-09-23",
       "auction_house": "Spink",
       "price_currency": "GBP",
       "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
@@ -538,7 +544,10 @@
       "price": 10500,
       "object_type": "remainder",
       "url": "https://spink.com/lot/25009000038",
-      "notes": "Kerkyra; remainder with selvage."
+      "notes": "Kerkyra; remainder with selvage.",
+      "sale_date_sources": [
+        "https://www.spink.com/auction/25009"
+      ]
     },
     {
       "issuer": "Ionian Bank",
@@ -553,7 +562,7 @@
       "lot_quantity": 1,
       "source_type": "auction_house_direct",
       "checked_date": "2026-12-13",
-      "sale_period": null,
+      "sale_period": "2017-04-27",
       "auction_house": "Spink",
       "price_currency": "GBP",
       "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
@@ -568,7 +577,14 @@
       "price": 1000,
       "object_type": "proof",
       "url": "https://spink.com/lot/17013002611",
-      "notes": "Undated; no branch. Do not equate exact type with Zante specimen."
+      "notes": "Undated; no branch. Do not equate exact type with Zante specimen.",
+      "sale_date_sources": [
+        "https://spink.com/media/press-releases?date=2017&page=2",
+        "https://spink.com/media/view?id=362",
+        "https://en.numista.com/catalogue/past_sales.php?id=247026"
+      ],
+      "tax_on_hammer_pct": 5,
+      "vat_on_buyer_premium_pct": 20
     },
     {
       "issuer": "Ionian Bank",
@@ -599,6 +615,81 @@
       "object_type": "proof",
       "url": "https://spink.com/lot/14009000718",
       "notes": "Undated; no branch. Do not equate exact type with Zante specimen. Possibly repeat appearance; identity unknown."
+    },
+    {
+      "sale_id": "17013",
+      "auction_house": "Spink",
+      "sale_period": "2017-04-27",
+      "sale_date_sources": [
+        "https://spink.com/media/press-releases?date=2017&page=2",
+        "https://spink.com/media/view?id=362",
+        "https://en.numista.com/catalogue/past_sales.php?id=247026"
+      ],
+      "hellas": null,
+      "grading_company": "raw",
+      "quality": null,
+      "status": "sold",
+      "price_currency": "GBP",
+      "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
+      "starting_price": null,
+      "serial": "S542-00000",
+      "lot_quantity": 1,
+      "source_type": "auction_house_direct",
+      "checked_date": "2026-12-13",
+      "tax_on_hammer_pct": 5,
+      "vat_on_buyer_premium_pct": 20,
+      "currency": "drachmai",
+      "territory": "Ionian Islands",
+      "issuer": "Ionian Bank",
+      "lot_id": "2625",
+      "issue_date": "1885-12-21",
+      "year": 1885,
+      "denomination": 2,
+      "pick": "S148s",
+      "pick_base": "S148",
+      "grade": "UNC",
+      "price": 240,
+      "object_type": "specimen",
+      "notes": "Perforated SPECIMEN.",
+      "url": "https://spink.com/lot/17013002625"
+    },
+    {
+      "sale_id": "17013",
+      "auction_house": "Spink",
+      "sale_period": "2017-04-27",
+      "sale_date_sources": [
+        "https://spink.com/media/press-releases?date=2017&page=2",
+        "https://spink.com/media/view?id=362",
+        "https://en.numista.com/catalogue/past_sales.php?id=247026"
+      ],
+      "hellas": null,
+      "grading_company": "raw",
+      "quality": null,
+      "status": "sold",
+      "price_currency": "GBP",
+      "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
+      "starting_price": null,
+      "serial": null,
+      "lot_quantity": 2,
+      "source_type": "auction_house_direct",
+      "checked_date": "2026-12-13",
+      "tax_on_hammer_pct": 5,
+      "vat_on_buyer_premium_pct": 20,
+      "currency": "drachmai",
+      "territory": "Crete",
+      "issuer": "Bank of Crete",
+      "lot_id": "2637",
+      "issue_date": null,
+      "year": 1916,
+      "denomination": 100,
+      "pick": "S154b",
+      "pick_base": "S154",
+      "grade": "VF",
+      "price": 90,
+      "serial_prefix": "A07",
+      "object_type": "note_fragments",
+      "notes": "Two halves, not an intact note. Pick for type only.",
+      "url": "https://spink.com/lot/17013002637"
     }
   ],
   "groups": [
@@ -1174,13 +1265,127 @@
               "checked_date": "2026-12-13",
               "source_type": "auction_house_direct",
               "notes": "Exact issue date not established from auction description."
+            },
+            {
+              "sale_id": "17013",
+              "auction_house": "Spink",
+              "sale_period": "2017-04-27",
+              "sale_date_sources": [
+                "https://spink.com/media/press-releases?date=2017&page=2",
+                "https://spink.com/media/view?id=362",
+                "https://en.numista.com/catalogue/past_sales.php?id=247026"
+              ],
+              "hellas": null,
+              "grading_company": "raw",
+              "quality": null,
+              "status": "sold",
+              "price_currency": "GBP",
+              "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
+              "starting_price": null,
+              "serial": null,
+              "lot_quantity": 1,
+              "source_type": "auction_house_direct",
+              "checked_date": "2026-12-13",
+              "tax_on_hammer_pct": 5,
+              "vat_on_buyer_premium_pct": 20,
+              "currency": "drachmai",
+              "territory": "Crete",
+              "issuer": "Bank of Crete",
+              "lot_id": "2630",
+              "issue_date": "1914-01-08",
+              "year": 1914,
+              "denomination": 25,
+              "pick": "S153",
+              "pick_base": "S153",
+              "grade": "XF",
+              "price": 220,
+              "serial_prefix": "A010",
+              "object_type": "issued_note",
+              "notes": "Only serial prefix given.",
+              "url": "https://spink.com/lot/17013002630"
+            },
+            {
+              "sale_id": "17013",
+              "auction_house": "Spink",
+              "sale_period": "2017-04-27",
+              "sale_date_sources": [
+                "https://spink.com/media/press-releases?date=2017&page=2",
+                "https://spink.com/media/view?id=362",
+                "https://en.numista.com/catalogue/past_sales.php?id=247026"
+              ],
+              "hellas": null,
+              "grading_company": "raw",
+              "quality": null,
+              "status": "sold",
+              "price_currency": "GBP",
+              "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
+              "starting_price": null,
+              "serial": null,
+              "lot_quantity": 1,
+              "source_type": "auction_house_direct",
+              "checked_date": "2026-12-13",
+              "tax_on_hammer_pct": 5,
+              "vat_on_buyer_premium_pct": 20,
+              "currency": "drachmai",
+              "territory": "Crete",
+              "issuer": "Bank of Crete",
+              "lot_id": "2631",
+              "issue_date": "1915-03-26",
+              "year": 1915,
+              "denomination": 25,
+              "pick": "S153",
+              "pick_base": "S153",
+              "grade": "VF",
+              "price": 100,
+              "serial_prefix": "A006",
+              "object_type": "issued_note",
+              "notes": "Only serial prefix given.",
+              "url": "https://spink.com/lot/17013002631"
+            },
+            {
+              "sale_id": "17013",
+              "auction_house": "Spink",
+              "sale_period": "2017-04-27",
+              "sale_date_sources": [
+                "https://spink.com/media/press-releases?date=2017&page=2",
+                "https://spink.com/media/view?id=362",
+                "https://en.numista.com/catalogue/past_sales.php?id=247026"
+              ],
+              "hellas": null,
+              "grading_company": "raw",
+              "quality": null,
+              "status": "sold",
+              "price_currency": "GBP",
+              "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
+              "starting_price": null,
+              "serial": null,
+              "lot_quantity": 1,
+              "source_type": "auction_house_direct",
+              "checked_date": "2026-12-13",
+              "tax_on_hammer_pct": 5,
+              "vat_on_buyer_premium_pct": 20,
+              "currency": "drachmai",
+              "territory": "Crete",
+              "issuer": "Bank of Crete",
+              "lot_id": "2632",
+              "issue_date": "1915-09-26",
+              "year": 1915,
+              "denomination": 25,
+              "pick": "S153",
+              "pick_base": "S153",
+              "grade": "VF",
+              "price": 110,
+              "serial_prefix": "A002",
+              "object_type": "issued_note",
+              "notes": "Only serial prefix given.",
+              "url": "https://spink.com/lot/17013002632"
             }
           ],
-          "observed": 18,
-          "sold": 18,
+          "observed": 21,
+          "sold": 21,
           "object_type_counts": {
             "cancelled_note": 4,
-            "issued_note": 14
+            "issued_note": 17
           }
         },
         {
@@ -1322,12 +1527,88 @@
               "sale_date_sources": [
                 "https://www.karamitsos.com/el/auction/postal-live-internet-auction-724-part-a/page/27/"
               ]
+            },
+            {
+              "sale_id": "17013",
+              "auction_house": "Spink",
+              "sale_period": "2017-04-27",
+              "sale_date_sources": [
+                "https://spink.com/media/press-releases?date=2017&page=2",
+                "https://spink.com/media/view?id=362",
+                "https://en.numista.com/catalogue/past_sales.php?id=247026"
+              ],
+              "hellas": null,
+              "grading_company": "raw",
+              "quality": null,
+              "status": "sold",
+              "price_currency": "GBP",
+              "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
+              "starting_price": null,
+              "serial": null,
+              "lot_quantity": 1,
+              "source_type": "auction_house_direct",
+              "checked_date": "2026-12-13",
+              "tax_on_hammer_pct": 5,
+              "vat_on_buyer_premium_pct": 20,
+              "currency": "drachmai",
+              "territory": "Crete",
+              "issuer": "Bank of Crete",
+              "lot_id": "2635",
+              "issue_date": "1915-09-02",
+              "year": 1915,
+              "denomination": 100,
+              "pick": "S154b",
+              "pick_base": "S154",
+              "grade": "gVF",
+              "price": 190,
+              "serial_prefix": "A01",
+              "object_type": "issued_note",
+              "notes": "Only serial prefix given.",
+              "url": "https://spink.com/lot/17013002635"
+            },
+            {
+              "sale_id": "17013",
+              "auction_house": "Spink",
+              "sale_period": "2017-04-27",
+              "sale_date_sources": [
+                "https://spink.com/media/press-releases?date=2017&page=2",
+                "https://spink.com/media/view?id=362",
+                "https://en.numista.com/catalogue/past_sales.php?id=247026"
+              ],
+              "hellas": null,
+              "grading_company": "raw",
+              "quality": null,
+              "status": "sold",
+              "price_currency": "GBP",
+              "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
+              "starting_price": null,
+              "serial": null,
+              "lot_quantity": 1,
+              "source_type": "auction_house_direct",
+              "checked_date": "2026-12-13",
+              "tax_on_hammer_pct": 5,
+              "vat_on_buyer_premium_pct": 20,
+              "currency": "drachmai",
+              "territory": "Crete",
+              "issuer": "Bank of Crete",
+              "lot_id": "2636",
+              "issue_date": "1916-09-09",
+              "year": 1916,
+              "denomination": 100,
+              "pick": "S154b",
+              "pick_base": "S154",
+              "grade": "gVF",
+              "price": 180,
+              "serial_prefix": "A07",
+              "object_type": "issued_note",
+              "notes": "Only serial prefix given.",
+              "url": "https://spink.com/lot/17013002636"
             }
           ],
-          "observed": 4,
-          "sold": 4,
+          "observed": 6,
+          "sold": 6,
           "object_type_counts": {
-            "issued_note": 4
+            "issued_note": 6
           }
         }
       ]
@@ -1335,8 +1616,8 @@
     {
       "group": "epirus_thessaly",
       "types": 9,
-      "types_observed": 1,
-      "types_with_sale": 1,
+      "types_observed": 2,
+      "types_with_sale": 2,
       "details": [
         {
           "id": "epirus_thessaly-s101",
@@ -1355,10 +1636,48 @@
             "cancelled_note"
           ],
           "notes": "Type reference only; issued/specimen/proof distinctions require item evidence.",
-          "observations": [],
-          "observed": 0,
-          "sold": 0,
-          "object_type_counts": {}
+          "observations": [
+            {
+              "sale_id": "17013",
+              "auction_house": "Spink",
+              "sale_period": "2017-04-27",
+              "sale_date_sources": [
+                "https://spink.com/media/press-releases?date=2017&page=2",
+                "https://spink.com/media/view?id=362",
+                "https://en.numista.com/catalogue/past_sales.php?id=247026"
+              ],
+              "hellas": null,
+              "grading_company": "raw",
+              "quality": null,
+              "status": "sold",
+              "price_currency": "GBP",
+              "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
+              "starting_price": null,
+              "serial": "Z3-053",
+              "lot_quantity": 1,
+              "source_type": "auction_house_direct",
+              "checked_date": "2026-12-13",
+              "tax_on_hammer_pct": 5,
+              "vat_on_buyer_premium_pct": 20,
+              "currency": "drachmai",
+              "territory": "Epirus and Thessaly",
+              "issuer": "Privileged Bank of Epirus and Thessaly",
+              "lot_id": "2601",
+              "issue_date": "1882-03-31",
+              "year": 1882,
+              "denomination": 10,
+              "pick": "S101",
+              "grade": "VG",
+              "price": 2500,
+              "object_type": "issued_note",
+              "url": "https://spink.com/lot/17013002601"
+            }
+          ],
+          "observed": 1,
+          "sold": 1,
+          "object_type_counts": {
+            "issued_note": 1
+          }
         },
         {
           "id": "epirus_thessaly-s102",
@@ -1575,8 +1894,8 @@
     {
       "group": "ionian_bank",
       "types": 17,
-      "types_observed": 3,
-      "types_with_sale": 2,
+      "types_observed": 4,
+      "types_with_sale": 3,
       "details": [
         {
           "id": "ionian_bank-s111",
@@ -1895,10 +2214,49 @@
             "cancelled_note"
           ],
           "notes": "",
-          "observations": [],
-          "observed": 0,
-          "sold": 0,
-          "object_type_counts": {}
+          "observations": [
+            {
+              "sale_id": "17013",
+              "auction_house": "Spink",
+              "sale_period": "2017-04-27",
+              "sale_date_sources": [
+                "https://spink.com/media/press-releases?date=2017&page=2",
+                "https://spink.com/media/view?id=362",
+                "https://en.numista.com/catalogue/past_sales.php?id=247026"
+              ],
+              "hellas": null,
+              "grading_company": "raw",
+              "quality": null,
+              "status": "sold",
+              "price_currency": "GBP",
+              "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
+              "starting_price": null,
+              "serial": "165224",
+              "lot_quantity": 1,
+              "source_type": "auction_house_direct",
+              "checked_date": "2026-12-13",
+              "tax_on_hammer_pct": 5,
+              "vat_on_buyer_premium_pct": 20,
+              "currency": "drachmai",
+              "territory": "Ionian Islands",
+              "issuer": "Ionian Bank",
+              "lot_id": "2626",
+              "issue_date": null,
+              "year": null,
+              "denomination": 100,
+              "pick": "S152",
+              "grade": "F",
+              "price": 1600,
+              "object_type": "issued_note",
+              "notes": "Date incomplete (19-).",
+              "url": "https://spink.com/lot/17013002626"
+            }
+          ],
+          "observed": 1,
+          "sold": 1,
+          "object_type_counts": {
+            "issued_note": 1
+          }
         },
         {
           "id": "ionian_bank-s124",
@@ -2095,7 +2453,7 @@
               "lot_quantity": 2,
               "source_type": "auction_house_direct",
               "checked_date": "2026-12-13",
-              "sale_period": null,
+              "sale_period": "2017-04-27",
               "auction_house": "Spink",
               "price_currency": "GBP",
               "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
@@ -2113,13 +2471,56 @@
               ],
               "object_type": "issued_note",
               "url": "https://spink.com/lot/17013002623",
-              "notes": "Two notes, one lot price; date as described, branch unknown."
+              "notes": "Two notes, one lot price; date as described, branch unknown.",
+              "sale_date_sources": [
+                "https://spink.com/media/press-releases?date=2017&page=2",
+                "https://spink.com/media/view?id=362",
+                "https://en.numista.com/catalogue/past_sales.php?id=247026"
+              ],
+              "tax_on_hammer_pct": 5,
+              "vat_on_buyer_premium_pct": 20
+            },
+            {
+              "sale_id": "17013",
+              "auction_house": "Spink",
+              "sale_period": "2017-04-27",
+              "sale_date_sources": [
+                "https://spink.com/media/press-releases?date=2017&page=2",
+                "https://spink.com/media/view?id=362",
+                "https://en.numista.com/catalogue/past_sales.php?id=247026"
+              ],
+              "hellas": null,
+              "grading_company": "raw",
+              "quality": null,
+              "status": "sold",
+              "price_currency": "GBP",
+              "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
+              "starting_price": null,
+              "serial": "S375-03766",
+              "lot_quantity": null,
+              "source_type": "auction_house_direct",
+              "checked_date": "2026-12-13",
+              "tax_on_hammer_pct": 5,
+              "vat_on_buyer_premium_pct": 20,
+              "currency": "drachmai",
+              "territory": "Ionian Islands",
+              "issuer": "Ionian Bank",
+              "lot_id": "2624",
+              "issue_date": "1885-12-21",
+              "year": 1885,
+              "denomination": 2,
+              "pick": "S148",
+              "grade": "gEF",
+              "price": 320,
+              "object_type": "issued_note",
+              "notes": "Description repeats serial S567-01028 from lot 2623; quantity and second note identity unclear. Do not treat as a single-note price.",
+              "url": "https://spink.com/lot/17013002624"
             }
           ],
-          "observed": 1,
-          "sold": 1,
+          "observed": 2,
+          "sold": 2,
           "object_type_counts": {
-            "issued_note": 1
+            "issued_note": 2
           }
         }
       ]

@@ -2,7 +2,7 @@
 
 Curated sample, not market coverage. Missing grade, quality or variety is unknown, not equivalent. Reported realized prices may include fees; no currency conversion. No automation retrieves data from NumisBids.
 
-Vaatlusi: 61; müüdud: 57; müümata: 4.
+Vaatlusi: 71; müüdud: 67; müümata: 4.
 
 | Piirkond | Aasta | Nimiväärtus | Pick / Hellas | Säilivus | Tulemus |
 |---|---:|---|---|---|---|
@@ -18,6 +18,7 @@ Vaatlusi: 61; müüdud: 57; müümata: 4.
 | Crete | 1912 | 25 drachmai | S153 / CB.1b | raw VF+ | [85 EUR](https://www.karamitsos.com/el/product/lot-6497/) |
 | Crete | 1914 | 100 drachmai | S154b / CB.2b | PCGS 30 | [213 EUR](https://www.karamitsos.com/el/product/lot-06464/) |
 | Crete | 1914 | 25 drachmai | S153 / CB.1b | raw F | [35 EUR](https://www.karamitsos.com/el/product/lot-6498-2/) |
+| Crete | 1914 | 25 drachmai | S153 / — | raw XF | [220 GBP](https://spink.com/lot/17013002630) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 55 | [260 EUR](https://www.karamitsos.com/el/product/lot-6423-2/) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 30 | [85 EUR](https://www.karamitsos.com/el/product/lot-06424-6/) |
 | Crete | 1915 | 100 drachmai | S154b / CB.2b | raw VF | [260 EUR](https://www.karamitsos.com/el/product/lot-6425-2/) |
@@ -27,13 +28,19 @@ Vaatlusi: 61; müüdud: 57; müümata: 4.
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | PCGS 30 | [100 EUR](https://www.karamitsos.com/el/product/lot-06462/) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 53 | [200 EUR](https://www.karamitsos.com/el/product/lot-06463/) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | raw F | [19 EUR](https://www.karamitsos.com/product/lot-06553-40/) |
+| Crete | 1915 | 25 drachmai | S153 / — | raw VF | [100 GBP](https://spink.com/lot/17013002631) |
+| Crete | 1915 | 25 drachmai | S153 / — | raw VF | [110 GBP](https://spink.com/lot/17013002632) |
+| Crete | 1915 | 100 drachmai | S154b / — | raw gVF | [190 GBP](https://spink.com/lot/17013002635) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | raw VF | [75 EUR](https://www.numisbids.com/sale/10623/lot/6644) |
 | Crete | 1915 | 25 drachmai | S153 / — | raw F-VF | [111.63 USD](https://currency.ha.com/itm/world-currency/greece-bank-of-crete-25-drachmai-1915-pick-s153/a/141444-81083.s) |
 | Crete | 1915 | 25 drachmai | S153 / — | raw F | [66 USD](https://currency.ha.com/itm/world-currency/greece-bank-of-crete-25-drachmai-1915-pick-s153/a/141444-81084.s) |
 | Crete | 1916 | 100 drachmai | S154b / CB.2b | PMG 35 | [250 EUR](https://www.karamitsos.com/product/lot-06459-49/) |
+| Crete | 1916 | 100 drachmai | S154b / — | raw gVF | [180 GBP](https://spink.com/lot/17013002636) |
+| Crete | 1916 | 100 drachmai | S154b / — | raw VF | [90 GBP](https://spink.com/lot/17013002637) |
 | Crete | 1917 | 100 drachmai | S154b / CB.2b | raw XF | [360 EUR](https://www.karamitsos.com/el/product/lot-6426-2/) |
 | Crete | — | 100 drachmai | S154cts1 / CB.2cts | PMG 63 | [3500 EUR](https://www.karamitsos.com/product/lot-06359-3/) |
 | Epirus | 1944 | 5 okas | S161a / — | PMG 58 | [120 EUR](https://www.karamitsos.com/el/product/lot-08592-15/) |
+| Epirus and Thessaly | 1882 | 10 drachmai | S101 / — | raw VG | [2500 GBP](https://spink.com/lot/17013002601) |
 | Epirus and Thessaly | 1885 | 1 drachmai | S104sp / — | PMG 55 | [180 USD](https://currency.ha.com/itm/world-currency/greece-privileged-bank-of-epirus-and-thessaly-1-drachma-21121885-pick-s104sp-specimen-proof/a/4006-29166.s) |
 | Epirus and Thessaly | 1885 | 2 drachmai | S105 / — | PMG 20 | [312 USD](https://currency.ha.com/itm/world-currency/greece-privileged-bank-of-epirus-and-thessaly-2-drachmai-1885-pick-s105-pmg-very-fine-20/a/282424-87061.s) |
 | Greece | 1939 | 1000 drachmai | 110a / — | PMG 58 | [38 EUR](https://www.numisbids.com/sale/10585/lot/2267) |
@@ -44,12 +51,15 @@ Vaatlusi: 61; müüdud: 57; müümata: 4.
 | Greece | 1944 | 25 okas | — / — | — | [müümata](https://www.numisbids.com/sale/10623/lot/6794) |
 | Ionian Islands | 1877 | 25 drachmai | S141p / — | PMG 65 EPQ / 64 | [1057.5 USD](https://currency.ha.com/itm/world-currency/greece-ionian-bank-without-branch-name-25-new-drachmai-1877-pick-s141p-face-and-back-proofs-total-2-notes-/a/3519-15560.s) |
 | Ionian Islands | 1885 | 2 drachmai | S148 / — | raw VF / F | [250 GBP](https://spink.com/lot/17013002623) |
+| Ionian Islands | 1885 | 2 drachmai | S148 / — | raw gEF | [320 GBP](https://spink.com/lot/17013002624) |
+| Ionian Islands | 1885 | 2 drachmai | S148s / — | raw UNC | [240 GBP](https://spink.com/lot/17013002625) |
 | Ionian Islands | 1885 | 1 drachmai | S147 / — | raw aVF | [180 GBP](https://spink.com/lot/13004507) |
 | Ionian Islands | 1887 | 1 drachmai | S147 / — | PMG 63 Previously Mounted | [400 EUR](https://www.karamitsos.com/el/product/lot-08586-15/) |
 | Ionian Islands | 1887 | 1 drachmai | S147 / — | PMG 35 EPQ | [160 EUR](https://www.karamitsos.com/el/product/lot-08587-16/) |
 | Ionian Islands | 1894 | 25 drachmai | S149 / — | PMG 12 Annotation | [müümata](https://www.karamitsos.com/el/product/lot-08588-14/) |
 | Ionian Islands | — | 10 drachmai | S143p / — | PMG 64 / 64 | [1175 USD](https://currency.ha.com/itm/world-currency/greece-ionian-bank-limited-10-new-drachmai-18-pick-s143p-face-and-back-proofs-total-2-notes-/a/3519-15561.s) |
 | Ionian Islands | — | 100 kolonata | — / — | raw aXF | [1000 GBP](https://spink.com/lot/17013002611) |
+| Ionian Islands | — | 100 drachmai | S152 / — | raw F | [1600 GBP](https://spink.com/lot/17013002626) |
 | Ionian Islands | — | 100 kolonata | — / — | PMG 55 EPQ / 63 | [6000 USD](https://currency.ha.com/itm/world-currency/greece-ionian-bank-no-branch-100-colonata-pick-unl-pitidis-220b-220c-face-and-back-proofs-total-2-notes-/a/4003-28228.s?ic16=ViewItem-Auction-Open-ActionBar-PreviousLot-090315) |
 | Ionian Islands | — | 100 drachmai | S152s / — | PMG 63 Previously mounted | [8500 GBP](https://www.spink.com/lot/23123000550) |
 | Ionian Islands | — | 100 kolonata | — / — | raw XF | [1600 GBP](https://spink.com/lot/14009000718) |
