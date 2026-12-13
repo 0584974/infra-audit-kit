@@ -2,7 +2,7 @@
 
 Curated sample, not market coverage. Missing grade, quality or variety is unknown, not equivalent. Reported realized prices may include fees; no currency conversion. No automation retrieves data from NumisBids.
 
-Vaatlusi: 93; müüdud: 89; müümata: 4.
+Vaatlusi: 104; müüdud: 100; müümata: 4.
 
 | Piirkond | Aasta | Nimiväärtus | Pick / Hellas | Säilivus | Tulemus |
 |---|---:|---|---|---|---|
@@ -54,6 +54,17 @@ Vaatlusi: 93; müüdud: 89; müümata: 4.
 | Epirus and Thessaly | 1882 | 10 drachmai | S101 / — | raw VG | [2500 GBP](https://spink.com/lot/17013002601) |
 | Epirus and Thessaly | 1885 | 1 drachmai | S104sp / — | PMG 55 | [180 USD](https://currency.ha.com/itm/world-currency/greece-privileged-bank-of-epirus-and-thessaly-1-drachma-21121885-pick-s104sp-specimen-proof/a/4006-29166.s) |
 | Epirus and Thessaly | 1885 | 2 drachmai | S105 / — | PMG 20 | [312 USD](https://currency.ha.com/itm/world-currency/greece-privileged-bank-of-epirus-and-thessaly-2-drachmai-1885-pick-s105-pmg-very-fine-20/a/282424-87061.s) |
+| Greece | 1928 | 50 drachmai | 97a / — | raw XF | [22 EUR](https://www.karamitsos.com/product/lot-04195-9/) |
+| Greece | 1928 | 100 drachmai | 93a / — | raw G-VG | [32 EUR](https://www.karamitsos.com/product/lot-05386-14/) |
+| Greece | 1928 | 50 drachmai | 97a / — | raw VF | [11 EUR](https://www.karamitsos.com/product/lot-05387-14/) |
+| Greece | 1928 | 100 drachmai | 93a / — | raw G | [32 EUR](https://www.karamitsos.com/product/lot-06124-48/) |
+| Greece | 1928 | 5 drachmai | 94a / — | raw UNC | [195 EUR](https://www.karamitsos.com/product/lot-06125-49/) |
+| Greece | 1928 | 50 drachmai | 97a / — | raw A/VF | [7 EUR](https://www.karamitsos.com/product/lot-06126-47/) |
+| Greece | 1928 | 50 drachmai | — / — | raw A/UNC | [37 EUR](https://www.karamitsos.com/product/lot-06127-48/) |
+| Greece | 1928 | 100 drachmai | — / — | raw A/UNC | [68 EUR](https://www.karamitsos.com/product/lot-06128-49/) |
+| Greece | 1928 | 500 drachmai | — / — | raw VG | [116 EUR](https://www.karamitsos.com/product/lot-06129-49/) |
+| Greece | 1928 | 1000 drachmai | — / — | raw UNC | [28 EUR](https://www.karamitsos.com/product/lot-06130-49/) |
+| Greece | 1928 | 50 drachmai | — / — | raw A/VF | [10 EUR](https://www.karamitsos.com/product/lot-06154-43/) |
 | Greece | 1928 | 1000 drachmai | 100c / — | raw F | [450 EUR](https://www.karamitsos.com/product/lot-06208-39/) |
 | Greece | 1928 | 1000 drachmai | 100b / — | PMG 63 | [60 EUR](https://www.karamitsos.com/product/lot-06276-21/) |
 | Greece | 1928 | 100 drachmai | 98a / — | PMG 35 | [22 EUR](https://www.karamitsos.com/product/lot-08234-21/) |

@@ -2,19 +2,19 @@
 
 Flags are evidence gaps, not proof of inaccurate records. Shared archive pages may contain multiple distinct lots. Repeated serials may indicate repeat sales, transcription errors or separate issues; do not merge automatically. A date absent from the source is unknown, not invented.
 
-Kirjeid: 93; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
+Kirjeid: 104; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| fee_basis_unverified | 85 |
-| serial_not_recorded | 45 |
-| sale_period_unknown_or_unparsed | 38 |
+| fee_basis_unverified | 96 |
+| sale_period_unknown_or_unparsed | 49 |
+| serial_not_recorded | 47 |
 | lot_quantity_not_recorded | 35 |
 | issuer_not_recorded | 23 |
 | separate_object_class | 16 |
 | auction_id_unresolved | 12 |
+| catalogue_id_missing | 8 |
 | multi_item_lot_not_unit_price | 8 |
-| catalogue_id_missing | 3 |
 | grade_incomplete | 3 |
 
 ## Kontrollijärjekord
@@ -114,6 +114,17 @@ Kirjeid: 93; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
 | [Karamitsos product-449933/06208](https://www.karamitsos.com/product/lot-06208-39/) | sale_period_unknown_or_unparsed, fee_basis_unverified, auction_id_unresolved |
 | [Karamitsos product-487419/06276](https://www.karamitsos.com/product/lot-06276-21/) | sale_period_unknown_or_unparsed, fee_basis_unverified, auction_id_unresolved |
 | [Karamitsos product-481760/08234](https://www.karamitsos.com/product/lot-08234-21/) | sale_period_unknown_or_unparsed, fee_basis_unverified, auction_id_unresolved |
+| [Karamitsos 497/04195](https://www.karamitsos.com/product/lot-04195-9/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
+| [Karamitsos 457/05386](https://www.karamitsos.com/product/lot-05386-14/) | sale_period_unknown_or_unparsed, fee_basis_unverified, serial_not_recorded |
+| [Karamitsos 457/05387](https://www.karamitsos.com/product/lot-05387-14/) | sale_period_unknown_or_unparsed, fee_basis_unverified, serial_not_recorded |
+| [Karamitsos 521/06124](https://www.karamitsos.com/product/lot-06124-48/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
+| [Karamitsos 521/06125](https://www.karamitsos.com/product/lot-06125-49/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
+| [Karamitsos 521/06126](https://www.karamitsos.com/product/lot-06126-47/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
+| [Karamitsos 521/06127](https://www.karamitsos.com/product/lot-06127-48/) | sale_period_unknown_or_unparsed, catalogue_id_missing, fee_basis_unverified |
+| [Karamitsos 521/06128](https://www.karamitsos.com/product/lot-06128-49/) | sale_period_unknown_or_unparsed, catalogue_id_missing, fee_basis_unverified |
+| [Karamitsos 521/06129](https://www.karamitsos.com/product/lot-06129-49/) | sale_period_unknown_or_unparsed, catalogue_id_missing, fee_basis_unverified |
+| [Karamitsos 521/06130](https://www.karamitsos.com/product/lot-06130-49/) | sale_period_unknown_or_unparsed, catalogue_id_missing, fee_basis_unverified |
+| [Karamitsos 534/06154](https://www.karamitsos.com/product/lot-06154-43/) | sale_period_unknown_or_unparsed, catalogue_id_missing, fee_basis_unverified |
 
 ## Võimalikud korduvad seerianumbrid
 
