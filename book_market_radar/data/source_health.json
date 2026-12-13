@@ -2,7 +2,8 @@
   "sources": 100,
   "statuses": {
     "search_coverage_unmeasured": 94,
-    "partial_success": 3,
+    "partial_success": 2,
+    "parsed": 1,
     "separate_workflow": 1,
     "manual_only_policy": 2
   },
@@ -238,12 +239,13 @@
       "country": null,
       "mode": "direct_category_and_known_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:39:39.214005+00:00",
-      "last_success": "2026-12-13T14:38:33.136280+00:00",
+      "last_attempt": "2026-12-13T14:51:43.518871+00:00",
+      "last_success": "2026-12-13T14:50:37.440812+00:00",
       "checks_this_run": 30,
-      "successful_checks": 20,
+      "successful_checks": 18,
       "failure_counts": {
-        "request_error": 4,
+        "robots_unavailable_or_disallowed": 3,
+        "request_error": 3,
         "host_error_cooldown": 6
       },
       "registered_items": 127,
@@ -304,16 +306,13 @@
       "url": "https://antiquechapters.com/",
       "country": null,
       "mode": "pilot_direct_category_and_items",
-      "status": "partial_success",
-      "last_attempt": "2026-12-13T14:37:48.361579+00:00",
-      "last_success": "2026-12-13T14:37:41.564492+00:00",
+      "status": "parsed",
+      "last_attempt": "2026-12-13T14:49:49.032949+00:00",
+      "last_success": "2026-12-13T14:49:49.032949+00:00",
       "checks_this_run": 4,
-      "successful_checks": 2,
-      "failure_counts": {
-        "parse_unverified": 1,
-        "http_502": 1
-      },
-      "registered_items": 3,
+      "successful_checks": 4,
+      "failure_counts": {},
+      "registered_items": 4,
       "policy_url": null,
       "policy_note": "Existing known-item HTTP parser previously succeeded. Low-volume catalogue pilot, robots checked at runtime, no redirects or anti-bot circumvention."
     },
@@ -356,14 +355,14 @@
       "country": "NL",
       "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:37:56.737131+00:00",
-      "last_success": "2026-12-13T14:37:50.440305+00:00",
+      "last_attempt": "2026-12-13T14:49:57.709341+00:00",
+      "last_success": "2026-12-13T14:49:51.182691+00:00",
       "checks_this_run": 6,
       "successful_checks": 3,
       "failure_counts": {
         "parse_unverified": 3
       },
-      "registered_items": 43,
+      "registered_items": 44,
       "policy_url": "https://www.forumrarebooks.com/terms.html",
       "policy_note": null
     },

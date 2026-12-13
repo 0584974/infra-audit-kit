@@ -2,18 +2,18 @@
 
 Flags are review signals, not proof of false data. Seller-reported year and availability do not authenticate an edition or physical copy.
 
-Kirjeid: 179; struktuurivigu: 0.
+Kirjeid: 181; struktuurivigu: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| publication_year_missing | 153 |
-| seller_missing | 153 |
+| publication_year_missing | 154 |
+| seller_missing | 154 |
 | listing_heading_not_verified_author | 123 |
 | candidate_year_unverified | 88 |
-| stock_reference_missing | 49 |
-| author_missing | 39 |
+| stock_reference_missing | 51 |
+| author_missing | 40 |
 | availability_unverified | 20 |
-| cached_metadata_review | 5 |
+| cached_metadata_review | 6 |
 | stock_claim_evidence_review | 4 |
 | metadata_from_other_listing | 2 |
 
@@ -199,3 +199,5 @@ Kirjeid: 179; struktuurivigu: 0.
 | [Repertorium statutorum ordinis cartusiensis; Statuta antiqua, nova, Tertia compilatio, Statuta a domno Guigone, Repertorium privilegiorum](https://www.abebooks.com/signed/Repertorium-statutorum-ordinis-cartusiensis-ordinem-alphabeti/32399561404/bd) | cached_metadata_review, availability_unverified |
 | [Missale Romanum](https://antiquechapters.com/books/eglise-catholique-pape-pie-v-et-clement-viii-urbain-viii-missale-romanum-ex-typo) | stock_reference_missing, author_missing |
 | [Secrets sentiers de l’amour divin](https://antiquechapters.com/books/theologie-xviie-constantin-de-barbancon-secrets-sentiers-de-l-amour-divin-1634) | stock_reference_missing |
+| [Berthold Pürstinger, Theologia Germanica](https://www.forumrarebooks.com/item/puerstinger_berthold__theologia_germanica_in_qua_continentur_articuli_de_fide_evangelio_.html?c=0953FE2C125A) | cached_metadata_review, stock_reference_missing |
+| [[Funeral oration] Nicolaas Arnoldi - Memoria Magni theologi admodum reverendi C. Schotani - 1671](https://antiquechapters.com/books/funeral-oration-nicolaas-arnoldi-memoria-magni-theologi-admodum-reverendi-c-scho) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |

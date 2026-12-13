@@ -1,9 +1,9 @@
 {
-  "reference_targets": 100,
+  "reference_targets": 101,
   "work_groups": 42,
   "orders": {
     "Benediktiinid": 8,
-    "Dominiiklased": 31,
+    "Dominiiklased": 32,
     "Frantsiskaanid": 6,
     "Birgitiinid": 8,
     "Tsistertslased": 13,
@@ -2371,7 +2371,25 @@
       "verification": "reference_metadata_only",
       "offer_candidates": [],
       "history_candidates": [],
-      "external_observations": []
+      "external_observations": [
+        {
+          "house": "Artcurial",
+          "sale": "2285",
+          "lot": "109",
+          "date": "2013-05-27",
+          "edition_id": "ocist-missal-1516",
+          "year": 1516,
+          "price": "1643",
+          "currency": "EUR",
+          "price_basis": "reported_result_fee_basis_unknown",
+          "status": "sold",
+          "scope": "one_volume_reported",
+          "match_level": "imprint_and_year_reported",
+          "evidence": "auction_house_lot",
+          "url": "https://www.artcurial.com/en/sales/2285/lots/109-a",
+          "note": "Paris, Jean Adam and Jean Kerbriant for Jean Petit; title repaired; auction dated 27 May 2013."
+        }
+      ]
     },
     {
       "id": "ocarm-missal-1621",
@@ -2697,13 +2715,64 @@
       "offer_candidates": [],
       "history_candidates": [],
       "external_observations": []
+    },
+    {
+      "id": "op-breviary-1516",
+      "order": "Dominiiklased",
+      "work": "dominican-breviary",
+      "title": "Breviarium praedicatorum",
+      "years": [
+        1516
+      ],
+      "place": "Venice",
+      "printer": "Lucantonio Giunta",
+      "source_urls": [
+        "https://www.christies.com/en/lot/lot-2071877"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Bohatta",
+          "id": "1668"
+        },
+        {
+          "scheme": "Essling",
+          "id": "980"
+        },
+        {
+          "scheme": "Sander",
+          "id": "1329"
+        }
+      ],
+      "notes": "28 June 1516; imprint and bibliography from auction-house lot.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": [
+        {
+          "house": "Christie's",
+          "sale": "9122",
+          "lot": "114",
+          "date": null,
+          "edition_id": "op-breviary-1516",
+          "year": 1516,
+          "price": "5640",
+          "currency": "GBP",
+          "price_basis": "reported_result_fee_basis_unknown",
+          "status": "sold",
+          "scope": "one_volume_reported",
+          "match_level": "imprint_and_year_reported",
+          "evidence": "auction_house_index_and_lot",
+          "url": "https://www.christies.com/en/lot/lot-2071877",
+          "note": "Indexed auction page states price realised GBP 5640; accessible detail confirms edition, contemporary coloring and missing final blank. Exact sale date not recovered."
+        }
+      ]
     }
   ],
   "warning": "Pealkiri ja trükiaasta annavad üksnes kandidaadi, mitte kinnitatud väljaande. Sama aasta kirjed võivad tähistada erinevaid trükke või eksemplare. Puuduvad leiud ei tõenda haruldust. Ei võrrelda kontrollimata eksemplare hinnanguna.",
-  "external_observations": 14,
-  "external_sold_observations": 13,
-  "external_targets_with_sales": 7,
-  "external_targets_with_imprint_reported_sales": 6,
+  "external_observations": 16,
+  "external_sold_observations": 15,
+  "external_targets_with_sales": 9,
+  "external_targets_with_imprint_reported_sales": 8,
   "external_note": "Separate manually checked external observations; original currencies, fee bases and lot scope retained. No pooling into Catawiki totals or price estimates.",
   "source_attributions": [
     "Data retrieved from USUARIUM: A Digital Library and Database for the Study of Latin Liturgical History in the Middle Ages and Early Modern Period (http://usuarium.elte.hu) built by Miklós István Földváry et al. at Eötvös Loránd University (Budapest, Hungary), Research Group of Liturgical History—from 2015 onwards."
