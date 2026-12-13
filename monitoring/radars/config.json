@@ -17,20 +17,22 @@
         "id": "kirikud_bing_juuru",
         "kind": "rss",
         "service": "bing",
-        "query": "\"Juuru\" \"kirik\" (müük OR enampakkumine OR võõrandamine OR maa)"
+        "query": "\"Juuru\" \"kirik\" (müük OR enampakkumine OR võõrandamine OR maa)",
+        "require": "(?=.*juuru)(?=.*(?:kirik|kogudus|õigeusu))(?=.*(?:müü|enampakk|võõrand|omand|maa))"
       },
       {
         "id": "kirikud_bing_kastolatsi",
         "kind": "rss",
         "service": "bing",
-        "query": "\"Kastolatsi\" \"kirik\" (müük OR omand OR enampakkumine)"
+        "query": "\"Kastolatsi\" \"kirik\" (müük OR omand OR enampakkumine)",
+        "require": "(?=.*kastolatsi)(?=.*(?:kirik|kogudus|õigeusu))(?=.*(?:müü|enampakk|võõrand|omand|maa))"
       },
       {
         "id": "kirikud_news",
         "kind": "rss",
         "service": "google_news",
         "query": "Eesti õigeusu kirik müüki kirikuhoone enampakkumine",
-        "require": "kirik|kiriku|õigeusu|kogudus"
+        "require": "(?=.*(?:kirik|kogudus|õigeusu))(?=.*(?:müü|enampakk|võõrand|omand|sale|auction))"
       }
     ]
   },
@@ -62,7 +64,8 @@
           "patrice-besse.co.uk",
           "patrice-besse.com"
         ],
-        "listing_only": true
+        "listing_only": true,
+        "require": "(?=.*(?:monastery|convent|abbey|priory|monast[eè]re|monastero|convento|abbazia|couvent))(?=.*(?:sale|vendita|vente|selling|auction))"
       },
       {
         "id": "italy_monastery_bing",
@@ -72,7 +75,8 @@
         "allowed_domains": [
           "romolini.com"
         ],
-        "listing_only": true
+        "listing_only": true,
+        "require": "(?=.*(?:monastery|convent|abbey|priory|monast[eè]re|monastero|convento|abbazia|couvent))(?=.*(?:sale|vendita|vente|selling|auction))"
       },
       {
         "id": "spain_monastery_bing",

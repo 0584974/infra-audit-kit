@@ -15,11 +15,11 @@ def suspect(url, radar):
     return any(h==x or h.endswith("."+x) for x in ("wikipedia.org","tripadvisor.com","tripadvisor.co.uk","merriam-webster.com","dictionary.com","britannica.com","instagram.com","mlb.com","baseball-reference.com","espn.com","vocabulary.com","thefreedictionary.com","cambridge.org"))
 
 def render(root):
-    md=["","## Kõikide radarite kvaliteet ja katvus","","Olek pärineb salvestatud failidest. Edukas päring ei tõenda müügikuulutuse olemasolu. Vana müra jääb auditiks alles.","","| Radar | Viimane vaatlus UTC | Edukad päringud / kõik | Registrikirjed | Ilmsed kõrvalised viited |","|---|---|---:|---:|---:|"]
+    md=["","## Kõikide radarite kvaliteet ja katvus","","Olek pärineb salvestatud failidest. Edukas päring ei tõenda müügikuulutuse olemasolu. Vana müra jääb auditiks alles.","","| Radar | Viimane vaatlus UTC | Edukad päringud / kõik | Registrikirjed | Ilmsed kõrvalised viited | Karantiinis | Sisulise leiuga päringud |","|---|---|---:|---:|---:|---:|---:|"]
     for path in sorted((root/"monitoring/radars/state").glob("*.json")):
         s=read(root,path.relative_to(root),{})
         h=s.get("source_health",{}); seen=s.get("seen",{})
-        md.append(f"| {path.stem} | {s.get('last_checked_utc','—')} | {sum(v=='verified' for v in h.values())}/{len(h)} | {len(seen)} | {sum(suspect(u,path.stem) for u in seen)} |")
+        md.append(f"| {path.stem} | {s.get('last_checked_utc','—')} | {sum(v=='verified' for v in h.values())}/{len(h)} | {len(seen)} | {sum(suspect(u,path.stem) for u in seen)} | {len(s.get('quarantined',{}))} | {sum(v.get('evidence_status')=='relevant_candidates' for v in s.get('source_evidence',{}).values()) if 'source_evidence' in s else '—'} |")
     m=read(root,"monitoring/maaritsa/state.json",{})
     md+=["",f"Maaritsa: {m.get('overall_health','unknown')}; {m.get('health',{})}; {m.get('last_checked_utc','—')}.","","### Raamatute kontrollijärjekord",""]
     books=read(root,"book_market_radar/data/state.json",{})

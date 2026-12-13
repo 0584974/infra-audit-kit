@@ -49,11 +49,26 @@ def fetch(session,url):
 def item(title,link,src,detail='',date=''):
     return {'title':clean(title)[:210],'url':urlkey(link),'source':src,'detail':clean(detail)[:220],'date':clean(date)[:40]}
 
+NOISE_DOMAINS=("wikipedia.org","tripadvisor.com","tripadvisor.co.uk","merriam-webster.com","dictionary.com","britannica.com","instagram.com","mlb.com","baseball-reference.com","espn.com","vocabulary.com","thefreedictionary.com","cambridge.org")
+def noise_host(link):
+    host=(urllib.parse.urlsplit(link).hostname or '').lower()
+    return any(host==d or host.endswith('.'+d) for d in NOISE_DOMAINS)
+def quarantine_old(radar,seen,quarantine):
+    if radar not in ("kinnisvara","kloostrid","kirikud"):return
+    sources={s["id"]:s for s in CONFIG[radar]["sources"]}
+    for key,rec in list(seen.items()):
+        s=sources.get(rec.get("source"),{})
+        host=(urllib.parse.urlsplit(key).hostname or '').lower()
+        reason=None
+        if noise_host(key):reason="known_irrelevant_host"
+        elif s.get("allowed_domains") and host and not any(host==d or host.endswith("."+d) for d in s["allowed_domains"]):reason="outside_source_allowlist"
+        if reason:quarantine[key]=dict(rec,quarantine_reason=reason);del seen[key]
+
 def relevant_link(source, link, text):
     """Reject generic/noise results; no proof of listing from RSS alone."""
     u=urllib.parse.urlsplit(link)
     host=(u.hostname or '').lower()
-    if not host or u.scheme not in ('http','https'):return False
+    if not host or u.scheme not in ('http','https') or noise_host(link):return False
     if source.get('listing_only'):
         if not source.get('allowed_domains'):return False
         if not any(host==d or host.endswith('.'+d) for d in source['allowed_domains']):return False
@@ -183,6 +198,8 @@ def run(radar,session,before):
     new=[]
     alerts=[]
     seen=dict(before.get('seen',{}))
+    quarantine=dict(before.get('quarantined',{}))
+    quarantine_old(radar,seen,quarantine)
     old_health=before.get('source_health',{})
     baselined=set(before.get('baselined_sources',[])) | {k for k,v in old_health.items() if v=='verified'} | {v.get('source') for v in seen.values() if isinstance(v,dict)}
     health={}
@@ -194,13 +211,13 @@ def run(radar,session,before):
             count=0
             for rec in records:
                 key=rec.get('key') or rec.get('url')
-                if not key:continue
+                if not key or key in quarantine:continue
                 count+=1
                 if sid in baselined and key not in seen:
                     new.append(rec)
                 seen[key]={'title':rec['title'],'last_seen':now,'source':sid}
             baselined.add(sid)
-            results.append({'source':sid,'status':'verified','records':count,**detail})
+            results.append({'source':sid,'status':'verified','records':count,**detail,'evidence_status':'relevant_candidates' if count else ('no_relevant_feed_results' if src['kind']=='rss' else 'parsed_empty')})
         except Exception as e:
             health[sid]='failed'
             results.append({'source':sid,'status':'failed','error':f'{type(e).__name__}: {e}'[:300]})
@@ -212,7 +229,7 @@ def run(radar,session,before):
         alerts.append({'source':'all','error':'All external sources failed'})
     if len(seen)>2500:
         seen=dict(sorted(seen.items(),key=lambda x:x[1].get('last_seen',''),reverse=True)[:2500])
-    state={'initialized':True,'last_checked_utc':now,'overall_health':overall,'source_health':health,'baselined_sources':sorted(x for x in baselined if x),'seen':seen}
+    state={'initialized':True,'last_checked_utc':now,'overall_health':overall,'source_health':health,'baselined_sources':sorted(x for x in baselined if x),'seen':seen,'quarantined':quarantine,'source_evidence':{x['source']:x for x in results}}
     report={'radar':radar,'title':CONFIG[radar]['title'],'time_utc':now,
             'overall_health':overall,'source_checks':results,
             'new_count':len(new),'new':new,'health_alerts':alerts,
@@ -221,6 +238,13 @@ def run(radar,session,before):
 
 def main():
     radar=sys.argv[1] if len(sys.argv)>1 else ''
+    if radar=='--self-test':
+        seen={'https://en.wikipedia.org/wiki/Katerini':{'source':'katerini_greece_bing'},'https://www.spitogatos.gr/en/property/123':{'source':'katerini_greece_bing'},'https://www.visitgreece.gr/':{'source':'katerini_greece_bing'}}
+        q={};quarantine_old('kinnisvara',seen,q)
+        assert len(q)==2 and len(seen)==1
+        assert not relevant_link({},'https://en.wikipedia.org/wiki/Katerini','Katerini')
+        assert relevant_link({'listing_only':True,'allowed_domains':['spitogatos.gr']},'https://www.spitogatos.gr/en/property/123','sale')
+        print('Radar quality self-test passed');return 0
     if radar not in CONFIG:
         print('Valid radars: '+', '.join(CONFIG),file=sys.stderr)
         return 2
