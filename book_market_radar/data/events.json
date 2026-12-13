@@ -5205,5 +5205,68 @@
       "price_type": "asking",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://antiquechapters.com/books/de-la-puente-guida-spirituale-1664",
+    "at": "2026-12-13T19:04:16.190956+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://inlibris.com/item/bn22225/",
+    "at": "2026-12-13T19:04:44.687647+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "120.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://antiquechapters.com/books/de-la-puente-guida-spirituale-1664",
+    "at": "2026-12-13T19:04:49.222832+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "799.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_h_schrifture_vervattende_alle_de_2.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T19:04:56.076787+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "45000",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

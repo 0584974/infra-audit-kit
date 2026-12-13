@@ -1,14 +1,14 @@
 {
   "as_of": "2026-12-13",
-  "observations": 237,
+  "observations": 238,
   "errors": [],
   "flag_counts": {
     "listing_heading_not_verified_author": 128,
-    "stock_reference_missing": 94,
-    "author_missing": 88,
-    "availability_unverified": 65,
-    "seller_missing": 202,
-    "publication_year_missing": 206,
+    "stock_reference_missing": 95,
+    "author_missing": 89,
+    "availability_unverified": 63,
+    "seller_missing": 203,
+    "publication_year_missing": 207,
     "candidate_year_unverified": 92,
     "cached_metadata_review": 6,
     "metadata_from_other_listing": 2,
@@ -1850,8 +1850,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified"
+        "author_missing"
       ]
     },
     {
@@ -2128,8 +2127,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified"
+        "author_missing"
       ]
     },
     {
@@ -2316,6 +2314,16 @@
         "stock_reference_missing",
         "author_missing",
         "availability_unverified"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/de-la-puente-guida-spirituale-1664",
+      "title": "De la Puente - Guida Spirituale - 1664",
+      "flags": [
+        "publication_year_missing",
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing"
       ]
     }
   ],
