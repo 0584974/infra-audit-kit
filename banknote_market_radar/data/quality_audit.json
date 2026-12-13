@@ -1,0 +1,900 @@
+{
+  "as_of": "2026-12-13",
+  "observations": 80,
+  "errors": [],
+  "flag_counts": {
+    "issuer_not_recorded": 23,
+    "fee_basis_unverified": 72,
+    "lot_quantity_not_recorded": 35,
+    "serial_not_recorded": 43,
+    "catalogue_id_missing": 3,
+    "grade_incomplete": 3,
+    "sale_period_unknown_or_unparsed": 26,
+    "auction_id_unresolved": 9,
+    "separate_object_class": 16,
+    "multi_item_lot_not_unit_price": 8
+  },
+  "review_queue": [
+    {
+      "auction_house": "Katz",
+      "sale_id": "6970",
+      "lot_id": "462",
+      "url": "https://www.numisbids.com/sale/6970/lot/462",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Katz",
+      "sale_id": "6970",
+      "lot_id": "463",
+      "url": "https://www.numisbids.com/sale/6970/lot/463",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Katz",
+      "sale_id": "6970",
+      "lot_id": "464",
+      "url": "https://www.numisbids.com/sale/6970/lot/464",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Katz",
+      "sale_id": "8576",
+      "lot_id": "227",
+      "url": "https://www.numisbids.com/sale/8576/lot/227",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Katz",
+      "sale_id": "10585",
+      "lot_id": "2267",
+      "url": "https://www.numisbids.com/sale/10585/lot/2267",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "10623",
+      "lot_id": "6790",
+      "url": "https://www.numisbids.com/sale/10623/lot/6790",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "10623",
+      "lot_id": "6789",
+      "url": "https://www.numisbids.com/sale/10623/lot/6789",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "10623",
+      "lot_id": "6792",
+      "url": "https://www.numisbids.com/sale/10623/lot/6792",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "10623",
+      "lot_id": "6793",
+      "url": "https://www.numisbids.com/sale/10623/lot/6793",
+      "flags": [
+        "catalogue_id_missing",
+        "issuer_not_recorded",
+        "grade_incomplete",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "10623",
+      "lot_id": "6791",
+      "url": "https://www.numisbids.com/sale/10623/lot/6791",
+      "flags": [
+        "catalogue_id_missing",
+        "issuer_not_recorded",
+        "grade_incomplete",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "10623",
+      "lot_id": "6794",
+      "url": "https://www.numisbids.com/sale/10623/lot/6794",
+      "flags": [
+        "catalogue_id_missing",
+        "issuer_not_recorded",
+        "grade_incomplete",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "10623",
+      "lot_id": "6643",
+      "url": "https://www.numisbids.com/sale/10623/lot/6643",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "10623",
+      "lot_id": "6644",
+      "url": "https://www.numisbids.com/sale/10623/lot/6644",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "450",
+      "lot_id": "06387",
+      "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-450/page/20/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "454",
+      "lot_id": "06359",
+      "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-454/page/22/",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "12",
+      "lot_id": "06772",
+      "url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/page/794/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "product-533039",
+      "lot_id": "06617",
+      "url": "https://www.karamitsos.com/el/product/lot-06617/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "auction_id_unresolved",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "product-564530",
+      "lot_id": "06782",
+      "url": "https://www.karamitsos.com/el/product/lot-6782-5/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "auction_id_unresolved",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "product-533049",
+      "lot_id": "06602",
+      "url": "https://www.karamitsos.com/el/product/lot-6602-2/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "auction_id_unresolved",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "665",
+      "lot_id": "06401",
+      "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-665/page/26/",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "617",
+      "lot_id": "06290",
+      "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-617/page/19/",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "588",
+      "lot_id": "06277",
+      "url": "https://www.karamitsos.com/el/auction/postal-live-internet-auction-588/page/18/",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "750",
+      "lot_id": "06456",
+      "url": "https://www.karamitsos.com/product/lot-06456-47/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "18",
+      "lot_id": "06617",
+      "url": "https://www.karamitsos.com/product/lot-06617-12/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "732",
+      "lot_id": "06496",
+      "url": "https://www.karamitsos.com/el/product/lot-6496/",
+      "flags": [
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "720",
+      "lot_id": "06462",
+      "url": "https://www.karamitsos.com/el/product/lot-06462/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "24",
+      "lot_id": "06553",
+      "url": "https://www.karamitsos.com/product/lot-06553-40/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "750",
+      "lot_id": "06458",
+      "url": "https://www.karamitsos.com/product/lot-06458-47/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "750",
+      "lot_id": "06457",
+      "url": "https://www.karamitsos.com/product/lot-06457-47/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "720",
+      "lot_id": "06464",
+      "url": "https://www.karamitsos.com/el/product/lot-06464/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "724",
+      "lot_id": "06425",
+      "url": "https://www.karamitsos.com/el/product/lot-6425-2/",
+      "flags": [
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "750",
+      "lot_id": "06459",
+      "url": "https://www.karamitsos.com/product/lot-06459-49/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "724",
+      "lot_id": "06426",
+      "url": "https://www.karamitsos.com/el/product/lot-6426-2/",
+      "flags": [
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "739",
+      "lot_id": "06359",
+      "url": "https://www.karamitsos.com/product/lot-06359-3/",
+      "flags": [
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded",
+        "separate_object_class",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Heritage",
+      "sale_id": "282424",
+      "lot_id": "87061",
+      "url": "https://currency.ha.com/itm/world-currency/greece-privileged-bank-of-epirus-and-thessaly-2-drachmai-1885-pick-s105-pmg-very-fine-20/a/282424-87061.s",
+      "flags": [
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Heritage",
+      "sale_id": "4006",
+      "lot_id": "29166",
+      "url": "https://currency.ha.com/itm/world-currency/greece-privileged-bank-of-epirus-and-thessaly-1-drachma-21121885-pick-s104sp-specimen-proof/a/4006-29166.s",
+      "flags": [
+        "separate_object_class",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Heritage",
+      "sale_id": "4003",
+      "lot_id": "28227",
+      "url": "https://currency.ha.com/itm/world-currency/greece-ionian-bank-zante-branch-2-colonata-pick-s134fp-134bp-pitidis-229c-229d-face-and-back-proofs-total/a/4003-28227.s",
+      "flags": [
+        "multi_item_lot_not_unit_price",
+        "separate_object_class",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Heritage",
+      "sale_id": "3519",
+      "lot_id": "15560",
+      "url": "https://currency.ha.com/itm/world-currency/greece-ionian-bank-without-branch-name-25-new-drachmai-1877-pick-s141p-face-and-back-proofs-total-2-notes-/a/3519-15560.s",
+      "flags": [
+        "multi_item_lot_not_unit_price",
+        "separate_object_class",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Heritage",
+      "sale_id": "3519",
+      "lot_id": "15561",
+      "url": "https://currency.ha.com/itm/world-currency/greece-ionian-bank-limited-10-new-drachmai-18-pick-s143p-face-and-back-proofs-total-2-notes-/a/3519-15561.s",
+      "flags": [
+        "multi_item_lot_not_unit_price",
+        "separate_object_class",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "724",
+      "lot_id": "06422",
+      "url": "https://www.karamitsos.com/el/product/lot-6422/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "724",
+      "lot_id": "06423",
+      "url": "https://www.karamitsos.com/el/product/lot-6423-2/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "698",
+      "lot_id": "06424",
+      "url": "https://www.karamitsos.com/el/product/lot-06424-6/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "698",
+      "lot_id": "06425",
+      "url": "https://www.karamitsos.com/el/product/lot-06425-6/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "720",
+      "lot_id": "06463",
+      "url": "https://www.karamitsos.com/el/product/lot-06463/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "732",
+      "lot_id": "06497",
+      "url": "https://www.karamitsos.com/el/product/lot-6497/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "732",
+      "lot_id": "06498",
+      "url": "https://www.karamitsos.com/el/product/lot-6498-2/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Heritage",
+      "sale_id": "141444",
+      "lot_id": "81083",
+      "url": "https://currency.ha.com/itm/world-currency/greece-bank-of-crete-25-drachmai-1915-pick-s153/a/141444-81083.s",
+      "flags": [
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Heritage",
+      "sale_id": "141444",
+      "lot_id": "81084",
+      "url": "https://currency.ha.com/itm/world-currency/greece-bank-of-crete-25-drachmai-1915-pick-s153/a/141444-81084.s",
+      "flags": [
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "649",
+      "lot_id": "08586",
+      "url": "https://www.karamitsos.com/el/product/lot-08586-15/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "649",
+      "lot_id": "08587",
+      "url": "https://www.karamitsos.com/el/product/lot-08587-16/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "649",
+      "lot_id": "08588",
+      "url": "https://www.karamitsos.com/el/product/lot-08588-14/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "649",
+      "lot_id": "08592",
+      "url": "https://www.karamitsos.com/el/product/lot-08592-15/",
+      "flags": [
+        "issuer_not_recorded",
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Heritage",
+      "sale_id": "4003",
+      "lot_id": "28228",
+      "url": "https://currency.ha.com/itm/world-currency/greece-ionian-bank-no-branch-100-colonata-pick-unl-pitidis-220b-220c-face-and-back-proofs-total-2-notes-/a/4003-28228.s?ic16=ViewItem-Auction-Open-ActionBar-PreviousLot-090315",
+      "flags": [
+        "multi_item_lot_not_unit_price",
+        "separate_object_class",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "23123",
+      "lot_id": "550",
+      "url": "https://www.spink.com/lot/23123000550",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "separate_object_class",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "25009",
+      "lot_id": "40",
+      "url": "https://spink.com/lot/25009000040",
+      "flags": [
+        "fee_basis_unverified",
+        "separate_object_class"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "25009",
+      "lot_id": "37",
+      "url": "https://spink.com/lot/25009000037",
+      "flags": [
+        "fee_basis_unverified",
+        "separate_object_class"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "25009",
+      "lot_id": "38",
+      "url": "https://spink.com/lot/25009000038",
+      "flags": [
+        "fee_basis_unverified",
+        "separate_object_class"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2611",
+      "url": "https://spink.com/lot/17013002611",
+      "flags": [
+        "fee_basis_unverified",
+        "separate_object_class",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "14009",
+      "lot_id": "718",
+      "url": "https://spink.com/lot/14009000718",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "separate_object_class",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2623",
+      "url": "https://spink.com/lot/17013002623",
+      "flags": [
+        "fee_basis_unverified",
+        "multi_item_lot_not_unit_price"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "13004",
+      "lot_id": "507",
+      "url": "https://spink.com/lot/13004507",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2601",
+      "url": "https://spink.com/lot/17013002601",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2624",
+      "url": "https://spink.com/lot/17013002624",
+      "flags": [
+        "fee_basis_unverified",
+        "lot_quantity_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2625",
+      "url": "https://spink.com/lot/17013002625",
+      "flags": [
+        "fee_basis_unverified",
+        "separate_object_class"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2626",
+      "url": "https://spink.com/lot/17013002626",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2630",
+      "url": "https://spink.com/lot/17013002630",
+      "flags": [
+        "fee_basis_unverified",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2631",
+      "url": "https://spink.com/lot/17013002631",
+      "flags": [
+        "fee_basis_unverified",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2632",
+      "url": "https://spink.com/lot/17013002632",
+      "flags": [
+        "fee_basis_unverified",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2635",
+      "url": "https://spink.com/lot/17013002635",
+      "flags": [
+        "fee_basis_unverified",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2636",
+      "url": "https://spink.com/lot/17013002636",
+      "flags": [
+        "fee_basis_unverified",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2637",
+      "url": "https://spink.com/lot/17013002637",
+      "flags": [
+        "fee_basis_unverified",
+        "multi_item_lot_not_unit_price",
+        "separate_object_class",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "product-494413",
+      "lot_id": "03422",
+      "url": "https://www.karamitsos.com/product/lot-03422-3/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "auction_id_unresolved"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "product-501837",
+      "lot_id": "03420",
+      "url": "https://www.karamitsos.com/product/lot-03420-4/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "auction_id_unresolved"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "product-501836",
+      "lot_id": "03419",
+      "url": "https://www.karamitsos.com/product/lot-03419-4/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "auction_id_unresolved"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "product-502501",
+      "lot_id": "06680",
+      "url": "https://www.karamitsos.com/product/lot-6680/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "auction_id_unresolved"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "product-496101",
+      "lot_id": "03428",
+      "url": "https://www.karamitsos.com/product/lot-03428-3/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "auction_id_unresolved"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "product-582293",
+      "lot_id": "06765",
+      "url": "https://www.karamitsos.com/el/product/lot-6765-3/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "auction_id_unresolved"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2809",
+      "url": "https://www.spink.com/lot/17013002809",
+      "flags": [
+        "fee_basis_unverified",
+        "multi_item_lot_not_unit_price",
+        "separate_object_class",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17013",
+      "lot_id": "2810",
+      "url": "https://www.spink.com/lot/17013002810",
+      "flags": [
+        "fee_basis_unverified",
+        "serial_not_recorded"
+      ]
+    },
+    {
+      "auction_house": "Spink",
+      "sale_id": "17009",
+      "lot_id": "1783",
+      "url": "https://www.spink.com/lot/17009001783",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "multi_item_lot_not_unit_price",
+        "separate_object_class",
+        "serial_not_recorded"
+      ]
+    }
+  ],
+  "shared_source_pages": [],
+  "possible_repeat_serials": [],
+  "warning": "Flags are evidence gaps, not proof of inaccurate records. Shared archive pages may contain multiple distinct lots. Repeated serials may indicate repeat sales, transcription errors or separate issues; do not merge automatically. A date absent from the source is unknown, not invented."
+}
