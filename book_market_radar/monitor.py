@@ -29,7 +29,7 @@ def parse_lrb(html,url):
         currency="EUR";price=Decimal(next(iter(euros)).replace(",","."))
     else:return None
     if not price.is_finite() or price<=0:return None
-    return {"price":str(price),"currency":currency,"price_type":"asking","status":"listed_subject_to_prior_sale","evidence":"direct_http_listing"}
+    return {"price":str(price),"currency":currency,"price_type":"asking","status":"listed_subject_to_prior_sale","evidence":"direct_http_listing",**lrb_metadata(soup,url)}
 def parse_dealer(html,url):
     s=BeautifulSoup(html,"html.parser")
     h=s.find("h1")
@@ -96,7 +96,39 @@ def parse_forum(html,url):
     h=soup.find("h2") or soup.find("h1")
     return {"price":str(prices.pop()),"currency":"EUR","price_type":"asking","status":"listed_subject_to_prior_sale","evidence":"direct_http_listing",**({"listing_heading":h.get_text(" ",strip=True)} if h else {})}
 def pick_items(rows,limit):
-    return sorted(rows,key=lambda r:(r.get("last_attempt",""),r["url"]))[:limit]
+    # Reserve some capacity for previously observed listings; prioritize older-print candidates
+    # only among the discovery queue, never treat a guessed year as confirmed.
+    def key(r):
+        y=r.get("year") or r.get("year_candidate")
+        return (0 if isinstance(y,int) and y<1701 else 1 if y is None else 2,r.get("last_attempt",""),r["url"])
+    new=sorted([r for r in rows if not r.get("last_attempt")],key=key)
+    old=sorted([r for r in rows if r.get("last_attempt")],key=lambda r:(r["last_attempt"],r["url"]))
+    reserved=min(len(old),max(1,limit//3)) if limit else 0
+    selected=new[:max(0,limit-reserved)]+old[:reserved]
+    used={r["url"] for r in selected}
+    return selected+[r for r in new+old if r["url"] not in used][:limit-len(selected)]
+def lrb_metadata(soup,url):
+    h=soup.find("h1")
+    if not h:return {}
+    t=soup.get_text(" ",strip=True)
+    ref=re.search(r"\bReference\s*:\s*([A-Za-z0-9._/-]+)",t,re.I)
+    path_ref=urlparse(url).path.rsplit("/",1)[-1]
+    result={}
+    if ref and ref.group(1)==path_ref:result["seller_ref"]=path_ref
+    author=h.get_text(" ",strip=True).strip("\u200e\u200f")
+    if author and author.upper() not in ("NN","ANONYME","ANONYMOUS"):result["listing_author"]=author
+    # Only examine opening imprint text between PDF and Reference.
+    # A single plausible year there is a candidate, not an authenticated publication date.
+    tail=h.find_next(string=lambda x:x and x.strip()=="PDF")
+    if tail:
+        head=t.split("PDF",1)[-1].split("Reference :",1)[0].strip("\u200e\u200f ")[:140]
+        ys=set(re.findall(r"(?<!\d)(?:14|15|16|17|18|19|20)\d{2}(?!\d)",head))
+        if len(ys)==1:
+            y=int(next(iter(ys)))
+            if 1450<=y<=datetime.date.today().year:
+                result["year_candidate"]=y
+                result["year_candidate_basis"]="opening_imprint_text_unverified"
+    return result
 def change(old,new):
     return any(old.get(k)!=new.get(k) for k in ("price","currency","price_type","status"))
 def request(session,url,robots,blocked):
@@ -136,6 +168,9 @@ def main():
         assert parse_forum("<p>€ 12 € 15 Order Inquire</p>","") is None
         assert parse_forum("<h2>This item has been removed from our website</h2>","")["status"]=="availability_unknown"
         assert len(forum_links('<h2><a href="/item/book_1.html?c=abc">Rare work</a></h2><a href="/item/book_1.html">Full description</a><a href="https://elsewhere.test/item/a.html">Other</a>',"https://www.forumrarebooks.com/category/religion_devotion.html"))==1
+        meta=lrb_metadata(BeautifulSoup('<h1>Author</h1><a>PDF</a><p>Paris, Printer 1596 200pp.</p><p>Reference : ABC123</p>',"html.parser"),"https://www.livre-rare-book.com/book/1/ABC123")
+        assert meta["year_candidate"]==1596 and meta["seller_ref"]=="ABC123"
+        assert len(pick_items([{"url":"a"},{"url":"b","last_attempt":"2025-01-01"}],2))==2
         print("Market radar self-test passed");return
     config=load(ROOT/"sources.json",{});seeds=load(ROOT/"seeds.json",[])
     out=ROOT/"data";out.mkdir(exist_ok=True)
@@ -165,9 +200,11 @@ def main():
             if status=="request_error" or status in ("http_502","http_503","http_504"):errors[host]=errors.get(host,0)+1
             elif status=="http_200":errors[host]=0
             return html,status
-        fixed=[p for p in config["category_pages"] if p.get("always_check") and not p.get("pilot")]
-        rotating=sorted([p for p in config["category_pages"] if not p.get("always_check") and not p.get("pilot")],key=lambda p:(page_attempts.get(p["url"],""),p["url"]))
-        pilots=sorted([p for p in config["category_pages"] if p.get("pilot")],key=lambda p:(page_attempts.get(p["url"],""),p["url"]))
+        allowed={s["id"] for s in config["sources"] if s["mode"] in ("known_items","direct_category_and_known_items","pilot_direct_category_and_items")}
+        pages=[p for p in config["category_pages"] if p["source"] in allowed]
+        fixed=[p for p in pages if p.get("always_check") and not p.get("pilot")]
+        rotating=sorted([p for p in pages if not p.get("always_check") and not p.get("pilot")],key=lambda p:(page_attempts.get(p["url"],""),not p.get("priority_discovery",False),p["url"]))
+        pilots=sorted([p for p in pages if p.get("pilot")],key=lambda p:(page_attempts.get(p["url"],""),p["url"]))
         selected=pilots[:config.get("max_pilot_category_pages",1)]+fixed+rotating[:config.get("max_rotating_category_pages",4)]
         for page in selected:
             page_attempts[page["url"]]=utc()
@@ -178,8 +215,8 @@ def main():
                 for row in found:
                     duplicate=any(x.get("source")==row["source"] and urlparse(x["url"]).path==urlparse(row["url"]).path for x in state.values()) if row["source"]=="dealer-antiquariaat-forum" else row["url"] in state
                     if not duplicate:observe(row,utc())
-        candidates=[r for r in state.values() if r["source"] in ("livre-rare-book","antiquechapters")]
-        pilot_items=pick_items([r for r in state.values() if r["source"]=="dealer-antiquariaat-forum"],config.get("max_pilot_item_checks",3))
+        candidates=[r for r in state.values() if r["source"] in ("livre-rare-book","antiquechapters") and r["source"] in allowed]
+        pilot_items=pick_items([r for r in state.values() if r["source"]=="dealer-antiquariaat-forum" and r["source"] in allowed],config.get("max_pilot_item_checks",3))
         for row in pilot_items+pick_items(candidates,config.get("max_item_checks",20)):
             url=row["url"];html,status=guarded(url)
             state[url]["last_attempt"]=utc();checks[url]={"status":status,"at":utc()}
