@@ -1532,7 +1532,65 @@
         }
       ],
       "notes": "Weale–Bohatta 1680",
+      "verification": "reference_metadata_only",
+      "historical_catalogue_appearances": [
+        {
+          "house": "Zisska and Kistner (archive attribution)",
+          "sale": "42",
+          "lot": "175",
+          "date": null,
+          "year": 2003,
+          "estimate_reported": "16000",
+          "currency_reported": "USD",
+          "sale_status": "not_sold",
+          "source": "https://www.rarebookhub.com/auction_reports/27880/view_all_auction_lots",
+          "notes": "Archive date 1 January may be placeholder. Currency as reported in secondary archive, not verified original catalogue."
+        }
+      ]
+    },
+    {
+      "id": "op-processional-1569",
+      "order": "Dominiiklased",
+      "work": "dominican-processional",
+      "title": "Processionarium secundum usum Fratrum Praedicatorum",
+      "years": [
+        1569
+      ],
+      "place": "Salamanca",
+      "printer": "Alexander Cánova",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/8973/view",
+        "https://www.ustc.ac.uk/editions/336799"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "8973"
+        },
+        {
+          "scheme": "USTC",
+          "id": "336799"
+        }
+      ],
+      "notes": "BNE Madrid M/865.",
       "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-processional-1707",
+      "order": "Dominiiklased",
+      "work": "dominican-processional",
+      "title": "Processionale Sacri Ordinis Fratrum Praedicatorum",
+      "years": [
+        1707
+      ],
+      "place": "Paris",
+      "printer": "Apud FF. Praedicatores Magni Conventus et Collegii S. Jacobi",
+      "source_urls": [
+        "https://www.lotsearch.net/lot/processionale-sacri-ordonis-ff-praedicatorum-jussur-p-f-antonini-29568148"
+      ],
+      "catalogue_refs": [],
+      "notes": "Secondary archive describes a copy bound with Officium Hebdomadae Sanctae (1711); separate works; bibliographic catalogue check pending.",
+      "verification": "auction_description_reference_only"
     }
   ],
   "source_attributions": [
