@@ -3167,5 +3167,80 @@
       "currency": "EUR",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/agricola_rodolphus__de_inventione_dialectica_libri_omnes_et_integri_amp_recogniti_.html?c=0953FE2C125A",
+    "at": "2026-12-13T12:33:52.760513+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "1750",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5473185/93745-C2771",
+    "at": "2026-12-13T12:33:59.541296+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "60.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5473185/93995-C2852",
+    "at": "2026-12-13T12:34:01.965282+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "40.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5473185/99626-",
+    "at": "2026-12-13T12:34:04.401978+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "18.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5473330/SPN-12",
+    "at": "2026-12-13T12:34:06.917331+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "9.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

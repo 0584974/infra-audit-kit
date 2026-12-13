@@ -27,7 +27,7 @@ Kirjeid: 149; sihtteose kandidaate: 17. Näitlik aastaeelarve: 6000 EUR.
 | [A Venetian incunable of one of Aquinas’ most substantial early works](https://www.forumrarebooks.com/item/aquinas_thomas__super_quarto_libro_sententiarum_petri_lombardi_colophon_venice_.html?c=0953FE2C125A&sc=6C53EF57B109) | — | — | discovered_unverified | — | — |
 | [A landmark of 16th-century Northern Renaissance scholarship by one of the first and most important Dutch humanists](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A) | — | — | discovered_unverified | — | — |
 | [Christianity and children's education intertwined: a very rare Italian ABC book](https://www.forumrarebooks.com/item/_abc_book__correttissima_santa_croce_per_facilissima_istruzzione_de_39_.html?c=0953FE2C125A) | — | — | discovered_unverified | — | — |
-| [Collected Humanist and other scholarly disputations, a sammelband of Agricola and Fugmann](https://www.forumrarebooks.com/item/agricola_rodolphus__de_inventione_dialectica_libri_omnes_et_integri_amp_recogniti_.html?c=0953FE2C125A) | — | — | discovered_unverified | — | — |
+| [Collected Humanist and other scholarly disputations, a sammelband of Agricola and Fugmann](https://www.forumrarebooks.com/item/agricola_rodolphus__de_inventione_dialectica_libri_omnes_et_integri_amp_recogniti_.html?c=0953FE2C125A) | — | 1750 EUR (asking) | listed_subject_to_prior_sale | — | 29.2 |
 | [Confessionale sive libellus modum confitendi](https://www.forumrarebooks.com/item/rosemondt_godschalc__confessionale_sive_libellus_modum_confitendi_pulcherrime_co_m_plecte_n_s_.html?c=0953FE2C125A) | 1519 | 7500.00 EUR (asking) | listed_subject_to_prior_sale | — | 125.0 |
 | [Den spieghel der volmaecktheydt](https://www.forumrarebooks.com/item/herp_hendrik__den_spieghel_der_volmaecktheydt_seer_profijtelijck_allen_menschen_.html?c=0953FE2C125A) | 1607 | 1450 EUR (asking) | listed_subject_to_prior_sale | — | 24.2 |
 | [Early Erasmus edition of Arnobius, bound in a contemporary Cologne armorial binding](https://www.forumrarebooks.com/item/arnobius_and_desiderius_erasmus_editor__arnobii_aphri_vetusti_pariter_ac_laudatissimi_scriptoris_in.html?c=0953FE2C125A&sc=6C53EF57B109) | — | — | discovered_unverified | — | — |
@@ -117,11 +117,11 @@ Kirjeid: 149; sihtteose kandidaate: 17. Näitlik aastaeelarve: 6000 EUR.
 | [‎Missale Aurelianense.‎](https://www.livre-rare-book.com/book/29917375/WOC-2644) | — | 700.00 EUR (asking) | listed_subject_to_prior_sale | — | 11.7 |
 | [‎Missel avec Illustrations d' Elisabeth Sonrel.‎](https://www.livre-rare-book.com/book/5472275/22848) | — | 230.00 EUR (asking) | listed_subject_to_prior_sale | — | 3.8 |
 | [‎Missel avec Illustrations de Elisabeth Sonrel.‎](https://www.livre-rare-book.com/book/5472275/15494) | — | 180.00 EUR (asking) | listed_subject_to_prior_sale | — | 3.0 |
-| [‎Missel biblique des Dimanches et des fêtes. Nouvelle édition conforme à la Constitution du 2e Concile du Vatican et aux ordonnances et traductions de l'épiscopat‎](https://www.livre-rare-book.com/book/5473185/99626-) | — | — | discovered_unverified | — | — |
-| [‎Missel de Jeanne d'Arc contenant les Offices des Dimanches et des Fêtes de l'année en latin et en français. ‎](https://www.livre-rare-book.com/book/5473185/93745-C2771) | — | — | discovered_unverified | — | — |
+| [‎Missel biblique des Dimanches et des fêtes. Nouvelle édition conforme à la Constitution du 2e Concile du Vatican et aux ordonnances et traductions de l'épiscopat‎](https://www.livre-rare-book.com/book/5473185/99626-) | — | 18.00 EUR (asking) | listed_subject_to_prior_sale | — | 0.3 |
+| [‎Missel de Jeanne d'Arc contenant les Offices des Dimanches et des Fêtes de l'année en latin et en français. ‎](https://www.livre-rare-book.com/book/5473185/93745-C2771) | — | 60.00 EUR (asking) | listed_subject_to_prior_sale | — | 1.0 |
 | [‎Missel de Jeanne d'Arc‎](https://www.livre-rare-book.com/book/21332054/LCI-6669) | — | — | discovered_unverified | — | — |
 | [‎Missel de Saint Antoine de Padoue contenant les dimanches et les fêtes‎](https://www.livre-rare-book.com/book/19759748/CZC-10803) | — | 90.00 EUR (asking) | listed_subject_to_prior_sale | — | 1.5 |
-| [‎Missel de St Antoine de Padoue contenant les prières usuelles, les propres des Dimanches et des fêtes, les messes de communion et du mariage. En concordance avec les décrets pontificaux les plus récents.‎](https://www.livre-rare-book.com/book/5473185/93995-C2852) | — | — | discovered_unverified | — | — |
+| [‎Missel de St Antoine de Padoue contenant les prières usuelles, les propres des Dimanches et des fêtes, les messes de communion et du mariage. En concordance avec les décrets pontificaux les plus récents.‎](https://www.livre-rare-book.com/book/5473185/93995-C2852) | — | 40.00 EUR (asking) | listed_subject_to_prior_sale | — | 0.7 |
 | [‎Missel de la France Chrétienne.‎](https://www.livre-rare-book.com/book/5472320/14175) | — | 120.00 EUR (asking) | listed_subject_to_prior_sale | — | 2.0 |
 | [‎Missel de la prière‎](https://www.livre-rare-book.com/book/19759748/CZC-11874) | — | — | discovered_unverified | — | — |
 | [‎Missel de la terre sainte ‎](https://www.livre-rare-book.com/book/5472345/122989) | — | — | discovered_unverified | — | — |
@@ -154,18 +154,29 @@ Kirjeid: 149; sihtteose kandidaate: 17. Näitlik aastaeelarve: 6000 EUR.
 | [‎[Caricature. Révocation de l'Édit de Nantes. Louis XIV. Amsterdam, 1691]. Les Héros de la ligue, ou La procession monacale, conduite par Louis XIV, pour la conversion des protestants de son royaume.‎](https://www.livre-rare-book.com/book/5472391/43484) | — | 3 EUR (asking) | listed_subject_to_prior_sale | — | 0.0 |
 | [‎aine Sainte, François et Latin, Selon Le Missel et Bréviaire Romain‎](https://www.livre-rare-book.com/book/5472837/058116) | — | 450.00 EUR (asking) | listed_subject_to_prior_sale | — | 7.5 |
 | [‎missel De l' Enfant Jésus‎](https://www.livre-rare-book.com/book/5472837/013297) | — | — | discovered_unverified | — | — |
-| [‎ÉGLISE BENEDICTINE DE LA CHARITE-SUR-LOIRE "FILLE AINÉE DE CLUNY" : Étude archéologique.‎](https://www.livre-rare-book.com/book/5473330/SPN-12) | — | — | discovered_unverified | — | — |
+| [‎ÉGLISE BENEDICTINE DE LA CHARITE-SUR-LOIRE "FILLE AINÉE DE CLUNY" : Étude archéologique.‎](https://www.livre-rare-book.com/book/5473330/SPN-12) | — | 9.00 EUR (asking) | listed_subject_to_prior_sale | — | 0.2 |
 
 ## Trükiaasta kontrollimise järjekord
 
 | Teos | Aasta kandidaat (kontrollimata) | Staatus |
 |---|---:|---|
+| [‎La Trappe Mieux Connue Ou Apperçu Descriptif et raisonné Sur Le Monastère De La maison-Dieu , Notre Dame De La Trappe‎](https://www.livre-rare-book.com/book/5472588/21391) | 1834 | listed_subject_to_prior_sale |
+| [‎Annales de l'abbaye d'Aiguebelle de l'ordre de Citeaux (Congrégation de N.-D.de la Trappe) depuis sa fondation jusqu'à nos jours (1045-1863) [2 tomes]‎](https://www.livre-rare-book.com/book/30345129/R47829) | 1863 | listed_subject_to_prior_sale |
+| [‎Vie de P. Marie-Ephrem religieux de l'abbaye d'Aiguebelle, Histoire d'un moine du XIXe siècle, suivie d'une notice sur sa soeur Marie-Ephrem religieuse trappiste et de la vie du r.p. dom Etienne restaurateur et abbé de la Trappe d'Aiguebelle‎](https://www.livre-rare-book.com/book/30345129/R44441) | 1865 | listed_subject_to_prior_sale |
+| [‎Citeaux, La Trappe et Bellefontaine au diocèse d'Angers‎](https://www.livre-rare-book.com/book/30345129/R117644) | 1883 | listed_subject_to_prior_sale |
 | [‎Vie de dom Marie-Augustin (Marquis de Ladouze) premier abbé de la Trappe de N.-D. des Dombes‎](https://www.livre-rare-book.com/book/30345129/R47994) | 1886 | listed_subject_to_prior_sale |
 | [‎MISSEL DES CATACOMBES.‎](https://www.livre-rare-book.com/book/5472601/GITj436) | 1894 | listed_subject_to_prior_sale |
 | [‎MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472601/GITj410) | 1900 | listed_subject_to_prior_sale |
 | [‎MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472601/GITj409) | 1900 | listed_subject_to_prior_sale |
 | [‎Célébrités contemporaines et la Bénédictine.‎](https://www.livre-rare-book.com/book/5472962/10763) | 1910 | listed_subject_to_prior_sale |
+| [‎1884-1909 Vijf en twintigjarig bestaan van het klooster O. L. Vrouw Onbevlekt Ontvangen der Orde der Hervormde Cisterciënzers (Trappisten) te Tegelen (Nederland-Limburg)‎](https://www.livre-rare-book.com/book/30345129/R119242) | 1912 | listed_subject_to_prior_sale |
+| [‎Missel de Jeanne d'Arc contenant les Offices des Dimanches et des Fêtes de l'année en latin et en français. ‎](https://www.livre-rare-book.com/book/5473185/93745-C2771) | 1912 | listed_subject_to_prior_sale |
+| [‎Missel de St Antoine de Padoue contenant les prières usuelles, les propres des Dimanches et des fêtes, les messes de communion et du mariage. En concordance avec les décrets pontificaux les plus récents.‎](https://www.livre-rare-book.com/book/5473185/93995-C2852) | 1922 | listed_subject_to_prior_sale |
+| [‎Vers le Cloître Cistercien ou la Vie Contemplative à l'Ecole de Saint Benoit dans l'Ordre de Citeaux‎](https://www.livre-rare-book.com/book/30345129/R117134) | 1926 | listed_subject_to_prior_sale |
+| [‎ÉGLISE BENEDICTINE DE LA CHARITE-SUR-LOIRE "FILLE AINÉE DE CLUNY" : Étude archéologique.‎](https://www.livre-rare-book.com/book/5473330/SPN-12) | 1929 | listed_subject_to_prior_sale |
+| [‎Introduction à la vie de La Trappe (Communication privée)‎](https://www.livre-rare-book.com/book/30345129/R117570) | 1942 | listed_subject_to_prior_sale |
 | [‎Cause de Béatification et Canonisation de la Servante de Dieu Elisabeth de la Trinité Carmélite Déchaussée du Monastère de Dijon. Articles pour le Procès Apostolique sur les vertus et les miracles en particulier.‎](https://www.livre-rare-book.com/book/5473185/91534-C1703) | 1962 | listed_subject_to_prior_sale |
+| [‎Missel biblique des Dimanches et des fêtes. Nouvelle édition conforme à la Constitution du 2e Concile du Vatican et aux ordonnances et traductions de l'épiscopat‎](https://www.livre-rare-book.com/book/5473185/99626-) | 1967 | listed_subject_to_prior_sale |
 | [‎Breviarium romanum ex decreto sacrosancti concilii tridentini restitutum...Pars hiemalis.‎](https://www.livre-rare-book.com/book/5473185/90356-C939) | — | listed_subject_to_prior_sale |
 | [‎Caeremoniale Romano-Seraphicum ordinis Fratrum Minorum‎](https://www.livre-rare-book.com/book/30345129/R101514) | — | listed_subject_to_prior_sale |
 | [‎Caeremoniale Romano-Seraphicum ordinis Fratrum Minorum‎](https://www.livre-rare-book.com/book/30345129/R108748) | — | listed_subject_to_prior_sale |
@@ -178,7 +189,7 @@ Kirjeid: 149; sihtteose kandidaate: 17. Näitlik aastaeelarve: 6000 EUR.
 | [A Venetian incunable of one of Aquinas’ most substantial early works](https://www.forumrarebooks.com/item/aquinas_thomas__super_quarto_libro_sententiarum_petri_lombardi_colophon_venice_.html?c=0953FE2C125A&sc=6C53EF57B109) | — | discovered_unverified |
 | [A landmark of 16th-century Northern Renaissance scholarship by one of the first and most important Dutch humanists](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A) | — | discovered_unverified |
 | [Christianity and children's education intertwined: a very rare Italian ABC book](https://www.forumrarebooks.com/item/_abc_book__correttissima_santa_croce_per_facilissima_istruzzione_de_39_.html?c=0953FE2C125A) | — | discovered_unverified |
-| [Collected Humanist and other scholarly disputations, a sammelband of Agricola and Fugmann](https://www.forumrarebooks.com/item/agricola_rodolphus__de_inventione_dialectica_libri_omnes_et_integri_amp_recogniti_.html?c=0953FE2C125A) | — | discovered_unverified |
+| [Collected Humanist and other scholarly disputations, a sammelband of Agricola and Fugmann](https://www.forumrarebooks.com/item/agricola_rodolphus__de_inventione_dialectica_libri_omnes_et_integri_amp_recogniti_.html?c=0953FE2C125A) | — | listed_subject_to_prior_sale |
 | [Early Erasmus edition of Arnobius, bound in a contemporary Cologne armorial binding](https://www.forumrarebooks.com/item/arnobius_and_desiderius_erasmus_editor__arnobii_aphri_vetusti_pariter_ac_laudatissimi_scriptoris_in.html?c=0953FE2C125A&sc=6C53EF57B109) | — | discovered_unverified |
 | [Nice set of 3 well-preserved altarcards, calligraphed in red and black and profusely illustrated from around 1850](https://www.forumrarebooks.com/item/_19th_century_altar_cards___3_altar_cards_ca_1850_central_altar_card_47_x_69_5_cm_with.html?c=0953FE2C125A) | — | listed_subject_to_prior_sale |
 | [One of the earliest printed editions of Augustine of Hippo's noteworthy exposition of the Psalms](https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine__explanatio_psalmorum_incipit_annotatio_principaliu_m_sententiariu_m_.html?c=0953FE2C125A&sc=6C53EF57B109) | — | discovered_unverified |
@@ -192,11 +203,9 @@ Kirjeid: 149; sihtteose kandidaate: 17. Näitlik aastaeelarve: 6000 EUR.
 | [Very rare and exceptionally fine engraved print-series depicting the "Life of Jesus"](https://www.forumrarebooks.com/item/allard_abraham__de_groote_herschepper_der_waereld_ofte_de_monarch_des_levens_.html?c=0953FE2C125A) | — | discovered_unverified |
 | [Well-produced gospel harmony illustrated by Urs Graf](https://www.forumrarebooks.com/item/agricola_daniel_and_urs_graf_illustrator__passio_domini_nostri_jesu_christi_s_ecundu_m_serie_m_q_ua_ttuor.html?c=0953FE2C125A) | — | discovered_unverified |
 | [‎ Livre d'église à l'usage des Laïques Contenant l'Office du matin et de l'après midi. Pour tous les dimanches et fêtes de l'année, selon le nouveau Bréviaire et Missel du Mans.‎](https://www.livre-rare-book.com/book/5472898/8320) | — | listed_subject_to_prior_sale |
-| [‎1884-1909 Vijf en twintigjarig bestaan van het klooster O. L. Vrouw Onbevlekt Ontvangen der Orde der Hervormde Cisterciënzers (Trappisten) te Tegelen (Nederland-Limburg)‎](https://www.livre-rare-book.com/book/30345129/R119242) | — | listed_subject_to_prior_sale |
 | [‎?Léglise bénédictine de la Charité sur Loire. Fille ainée de Cluny. Etude archéologique ornée d'un dessin de Camille Cipra, de nombreuses reproductions  photographiques et de deux plans de l'église et du prieuré.?‎](https://www.livre-rare-book.com/book/5472588/34636) | — | discovered_unverified |
 | [‎A Missal for the use of the laity; containing the mass with the introit, collect, epistle, gospel etc. ‎](https://www.livre-rare-book.com/book/21332054/LCI-6069) | — | listed_subject_to_prior_sale |
 | [‎Actes de la commission de liturgie de l'ordre des Cisterciens réformés (Sessions intercapitulaires 1947-1948)‎](https://www.livre-rare-book.com/book/30345129/R51823) | — | listed_subject_to_prior_sale |
-| [‎Annales de l'abbaye d'Aiguebelle de l'ordre de Citeaux (Congrégation de N.-D.de la Trappe) depuis sa fondation jusqu'à nos jours (1045-1863) [2 tomes]‎](https://www.livre-rare-book.com/book/30345129/R47829) | — | listed_subject_to_prior_sale |
 | [‎Bon lot de livres anciens religieux, missel et divers.‎](https://www.livre-rare-book.com/book/19759748/CZC-13327) | — | listed_subject_to_prior_sale |
 | [‎Bréviaire tiré du romain, accomodé à l'usage des religieuses Ursulines... rare livre illustré.‎](https://www.livre-rare-book.com/book/5472275/27660) | — | listed_subject_to_prior_sale |
 | [‎Bulletin de la Bibliothèque nationale de France - N° 1 de 1981 Une affiche de Steinlen entre à la Bibliothèque Nationale - La restauration à la BN - La réforme bénédictine au XVIIème siècle en Franche-Comté - Flaubert et le monde des images - Bernard Villemot, peintre-affichiste - Henri Matisse, gravures et monotypes ( donation de Madame Jean Matisse ) - Nicolas Evreïnoff ( Moscou, 1879 - Paris, 1953 )‎](https://www.livre-rare-book.com/book/5472524/18174) | — | listed_subject_to_prior_sale |
@@ -212,7 +221,6 @@ Kirjeid: 149; sihtteose kandidaate: 17. Näitlik aastaeelarve: 6000 EUR.
 | [‎Causeries du Dimanche. Les contemporains. Echos de Notre-Dame de France.‎](https://www.livre-rare-book.com/book/5473185/92375-C1965) | — | listed_subject_to_prior_sale |
 | [‎Cistercienser Lectionarium‎](https://www.livre-rare-book.com/book/30345129/R118149) | — | listed_subject_to_prior_sale |
 | [‎Cisterciënser Supplement, bevattende die veranderlijke gedeelten van het Cisterciënser Missaal, welke van het Romeinsche verschillen‎](https://www.livre-rare-book.com/book/30345129/R117892) | — | listed_subject_to_prior_sale |
-| [‎Citeaux, La Trappe et Bellefontaine au diocèse d'Angers‎](https://www.livre-rare-book.com/book/30345129/R117644) | — | listed_subject_to_prior_sale |
 | [‎De cura infirmorum et mortuorum secundum Ritum Cisterciensem‎](https://www.livre-rare-book.com/book/30345129/R117500) | — | listed_subject_to_prior_sale |
 | [‎Der Stuttgarter Bilderpsalter. Bibl. Fol. 23. - Württembergische Landesbibliothek Stuttgart. Facsimile Lichtdruck. Gestaltung Karl Keidel. 2 Bde.‎](https://www.livre-rare-book.com/book/5472273/138386aaf) | — | discovered_unverified |
 | [‎Diurnale Cisterciense, auctoritate rr. Domini Sebastiani abbatis generalis Cisterciensium Reformatorum B.M.V. de Trappa editum‎](https://www.livre-rare-book.com/book/30345129/R119402) | — | listed_subject_to_prior_sale |
@@ -224,7 +232,6 @@ Kirjeid: 149; sihtteose kandidaate: 17. Näitlik aastaeelarve: 6000 EUR.
 | [‎HEURES IMPERIALES ET ROYALES à l'usage de la Cour contenant l'Office des Dimanches et Fêtes de l'année, latin, françois, selon le nouveau Bréviaire de Paris et de Rome.‎](https://www.livre-rare-book.com/book/5472601/GITh161) | — | discovered_unverified |
 | [‎HEURES ROYALES contenant l'Office de la Vierge, mes messes, proses, vêpres et hymnes qui se disent à l'église pendant l'année. A l'usage de Rome et de Paris suivant le nouveau Bréviaire.‎](https://www.livre-rare-book.com/book/5472601/GITa714) | — | discovered_unverified |
 | [‎Histoire de la Stricte Observance de l'Ordre Cistercien depuis ses débuts jusqu'au généralat du cardinal de Richelieu (1606-1635)‎](https://www.livre-rare-book.com/book/30345129/R118163) | — | listed_subject_to_prior_sale |
-| [‎Introduction à la vie de La Trappe (Communication privée)‎](https://www.livre-rare-book.com/book/30345129/R117570) | — | listed_subject_to_prior_sale |
 | [‎KUNSTSCHATTEN UIT DE BENDIKTIJNERABDIJ VAN ADMONT / MERVEILLES DE L'ABBAYE BENEDICTINE D'ADMONT / KUNSTSCHATZE AUS DEM ADMONTER BENDIKTINERSTIFT,‎](https://www.livre-rare-book.com/book/29950017/16219) | — | listed_subject_to_prior_sale |
 | [‎Kunstschatten uit de Benedictijnerabdij van Admont , Europalia 87 österreuch‎](https://www.livre-rare-book.com/book/30016679/025763) | — | listed_subject_to_prior_sale |
 | [‎L'ABBAYE BÉNÉDICTINE DE FÉCAMP. Ouvrage scientifique du XIIIe centenaire, 658-1958. Tomes I-III et T (volume d'index et de tables) ‎](https://www.livre-rare-book.com/book/30607419/057552) | — | listed_subject_to_prior_sale |
@@ -234,7 +241,6 @@ Kirjeid: 149; sihtteose kandidaate: 17. Näitlik aastaeelarve: 6000 EUR.
 | [‎LIVRE D'EGLISE LATIN-FRANCOIS SUIVANT LE BREVIAIRE ET LE MISSEL DE PARIS CONTENANT L'OFFICE DU MATIN  pour les dimanches et les fetes de l'année , partie d'hiver‎](https://www.livre-rare-book.com/book/5472787/3944) | — | listed_subject_to_prior_sale |
 | [‎La Bénédictine de l'ancienne abbaye de Fécamp. Rouen, Lecerf, 1905, in-folio, percaline. verte illustrée en couleurs, 48 pages.‎](https://www.livre-rare-book.com/book/5472962/1470) | — | listed_subject_to_prior_sale |
 | [‎La Bénédictine face à ses contrefacteurs.‎](https://www.livre-rare-book.com/book/5472417/9339) | — | listed_subject_to_prior_sale |
-| [‎La Trappe Mieux Connue Ou Apperçu Descriptif et raisonné Sur Le Monastère De La maison-Dieu , Notre Dame De La Trappe‎](https://www.livre-rare-book.com/book/5472588/21391) | — | listed_subject_to_prior_sale |
 | [‎Le Cinquantenaire de la BENEDICTINE.  Fécamp. 1863-1913.‎](https://www.livre-rare-book.com/book/5472549/40135) | — | listed_subject_to_prior_sale |
 | [‎Le cinquantenaire de la Bénédictine Fécamp 1863-1913.‎](https://www.livre-rare-book.com/book/5472417/5890) | — | listed_subject_to_prior_sale |
 | [‎Les Heures Bénédictines‎](https://www.livre-rare-book.com/book/31424634/4306) | — | listed_subject_to_prior_sale |
@@ -258,11 +264,8 @@ Kirjeid: 149; sihtteose kandidaate: 17. Näitlik aastaeelarve: 6000 EUR.
 | [‎Missale Aurelianense.‎](https://www.livre-rare-book.com/book/29917375/WOC-2644) | — | listed_subject_to_prior_sale |
 | [‎Missel avec Illustrations d' Elisabeth Sonrel.‎](https://www.livre-rare-book.com/book/5472275/22848) | — | listed_subject_to_prior_sale |
 | [‎Missel avec Illustrations de Elisabeth Sonrel.‎](https://www.livre-rare-book.com/book/5472275/15494) | — | listed_subject_to_prior_sale |
-| [‎Missel biblique des Dimanches et des fêtes. Nouvelle édition conforme à la Constitution du 2e Concile du Vatican et aux ordonnances et traductions de l'épiscopat‎](https://www.livre-rare-book.com/book/5473185/99626-) | — | discovered_unverified |
-| [‎Missel de Jeanne d'Arc contenant les Offices des Dimanches et des Fêtes de l'année en latin et en français. ‎](https://www.livre-rare-book.com/book/5473185/93745-C2771) | — | discovered_unverified |
 | [‎Missel de Jeanne d'Arc‎](https://www.livre-rare-book.com/book/21332054/LCI-6669) | — | discovered_unverified |
 | [‎Missel de Saint Antoine de Padoue contenant les dimanches et les fêtes‎](https://www.livre-rare-book.com/book/19759748/CZC-10803) | — | listed_subject_to_prior_sale |
-| [‎Missel de St Antoine de Padoue contenant les prières usuelles, les propres des Dimanches et des fêtes, les messes de communion et du mariage. En concordance avec les décrets pontificaux les plus récents.‎](https://www.livre-rare-book.com/book/5473185/93995-C2852) | — | discovered_unverified |
 | [‎Missel de la France Chrétienne.‎](https://www.livre-rare-book.com/book/5472320/14175) | — | listed_subject_to_prior_sale |
 | [‎Missel de la prière‎](https://www.livre-rare-book.com/book/19759748/CZC-11874) | — | discovered_unverified |
 | [‎Missel de la terre sainte ‎](https://www.livre-rare-book.com/book/5472345/122989) | — | discovered_unverified |
@@ -285,16 +288,13 @@ Kirjeid: 149; sihtteose kandidaate: 17. Näitlik aastaeelarve: 6000 EUR.
 | [‎Stile Universel de toutes les cours et jurisdictions du Royaume, pour l'instruction des matières civiles suivant l'Ordonance de Louis XIV Roi de France et de Navarre du mois d'Avril 1667. Tome III seul‎](https://www.livre-rare-book.com/book/5472524/96554) | — | listed_subject_to_prior_sale |
 | [‎UNE VISITE A LA BÉNÉDICTINE DE FÉCAMP (1895)‎](https://www.livre-rare-book.com/book/5472284/26888) | — | listed_subject_to_prior_sale |
 | [‎Une visite à la Bénédictine Fécamp.‎](https://www.livre-rare-book.com/book/11993095/61471) | — | listed_subject_to_prior_sale |
-| [‎Vers le Cloître Cistercien ou la Vie Contemplative à l'Ecole de Saint Benoit dans l'Ordre de Citeaux‎](https://www.livre-rare-book.com/book/30345129/R117134) | — | listed_subject_to_prior_sale |
 | [‎Vers le Cloître Cistercien ou la Vie Contemplative à l'Ecole de Saint Benoit dans l'Ordre de Citeaux‎](https://www.livre-rare-book.com/book/30345129/R117549) | — | listed_subject_to_prior_sale |
-| [‎Vie de P. Marie-Ephrem religieux de l'abbaye d'Aiguebelle, Histoire d'un moine du XIXe siècle, suivie d'une notice sur sa soeur Marie-Ephrem religieuse trappiste et de la vie du r.p. dom Etienne restaurateur et abbé de la Trappe d'Aiguebelle‎](https://www.livre-rare-book.com/book/30345129/R44441) | — | listed_subject_to_prior_sale |
 | [‎Vie de la très révérende mère Mechtilde du Saint-Sacrement fondatrice de l'institut des Bénédictines de l'Adoration perpétuelle du Très-Saint-Sacrement‎](https://www.livre-rare-book.com/book/30345129/R92033) | — | listed_subject_to_prior_sale |
 | [‎[Bible. Psaumes. Livres sapientiaux (latin). 1653]. Psalterium Davidis, et libri sapientiales, id est, Proverbia. Ecclesiastes. Sapientia. Ecclesiasticus. Juxta editionem vulgatam Sixti V jussu editam.‎](https://www.livre-rare-book.com/book/5472391/42295) | — | listed_subject_to_prior_sale |
 | [‎[Bretagne. Quimper. Loctudy. Moëlo (abbé)]. La Bonne Nouvelle, c'est-à-dire la Nouvelle de la Délivrance prochaine de l'Église par la Fin du Monde.‎](https://www.livre-rare-book.com/book/5472391/43294) | — | listed_subject_to_prior_sale |
 | [‎[Caricature. Révocation de l'Édit de Nantes. Louis XIV. Amsterdam, 1691]. Les Héros de la ligue, ou La procession monacale, conduite par Louis XIV, pour la conversion des protestants de son royaume.‎](https://www.livre-rare-book.com/book/5472391/43484) | — | listed_subject_to_prior_sale |
 | [‎aine Sainte, François et Latin, Selon Le Missel et Bréviaire Romain‎](https://www.livre-rare-book.com/book/5472837/058116) | — | listed_subject_to_prior_sale |
 | [‎missel De l' Enfant Jésus‎](https://www.livre-rare-book.com/book/5472837/013297) | — | discovered_unverified |
-| [‎ÉGLISE BENEDICTINE DE LA CHARITE-SUR-LOIRE "FILLE AINÉE DE CLUNY" : Étude archéologique.‎](https://www.livre-rare-book.com/book/5473330/SPN-12) | — | discovered_unverified |
 
 ## Väljaande täpsustused
 

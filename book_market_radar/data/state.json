@@ -138,8 +138,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723541+00:00",
-    "last_observed": "2026-12-13T11:02:09.155700+00:00",
-    "last_attempt": "2026-12-13T11:02:09.133617+00:00"
+    "last_observed": "2026-12-13T12:34:09.393263+00:00",
+    "last_attempt": "2026-12-13T12:34:09.375168+00:00",
+    "seller_ref": "R44441",
+    "listing_author": "NN‎ ‎Vie de P. Marie-Ephrem religieux de l'abbaye d'Aiguebelle, Histoire d'un moine du XIXe siècle, suivie d'une notice sur sa soeur Marie-Ephrem religieuse trappiste et de la vie du r.p. dom Etienne restaurateur et abbé de la Trappe d'Aiguebelle",
+    "year_candidate": 1865,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/30345129/R117134": {
     "source": "livre-rare-book",
@@ -152,8 +156,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723564+00:00",
-    "last_observed": "2026-12-13T11:02:11.604665+00:00",
-    "last_attempt": "2026-12-13T11:02:11.593359+00:00"
+    "last_observed": "2026-12-13T12:34:11.856633+00:00",
+    "last_attempt": "2026-12-13T12:34:11.837730+00:00",
+    "seller_ref": "R117134",
+    "listing_author": "NN (par un maître des novices de l'Ordre des Cisterciens réformés)‎ ‎Vers le Cloître Cistercien ou la Vie Contemplative à l'Ecole de Saint Benoit dans l'Ordre de Citeaux",
+    "year_candidate": 1926,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/30345129/R117549": {
     "source": "livre-rare-book",
@@ -166,8 +174,10 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723568+00:00",
-    "last_observed": "2026-12-13T11:02:14.074562+00:00",
-    "last_attempt": "2026-12-13T11:02:14.062038+00:00"
+    "last_observed": "2026-12-13T12:34:14.349308+00:00",
+    "last_attempt": "2026-12-13T12:34:14.328950+00:00",
+    "seller_ref": "R117549",
+    "listing_author": "NN (par un maître des novices de l'Ordre des Cisterciens réformés, i.e. REGIS Francois ?)‎ ‎Vers le Cloître Cistercien ou la Vie Contemplative à l'Ecole de Saint Benoit dans l'Ordre de Citeaux"
   },
   "https://www.livre-rare-book.com/book/30345129/R47829": {
     "source": "livre-rare-book",
@@ -180,8 +190,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723572+00:00",
-    "last_observed": "2026-12-13T11:02:16.497396+00:00",
-    "last_attempt": "2026-12-13T11:02:16.486358+00:00"
+    "last_observed": "2026-12-13T12:34:16.857019+00:00",
+    "last_attempt": "2026-12-13T12:34:16.839057+00:00",
+    "seller_ref": "R47829",
+    "listing_author": "NN (par un religieux de ce monastère)‎ ‎Annales de l'abbaye d'Aiguebelle de l'ordre de Citeaux (Congrégation de N.-D.de la Trappe) depuis sa fondation jusqu'à nos jours (1045-1863) [2 tomes]",
+    "year_candidate": 1863,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/30345129/R119471": {
     "source": "livre-rare-book",
@@ -194,8 +208,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723575+00:00",
-    "last_observed": "2026-12-13T11:02:18.978463+00:00",
-    "last_attempt": "2026-12-13T11:02:18.963480+00:00"
+    "last_observed": "2026-12-13T12:34:19.367460+00:00",
+    "last_attempt": "2026-12-13T12:34:19.346832+00:00",
+    "seller_ref": "R119471",
+    "listing_author": "PARIS Julien & SEJALON Hugo O.C.S.O. (eds.)‎ ‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae",
+    "year_candidate": 1892,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/30345129/R119472": {
     "source": "livre-rare-book",
@@ -208,8 +226,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723577+00:00",
-    "last_observed": "2026-12-13T11:02:21.452058+00:00",
-    "last_attempt": "2026-12-13T11:02:21.439737+00:00"
+    "last_observed": "2026-12-13T12:34:21.832143+00:00",
+    "last_attempt": "2026-12-13T12:34:21.811066+00:00",
+    "seller_ref": "R119472",
+    "listing_author": "PARIS Julien & SEJALON Hugo O.C.S.O. (eds.)‎ ‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae",
+    "year_candidate": 1892,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472588/21391": {
     "source": "livre-rare-book",
@@ -222,8 +244,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723579+00:00",
-    "last_observed": "2026-12-13T11:02:23.890642+00:00",
-    "last_attempt": "2026-12-13T11:02:23.878016+00:00"
+    "last_observed": "2026-12-13T12:34:24.329056+00:00",
+    "last_attempt": "2026-12-13T12:34:24.310022+00:00",
+    "seller_ref": "21391",
+    "listing_author": "PICQUIGNOT Pierre‎ ‎La Trappe Mieux Connue Ou Apperçu Descriptif et raisonné Sur Le Monastère De La maison-Dieu , Notre Dame De La Trappe",
+    "year_candidate": 1834,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/26443896/53924": {
     "source": "livre-rare-book",
@@ -236,8 +262,10 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723581+00:00",
-    "last_observed": "2026-12-13T11:02:26.428573+00:00",
-    "last_attempt": "2026-12-13T11:02:26.416524+00:00"
+    "last_observed": "2026-12-13T12:34:26.933259+00:00",
+    "last_attempt": "2026-12-13T12:34:26.889602+00:00",
+    "seller_ref": "53924",
+    "listing_author": "RANCE Publié par Dufour, Mulat et Boulanger.‎ ‎L'abbé de Rancé - Rancé à la Trappe - Mort de Rancé. 3 eaux-fortes, dessinées et gravées par Mauduison père, par Staal et Geoffroy."
   },
   "https://www.livre-rare-book.com/book/30345129/R117570": {
     "source": "livre-rare-book",
@@ -250,8 +278,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723585+00:00",
-    "last_observed": "2026-12-13T11:02:28.976223+00:00",
-    "last_attempt": "2026-12-13T11:02:28.953964+00:00"
+    "last_observed": "2026-12-13T12:34:29.505700+00:00",
+    "last_attempt": "2026-12-13T12:34:29.487189+00:00",
+    "seller_ref": "R117570",
+    "listing_author": "SMETS Herman Joseph O.C.S.O.‎ ‎Introduction à la vie de La Trappe (Communication privée)",
+    "year_candidate": 1942,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/30345129/R119242": {
     "source": "livre-rare-book",
@@ -264,8 +296,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723587+00:00",
-    "last_observed": "2026-12-13T11:02:31.439358+00:00",
-    "last_attempt": "2026-12-13T11:02:31.425121+00:00"
+    "last_observed": "2026-12-13T12:34:31.970927+00:00",
+    "last_attempt": "2026-12-13T12:34:31.951343+00:00",
+    "seller_ref": "R119242",
+    "listing_author": "VANCRAYNEST Stephanus O.C.S.O.‎ ‎1884-1909 Vijf en twintigjarig bestaan van het klooster O. L. Vrouw Onbevlekt Ontvangen der Orde der Hervormde Cisterciënzers (Trappisten) te Tegelen (Nederland-Limburg)",
+    "year_candidate": 1912,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/30345129/R117644": {
     "source": "livre-rare-book",
@@ -278,8 +314,12 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723589+00:00",
-    "last_observed": "2026-12-13T11:02:34.036672+00:00",
-    "last_attempt": "2026-12-13T11:02:34.019982+00:00"
+    "last_observed": "2026-12-13T12:34:34.467987+00:00",
+    "last_attempt": "2026-12-13T12:34:34.443888+00:00",
+    "seller_ref": "R117644",
+    "listing_author": "VERITE Hippolyte‎ ‎Citeaux, La Trappe et Bellefontaine au diocèse d'Angers",
+    "year_candidate": 1883,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/30345129/R47994": {
     "source": "livre-rare-book",
@@ -325,7 +365,7 @@
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:15:54.628193+00:00",
     "last_observed": "2026-12-13T11:16:17.829919+00:00",
-    "last_attempt": "2026-12-13T11:16:17.792296+00:00"
+    "last_attempt": "2026-12-13T12:34:56.485336+00:00"
   },
   "https://www.livre-rare-book.com/book/5472275/23067": {
     "source": "livre-rare-book",
@@ -339,7 +379,7 @@
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:15:54.628208+00:00",
     "last_observed": "2026-12-13T11:16:20.484326+00:00",
-    "last_attempt": "2026-12-13T11:16:20.471557+00:00"
+    "last_attempt": "2026-12-13T12:35:18.507464+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R51823": {
     "source": "livre-rare-book",
@@ -353,7 +393,7 @@
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:15:57.518073+00:00",
     "last_observed": "2026-12-13T11:16:23.023020+00:00",
-    "last_attempt": "2026-12-13T11:16:23.009332+00:00"
+    "last_attempt": "2026-12-13T12:35:40.529894+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R118149": {
     "source": "livre-rare-book",
@@ -367,7 +407,7 @@
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:15:57.518089+00:00",
     "last_observed": "2026-12-13T11:16:25.661132+00:00",
-    "last_attempt": "2026-12-13T11:16:25.648102+00:00"
+    "last_attempt": "2026-12-13T12:35:40.530009+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R117892": {
     "source": "livre-rare-book",
@@ -381,7 +421,7 @@
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-13T11:15:57.518093+00:00",
     "last_observed": "2026-12-13T11:16:28.194194+00:00",
-    "last_attempt": "2026-12-13T11:16:28.180059+00:00"
+    "last_attempt": "2026-12-13T12:35:40.530024+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R117500": {
     "source": "livre-rare-book",
@@ -1199,15 +1239,20 @@
     "url": "https://www.livre-rare-book.com/book/5473330/SPN-12",
     "title": "‎ÉGLISE BENEDICTINE DE LA CHARITE-SUR-LOIRE \"FILLE AINÉE DE CLUNY\" : Étude archéologique.‎",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "9.00",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "discovery_topic": "benediktiinid",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T11:17:16.619495+00:00",
-    "last_observed": "2026-12-13T11:17:16.619495+00:00"
+    "last_observed": "2026-12-13T12:34:06.917331+00:00",
+    "last_attempt": "2026-12-13T12:34:06.893012+00:00",
+    "seller_ref": "SPN-12",
+    "listing_author": "BEAUSSART (Pierre)‎ ‎ÉGLISE BENEDICTINE DE LA CHARITE-SUR-LOIRE \"FILLE AINÉE DE CLUNY\" : Étude archéologique.",
+    "year_candidate": 1929,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472496/RO80081043": {
     "source": "livre-rare-book",
@@ -1711,7 +1756,7 @@
     "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion.html",
     "first_seen": "2026-12-13T12:04:26.432329+00:00",
     "last_observed": "2026-12-13T12:04:26.432329+00:00",
-    "last_attempt": "2026-12-13T12:04:45.899993+00:00"
+    "last_attempt": "2026-12-13T12:33:57.014173+00:00"
   },
   "https://www.forumrarebooks.com/item/abraham_eleazar_rabbi_julius_gervasius_von_schwarzburg_attributed__uraltes_chymisches_werk_including_idem_donum_dei_samuelis.html?c=0953FE2C125A": {
     "source": "dealer-antiquariaat-forum",
@@ -1758,22 +1803,25 @@
     "discovery_topic": "religioon",
     "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion.html",
     "first_seen": "2026-12-13T12:04:26.432389+00:00",
-    "last_observed": "2026-12-13T12:04:26.432389+00:00"
+    "last_observed": "2026-12-13T12:04:26.432389+00:00",
+    "last_attempt": "2026-12-13T12:33:54.879485+00:00"
   },
   "https://www.forumrarebooks.com/item/agricola_rodolphus__de_inventione_dialectica_libri_omnes_et_integri_amp_recogniti_.html?c=0953FE2C125A": {
     "source": "dealer-antiquariaat-forum",
     "url": "https://www.forumrarebooks.com/item/agricola_rodolphus__de_inventione_dialectica_libri_omnes_et_integri_amp_recogniti_.html?c=0953FE2C125A",
     "title": "Collected Humanist and other scholarly disputations, a sammelband of Agricola and Fugmann",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "1750",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "discovery_topic": "religioon",
     "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion.html",
     "first_seen": "2026-12-13T12:04:26.432410+00:00",
-    "last_observed": "2026-12-13T12:04:26.432410+00:00"
+    "last_observed": "2026-12-13T12:33:52.760513+00:00",
+    "last_attempt": "2026-12-13T12:33:52.744036+00:00",
+    "listing_heading": "Collected Humanist and other scholarly disputations, a sammelband of Agricola and Fugmann"
   },
   "https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris_.html?c=0953FE2C125A": {
     "source": "dealer-antiquariaat-forum",
@@ -1984,30 +2032,40 @@
     "url": "https://www.livre-rare-book.com/book/5473185/99626-",
     "title": "‎Missel biblique des Dimanches et des fêtes. Nouvelle édition conforme à la Constitution du 2e Concile du Vatican et aux ordonnances et traductions de l'épiscopat‎",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "18.00",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
     "first_seen": "2026-12-13T12:04:38.531293+00:00",
-    "last_observed": "2026-12-13T12:04:38.531293+00:00"
+    "last_observed": "2026-12-13T12:34:04.401978+00:00",
+    "last_attempt": "2026-12-13T12:34:04.386146+00:00",
+    "seller_ref": "99626-",
+    "listing_author": " ‎Missel biblique des Dimanches et des fêtes. Nouvelle édition conforme à la Constitution du 2e Concile du Vatican et aux ordonnances et traductions de l'épiscopat",
+    "year_candidate": 1967,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5473185/93745-C2771": {
     "source": "livre-rare-book",
     "url": "https://www.livre-rare-book.com/book/5473185/93745-C2771",
     "title": "‎Missel de Jeanne d'Arc contenant les Offices des Dimanches et des Fêtes de l'année en latin et en français. ‎",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "60.00",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
     "first_seen": "2026-12-13T12:04:38.531296+00:00",
-    "last_observed": "2026-12-13T12:04:38.531296+00:00"
+    "last_observed": "2026-12-13T12:33:59.541296+00:00",
+    "last_attempt": "2026-12-13T12:33:59.518880+00:00",
+    "seller_ref": "93745-C2771",
+    "listing_author": " ‎Missel de Jeanne d'Arc contenant les Offices des Dimanches et des Fêtes de l'année en latin et en français. ",
+    "year_candidate": 1912,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472601/GITj421": {
     "source": "livre-rare-book",
@@ -2052,15 +2110,20 @@
     "url": "https://www.livre-rare-book.com/book/5473185/93995-C2852",
     "title": "‎Missel de St Antoine de Padoue contenant les prières usuelles, les propres des Dimanches et des fêtes, les messes de communion et du mariage. En concordance avec les décrets pontificaux les plus récents.‎",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "40.00",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
     "first_seen": "2026-12-13T12:04:38.531304+00:00",
-    "last_observed": "2026-12-13T12:04:38.531304+00:00"
+    "last_observed": "2026-12-13T12:34:01.965282+00:00",
+    "last_attempt": "2026-12-13T12:34:01.948408+00:00",
+    "seller_ref": "93995-C2852",
+    "listing_author": " ‎Missel de St Antoine de Padoue contenant les prières usuelles, les propres des Dimanches et des fêtes, les messes de communion et du mariage. En concordance avec les décrets pontificaux les plus récents.",
+    "year_candidate": 1922,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472601/GITj410": {
     "source": "livre-rare-book",
