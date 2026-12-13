@@ -51,6 +51,8 @@ def parse(html,url):
     lots={m.group(1) for h in headings for m in re.finditer(r"\bLot\s+(\d+)\b",h,re.I)}
     if len(lots)!=1:return None
     t=soup.get_text(" ",strip=True)
+    # Reject multi-note lots rather than interpreting the lot price as a unit price.
+    if re.search(r"\b(?:[2-9]|[1-9]\d+)\s*[x×]\s*\d|\blot composed of\b|\blot of\s+\d+\b",t,re.I):return None
     # Strictly require type number and denomination, not category label alone.
     picks=set(x.upper() for x in re.findall(r"\bPick\s*#?\s*(S15[34][a-z]?|93a|94a|97a|98a|100[bc])\b",t,re.I))
     # Prefer the denomination at the start of the description. Any later
@@ -106,6 +108,7 @@ def main():
         assert parse(fifty,BASE)["denomination"]==50
         assert parse(fifty.replace("50 drx","500 drx"),BASE) is None
         assert parse(fifty.replace("50 drx","2 x 50 drx + 100 drx"),BASE) is None
+        assert parse(fifty.replace("50 drx","2 x 50 drx"),BASE) is None
         print("Banknote collector self-test passed");return
     cfg=load(ROOT/"collector_config.json",{});d=ROOT/"data";d.mkdir(exist_ok=True)
     state=load(d/"collector_candidates.json",{});checks=[];stamp=now()
