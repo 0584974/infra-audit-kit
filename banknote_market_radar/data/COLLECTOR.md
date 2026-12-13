@@ -6,22 +6,22 @@ Kandidaate: 125; robotipoliitika loetav: True.
 
 | Lot | Pick | Hind EUR | Staatus |
 |---|---|---:|---|
-| [—](https://www.karamitsos.com/product/lot-06362-57/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06363-56/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06376-57/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06377-58/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06434-48/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06435-48/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06456-47/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06457-47/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06458-47/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06459-49/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06516-46/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06517-44/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06548-38/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06552-40/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06553-40/) | — | — | discovered_unverified; — |
-| [—](https://www.karamitsos.com/product/lot-06554-40/) | — | — | discovered_unverified; — |
+| [06362](https://www.karamitsos.com/product/lot-06362-57/) | — | 85.00 | discovered_unverified; positive_realized_price_candidate |
+| [06363](https://www.karamitsos.com/product/lot-06363-56/) | — | 90.00 | discovered_unverified; positive_realized_price_candidate |
+| [06376](https://www.karamitsos.com/product/lot-06376-57/) | — | — | discovered_unverified; — |
+| [06377](https://www.karamitsos.com/product/lot-06377-58/) | — | — | discovered_unverified; — |
+| [06434](https://www.karamitsos.com/product/lot-06434-48/) | — | 130.00 | discovered_unverified; positive_realized_price_candidate |
+| [06435](https://www.karamitsos.com/product/lot-06435-48/) | — | 46.00 | discovered_unverified; positive_realized_price_candidate |
+| [06456](https://www.karamitsos.com/product/lot-06456-47/) | — | 1100.00 | discovered_unverified; positive_realized_price_candidate |
+| [06457](https://www.karamitsos.com/product/lot-06457-47/) | — | 1300.00 | discovered_unverified; positive_realized_price_candidate |
+| [06458](https://www.karamitsos.com/product/lot-06458-47/) | — | 80.00 | discovered_unverified; positive_realized_price_candidate |
+| [06459](https://www.karamitsos.com/product/lot-06459-49/) | — | 250.00 | discovered_unverified; positive_realized_price_candidate |
+| [06516](https://www.karamitsos.com/product/lot-06516-46/) | — | 116.00 | discovered_unverified; positive_realized_price_candidate |
+| [06517](https://www.karamitsos.com/product/lot-06517-44/) | — | — | discovered_unverified; — |
+| [06548](https://www.karamitsos.com/product/lot-06548-38/) | — | 55.00 | discovered_unverified; positive_realized_price_candidate |
+| [06552](https://www.karamitsos.com/product/lot-06552-40/) | — | 52.00 | discovered_unverified; positive_realized_price_candidate |
+| [06553](https://www.karamitsos.com/product/lot-06553-40/) | — | 19.00 | discovered_unverified; positive_realized_price_candidate |
+| [06554](https://www.karamitsos.com/product/lot-06554-40/) | — | 360.00 | discovered_unverified; positive_realized_price_candidate |
 | [06643](https://www.karamitsos.com/product/lot-06643-38/) | — | 70.00 | discovered_unverified; positive_realized_price_candidate |
 | [06644](https://www.karamitsos.com/product/lot-06644-39/) | — | 75.00 | discovered_unverified; positive_realized_price_candidate |
 | [06645](https://www.karamitsos.com/product/lot-06645-37/) | — | 70.00 | discovered_unverified; positive_realized_price_candidate |
@@ -135,5 +135,5 @@ Kandidaate: 125; robotipoliitika loetav: True.
 ## Viimased päringud
 
 - [http_200](https://www.karamitsos.com/robots.txt)
-- [http_200](https://www.karamitsos.com/auction/postal-live-internet-auction-593/page/15/)
-- [request_error](https://www.karamitsos.com/product/lot-03244-25/)
+- [http_200](https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/)
+- [request_error](https://www.karamitsos.com/product/lot-03245-25/)
