@@ -2,20 +2,20 @@
 
 City links and sale outcomes are sourced observations, not an exhaustive catalogue. Zero means no entry, not absence from market. Unknown sale dates excluded from five-year counts. Variant signatures are provisional, not authenticated varieties or unique physical copies. No pooled price medians across grades or different issues.
 
-Sihtlinnu: 20; linnu vaatlustega: 10; linnavaatlusi: 32.
+Sihtlinnu: 20; linnu vaatlustega: 10; linnavaatlusi: 38.
 Viie aasta aken: 2021-12-13 — 2026-12-13.
 
 | Linn | Vaatlusi | Müüdud | Viie aasta sees | Vanemad | Kuupäev teadmata |
 |---|---:|---:|---:|---:|---:|
 | Thessaloníki | 9 | 9 | 3 | 1 | 5 |
+| Kalamata | 8 | 8 | 5 | 0 | 3 |
 | Korfu | 6 | 5 | 6 | 0 | 0 |
 | Patras | 4 | 3 | 3 | 1 | 0 |
 | Zagora | 4 | 4 | 0 | 2 | 2 |
-| Kalamata | 3 | 3 | 0 | 0 | 3 |
 | Nafplio | 2 | 2 | 2 | 0 | 0 |
+| Trikala | 2 | 2 | 1 | 0 | 1 |
 | Agrinio | 1 | 1 | 0 | 0 | 1 |
 | Kavala | 1 | 1 | 0 | 1 | 0 |
-| Trikala | 1 | 1 | 0 | 0 | 1 |
 | Xanthi | 1 | 1 | 0 | 1 | 0 |
 | Ateena | 0 | 0 | 0 | 0 | 0 |
 | Chania | 0 | 0 | 0 | 0 | 0 |
@@ -88,6 +88,11 @@ Viie aasta aken: 2021-12-13 — 2026-12-13.
 | treasury_note | 1944-10-05, 200000000 drachmai | 161a / — / — | PMG 30 NET; corner missing | [45 EUR](https://www.karamitsos.com/product/lot-03422-3/) | — |
 | treasury_note | 1944-09-20, 100000000 drachmai | 159 / — / — | PMG 63 EPQ | [190 EUR](https://www.karamitsos.com/product/lot-03420-4/) | — |
 | treasury_note | 1944-09-20, 25000000 drachmai | 157 / — / — | PMG 63 EPQ | [190 EUR](https://www.karamitsos.com/product/lot-03419-4/) | — |
+| treasury_note | 1944, 25000000 drachmai | 157 / 261 / — | PMG 63 EPQ | [170 EUR](https://www.karamitsos.com/product/lot-06827-4/) | 2023-03-18 |
+| treasury_note | 1944, 50000000 drachmai | 158 / 262 / — | raw F+ Pressed, pinholes, spots | [150 EUR](https://www.karamitsos.com/product/lot-06828-4/) | 2023-03-18 |
+| treasury_note | 1944, 100000000 drachmai | 159 / 263 / — | raw A/UNC Pressed | [20 EUR](https://www.karamitsos.com/product/lot-06829-4/) | 2023-03-18 |
+| treasury_note | 1944, 500000000 drachmai | 160 / 264 / — | raw XF Pressed | [160 EUR](https://www.karamitsos.com/product/lot-06830-4/) | 2023-03-18 |
+| treasury_note | 1944, 200000000 drachmai | 161b / 265d / — | PMG 64 EPQ | [90 EUR](https://www.karamitsos.com/product/lot-06831-4/) | 2023-03-18 |
 
 ## Agrinio
 
@@ -100,6 +105,7 @@ Viie aasta aken: 2021-12-13 — 2026-12-13.
 | Tüüp | Emissioon | Pick / Hellas / Grabowski | Seisukord | Tulemus | Müügiperiood |
 |---|---|---|---|---|---|
 | treasury_note | 1944-09-29, 200000000 drachmai | 167 / — / — | PMG 25 NET; tears; pinholes | [1100 EUR](https://www.karamitsos.com/product/lot-03428-3/) | — |
+| treasury_note | 1944, 200000000 drachmai | 167 / 258a / — | PMG 25 | [550 EUR](https://www.karamitsos.com/product/lot-06824-4/) | 2023-03-18 |
 
 ## Zagora
 

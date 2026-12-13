@@ -1,12 +1,12 @@
 {
   "as_of": "2026-12-13",
   "window_start": "2021-12-13",
-  "input_rows": 134,
+  "input_rows": 143,
   "city_targets": 20,
   "observed_cities": 10,
-  "city_observations": 32,
+  "city_observations": 38,
   "window_counts": {
-    "within": 14,
+    "within": 20,
     "date_unknown": 12,
     "outside": 6
   },
@@ -1135,17 +1135,18 @@
     {
       "city": "Kalamata",
       "label": "Kalamata",
-      "observed": 3,
-      "sold": 3,
+      "observed": 8,
+      "sold": 8,
       "window_counts": {
-        "date_unknown": 3
+        "date_unknown": 3,
+        "within": 5
       },
       "types": [
         {
           "type": "treasury_note",
-          "observed": 3,
+          "observed": 8,
           "statuses": {
-            "sold": 3
+            "sold": 8
           },
           "variant_candidates": [
             {
@@ -1191,6 +1192,81 @@
               "observed": 1,
               "lot_refs": [
                 "product-501836/03419"
+              ]
+            },
+            {
+              "pick": "157",
+              "hellas": "261",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 25000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "live-3-part-a-2023/06827"
+              ]
+            },
+            {
+              "pick": "158",
+              "hellas": "262",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 50000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "live-3-part-a-2023/06828"
+              ]
+            },
+            {
+              "pick": "159",
+              "hellas": "263",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "live-3-part-a-2023/06829"
+              ]
+            },
+            {
+              "pick": "160",
+              "hellas": "264",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 500000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "live-3-part-a-2023/06830"
+              ]
+            },
+            {
+              "pick": "161b",
+              "hellas": "265d",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 200000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "live-3-part-a-2023/06831"
               ]
             }
           ]
@@ -1284,6 +1360,141 @@
           "starting_price": 190,
           "stamp_variant": "violet checked cachet",
           "url": "https://www.karamitsos.com/product/lot-03419-4/"
+        },
+        {
+          "sale_id": "live-3-part-a-2023",
+          "lot_id": "06827",
+          "auction_house": "Karamitsos",
+          "sale_period": "2023-03-18",
+          "territory": "Kalamata",
+          "year": 1944,
+          "denomination": 25000000,
+          "currency": "drachmai",
+          "issuer": "Bank of Greece, Kalamata branch",
+          "pick": "157",
+          "hellas": "261",
+          "grading_company": "PMG",
+          "grade": "63",
+          "quality": "EPQ",
+          "status": "sold",
+          "price": 170,
+          "starting_price": 120,
+          "serial": "A 10137",
+          "object_type": "treasury_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06827-4/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/live-internet-auction-3-part/page/52/"
+        },
+        {
+          "sale_id": "live-3-part-a-2023",
+          "lot_id": "06828",
+          "auction_house": "Karamitsos",
+          "sale_period": "2023-03-18",
+          "territory": "Kalamata",
+          "year": 1944,
+          "denomination": 50000000,
+          "currency": "drachmai",
+          "issuer": "Bank of Greece, Kalamata branch",
+          "pick": "158",
+          "hellas": "262",
+          "grading_company": "raw",
+          "grade": "F+",
+          "quality": "Pressed, pinholes, spots",
+          "status": "sold",
+          "price": 150,
+          "starting_price": 30,
+          "serial": "A 03369",
+          "object_type": "treasury_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06828-4/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/live-internet-auction-3-part/page/52/"
+        },
+        {
+          "sale_id": "live-3-part-a-2023",
+          "lot_id": "06829",
+          "auction_house": "Karamitsos",
+          "sale_period": "2023-03-18",
+          "territory": "Kalamata",
+          "year": 1944,
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "issuer": "Bank of Greece, Kalamata branch",
+          "pick": "159",
+          "hellas": "263",
+          "grading_company": "raw",
+          "grade": "A/UNC",
+          "quality": "Pressed",
+          "status": "sold",
+          "price": 20,
+          "starting_price": 20,
+          "serial": "A 28817",
+          "object_type": "treasury_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06829-4/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/live-internet-auction-3-part/page/52/"
+        },
+        {
+          "sale_id": "live-3-part-a-2023",
+          "lot_id": "06830",
+          "auction_house": "Karamitsos",
+          "sale_period": "2023-03-18",
+          "territory": "Kalamata",
+          "year": 1944,
+          "denomination": 500000000,
+          "currency": "drachmai",
+          "issuer": "Bank of Greece, Kalamata branch",
+          "pick": "160",
+          "hellas": "264",
+          "grading_company": "raw",
+          "grade": "XF",
+          "quality": "Pressed",
+          "status": "sold",
+          "price": 160,
+          "starting_price": 20,
+          "serial": "A 3536",
+          "object_type": "treasury_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06830-4/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/live-internet-auction-3-part/page/52/"
+        },
+        {
+          "sale_id": "live-3-part-a-2023",
+          "lot_id": "06831",
+          "auction_house": "Karamitsos",
+          "sale_period": "2023-03-18",
+          "territory": "Kalamata",
+          "year": 1944,
+          "denomination": 200000000,
+          "currency": "drachmai",
+          "issuer": "Bank of Greece, Kalamata branch",
+          "pick": "161b",
+          "hellas": "265d",
+          "grading_company": "PMG",
+          "grade": "64",
+          "quality": "EPQ",
+          "status": "sold",
+          "price": 90,
+          "starting_price": 90,
+          "serial": "B 285332",
+          "object_type": "treasury_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06831-4/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/live-internet-auction-3-part/page/52/"
         }
       ]
     },
@@ -1438,17 +1649,18 @@
     {
       "city": "Trikala",
       "label": "Trikala",
-      "observed": 1,
-      "sold": 1,
+      "observed": 2,
+      "sold": 2,
       "window_counts": {
-        "date_unknown": 1
+        "date_unknown": 1,
+        "within": 1
       },
       "types": [
         {
           "type": "treasury_note",
-          "observed": 1,
+          "observed": 2,
           "statuses": {
-            "sold": 1
+            "sold": 2
           },
           "variant_candidates": [
             {
@@ -1464,6 +1676,21 @@
               "observed": 1,
               "lot_refs": [
                 "product-496101/03428"
+              ]
+            },
+            {
+              "pick": "167",
+              "hellas": "258a",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 200000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "live-3-part-a-2023/06824"
               ]
             }
           ]
@@ -1499,6 +1726,33 @@
           "stamp_variant": "black overprint; red German stamp",
           "notes": "Overprinted Pick 122 base note.",
           "url": "https://www.karamitsos.com/product/lot-03428-3/"
+        },
+        {
+          "sale_id": "live-3-part-a-2023",
+          "lot_id": "06824",
+          "auction_house": "Karamitsos",
+          "sale_period": "2023-03-18",
+          "territory": "Trikala",
+          "year": 1944,
+          "denomination": 200000000,
+          "currency": "drachmai",
+          "issuer": "Bank of Greece, Trikala branch",
+          "pick": "167",
+          "hellas": "258a",
+          "grading_company": "PMG",
+          "grade": "25",
+          "quality": null,
+          "status": "sold",
+          "price": 550,
+          "starting_price": 380,
+          "serial": "7451",
+          "object_type": "treasury_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06824-4/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/live-internet-auction-3-part/page/52/"
         }
       ]
     },

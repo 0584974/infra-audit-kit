@@ -1,17 +1,17 @@
 {
   "as_of": "2026-12-13",
-  "observations": 134,
+  "observations": 143,
   "errors": [],
   "flag_counts": {
     "issuer_not_recorded": 26,
-    "fee_basis_unverified": 126,
+    "fee_basis_unverified": 135,
     "lot_quantity_not_recorded": 35,
     "serial_not_recorded": 60,
     "catalogue_id_missing": 8,
     "grade_incomplete": 4,
     "sale_period_unknown_or_unparsed": 49,
     "auction_id_unresolved": 12,
-    "separate_object_class": 16,
+    "separate_object_class": 17,
     "multi_item_lot_not_unit_price": 8
   },
   "review_queue": [
@@ -1429,6 +1429,88 @@
       "url": "https://www.karamitsos.com/product/lot-06846-4/",
       "flags": [
         "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "live-3-part-a-2023",
+      "lot_id": "06824",
+      "url": "https://www.karamitsos.com/product/lot-06824-4/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "live-3-part-a-2023",
+      "lot_id": "06825",
+      "url": "https://www.karamitsos.com/product/lot-06825-4/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "live-3-part-a-2023",
+      "lot_id": "06826",
+      "url": "https://www.karamitsos.com/product/lot-06826-4/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "live-3-part-a-2023",
+      "lot_id": "06827",
+      "url": "https://www.karamitsos.com/product/lot-06827-4/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "live-3-part-a-2023",
+      "lot_id": "06828",
+      "url": "https://www.karamitsos.com/product/lot-06828-4/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "live-3-part-a-2023",
+      "lot_id": "06829",
+      "url": "https://www.karamitsos.com/product/lot-06829-4/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "live-3-part-a-2023",
+      "lot_id": "06830",
+      "url": "https://www.karamitsos.com/product/lot-06830-4/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "live-3-part-a-2023",
+      "lot_id": "06831",
+      "url": "https://www.karamitsos.com/product/lot-06831-4/",
+      "flags": [
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "live-3-part-a-2023",
+      "lot_id": "06832",
+      "url": "https://www.karamitsos.com/product/lot-06832-4/",
+      "flags": [
+        "fee_basis_unverified",
+        "separate_object_class"
       ]
     }
   ],

@@ -2,7 +2,7 @@
 
 Reference types only. Matches require catalogue number, denomination, currency, locality and allowed object class. Type-level evidence is not an authenticated variety. Cancelled notes, specimens and issued notes are distinct. Zero observations does not prove rarity. No ownership or availability inferred. No pooled prices across variants.
 
-Tüüpe: 62; vaatlusega tüüpe: 22; müügiga tüüpe: 21.
+Tüüpe: 62; vaatlusega tüüpe: 24; müügiga tüüpe: 23.
 
 | Rühm | Tüüpe | Vaatlusega | Müügiga |
 |---|---:|---:|---:|
@@ -10,7 +10,7 @@ Tüüpe: 62; vaatlusega tüüpe: 22; müügiga tüüpe: 21.
 | epirus_thessaly | 9 | 2 | 2 |
 | ionian_bank | 17 | 4 | 3 |
 | emergency_1941 | 5 | 3 | 3 |
-| local_1944 | 19 | 9 | 9 |
+| local_1944 | 19 | 11 | 11 |
 | german_occupation | 4 | 2 | 2 |
 | partisan_1944 | 4 | 0 | 0 |
 | aegean_occupation | 2 | 0 | 0 |
@@ -138,12 +138,16 @@ Tüüpe: 62; vaatlusega tüüpe: 22; müügiga tüüpe: 21.
 | | treasury_note | PMG 64 | 2025-12-13 | [110 EUR](https://www.karamitsos.com/product/lot-06549-40/) | |
 | | treasury_note | PMG 58 EPQ | 2023-03-18 | [70 EUR](https://www.karamitsos.com/product/lot-06835-4/) | |
 | | treasury_note | PMG 50 NET / toned | 2023-03-18 | [40 EUR](https://www.karamitsos.com/product/lot-06836-4/) | |
-| [157](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 25000000 drachmai | 1944 | 1 | 1 |
+| [157](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 25000000 drachmai | 1944 | 2 | 2 |
 | | treasury_note | PMG 63 EPQ | — | [190 EUR](https://www.karamitsos.com/product/lot-03419-4/) | |
-| [158](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 50000000 drachmai | 1944 | 0 | 0 |
-| [159](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 100000000 drachmai | 1944 | 1 | 1 |
+| | treasury_note | PMG 63 EPQ | 2023-03-18 | [170 EUR](https://www.karamitsos.com/product/lot-06827-4/) | |
+| [158](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 50000000 drachmai | 1944 | 1 | 1 |
+| | treasury_note | raw F+ Pressed, pinholes, spots | 2023-03-18 | [150 EUR](https://www.karamitsos.com/product/lot-06828-4/) | |
+| [159](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 100000000 drachmai | 1944 | 2 | 2 |
 | | treasury_note | PMG 63 EPQ | — | [190 EUR](https://www.karamitsos.com/product/lot-03420-4/) | |
-| [160](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 500000000 drachmai | 1944 | 0 | 0 |
+| | treasury_note | raw A/UNC Pressed | 2023-03-18 | [20 EUR](https://www.karamitsos.com/product/lot-06829-4/) | |
+| [160](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 500000000 drachmai | 1944 | 1 | 1 |
+| | treasury_note | raw XF Pressed | 2023-03-18 | [160 EUR](https://www.karamitsos.com/product/lot-06830-4/) | |
 | [161](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 200000000 drachmai | 1944 | 1 | 1 |
 | | treasury_note | PMG 30 NET; corner missing | — | [45 EUR](https://www.karamitsos.com/product/lot-03422-3/) | |
 | [162](https://en.numista.com/catalogue/greece-8.html) | Nafplio | 100000000 drachmai | 1944 | 2 | 2 |
@@ -155,8 +159,9 @@ Tüüpe: 62; vaatlusega tüüpe: 22; müügiga tüüpe: 21.
 | [165](https://en.numista.com/catalogue/greece-8.html) | Patras | 500000000 drachmai | 1944 | 1 | 1 |
 | | treasury_note | 45 Stains | 2023-03-18 | [40 EUR](https://www.karamitsos.com/product/lot-06834-4/) | |
 | [166](https://en.numista.com/catalogue/greece-8.html) | Trikala | 10000000 drachmai | 1944 | 0 | 0 |
-| [167](https://en.numista.com/catalogue/greece-8.html) | Trikala | 200000000 drachmai | 1944 | 1 | 1 |
+| [167](https://en.numista.com/catalogue/greece-8.html) | Trikala | 200000000 drachmai | 1944 | 2 | 2 |
 | | treasury_note | PMG 25 NET; tears; pinholes | — | [1100 EUR](https://www.karamitsos.com/product/lot-03428-3/) | |
+| | treasury_note | PMG 25 | 2023-03-18 | [550 EUR](https://www.karamitsos.com/product/lot-06824-4/) | |
 
 ## german_occupation
 

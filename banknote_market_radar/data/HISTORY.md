@@ -2,7 +2,7 @@
 
 Curated sample, not market coverage. Missing grade, quality or variety is unknown, not equivalent. Reported realized prices may include fees; no currency conversion. No automation retrieves data from NumisBids.
 
-Vaatlusi: 134; müüdud: 130; müümata: 4.
+Vaatlusi: 143; müüdud: 139; müümata: 4.
 
 | Piirkond | Aasta | Nimiväärtus | Pick / Hellas | Säilivus | Tulemus |
 |---|---:|---|---|---|---|
@@ -116,9 +116,17 @@ Vaatlusi: 134; müüdud: 130; müümata: 4.
 | Kalamata | 1944 | 25000000 drachmai | 157 / — | PMG 63 EPQ | [190 EUR](https://www.karamitsos.com/product/lot-03419-4/) |
 | Kalamata | 1944 | 100000000 drachmai | 159 / — | PMG 63 EPQ | [190 EUR](https://www.karamitsos.com/product/lot-03420-4/) |
 | Kalamata | 1944 | 200000000 drachmai | 161a / — | PMG 30 NET; corner missing | [45 EUR](https://www.karamitsos.com/product/lot-03422-3/) |
+| Kalamata | 1944 | 25000000 drachmai | 157 / 261 | PMG 63 EPQ | [170 EUR](https://www.karamitsos.com/product/lot-06827-4/) |
+| Kalamata | 1944 | 50000000 drachmai | 158 / 262 | raw F+ Pressed, pinholes, spots | [150 EUR](https://www.karamitsos.com/product/lot-06828-4/) |
+| Kalamata | 1944 | 100000000 drachmai | 159 / 263 | raw A/UNC Pressed | [20 EUR](https://www.karamitsos.com/product/lot-06829-4/) |
+| Kalamata | 1944 | 500000000 drachmai | 160 / 264 | raw XF Pressed | [160 EUR](https://www.karamitsos.com/product/lot-06830-4/) |
+| Kalamata | 1944 | 200000000 drachmai | 161b / 265d | PMG 64 EPQ | [90 EUR](https://www.karamitsos.com/product/lot-06831-4/) |
+| Kalamata | 1944 | 200000000 drachmai | 161r / 265f | PMG 64 EPQ | [70 EUR](https://www.karamitsos.com/product/lot-06832-4/) |
 | Kavala | 1926 | 1000 drachmai | 115 / — | raw G | [10 EUR](https://www.karamitsos.com/el/auction/postal-live-internet-auction-588/page/18/) |
 | Nafplio | 1944 | 100000000 drachmai | 162 / 259a1 | PMG 40 EPQ | [180 EUR](https://www.numisbids.com/sale/10623/lot/6789) |
 | Nafplio | 1944 | 100000000 drachmai | 162 / 259b4 | PMG 64 EPQ | [600 EUR](https://www.numisbids.com/sale/10623/lot/6790) |
+| Nafplion | 1944 | 100000000 drachmai | 162 / 259a1 | PMG 45 EPQ | [220 EUR](https://www.karamitsos.com/product/lot-06825-4/) |
+| Nafplion | 1944 | 500000000 drachmai | 163 / 260 | PMG 12 Ink stamp | [1500 EUR](https://www.karamitsos.com/product/lot-06826-4/) |
 | Patras | 1927 | 100 drachmai | 113 / — | raw G | [40 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-617/page/19/) |
 | Patras | 1944 | 100000000 drachmai | 164 / 266a | PCGS 55 | [60 EUR](https://www.karamitsos.com/product/lot-06833-4/) |
 | Patras | 1944 | 500000000 drachmai | 165 / 267c | 45 Stains | [40 EUR](https://www.karamitsos.com/product/lot-06834-4/) |
@@ -133,6 +141,7 @@ Vaatlusi: 134; müüdud: 130; müümata: 4.
 | Thessaloniki | 1944 | 5 reichpfennig | M20 / G.8b2 | PMG 55 Minor stains | [40 EUR](https://www.karamitsos.com/product/lot-06842-4/) |
 | Thessaloniki | 1944 | 10 reichpfennig | M21 / G.9c2 | PMG 53 Small tear, annotation | [36 EUR](https://www.karamitsos.com/product/lot-06843-4/) |
 | Trikala | 1944 | 200000000 drachmai | 167 / — | PMG 25 NET; tears; pinholes | [1100 EUR](https://www.karamitsos.com/product/lot-03428-3/) |
+| Trikala | 1944 | 200000000 drachmai | 167 / 258a | PMG 25 | [550 EUR](https://www.karamitsos.com/product/lot-06824-4/) |
 | Xanthi | 1926 | 1000 drachmai | 115 / 138a | raw VG | [8 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-665/page/26/) |
 | Zagora | 1945 | 50000 drachmai | — / 298b | PMG 63 EPQ | [100 EUR](https://www.karamitsos.com/el/product/lot-6765-3/) |
 | Zagora | 1945 | None drachmai | — / — | raw gEF | [260 GBP](https://www.spink.com/lot/17009001783) |
