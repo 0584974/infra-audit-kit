@@ -2148,6 +2148,23 @@
       ],
       "notes": "28 June 1516; imprint and bibliography from auction-house lot.",
       "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocist-missal-1526",
+      "order": "Tsistertslased",
+      "work": "cistercian-missal",
+      "title": "Missale ordinis Cisterciensis",
+      "years": [
+        1526
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://www.rarebookhub.com/auction_reports/620"
+      ],
+      "catalogue_refs": [],
+      "notes": "15 March 1526 as reported in Christie's sale 6996 archival row; imprint not independently recovered.",
+      "verification": "auction_description_reference_only"
     }
   ],
   "source_attributions": [

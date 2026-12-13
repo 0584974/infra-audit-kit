@@ -269,13 +269,21 @@
     "title": "Bibliotheca Antiqua – Aquino Thomas, kloostrid, liturgia ja Liivimaa",
     "sources": [
       {
+        "id": "book_market_verified_registry",
+        "kind": "book_registry",
+        "max_age_hours": 36
+      }
+    ],
+    "retired_sources": [
+      {
         "id": "zvab_aquinas_inkunaablid",
         "kind": "property_page",
         "url": "https://www.zvab.com/servlet/SearchResults?an=Thomas%20Aquinas&yrl=1450&yrh=1500&sortby=1&ds=50",
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
         "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
-        "allow_empty": true
+        "allow_empty": true,
+        "retired_reason": "AbeBooks EU site terms restrict scraping; direct requests disabled 2026-12-13."
       },
       {
         "id": "zvab_aquinas_varatrukid",
@@ -284,7 +292,8 @@
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
         "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
-        "allow_empty": true
+        "allow_empty": true,
+        "retired_reason": "AbeBooks EU site terms restrict scraping; direct requests disabled 2026-12-13."
       },
       {
         "id": "zvab_missaalid",
@@ -293,7 +302,8 @@
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
         "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
-        "allow_empty": true
+        "allow_empty": true,
+        "retired_reason": "AbeBooks EU site terms restrict scraping; direct requests disabled 2026-12-13."
       },
       {
         "id": "zvab_kloostri_breviaarid",
@@ -302,7 +312,8 @@
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
         "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
-        "allow_empty": true
+        "allow_empty": true,
+        "retired_reason": "AbeBooks EU site terms restrict scraping; direct requests disabled 2026-12-13."
       },
       {
         "id": "zvab_ordureeglid",
@@ -311,7 +322,8 @@
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
         "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
-        "allow_empty": true
+        "allow_empty": true,
+        "retired_reason": "AbeBooks EU site terms restrict scraping; direct requests disabled 2026-12-13."
       },
       {
         "id": "zvab_liivimaa_riia",
@@ -320,7 +332,8 @@
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
         "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
-        "allow_empty": true
+        "allow_empty": true,
+        "retired_reason": "AbeBooks EU site terms restrict scraping; direct requests disabled 2026-12-13."
       },
       {
         "id": "zvab_saksa_ordu",
@@ -329,7 +342,8 @@
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
         "require": "^(?!.*(?:single.incunable.leaf|single.leaf|loose.leaf|one.leaf|fragment|facsimile|faksimile|paperback|print.on.demand)).*",
-        "allow_empty": true
+        "allow_empty": true,
+        "retired_reason": "AbeBooks EU site terms restrict scraping; direct requests disabled 2026-12-13."
       },
       {
         "id": "zvab_idakiriku_teenistus",
@@ -338,7 +352,8 @@
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
         "require": "^(?!.*(?:editions of|history of|magazine|zeitschriften|study of|bibliograph|softcover|modern))(?:.*(?:sluzhebnik|služebnik|sluzebnik|служебник|euchologion|liturgikon))",
-        "allow_empty": true
+        "allow_empty": true,
+        "retired_reason": "AbeBooks EU site terms restrict scraping; direct requests disabled 2026-12-13."
       },
       {
         "id": "zvab_dorpat_viljandi",
@@ -347,7 +362,8 @@
         "host": "zvab.com",
         "path_regex": "^/(?:[^/]+/){1,6}[0-9]+/bd$",
         "require": "(?=.*(?:Dorpat|Tartu|Fellin|Livon|Livland))(?=.*(?:14[5-9][0-9]|150[0-9]|151[0-9]|152[0-4]))",
-        "allow_empty": true
+        "allow_empty": true,
+        "retired_reason": "AbeBooks EU site terms restrict scraping; direct requests disabled 2026-12-13."
       }
     ]
   }

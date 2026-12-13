@@ -70,13 +70,19 @@
       "id": "zvab",
       "type": "dealer_marketplace",
       "url": "https://www.zvab.com/",
-      "mode": "search_radar_only"
+      "mode": "manual_reference_only",
+      "policy_url": "https://www.abebooks.co.uk/docs/legal/termsandconditions.shtml",
+      "policy_note": "AbeBooks EU terms restrict automated scraping and data mining; use approved Search Web Services only after authorization. No new direct HTTP collection.",
+      "policy_checked": "2026-12-13"
     },
     {
       "id": "abebooks",
       "type": "dealer_marketplace",
       "url": "https://www.abebooks.com/",
-      "mode": "search_radar_only"
+      "mode": "manual_reference_only",
+      "policy_url": "https://www.abebooks.co.uk/docs/legal/termsandconditions.shtml",
+      "policy_note": "AbeBooks EU terms restrict automated scraping and data mining; use approved Search Web Services only after authorization. No new direct HTTP collection.",
+      "policy_checked": "2026-12-13"
     },
     {
       "id": "vialibri",
@@ -1149,6 +1155,44 @@
       "topic": "varased teoloogilised ja liturgilised trükised",
       "adapter": "antique",
       "pilot": true
+    },
+    {
+      "source": "dealer-antiquariaat-forum",
+      "url": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=2",
+      "topic": "liturgia",
+      "adapter": "forum",
+      "pilot": true,
+      "verification": "public_category_viewed_2026-12-13"
+    },
+    {
+      "source": "dealer-antiquariaat-forum",
+      "url": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=3",
+      "topic": "liturgia",
+      "adapter": "forum",
+      "pilot": true,
+      "verification": "public_category_viewed_2026-12-13"
+    },
+    {
+      "source": "dealer-antiquariaat-forum",
+      "url": "https://www.forumrarebooks.com/category/religion_devotion/books_of_hours_missals_prayerbooks.html",
+      "topic": "missaalid",
+      "adapter": "forum",
+      "pilot": true,
+      "verification": "public_category_viewed_2026-12-13"
+    },
+    {
+      "source": "dealer-antiquariaat-forum",
+      "url": "https://www.forumrarebooks.com/category/religion_devotion/church_history_missions.html",
+      "topic": "kirikuajalugu",
+      "adapter": "forum",
+      "pilot": true,
+      "verification": "public_category_viewed_2026-12-13"
+    },
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/75",
+      "topic": "liturgia",
+      "verification": "public_category_viewed_2026-12-13"
     }
   ],
   "note": "Directory-listed URLs are candidates, not checked endpoints. Direct HTTP access only after site policy/robots review. Search radar mode does not imply actual search coverage.",

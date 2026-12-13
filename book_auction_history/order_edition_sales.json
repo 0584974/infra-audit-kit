@@ -275,6 +275,23 @@
       "evidence": "auction_house_index_and_lot",
       "url": "https://www.christies.com/en/lot/lot-2071877",
       "note": "Indexed auction page states price realised GBP 5640; accessible detail confirms edition, contemporary coloring and missing final blank. Exact sale date not recovered."
+    },
+    {
+      "house": "Christie's",
+      "sale": "6996",
+      "lot": "83",
+      "date": "2004-07-07",
+      "edition_id": "ocist-missal-1526",
+      "year": 1526,
+      "price": "16730",
+      "currency": "GBP",
+      "price_basis": "archive_reported_fee_basis_unknown",
+      "status": "sold",
+      "scope": "completeness_unverified",
+      "match_level": "title_and_year_only",
+      "evidence": "secondary_archive",
+      "url": "https://www.rarebookhub.com/auction_reports/620",
+      "note": "The Michel Wittock Collection, part I; sale report identifies this lot and actual price, but detailed collation/imprint unavailable."
     }
   ]
 }

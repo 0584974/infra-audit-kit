@@ -190,7 +190,29 @@ def official_notices(session,source):
             results[key]=rec
     return list(results.values())[:150],{'result_count':len(results)}
 
-HANDLERS={'rss':rss,'property_page':property_page,'maru_pdr':maru_pdr,'official_notices':official_notices}
+def book_registry(session,source):
+    root=BASE.parents[1]/"book_market_radar"/"data"
+    state=json.loads((root/"state.json").read_text(encoding="utf-8"))
+    health=json.loads((root/"source_health.json").read_text(encoding="utf-8"))
+    now=dt.datetime.now(dt.timezone.utc)
+    eligible=set()
+    for r in health.get("results",[]):
+        stamp=r.get("last_success")
+        if not stamp or r.get("mode") not in ("known_items","direct_category_and_known_items","pilot_direct_category_and_items"):continue
+        try:age=(now-dt.datetime.fromisoformat(stamp.replace("Z","+00:00"))).total_seconds()/3600
+        except ValueError:continue
+        if 0<=age<=source.get("max_age_hours",36):eligible.add(r["id"])
+    if not eligible:raise ValueError("No fresh verified book collector source")
+    out=[]
+    for r in state.values():
+        if r.get("source") not in eligible or r.get("status") not in ("listed_subject_to_prior_sale","discovered_unverified"):continue
+        if not r.get("url") or not r.get("title"):continue
+        if re.search(r"single.leaf|loose.leaf|printed.leaf|facsimil|faksimil|print.on.demand",r["title"],re.I):continue
+        rec=item(r["title"],r["url"],source["id"],str(r.get("price") or "")+" "+str(r.get("currency") or ""))
+        if rec["url"]:out.append(rec)
+    return out,{"result_count":len(out),"fresh_collector_sources":sorted(eligible),"registry_read_only":True}
+
+HANDLERS={'book_registry':book_registry,'rss':rss,'property_page':property_page,'maru_pdr':maru_pdr,'official_notices':official_notices}
 
 def run(radar,session,before):
     now=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
