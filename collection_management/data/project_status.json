@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:09:59.359566+00:00",
+  "generated_at": "2026-12-13T14:10:12.192493+00:00",
   "metrics": [
     {
       "label": "Orduraamatute müügitulemused",
@@ -44,16 +44,21 @@
     "collector_candidates": 48,
     "catalogue_price_candidates": 26,
     "detail_price_candidates": 0,
-    "collector_reconciliation": null,
+    "collector_reconciliation": {
+      "no_positive_catalogue_evidence": 22,
+      "needs_individual_lot_validation": 1,
+      "already_registered": 23,
+      "possible_cross_archive_duplicate": 2
+    },
     "collector_last_check": "2026-12-13T13:48:57.096077+00:00",
     "quality_audit_rows": 89,
     "quality_audit_errors": 0
   },
   "changes": {
-    "baseline_created": null,
-    "new_events": null,
-    "total_events": null,
-    "possible_book_duplicate_groups": null
+    "baseline_created": true,
+    "new_events": 0,
+    "total_events": 0,
+    "possible_book_duplicate_groups": 0
   },
   "warning": "Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded."
 }

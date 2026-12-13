@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-12-13T14:10:12.081462+00:00",
+  "baseline_created": true,
+  "book_observations": 149,
+  "banknote_historical_candidates": 48,
+  "new_events": [],
+  "event_counts": {},
+  "total_events": 0,
+  "possible_book_duplicates": [],
+  "warning": "Baseline is not a new offer notification. Historical banknote candidates are not active offers. Source absence or failed requests never imply sale or removal. No price comparison across currencies or price types."
+}
