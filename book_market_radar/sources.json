@@ -112,7 +112,8 @@
       "id": "antiquechapters",
       "type": "dealer",
       "url": "https://antiquechapters.com/",
-      "mode": "known_items"
+      "mode": "pilot_direct_category_and_items",
+      "policy_note": "Existing known-item HTTP parser previously succeeded. Low-volume catalogue pilot, robots checked at runtime, no redirects or anti-bot circumvention."
     },
     {
       "id": "rarebookhub",
@@ -1126,6 +1127,27 @@
       "url": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=7",
       "topic": "varane liturgia",
       "adapter": "forum",
+      "pilot": true
+    },
+    {
+      "source": "antiquechapters",
+      "url": "https://antiquechapters.com/books",
+      "topic": "varased teoloogilised ja liturgilised trükised",
+      "adapter": "antique",
+      "pilot": true
+    },
+    {
+      "source": "antiquechapters",
+      "url": "https://antiquechapters.com/books?page=41",
+      "topic": "varased teoloogilised ja liturgilised trükised",
+      "adapter": "antique",
+      "pilot": true
+    },
+    {
+      "source": "antiquechapters",
+      "url": "https://antiquechapters.com/books?page=44",
+      "topic": "varased teoloogilised ja liturgilised trükised",
+      "adapter": "antique",
       "pilot": true
     }
   ],
