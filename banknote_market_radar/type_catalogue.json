@@ -1014,6 +1014,78 @@
         "occupation_note"
       ],
       "notes": ""
+    },
+    {
+      "id": "ionian_bank-s124",
+      "group": "ionian_bank",
+      "territory": "Corfu",
+      "issuer": "Ionian Bank",
+      "pick": "S124",
+      "denomination": 2,
+      "currency": "kolonata",
+      "period": "1869",
+      "source_urls": [
+        "https://spink.com/lot/25009000037"
+      ],
+      "object_types": [
+        "issued_note",
+        "cancelled_note"
+      ],
+      "notes": "Remainder evidence; no issued example verified in this source."
+    },
+    {
+      "id": "ionian_bank-s125",
+      "group": "ionian_bank",
+      "territory": "Corfu",
+      "issuer": "Ionian Bank",
+      "pick": "S125",
+      "denomination": 5,
+      "currency": "kolonata",
+      "period": "1868",
+      "source_urls": [
+        "https://spink.com/lot/25009000038"
+      ],
+      "object_types": [
+        "issued_note",
+        "cancelled_note"
+      ],
+      "notes": "Remainder evidence; no issued example verified in this source."
+    },
+    {
+      "id": "ionian_bank-s147",
+      "group": "ionian_bank",
+      "territory": "Ionian Islands",
+      "issuer": "Ionian Bank",
+      "pick": "S147",
+      "denomination": 1,
+      "currency": "drachmai",
+      "period": "Law 1885; second type ND 1887",
+      "source_urls": [
+        "https://www.karamitsos.com/el/product/lot-08587-16/"
+      ],
+      "object_types": [
+        "issued_note",
+        "cancelled_note"
+      ],
+      "notes": "Issuer-based grouping; branch unknown. Date as described by auction house."
+    },
+    {
+      "id": "ionian_bank-s148",
+      "group": "ionian_bank",
+      "territory": "Ionian Islands",
+      "issuer": "Ionian Bank",
+      "pick": "S148",
+      "denomination": 2,
+      "currency": "drachmai",
+      "period": "1885",
+      "source_urls": [
+        "https://spink.com/lot/17013002623"
+      ],
+      "object_types": [
+        "issued_note",
+        "cancelled_note"
+      ],
+      "notes": "Issuer-based grouping; branch unknown. Source describes a two-note lot."
     }
   ]
 }
