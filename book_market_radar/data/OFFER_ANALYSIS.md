@@ -2,7 +2,7 @@
 
 Pealkirjapõhised kandidaadid, mitte kinnitatud väljaanded või hinnangud. Sama aasta ei tõenda sama väljaannet. Arhiivihind võib sisaldada tasusid; haamrihinnad eraldi. Sama loti mitu allikat ei ole mitu müüki. Pakkumise staatus on viimase vaatluse seisuga; kulude osakaal ei sisalda transporti ega tasusid. Ei ole ostusoovitus.
 
-Kirjeid: 20; sihtteose kandidaate: 6. Näitlik aastaeelarve: 6000 EUR.
+Kirjeid: 20; sihtteose kandidaate: 7. Näitlik aastaeelarve: 6000 EUR.
 
 | Pakkumine | Aasta | Hind | Staatus | Siht | Eelarvest |
 |---|---:|---|---|---|---:|
@@ -11,8 +11,8 @@ Kirjeid: 20; sihtteose kandidaate: 6. Näitlik aastaeelarve: 6000 EUR.
 | [Processionarius totius anni secundum ordinem Cisterciensem](https://antiquechapters.com/books/orden-cisterciense-processionarius-totius-anni-secundum-ordinem-cisterciensem-15) | 1550 | 499.00 EUR (asking) | indexed_unverified | cistercian-processional | — |
 | [‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎](https://www.livre-rare-book.com/book/30345129/R119471) | 1892 | 600.00 EUR (asking) | listed_subject_to_prior_sale | cistercian-constitutions | 10.0 |
 | [‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎](https://www.livre-rare-book.com/book/30345129/R119472) | 1892 | 800.00 EUR (asking) | listed_subject_to_prior_sale | cistercian-constitutions | 13.3 |
+| [Description de l’abbaye de la Trappe](https://www.catawiki.com/fr/l/108225072-andre-felibien-des-avaux-description-de-l-abbaye-de-la-trappe-1671) | 1671 | 81.00 EUR (final_bid) | sold | felibien-trappe | — |
 | [Relation de la vie et de la mort de quelques religieux de l’abbaye de La Trappe](https://www.livre-rare-book.com/book/30345129/R119509) | 1758 | 350.00 EUR (asking) | listed_subject_to_prior_sale | rance-later-relations | 5.8 |
-| [Description de l’abbaye de la Trappe](https://www.catawiki.com/fr/l/108225072-andre-felibien-des-avaux-description-de-l-abbaye-de-la-trappe-1671) | 1671 | 81.00 EUR (final_bid) | sold | — | — |
 | [Lettres sur l’Ordre de la Trappe écrites en 1802](https://www.livre-rare-book.com/book/30345129/R117693) | 1805 | 150.00 EUR (asking) | listed_subject_to_prior_sale | — | 2.5 |
 | [Relic authentication document — Giuseppe Maria Castellani](https://www.catawiki.com/en/l/109084257-bishop-giuseppe-maria-castellani-1798-1854-papal-sacristan-under-popes-gregory-xvi-and-pius-ix-papal-relic-authentication-document-roma-sealed-and-signed-1841) | 1841 | 18.00 EUR (current_bid) | auction_open_at_observation | — | 0.3 |
 | [‎1884-1909 Vijf en twintigjarig bestaan van het klooster O. L. Vrouw Onbevlekt Ontvangen der Orde der Hervormde Cisterciënzers (Trappisten) te Tegelen (Nederland-Limburg)‎](https://www.livre-rare-book.com/book/30345129/R119242) | — | 50.00 EUR (asking) | listed_subject_to_prior_sale | — | 0.8 |
@@ -39,6 +39,8 @@ Kirjeid: 20; sihtteose kandidaate: 6. Näitlik aastaeelarve: 6000 EUR.
 - [Processionarius totius anni secundum ordinem Cisterciensem](https://antiquechapters.com/books/orden-cisterciense-processionarius-totius-anni-secundum-ordinem-cisterciensem-15) — Tsistertslaste protsessionaal: 1 loti kandidaati.
   - [Processionarius totius anni secundum ordinem Cisterciensem](https://www.catawiki.com/en/l/107184581) — 457.8 EUR, archive_reported_may_include_fee, 2026-10-12; sama trükiaasta: True; sama lot: False.
 - [Les reglemens de l’abbaye de Nostre-Dame de la Trappe en forme de constitutions](https://www.buchfreund.de/de/d/p/114350107/les-reglemens-de-l-abbaye-nostre-dame-la-trappe) — Les Règlemens de l’Abbaye de Nostre-Dame de La Trappe en forme de constitutions: 0 loti kandidaati.
+- [Description de l’abbaye de la Trappe](https://www.catawiki.com/fr/l/108225072-andre-felibien-des-avaux-description-de-l-abbaye-de-la-trappe-1671) — Félibien – La Trappe kirjeldus: 1 loti kandidaati.
+  - [Description de l’abbaye de la Trappe](https://www.catawiki.com/en/l/108225072-andre-felibien-des-avaux-description-de-l-abbaye-de-la-trappe-1671) — 81 EUR, catawiki_final_bid_excludes_buyer_fees, kuupäev teadmata; sama trükiaasta: False; sama lot: True.
 - [‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎](https://www.livre-rare-book.com/book/30345129/R119471) — Tsistertslaste konstitutsioonid: 0 loti kandidaati.
 - [‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎](https://www.livre-rare-book.com/book/30345129/R119472) — Tsistertslaste konstitutsioonid: 0 loti kandidaati.
 

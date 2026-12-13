@@ -1,7 +1,7 @@
 {
   "budget_example_eur": 6000,
   "observations": 20,
-  "matched": 6,
+  "matched": 7,
   "possible_copy_duplicates": [],
   "items": [
     {
@@ -52,8 +52,8 @@
         "evidence": "direct_http_listing",
         "observed_date": "2026-12-13",
         "first_seen": "2026-12-13",
-        "last_observed": "2026-12-13T10:33:14.939554+00:00",
-        "last_attempt": "2026-12-13T10:33:14.924231+00:00"
+        "last_observed": "2026-12-13T10:34:34.760160+00:00",
+        "last_attempt": "2026-12-13T10:34:34.746044+00:00"
       },
       "matches": [
         {
@@ -86,8 +86,8 @@
         "evidence": "direct_http_listing",
         "observed_date": "2026-12-13",
         "first_seen": "2026-12-13",
-        "last_observed": "2026-12-13T10:33:17.373915+00:00",
-        "last_attempt": "2026-12-13T10:33:17.352309+00:00"
+        "last_observed": "2026-12-13T10:34:37.196410+00:00",
+        "last_attempt": "2026-12-13T10:34:37.187181+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "2.5",
@@ -110,7 +110,7 @@
         "observed_date": "2026-12-13",
         "first_seen": "2026-12-13",
         "last_observed": "2026-12-13",
-        "last_attempt": "2026-12-13T10:33:22.091500+00:00"
+        "last_attempt": "2026-12-13T10:34:40.695373+00:00"
       },
       "matches": [
         {
@@ -195,9 +195,31 @@
         "bid_count": 22,
         "object_type": "printed_book"
       },
-      "matches": [],
+      "matches": [
+        {
+          "id": "felibien-trappe",
+          "label": "Félibien – La Trappe kirjeldus",
+          "priority": 2,
+          "reference_years": [],
+          "reference_year_match": false,
+          "sales": [
+            {
+              "lot": "108225072",
+              "date": null,
+              "title": "Description de l’abbaye de la Trappe",
+              "year": null,
+              "price_eur": "81",
+              "price_basis": "catawiki_final_bid_excludes_buyer_fees",
+              "url": "https://www.catawiki.com/en/l/108225072-andre-felibien-des-avaux-description-de-l-abbaye-de-la-trappe-1671",
+              "same_print_year": false,
+              "same_lot": true
+            }
+          ],
+          "distinct_lot_candidates": 1
+        }
+      ],
       "budget_share_pct_excluding_costs": null,
-      "assessment": "unclassified"
+      "assessment": "title_candidate_only"
     },
     {
       "offer": {
@@ -237,8 +259,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723541+00:00",
-        "last_observed": "2026-12-13T10:33:24.547622+00:00",
-        "last_attempt": "2026-12-13T10:33:24.534793+00:00"
+        "last_observed": "2026-12-13T10:34:43.157535+00:00",
+        "last_attempt": "2026-12-13T10:34:43.147726+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
@@ -256,8 +278,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723564+00:00",
-        "last_observed": "2026-12-13T10:33:27.035236+00:00",
-        "last_attempt": "2026-12-13T10:33:27.020608+00:00"
+        "last_observed": "2026-12-13T10:34:45.531925+00:00",
+        "last_attempt": "2026-12-13T10:34:45.521035+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
@@ -275,8 +297,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723568+00:00",
-        "last_observed": "2026-12-13T10:33:47.637533+00:00",
-        "last_attempt": "2026-12-13T10:33:47.623995+00:00"
+        "last_observed": "2026-12-13T10:34:47.906966+00:00",
+        "last_attempt": "2026-12-13T10:34:47.895874+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
@@ -294,8 +316,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723572+00:00",
-        "last_observed": "2026-12-13T10:33:50.156752+00:00",
-        "last_attempt": "2026-12-13T10:33:50.144788+00:00"
+        "last_observed": "2026-12-13T10:34:50.259505+00:00",
+        "last_attempt": "2026-12-13T10:34:50.249104+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.0",
@@ -313,8 +335,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723575+00:00",
-        "last_observed": "2026-12-13T10:33:52.776491+00:00",
-        "last_attempt": "2026-12-13T10:33:52.763044+00:00",
+        "last_observed": "2026-12-13T10:34:52.663654+00:00",
+        "last_attempt": "2026-12-13T10:34:52.643934+00:00",
         "author": "Julien Paris; Hugo Séjalon (eds.)",
         "seller": "Antiquariaat Pieter Judo",
         "seller_ref": "R119471",
@@ -351,8 +373,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723577+00:00",
-        "last_observed": "2026-12-13T10:33:55.387051+00:00",
-        "last_attempt": "2026-12-13T10:33:55.373711+00:00",
+        "last_observed": "2026-12-13T10:34:55.076592+00:00",
+        "last_attempt": "2026-12-13T10:34:55.064816+00:00",
         "author": "Julien Paris; Hugo Séjalon (eds.)",
         "seller": "Antiquariaat Pieter Judo",
         "seller_ref": "R119472",
@@ -389,8 +411,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723579+00:00",
-        "last_observed": "2026-12-13T10:33:57.978843+00:00",
-        "last_attempt": "2026-12-13T10:33:57.965594+00:00"
+        "last_observed": "2026-12-13T10:34:57.443972+00:00",
+        "last_attempt": "2026-12-13T10:34:57.433334+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.5",
@@ -408,8 +430,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723581+00:00",
-        "last_observed": "2026-12-13T10:34:00.574462+00:00",
-        "last_attempt": "2026-12-13T10:34:00.561504+00:00"
+        "last_observed": "2026-12-13T10:34:59.830353+00:00",
+        "last_attempt": "2026-12-13T10:34:59.818937+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.4",
@@ -427,8 +449,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723585+00:00",
-        "last_observed": "2026-12-13T10:34:03.122651+00:00",
-        "last_attempt": "2026-12-13T10:34:03.099882+00:00"
+        "last_observed": "2026-12-13T10:35:02.230025+00:00",
+        "last_attempt": "2026-12-13T10:35:02.218812+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",

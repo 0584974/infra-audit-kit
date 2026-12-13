@@ -31,8 +31,8 @@
     "evidence": "direct_http_listing",
     "observed_date": "2026-12-13",
     "first_seen": "2026-12-13",
-    "last_observed": "2026-12-13T10:33:14.939554+00:00",
-    "last_attempt": "2026-12-13T10:33:14.924231+00:00"
+    "last_observed": "2026-12-13T10:34:34.760160+00:00",
+    "last_attempt": "2026-12-13T10:34:34.746044+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R117693": {
     "source": "livre-rare-book",
@@ -48,8 +48,8 @@
     "evidence": "direct_http_listing",
     "observed_date": "2026-12-13",
     "first_seen": "2026-12-13",
-    "last_observed": "2026-12-13T10:33:17.373915+00:00",
-    "last_attempt": "2026-12-13T10:33:17.352309+00:00"
+    "last_observed": "2026-12-13T10:34:37.196410+00:00",
+    "last_attempt": "2026-12-13T10:34:37.187181+00:00"
   },
   "https://antiquechapters.com/books/orden-cisterciense-processionarius-totius-anni-secundum-ordinem-cisterciensem-15": {
     "source": "antiquechapters",
@@ -67,7 +67,7 @@
     "observed_date": "2026-12-13",
     "first_seen": "2026-12-13",
     "last_observed": "2026-12-13",
-    "last_attempt": "2026-12-13T10:33:22.091500+00:00"
+    "last_attempt": "2026-12-13T10:34:40.695373+00:00"
   },
   "https://www.buchfreund.de/de/d/p/114350107/les-reglemens-de-l-abbaye-nostre-dame-la-trappe": {
     "source": "buchfreund",
@@ -138,8 +138,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723541+00:00",
-    "last_observed": "2026-12-13T10:33:24.547622+00:00",
-    "last_attempt": "2026-12-13T10:33:24.534793+00:00"
+    "last_observed": "2026-12-13T10:34:43.157535+00:00",
+    "last_attempt": "2026-12-13T10:34:43.147726+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R117134": {
     "source": "livre-rare-book",
@@ -152,8 +152,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723564+00:00",
-    "last_observed": "2026-12-13T10:33:27.035236+00:00",
-    "last_attempt": "2026-12-13T10:33:27.020608+00:00"
+    "last_observed": "2026-12-13T10:34:45.531925+00:00",
+    "last_attempt": "2026-12-13T10:34:45.521035+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R117549": {
     "source": "livre-rare-book",
@@ -166,8 +166,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723568+00:00",
-    "last_observed": "2026-12-13T10:33:47.637533+00:00",
-    "last_attempt": "2026-12-13T10:33:47.623995+00:00"
+    "last_observed": "2026-12-13T10:34:47.906966+00:00",
+    "last_attempt": "2026-12-13T10:34:47.895874+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R47829": {
     "source": "livre-rare-book",
@@ -180,8 +180,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723572+00:00",
-    "last_observed": "2026-12-13T10:33:50.156752+00:00",
-    "last_attempt": "2026-12-13T10:33:50.144788+00:00"
+    "last_observed": "2026-12-13T10:34:50.259505+00:00",
+    "last_attempt": "2026-12-13T10:34:50.249104+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R119471": {
     "source": "livre-rare-book",
@@ -194,8 +194,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723575+00:00",
-    "last_observed": "2026-12-13T10:33:52.776491+00:00",
-    "last_attempt": "2026-12-13T10:33:52.763044+00:00"
+    "last_observed": "2026-12-13T10:34:52.663654+00:00",
+    "last_attempt": "2026-12-13T10:34:52.643934+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R119472": {
     "source": "livre-rare-book",
@@ -208,8 +208,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723577+00:00",
-    "last_observed": "2026-12-13T10:33:55.387051+00:00",
-    "last_attempt": "2026-12-13T10:33:55.373711+00:00"
+    "last_observed": "2026-12-13T10:34:55.076592+00:00",
+    "last_attempt": "2026-12-13T10:34:55.064816+00:00"
   },
   "https://www.livre-rare-book.com/book/5472588/21391": {
     "source": "livre-rare-book",
@@ -222,8 +222,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723579+00:00",
-    "last_observed": "2026-12-13T10:33:57.978843+00:00",
-    "last_attempt": "2026-12-13T10:33:57.965594+00:00"
+    "last_observed": "2026-12-13T10:34:57.443972+00:00",
+    "last_attempt": "2026-12-13T10:34:57.433334+00:00"
   },
   "https://www.livre-rare-book.com/book/26443896/53924": {
     "source": "livre-rare-book",
@@ -236,8 +236,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723581+00:00",
-    "last_observed": "2026-12-13T10:34:00.574462+00:00",
-    "last_attempt": "2026-12-13T10:34:00.561504+00:00"
+    "last_observed": "2026-12-13T10:34:59.830353+00:00",
+    "last_attempt": "2026-12-13T10:34:59.818937+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R117570": {
     "source": "livre-rare-book",
@@ -250,8 +250,8 @@
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723585+00:00",
-    "last_observed": "2026-12-13T10:34:03.122651+00:00",
-    "last_attempt": "2026-12-13T10:34:03.099882+00:00"
+    "last_observed": "2026-12-13T10:35:02.230025+00:00",
+    "last_attempt": "2026-12-13T10:35:02.218812+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R119242": {
     "source": "livre-rare-book",
