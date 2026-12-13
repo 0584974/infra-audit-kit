@@ -1,17 +1,17 @@
 {
-  "at": "2026-12-13T14:18:15.200005+00:00",
+  "at": "2026-12-13T14:20:36.676275+00:00",
   "checks": [
     {
       "url": "https://www.karamitsos.com/robots.txt",
       "status": "http_200"
     },
     {
-      "url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+      "url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-39237_9999999/",
       "status": "http_200",
-      "discovered": 13
+      "discovered": 16
     },
     {
-      "url": "https://www.karamitsos.com/product/lot-06358-3/",
+      "url": "https://www.karamitsos.com/product/lot-03809-12/",
       "status": "request_error"
     }
   ],
