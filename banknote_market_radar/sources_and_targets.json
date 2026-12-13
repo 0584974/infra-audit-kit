@@ -113,7 +113,9 @@
       "name": "Attica Auctions",
       "url": "https://www.atticaauctions.com/",
       "kind": "auction",
-      "mode": "search_radar_only"
+      "mode": "search_radar_only",
+      "archive_url": "https://www.atticaauctions.com/auctions",
+      "archive_verification": "public archive landing page inspected 2026-12-13; aggregate totals not individual lot prices; automated adapter not activated"
     },
     {
       "name": "Catawiki",

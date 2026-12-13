@@ -49,6 +49,18 @@ def fetch(session,url):
 def item(title,link,src,detail='',date=''):
     return {'title':clean(title)[:210],'url':urlkey(link),'source':src,'detail':clean(detail)[:220],'date':clean(date)[:40]}
 
+def relevant_link(source, link, text):
+    """Reject generic/noise results; no proof of listing from RSS alone."""
+    u=urllib.parse.urlsplit(link)
+    host=(u.hostname or '').lower()
+    if not host or u.scheme not in ('http','https'):return False
+    if source.get('listing_only'):
+        if not source.get('allowed_domains'):return False
+        if not any(host==d or host.endswith('.'+d) for d in source['allowed_domains']):return False
+        if not u.path or u.path=='/':return False
+        if not re.search(r'\d|(?:listing|property|immobile|inmueble|for-sale|for_sale|annonce|vente|müü)',u.path,re.I):return False
+    return True
+
 def rss(session,source):
     query=source['query']
     if source.get('service')=='google_news':
@@ -72,6 +84,7 @@ def rss(session,source):
         text=title+' '+detail
         if source.get('require') and not re.search(source['require'],text,re.I):continue
         if source.get('exclude') and re.search(source['exclude'],text,re.I):continue
+        if not relevant_link(source,link,text):continue
         out.append(item(title,link,source['id'],detail,e.findtext('pubDate') or ''))
     return out,{'result_count':len(out),'feed_items':len(elements)}
 
@@ -82,7 +95,7 @@ def property_page(session,source):
     for anchor in soup.select('a[href]'):
         link=urllib.parse.urljoin(response.url,anchor.get('href',''))
         host=urllib.parse.urlsplit(link).hostname or ''
-        if source['host'] not in host:continue
+        if not (host==source['host'] or host.endswith('.'+source['host'])):continue
         path=urllib.parse.urlsplit(link).path
         if not re.search(source['path_regex'],path,re.I):continue
         title=clean(anchor.get_text(' ',strip=True) or anchor.get('title'))
@@ -171,6 +184,7 @@ def run(radar,session,before):
     alerts=[]
     seen=dict(before.get('seen',{}))
     old_health=before.get('source_health',{})
+    baselined=set(before.get('baselined_sources',[])) | {k for k,v in old_health.items() if v=='verified'} | {v.get('source') for v in seen.values() if isinstance(v,dict)}
     health={}
     for src in CONFIG[radar]['sources']:
         sid=src['id']
@@ -182,9 +196,10 @@ def run(radar,session,before):
                 key=rec.get('key') or rec.get('url')
                 if not key:continue
                 count+=1
-                if before.get('initialized') and old_health.get(sid)=='verified' and key not in seen:
+                if sid in baselined and key not in seen:
                     new.append(rec)
                 seen[key]={'title':rec['title'],'last_seen':now,'source':sid}
+            baselined.add(sid)
             results.append({'source':sid,'status':'verified','records':count,**detail})
         except Exception as e:
             health[sid]='failed'
@@ -197,7 +212,7 @@ def run(radar,session,before):
         alerts.append({'source':'all','error':'All external sources failed'})
     if len(seen)>2500:
         seen=dict(sorted(seen.items(),key=lambda x:x[1].get('last_seen',''),reverse=True)[:2500])
-    state={'initialized':True,'last_checked_utc':now,'overall_health':overall,'source_health':health,'seen':seen}
+    state={'initialized':True,'last_checked_utc':now,'overall_health':overall,'source_health':health,'baselined_sources':sorted(x for x in baselined if x),'seen':seen}
     report={'radar':radar,'title':CONFIG[radar]['title'],'time_utc':now,
             'overall_health':overall,'source_checks':results,
             'new_count':len(new),'new':new,'health_alerts':alerts,

@@ -1116,10 +1116,10 @@
     }
   ],
   "note": "Directory-listed URLs are candidates, not checked endpoints. Direct HTTP access only after site policy/robots review. Search radar mode does not imply actual search coverage.",
-  "max_rotating_category_pages": 4,
-  "max_item_checks": 20,
-  "max_pilot_category_pages": 1,
-  "max_pilot_item_checks": 3,
+  "max_rotating_category_pages": 5,
+  "max_item_checks": 24,
+  "max_pilot_category_pages": 2,
+  "max_pilot_item_checks": 4,
   "max_consecutive_request_errors": 3,
   "max_request_budget_seconds": 720
 }

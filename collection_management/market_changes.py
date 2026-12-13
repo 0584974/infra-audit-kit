@@ -83,13 +83,16 @@ def main():
     old=json.loads(p.read_text(encoding="utf-8")) if not baseline else {}
     new_events=diff(old,state) if not baseline else []
     # Keep prior entries if absent; absence does not demonstrate removal.
-    combined=dict(old,**state)
+    combined=dict(old)
+    for k,n in state.items():
+        if k not in combined or (n["observed"] or "") >= (combined[k]["observed"] or ""):
+            combined[k]=n
     ep=d/"market_events.json";events=json.loads(ep.read_text(encoding="utf-8")) if ep.exists() else []
     ids={x["id"] for x in events};events.extend(x for x in new_events if x["id"] not in ids)
-    dup=duplicates(books);result={"generated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"baseline_created":baseline,"book_observations":len(books),"banknote_historical_candidates":len(notes),"new_events":new_events,"event_counts":dict(Counter(x["kind"] for x in new_events)),"total_events":len(events),"possible_book_duplicates":dup,"warning":"Baseline is not a new offer notification. Historical banknote candidates are not active offers. Source absence or failed requests never imply sale or removal. No price comparison across currencies or price types."}
+    dup=duplicates(books);result={"generated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"baseline_created":baseline,"baseline_exists":True,"baseline_created_this_run":baseline,"book_observations":len(books),"banknote_historical_candidates":len(notes),"new_events":new_events,"event_counts":dict(Counter(x["kind"] for x in new_events)),"total_events":len(events),"possible_book_duplicates":dup,"warning":"Baseline is not a new offer notification. Historical banknote candidates are not active offers. Source absence or failed requests never imply sale or removal. No price comparison across currencies or price types."}
     for path,obj in [(p,combined),(ep,events),(d/"market_alerts.json",result)]:
         path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    md=["# Ühine turumuutuste raport","",result["warning"],"",f"Raamatuid: {len(books)}; paberraha ajalookandidaate: {len(notes)}; uusi sündmusi: {len(new_events)}; võimalikke sama laokoodiga rühmi: {len(dup)}.","","| Sündmus | Objekt | Enne | Pärast |","|---|---|---|---|"]
+    md=["# Ühine turumuutuste raport","",result["warning"],"",f"Algtase olemas: jah; loodi selle käivitusega: {'jah' if baseline else 'ei'}.", "", f"Raamatuid: {len(books)}; paberraha ajalookandidaate: {len(notes)}; uusi sündmusi: {len(new_events)}; võimalikke sama laokoodiga rühmi: {len(dup)}.","","| Sündmus | Objekt | Enne | Pärast |","|---|---|---|---|"]
     for e in new_events:
         b=e["before"] or {};n=e["after"];title=(n["title"] or n["url"]).replace("|","/").replace("\n"," ")
         md.append(f"| {e['kind']} | [{title}]({n['url']}) | {b.get('price') or '—'} {b.get('currency') or ''} / {b.get('status') or '—'} | {n.get('price') or '—'} {n.get('currency') or ''} / {n.get('status') or '—'} |")

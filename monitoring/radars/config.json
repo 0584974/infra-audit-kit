@@ -42,14 +42,16 @@
         "kind": "property_page",
         "url": "https://www.romolini.com/en/type/monastery.php",
         "host": "romolini.com",
-        "path_regex": "^/en/[a-z0-9_-]+_[0-9]+$"
+        "path_regex": "^/en/[a-z0-9_-]+_[0-9]+$",
+        "require": "monastery|convent|abbey|monastero|convento|abbazia|priory"
       },
       {
         "id": "romolini_convents",
         "kind": "property_page",
         "url": "https://www.romolini.com/en/type/convent.php",
         "host": "romolini.com",
-        "path_regex": "^/en/[a-z0-9_-]+_[0-9]+$"
+        "path_regex": "^/en/[a-z0-9_-]+_[0-9]+$",
+        "require": "monastery|convent|abbey|monastero|convento|abbazia|priory"
       },
       {
         "id": "france_monastery_bing",
@@ -59,7 +61,8 @@
         "allowed_domains": [
           "patrice-besse.co.uk",
           "patrice-besse.com"
-        ]
+        ],
+        "listing_only": true
       },
       {
         "id": "italy_monastery_bing",
@@ -68,7 +71,8 @@
         "query": "site:romolini.com/en/ \"monastery\" \"for sale\"",
         "allowed_domains": [
           "romolini.com"
-        ]
+        ],
+        "listing_only": true
       },
       {
         "id": "spain_monastery_bing",
@@ -81,14 +85,16 @@
           "thinkspain.com",
           "kyero.com"
         ],
-        "require": "(?=.*(?:monasterio|convento|abad[ií]a))(?=.*(?:venta|comprar|sale))"
+        "require": "(?=.*(?:monasterio|convento|abad[ií]a))(?=.*(?:venta|comprar|sale))",
+        "listing_only": true
       },
       {
         "id": "monastery_news",
         "kind": "rss",
         "service": "google_news",
         "query": "monastery convent abbey for sale France Spain Italy",
-        "require": "(?=.*(?:monastery|convent|abbey|monasterio|monast[eè]re|monastero|kloster))(?=.*(?:for sale|sale|auction|vendita|venta|en vente))"
+        "require": "(?=.*(?:monastery|convent|abbey|monasterio|monast[eè]re|monastero|kloster))(?=.*(?:for sale|sale|auction|vendita|venta|en vente))",
+        "exclude": "\\b(wikipedia|dictionary|definition|baseball|instagram|tripadvisor|tourism|admissions)\\b"
       }
     ]
   },
@@ -149,7 +155,8 @@
           "kv.ee",
           "city24.ee",
           "oksjonikeskus.ee"
-        ]
+        ],
+        "listing_only": true
       },
       {
         "id": "katerini_greece_bing",
@@ -164,7 +171,8 @@
           "green-acres.gr",
           "realting.com",
           "indomio.gr"
-        ]
+        ],
+        "listing_only": true
       },
       {
         "id": "athens_greece_bing",
@@ -179,7 +187,8 @@
           "green-acres.gr",
           "realting.com",
           "indomio.gr"
-        ]
+        ],
+        "listing_only": true
       },
       {
         "id": "us_river_condo_bing",
@@ -192,7 +201,8 @@
           "realtor.com",
           "redfin.com",
           "trulia.com"
-        ]
+        ],
+        "listing_only": true
       },
       {
         "id": "italy_historic_bing",
@@ -202,14 +212,16 @@
         "require": "(?=.*\\b(?:convent|monastery|abbey|historical|historic)\\b)(?=.*\\b(?:sale|vendita|selling|listing)\\b)",
         "allowed_domains": [
           "immobiliare.it"
-        ]
+        ],
+        "listing_only": true
       },
       {
         "id": "greece_historic_news",
         "kind": "rss",
         "service": "google_news",
         "query": "Greece historic property apartment Katerini Athens listing",
-        "require": "(?=.*(?:athens|katerini|greece))(?=.*(?:apartments?|property|sale|listings?))"
+        "require": "(?=.*(?:athens|katerini|greece))(?=.*(?:apartments?|property|sale|listings?))",
+        "exclude": "\\b(wikipedia|dictionary|definition|baseball|instagram|tripadvisor|tourism|admissions)\\b"
       }
     ]
   },

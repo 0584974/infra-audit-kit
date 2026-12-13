@@ -102,11 +102,21 @@ def relevant_maru(row):
 
 def maru(session):
     base = "https://adr.envir.ee"
-    opts = get(session, "GET", base + "/api/v1/options/name/organization.json").json()
-    org = find_org(opts)
+    # Shared PDR radar uses org 71; use it only as a fallback and still require
+    # the known control document before marking the channel verified.
+    org = None
+    option_error = None
+    try:
+        opts = get(session, "GET", base + "/api/v1/options/name/organization.json").json()
+        org = find_org(opts)
+    except Exception as e:
+        option_error = str(e)[:200]
     if not org:
-        return {"health": "request_failed", "errors": ["Maa- ja Ruumiamet orgId not found"], "preview": str(opts)[:400]}
+        org = "71"
+        option_error = option_error or "Organization lookup did not return an ID"
     found, links, errors, answered, preview, keys = set(), {}, [], 0, [], set()
+    if option_error:
+        preview.append({"organization_lookup": "fallback_control_required", "error": option_error})
     for query in ("Kiriku tee 5", "Maaritsa", "6-8/25/4159"):
         try:
             r = get(session, "GET", base + "/api/v1/documents.json",
@@ -164,8 +174,8 @@ def main():
             continue
         urls = {x["url"] for x in info.get("links", []) if x.get("url")}
         previous = set(before.get("seen", {}).get(key, []))
-        if old != "verified":
-            future["seen"][key] = sorted(urls)  # initial baseline, no historical false alerts
+        if key not in before.get("seen", {}):
+            future["seen"][key] = sorted(urls)  # only first successful observation is baseline
         else:
             newly_seen = urls - previous
             if newly_seen:
