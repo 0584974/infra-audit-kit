@@ -3,7 +3,7 @@
   "statuses": {
     "search_coverage_unmeasured": 94,
     "partial_success": 2,
-    "not_checked_this_run": 1,
+    "failed_or_unverified": 1,
     "separate_workflow": 1,
     "manual_only_policy": 2
   },
@@ -239,13 +239,13 @@
       "country": null,
       "mode": "direct_category_and_known_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T13:51:59.198894+00:00",
-      "last_success": "2026-12-13T13:51:52.703192+00:00",
-      "checks_this_run": 25,
+      "last_attempt": "2026-12-13T14:07:27.361943+00:00",
+      "last_success": "2026-12-13T14:06:21.303858+00:00",
+      "checks_this_run": 24,
       "successful_checks": 19,
       "failure_counts": {
         "request_error": 4,
-        "host_error_cooldown": 2
+        "host_error_cooldown": 1
       },
       "registered_items": 126,
       "policy_url": null,
@@ -305,12 +305,14 @@
       "url": "https://antiquechapters.com/",
       "country": null,
       "mode": "known_items",
-      "status": "not_checked_this_run",
-      "last_attempt": "2026-12-13T13:07:19.058880+00:00",
+      "status": "failed_or_unverified",
+      "last_attempt": "2026-12-13T14:06:16.167729+00:00",
       "last_success": null,
-      "checks_this_run": 0,
+      "checks_this_run": 1,
       "successful_checks": 0,
-      "failure_counts": {},
+      "failure_counts": {
+        "http_502": 1
+      },
       "registered_items": 1,
       "policy_url": null,
       "policy_note": null
@@ -354,8 +356,8 @@
       "country": "NL",
       "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T13:51:10.723023+00:00",
-      "last_success": "2026-12-13T13:51:06.365229+00:00",
+      "last_attempt": "2026-12-13T14:05:40.618312+00:00",
+      "last_success": "2026-12-13T14:05:36.382683+00:00",
       "checks_this_run": 4,
       "successful_checks": 2,
       "failure_counts": {

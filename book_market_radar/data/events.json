@@ -3677,5 +3677,20 @@
       "currency": "EUR",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/rosemondt_godschalc__confessionale_sive_libellus_modum_confitendi_pulcherrime_co_m_plecte_n_s_.html?c=0953FE2C125A",
+    "at": "2026-12-13T14:05:36.392643+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": "7500.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    },
+    "after": {
+      "price": "7500",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

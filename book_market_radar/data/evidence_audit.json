@@ -11,8 +11,7 @@
     "publication_year_missing": 134,
     "candidate_year_unverified": 87,
     "cached_metadata_review": 2,
-    "metadata_from_other_listing": 1,
-    "stock_claim_evidence_review": 1
+    "metadata_from_other_listing": 1
   },
   "review_queue": [
     {
@@ -1000,8 +999,7 @@
       "url": "https://www.forumrarebooks.com/item/rosemondt_godschalc__confessionale_sive_libellus_modum_confitendi_pulcherrime_co_m_plecte_n_s_.html?c=0953FE2C125A",
       "title": "Confessionale sive libellus modum confitendi",
       "flags": [
-        "stock_reference_missing",
-        "stock_claim_evidence_review"
+        "stock_reference_missing"
       ]
     },
     {

@@ -15,7 +15,6 @@ Kirjeid: 149; struktuurivigu: 0.
 | availability_unverified | 7 |
 | cached_metadata_review | 2 |
 | metadata_from_other_listing | 1 |
-| stock_claim_evidence_review | 1 |
 
 ## Kontrollijärjekord
 
@@ -124,7 +123,7 @@ Kirjeid: 149; struktuurivigu: 0.
 | [‎Breviarium romanum ex decreto sacrosancti concilii tridentini restitutum...Pars hiemalis.‎](https://www.livre-rare-book.com/book/5473185/90356-C939) | publication_year_missing, seller_missing, listing_heading_not_verified_author |
 | [‎[Caricature. Révocation de l'Édit de Nantes. Louis XIV. Amsterdam, 1691]. Les Héros de la ligue, ou La procession monacale, conduite par Louis XIV, pour la conversion des protestants de son royaume.‎](https://www.livre-rare-book.com/book/5472391/43484) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
 | [‎Cause de Béatification et Canonisation de la Servante de Dieu Elisabeth de la Trinité Carmélite Déchaussée du Monastère de Dijon. Articles pour le Procès Apostolique sur les vertus et les miracles en particulier.‎](https://www.livre-rare-book.com/book/5473185/91534-C1703) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
-| [Confessionale sive libellus modum confitendi](https://www.forumrarebooks.com/item/rosemondt_godschalc__confessionale_sive_libellus_modum_confitendi_pulcherrime_co_m_plecte_n_s_.html?c=0953FE2C125A) | stock_reference_missing, stock_claim_evidence_review |
+| [Confessionale sive libellus modum confitendi](https://www.forumrarebooks.com/item/rosemondt_godschalc__confessionale_sive_libellus_modum_confitendi_pulcherrime_co_m_plecte_n_s_.html?c=0953FE2C125A) | stock_reference_missing |
 | [Den spieghel der volmaecktheydt](https://www.forumrarebooks.com/item/herp_hendrik__den_spieghel_der_volmaecktheydt_seer_profijtelijck_allen_menschen_.html?c=0953FE2C125A) | stock_reference_missing |
 | [Nice set of 3 well-preserved altarcards, calligraphed in red and black and profusely illustrated from around 1850](https://www.forumrarebooks.com/item/_19th_century_altar_cards___3_altar_cards_ca_1850_central_altar_card_47_x_69_5_cm_with.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Christianity and children's education intertwined: a very rare Italian ABC book](https://www.forumrarebooks.com/item/_abc_book__correttissima_santa_croce_per_facilissima_istruzzione_de_39_.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
