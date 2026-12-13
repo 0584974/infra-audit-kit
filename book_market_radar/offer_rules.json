@@ -72,7 +72,7 @@
     "id": "benedictine-rule",
     "label": "Regula sancti Benedicti",
     "priority": 1,
-    "pattern": "regula (?:sancti|s) benedicti|regle de saint beno(?:it|ist)"
+    "pattern": "regula (?:sancti|beati|s) benedicti|regle de saint beno(?:it|ist)"
   },
   {
     "id": "dominican-constitutions",
@@ -169,13 +169,13 @@
   {
     "id": "carmelite-missal",
     "label": "Karmeliitide missaal",
-    "pattern": "missal.*carmelit|carmelit.*missal",
+    "pattern": "missal.*(?:carmelit|monte carmelo)|(?:carmelit|monte carmelo).*missal",
     "priority": 1
   },
   {
     "id": "carmelite-breviary",
     "label": "Karmeliitide breviaar",
-    "pattern": "breviari.*carmelit|carmelit.*breviari",
+    "pattern": "breviari.*(?:carmelit|monte carmelo)|(?:carmelit|monte carmelo).*breviari",
     "priority": 1
   },
   {
