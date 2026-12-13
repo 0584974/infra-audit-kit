@@ -180,12 +180,43 @@
         "Σάμος"
       ],
       "notes": "Search target; existence of a distinct issue or stamp not assumed."
+    },
+    {
+      "key": "Agrinio",
+      "label": "Agrinio",
+      "aliases": [
+        "Agrinio",
+        "Agrinion",
+        "Αγρίνιο"
+      ],
+      "notes": "Local payment or treasury instruments documented in historical auction descriptions."
+    },
+    {
+      "key": "Trikala",
+      "label": "Trikala",
+      "aliases": [
+        "Trikala",
+        "Trikkala",
+        "Τρίκαλα"
+      ],
+      "notes": "Local payment or treasury instruments documented in historical auction descriptions."
+    },
+    {
+      "key": "Zagora",
+      "label": "Zagora",
+      "aliases": [
+        "Zagora",
+        "Ζαγορά"
+      ],
+      "notes": "Local payment or treasury instruments documented in historical auction descriptions."
     }
   ],
   "object_types": [
     "cancelled_emergency_reissue",
     "occupation_handstamped_note",
-    "treasury_note"
+    "treasury_note",
+    "local_payment_order",
+    "local_payment_order_set"
   ],
   "warnings": [
     "Distinguish branch stamp, issue locality, historical circulation, and design motif; only explicit locality evidence qualifies.",
