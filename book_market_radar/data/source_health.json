@@ -238,13 +238,12 @@
       "country": null,
       "mode": "direct_category_and_known_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:36:49.421013+00:00",
-      "last_success": "2026-12-13T14:35:43.360655+00:00",
+      "last_attempt": "2026-12-13T14:39:39.214005+00:00",
+      "last_success": "2026-12-13T14:38:33.136280+00:00",
       "checks_this_run": 30,
-      "successful_checks": 19,
+      "successful_checks": 20,
       "failure_counts": {
         "request_error": 4,
-        "robots_unavailable_or_disallowed": 1,
         "host_error_cooldown": 6
       },
       "registered_items": 127,
@@ -304,18 +303,19 @@
       "name": "antiquechapters",
       "url": "https://antiquechapters.com/",
       "country": null,
-      "mode": "known_items",
+      "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:34:55.038890+00:00",
-      "last_success": "2026-12-13T14:34:52.717523+00:00",
-      "checks_this_run": 3,
+      "last_attempt": "2026-12-13T14:37:48.361579+00:00",
+      "last_success": "2026-12-13T14:37:41.564492+00:00",
+      "checks_this_run": 4,
       "successful_checks": 2,
       "failure_counts": {
+        "parse_unverified": 1,
         "http_502": 1
       },
       "registered_items": 3,
       "policy_url": null,
-      "policy_note": null
+      "policy_note": "Existing known-item HTTP parser previously succeeded. Low-volume catalogue pilot, robots checked at runtime, no redirects or anti-bot circumvention."
     },
     {
       "id": "rarebookhub",
@@ -356,8 +356,8 @@
       "country": "NL",
       "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:35:03.680753+00:00",
-      "last_success": "2026-12-13T14:34:57.180010+00:00",
+      "last_attempt": "2026-12-13T14:37:56.737131+00:00",
+      "last_success": "2026-12-13T14:37:50.440305+00:00",
       "checks_this_run": 6,
       "successful_checks": 3,
       "failure_counts": {
