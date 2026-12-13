@@ -2625,5 +2625,322 @@
       "currency": "EUR",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_andries_josse__perpetua_crux_sive_passio_iesu_christi_a_puncto_incarnationis.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T12:28:06.815419+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/aquinas_thomas__super_quarto_libro_sententiarum_petri_lombardi_colophon_venice_.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T12:28:06.815478+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/arias_montanus_benito_editor__novum_testamentum_graecum_geneva_petrus_de_la_roui_egrave_re_.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T12:28:06.815521+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/arnobius_and_desiderius_erasmus_editor__arnobii_aphri_vetusti_pariter_ac_laudatissimi_scriptoris_in.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T12:28:06.815567+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_assarotti_ottavio_giovanno_battista__dottrina_christiana_manuscript_in_italian_genoa_ca_1815_20_.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T12:28:06.815612+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine__explanatio_psalmorum_incipit_annotatio_principaliu_m_sententiariu_m_.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T12:28:06.815659+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/barrefelt_hendrik_jansen_known_as_hiel_illustrations_by_pieter_van_der_borcht__figures_de_toutes_les_plus_remarquables_histoires_et_aultres.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T12:28:06.815710+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_andries_josse__perpetua_crux_sive_passio_iesu_christi_a_puncto_incarnationis.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-13T12:28:14.761991+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "3750",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472284/26888",
+    "at": "2026-12-13T12:28:21.354223+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "46.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472284/9164",
+    "at": "2026-12-13T12:28:23.836509+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "39.50",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472297/582687",
+    "at": "2026-12-13T12:28:26.327188+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "65.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472391/42295",
+    "at": "2026-12-13T12:28:28.715603+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "1",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472391/43484",
+    "at": "2026-12-13T12:28:31.175658+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "3",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472417/5890",
+    "at": "2026-12-13T12:28:33.657082+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "120.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472417/9339",
+    "at": "2026-12-13T12:28:36.036045+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "180.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472433/62402",
+    "at": "2026-12-13T12:28:38.425400+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "37.95",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472459/52669",
+    "at": "2026-12-13T12:28:40.892323+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "250.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472459/53219",
+    "at": "2026-12-13T12:28:43.275441+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "200.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472496/RO80081043",
+    "at": "2026-12-13T12:28:45.666284+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "19.80",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472524/71819",
+    "at": "2026-12-13T12:28:48.064014+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "23.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472524/9136",
+    "at": "2026-12-13T12:28:50.603661+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "30.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472549/40135",
+    "at": "2026-12-13T12:28:53.161213+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "180.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472562/106056",
+    "at": "2026-12-13T12:28:55.607586+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "39.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

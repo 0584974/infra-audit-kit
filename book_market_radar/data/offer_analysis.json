@@ -1,6 +1,6 @@
 {
   "budget_example_eur": 6000,
-  "observations": 142,
+  "observations": 149,
   "matched": 17,
   "possible_copy_duplicates": [],
   "items": [
@@ -1994,18 +1994,19 @@
         "url": "https://www.livre-rare-book.com/book/5472459/52669",
         "title": "‎COMMENTAIRE DE L’ORDONNANCE DE LOUIS XV SUR LES SUBSTITUTIONS, DU MOIS D’AOÛT 1747 ;  TRAITÉ DE LA SEIGNEURIE FÉODALE UNIVERSELLE, ET DU FRANC-ALLEU NATUREL, NOUVELLE ÉDITION, Revue, Corrigée & considérablement augmentée. ;  TRAITÉ DES CURÉS PRIMITIFS ; OÙ L’ON EXAMINE LEUR ORIGINE, LES DIFFÉRENTES CAUSES qui y ont donné lieu, leurs droits, prérogatives & charges ; les différents moyens Canoniques pour établir leurs droits, la manière de les exercer, & les autres questions sur le même matière. SUIVANT LES DÉCRETS DES CONCILES, les Constitutions des Papes, les Chartes anciennes, les Ordonnances & Déclarations des Rois, & la Jurisprudence des Arrêts.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "250.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "ordud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101116932-orders/books/RELEVANCE/325",
         "first_seen": "2026-12-13T11:17:13.629582+00:00",
-        "last_observed": "2026-12-13T11:17:13.629582+00:00"
+        "last_observed": "2026-12-13T12:28:40.892323+00:00",
+        "last_attempt": "2026-12-13T12:28:40.876792+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "4.2",
       "assessment": "unclassified"
     },
     {
@@ -2014,18 +2015,19 @@
         "url": "https://www.livre-rare-book.com/book/5472459/53219",
         "title": "‎CORPS DU DROIT FRANÇAIS OU RECUEIL COMPLET DES LOIS, DÉCRETS, ARRÊTÉS, ORDONNANCES, SÉNATUS-CONSULTES, RÈGLEMENS, AVIS DU CONSEIL D’ÉTAT, INSTRUCTIONS MINISTÉRIELLES, Publié depuis 1789 jusqu’à nos jours, [t. I à III]  TABLE GÉNÉRALE DU CORPS DU DROIT FRANÇAIS OU RECUEIL COMPLET DES LOIS, [...], 1789 À 1824‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "200.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "ordud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101116932-orders/books/RELEVANCE/325",
         "first_seen": "2026-12-13T11:17:13.629605+00:00",
-        "last_observed": "2026-12-13T11:17:13.629605+00:00"
+        "last_observed": "2026-12-13T12:28:43.275441+00:00",
+        "last_attempt": "2026-12-13T12:28:43.260769+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "3.3",
       "assessment": "unclassified"
     },
     {
@@ -2034,18 +2036,19 @@
         "url": "https://www.livre-rare-book.com/book/5472549/40135",
         "title": "‎Le Cinquantenaire de la BENEDICTINE.  Fécamp. 1863-1913.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "180.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619467+00:00",
-        "last_observed": "2026-12-13T11:17:16.619467+00:00"
+        "last_observed": "2026-12-13T12:28:53.161213+00:00",
+        "last_attempt": "2026-12-13T12:28:53.144443+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "3.0",
       "assessment": "unclassified"
     },
     {
@@ -2083,7 +2086,8 @@
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619492+00:00",
-        "last_observed": "2026-12-13T11:17:16.619492+00:00"
+        "last_observed": "2026-12-13T11:17:16.619492+00:00",
+        "last_attempt": "2026-12-13T12:29:17.630488+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
@@ -2115,18 +2119,19 @@
         "url": "https://www.livre-rare-book.com/book/5472496/RO80081043",
         "title": "‎Carnet de Marque Bridge Plafond. Bénédictine.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "19.80",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619498+00:00",
-        "last_observed": "2026-12-13T11:17:16.619498+00:00"
+        "last_observed": "2026-12-13T12:28:45.666284+00:00",
+        "last_attempt": "2026-12-13T12:28:45.651187+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.3",
       "assessment": "unclassified"
     },
     {
@@ -2175,18 +2180,19 @@
         "url": "https://www.livre-rare-book.com/book/5472524/9136",
         "title": "‎Bulletin de l’Académie Delphinale - Tomes 21ème - 22ème - 23ème (1950 - 1951 - 1952) - 6ème série Le comte Hector-Philippe d'Agoult (1782-1856). Lettres de HanovreTomes 21ème - 22ème - 23ème (1950 - 1951 - 1952) - 6ème série, de Suède et des Pays-Bas (1820 à 1827) (Louis Bassette) - La procession de la Fête-Dieu à Grenoble (1843), d'après le peintre Meissonnier (Antoine Bourdat-Parménie) - L'abbaye bénédictine de Saint-André-le-Bas, de Vienne, Sa suppression et son union au chapitre de Saint-Chef (1765-1774) (Joannès Chétail) - Les Rabot au XVIe siècle (Marguerite Croidieu) - Essai de statistique sur le canton de La Tour-du-Pin, par Romain Bouquet (1809-1854). Discours de réception (Dr André Dénier) - Eloge du professeur Louis Barbillion. Jean-Raymond Fayolle, député de la Drôme (1746-1822). Discours de réception (André Doyon) - Un dialogue poétique dauphinois au grand siècle : les vers burlesques de Jacques Jacques et de Christophe Bonnet (Emile Escallier) - Un curieux jugement de condamnation d'un soi-disant Napoléon-Bonaparte (Vienne, 17 octobre 1815) (Jean Eynard) - Un gentilhomme social en Dauphiné au XVIIIe siècle : le Capitaine des Herbeys, Seigneur de Saint-Jacques en Valgaudemar (1733-1819) (Georges Gabriel) - L'abdication d'Humbert II et sa prise d'habit chez les Dominicains. Discours de réception. Saint Jean-Baptiste de la Salle à Grenoble (Juillet 1713-Juin 1714) (R. P. Victor Hostachy) - L'\"homo delphinus\" poète - Grenoble, place forte, en 1774. Eloge de M. Emile Vatin-Pérignon. Grenoble et les soldats de l'An II. Discours de réception (Gle Jacques Humbert) - Centenaire de la fondation des Missionnaires de la Salette (1852-1952). Leur installation sur la Montagne et à Grenoble - Eloge du Colonel Dory. L'Académie Delphinale de 1772 à 1832. Mélanges historiques sur les Vallées Cédées en 1713. (Comte Henri de Jouvencel) - Quelques notes généalogiques sur une branche de la famille de Belle (Abbé Gabriel Loridon) - Le dernier seigneur de Ratier (Mme Yvonne Magnin) - Le \"dîner de Vizille\" 1828 (François Michel) - Les origines de la famille Chaper (Georges Morel-Journel) - Panorama préromantique (André Nicolet) - Laval / St-Etienne (Paul Perrin) - Note à propos des Vallées Cédées (Chanoine Bernard Secret) - ...‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "30.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619507+00:00",
-        "last_observed": "2026-12-13T11:17:16.619507+00:00"
+        "last_observed": "2026-12-13T12:28:50.603661+00:00",
+        "last_attempt": "2026-12-13T12:28:50.588336+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.5",
       "assessment": "unclassified"
     },
     {
@@ -2195,18 +2201,19 @@
         "url": "https://www.livre-rare-book.com/book/5472524/71819",
         "title": "‎Bulletin de la Société d'Etudes Scientifiques de l'Aude Padern et ses mines (Docteur Courrent) - L'Atlantide et les Langues des riverains de l'Atlantique (H. Mesnard) - Les mesures audoises. 2me partie : Les mesures de volumes (R. Hyvert) - Etudes sur les phosphates Noirs des Pyrénées, de la Montagne-Noire et des Corbières (R. Esparseil) - Les noms de lieux gaulois de l'Aude (Jacques Lemoine) - Histoire abrégée de la Ville et de l'Abbaye Bénédictine de Caunes-Minervois (Paul Doumerg) - Peintres audois (Jean Girou)‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "23.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619510+00:00",
-        "last_observed": "2026-12-13T11:17:16.619510+00:00"
+        "last_observed": "2026-12-13T12:28:48.064014+00:00",
+        "last_attempt": "2026-12-13T12:28:48.048880+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.4",
       "assessment": "unclassified"
     },
     {
@@ -2215,18 +2222,19 @@
         "url": "https://www.livre-rare-book.com/book/5472417/9339",
         "title": "‎La Bénédictine face à ses contrefacteurs.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "180.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619513+00:00",
-        "last_observed": "2026-12-13T11:17:16.619513+00:00"
+        "last_observed": "2026-12-13T12:28:36.036045+00:00",
+        "last_attempt": "2026-12-13T12:28:36.021107+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "3.0",
       "assessment": "unclassified"
     },
     {
@@ -2255,18 +2263,19 @@
         "url": "https://www.livre-rare-book.com/book/5472562/106056",
         "title": "‎Les origines bénédictines : Subiaco, Mont-Cassin, Monte-Olivetto / Gustave Clausse, architecte‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "39.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619518+00:00",
-        "last_observed": "2026-12-13T11:17:16.619518+00:00"
+        "last_observed": "2026-12-13T12:28:55.607586+00:00",
+        "last_attempt": "2026-12-13T12:28:55.592740+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.6",
       "assessment": "unclassified"
     },
     {
@@ -2338,18 +2347,19 @@
         "url": "https://www.livre-rare-book.com/book/5472284/26888",
         "title": "‎UNE VISITE A LA BÉNÉDICTINE DE FÉCAMP (1895)‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "46.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619532+00:00",
-        "last_observed": "2026-12-13T11:17:16.619532+00:00"
+        "last_observed": "2026-12-13T12:28:21.354223+00:00",
+        "last_attempt": "2026-12-13T12:28:21.342049+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.8",
       "assessment": "unclassified"
     },
     {
@@ -2484,18 +2494,19 @@
         "url": "https://www.livre-rare-book.com/book/5472284/9164",
         "title": "‎LA NORMANDIE BENEDICTINE - PIRATES VIKINGS ET MOINES NORMANDS‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "39.50",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
         "first_seen": "2026-12-13T12:01:24.468845+00:00",
-        "last_observed": "2026-12-13T12:01:24.468845+00:00"
+        "last_observed": "2026-12-13T12:28:23.836509+00:00",
+        "last_attempt": "2026-12-13T12:28:23.819829+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.7",
       "assessment": "unclassified"
     },
     {
@@ -2546,18 +2557,19 @@
         "url": "https://www.livre-rare-book.com/book/5472417/5890",
         "title": "‎Le cinquantenaire de la Bénédictine Fécamp 1863-1913.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "120.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
         "first_seen": "2026-12-13T12:01:24.468853+00:00",
-        "last_observed": "2026-12-13T12:01:24.468853+00:00"
+        "last_observed": "2026-12-13T12:28:33.657082+00:00",
+        "last_attempt": "2026-12-13T12:28:33.642771+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "2.0",
       "assessment": "unclassified"
     },
     {
@@ -2566,18 +2578,19 @@
         "url": "https://www.livre-rare-book.com/book/5472391/42295",
         "title": "‎[Bible. Psaumes. Livres sapientiaux (latin). 1653]. Psalterium Davidis, et libri sapientiales, id est, Proverbia. Ecclesiastes. Sapientia. Ecclesiasticus. Juxta editionem vulgatam Sixti V jussu editam.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "1",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "katoliiklus",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
         "first_seen": "2026-12-13T12:01:27.314424+00:00",
-        "last_observed": "2026-12-13T12:01:27.314424+00:00"
+        "last_observed": "2026-12-13T12:28:28.715603+00:00",
+        "last_attempt": "2026-12-13T12:28:28.702973+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.0",
       "assessment": "unclassified"
     },
     {
@@ -2639,18 +2652,19 @@
         "url": "https://www.livre-rare-book.com/book/5472391/43484",
         "title": "‎[Caricature. Révocation de l'Édit de Nantes. Louis XIV. Amsterdam, 1691]. Les Héros de la ligue, ou La procession monacale, conduite par Louis XIV, pour la conversion des protestants de son royaume.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "3",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "katoliiklus",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
         "first_seen": "2026-12-13T12:01:27.314447+00:00",
-        "last_observed": "2026-12-13T12:01:27.314447+00:00"
+        "last_observed": "2026-12-13T12:28:31.175658+00:00",
+        "last_attempt": "2026-12-13T12:28:31.161794+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.0",
       "assessment": "unclassified"
     },
     {
@@ -2799,7 +2813,8 @@
         "discovery_topic": "religioon",
         "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion.html",
         "first_seen": "2026-12-13T12:04:26.432361+00:00",
-        "last_observed": "2026-12-13T12:04:26.432361+00:00"
+        "last_observed": "2026-12-13T12:04:26.432361+00:00",
+        "last_attempt": "2026-12-13T12:28:18.951556+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
@@ -2960,7 +2975,8 @@
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T12:04:32.763820+00:00",
-        "last_observed": "2026-12-13T12:04:32.763820+00:00"
+        "last_observed": "2026-12-13T12:04:32.763820+00:00",
+        "last_attempt": "2026-12-13T12:30:01.675722+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
@@ -2980,7 +2996,8 @@
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T12:04:32.763824+00:00",
-        "last_observed": "2026-12-13T12:04:32.763824+00:00"
+        "last_observed": "2026-12-13T12:04:32.763824+00:00",
+        "last_attempt": "2026-12-13T12:30:01.675739+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
@@ -3000,7 +3017,8 @@
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T12:04:32.763826+00:00",
-        "last_observed": "2026-12-13T12:04:32.763826+00:00"
+        "last_observed": "2026-12-13T12:04:32.763826+00:00",
+        "last_attempt": "2026-12-13T12:29:39.652579+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
@@ -3454,18 +3472,19 @@
         "url": "https://www.livre-rare-book.com/book/5472297/582687",
         "title": "‎Missel romain, à l'usage des fidèles du Diocèse de Rouen.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "65.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531321+00:00",
-        "last_observed": "2026-12-13T12:04:38.531321+00:00"
+        "last_observed": "2026-12-13T12:28:26.327188+00:00",
+        "last_attempt": "2026-12-13T12:28:26.309241+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "1.1",
       "assessment": "unclassified"
     },
     {
@@ -3482,7 +3501,8 @@
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531323+00:00",
-        "last_observed": "2026-12-13T12:04:38.531323+00:00"
+        "last_observed": "2026-12-13T12:04:38.531323+00:00",
+        "last_attempt": "2026-12-13T12:30:01.675662+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
@@ -3494,18 +3514,19 @@
         "url": "https://www.livre-rare-book.com/book/5472433/62402",
         "title": "‎Officium Majoris Hebdomadae a Dominica in Palmis usque ad Sabbatum in Albis juxta Ordinem Breviarii, Missalis et Pontificalis Romani cum Cantu ex editionibus authenticis quas curavit Sacrorum Rituum Congregatio.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "37.95",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531326+00:00",
-        "last_observed": "2026-12-13T12:04:38.531326+00:00"
+        "last_observed": "2026-12-13T12:28:38.425400+00:00",
+        "last_attempt": "2026-12-13T12:28:38.411935+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.6",
       "assessment": "unclassified"
     },
     {
@@ -3545,6 +3566,149 @@
         "first_seen": "2026-12-13T12:04:38.531331+00:00",
         "last_observed": "2026-12-13T12:04:38.531331+00:00",
         "last_attempt": "2026-12-13T12:05:29.894743+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "dealer-antiquariaat-forum",
+        "url": "https://www.forumrarebooks.com/item/_andries_josse__perpetua_crux_sive_passio_iesu_christi_a_puncto_incarnationis.html?c=0953FE2C125A&sc=6C53EF57B109",
+        "title": "Rare devotional work with a fixed price",
+        "year": null,
+        "price": "3750",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "discovery_topic": "liturgia",
+        "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
+        "first_seen": "2026-12-13T12:28:06.815419+00:00",
+        "last_observed": "2026-12-13T12:28:14.761991+00:00",
+        "last_attempt": "2026-12-13T12:28:14.737200+00:00",
+        "listing_heading": "Rare devotional work with a fixed price"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": "62.5",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "dealer-antiquariaat-forum",
+        "url": "https://www.forumrarebooks.com/item/aquinas_thomas__super_quarto_libro_sententiarum_petri_lombardi_colophon_venice_.html?c=0953FE2C125A&sc=6C53EF57B109",
+        "title": "A Venetian incunable of one of Aquinas’ most substantial early works",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "liturgia",
+        "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
+        "first_seen": "2026-12-13T12:28:06.815478+00:00",
+        "last_observed": "2026-12-13T12:28:06.815478+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "dealer-antiquariaat-forum",
+        "url": "https://www.forumrarebooks.com/item/arias_montanus_benito_editor__novum_testamentum_graecum_geneva_petrus_de_la_roui_egrave_re_.html?c=0953FE2C125A&sc=6C53EF57B109",
+        "title": "The Hebrew Old Testament and the Greek New Testament based on the famous Antwerp Polyglot",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "liturgia",
+        "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
+        "first_seen": "2026-12-13T12:28:06.815521+00:00",
+        "last_observed": "2026-12-13T12:28:06.815521+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "dealer-antiquariaat-forum",
+        "url": "https://www.forumrarebooks.com/item/arnobius_and_desiderius_erasmus_editor__arnobii_aphri_vetusti_pariter_ac_laudatissimi_scriptoris_in.html?c=0953FE2C125A&sc=6C53EF57B109",
+        "title": "Early Erasmus edition of Arnobius, bound in a contemporary Cologne armorial binding",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "liturgia",
+        "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
+        "first_seen": "2026-12-13T12:28:06.815567+00:00",
+        "last_observed": "2026-12-13T12:28:06.815567+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "dealer-antiquariaat-forum",
+        "url": "https://www.forumrarebooks.com/item/_assarotti_ottavio_giovanno_battista__dottrina_christiana_manuscript_in_italian_genoa_ca_1815_20_.html?c=0953FE2C125A&sc=6C53EF57B109",
+        "title": "Richly illustrated manuscript teaching religion to deaf-mutes",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "liturgia",
+        "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
+        "first_seen": "2026-12-13T12:28:06.815612+00:00",
+        "last_observed": "2026-12-13T12:28:06.815612+00:00",
+        "last_attempt": "2026-12-13T12:28:16.848512+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "dealer-antiquariaat-forum",
+        "url": "https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine__explanatio_psalmorum_incipit_annotatio_principaliu_m_sententiariu_m_.html?c=0953FE2C125A&sc=6C53EF57B109",
+        "title": "One of the earliest printed editions of Augustine of Hippo's noteworthy exposition of the Psalms",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "liturgia",
+        "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
+        "first_seen": "2026-12-13T12:28:06.815659+00:00",
+        "last_observed": "2026-12-13T12:28:06.815659+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "dealer-antiquariaat-forum",
+        "url": "https://www.forumrarebooks.com/item/barrefelt_hendrik_jansen_known_as_hiel_illustrations_by_pieter_van_der_borcht__figures_de_toutes_les_plus_remarquables_histoires_et_aultres.html?c=0953FE2C125A&sc=6C53EF57B109",
+        "title": "Rare early picture Bible with 113 scenes, each with the Familist mystic Hiël’s commentary",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "liturgia",
+        "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
+        "first_seen": "2026-12-13T12:28:06.815710+00:00",
+        "last_observed": "2026-12-13T12:28:06.815710+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,

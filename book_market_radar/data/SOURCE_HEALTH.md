@@ -6,9 +6,9 @@ Allikaid: 100.
 
 | Staatus | Arv |
 |---|---:|
-| not_checked_this_run | 1 |
+| not_checked_this_run | 3 |
 | partial_success | 2 |
-| search_coverage_unmeasured | 96 |
+| search_coverage_unmeasured | 94 |
 | separate_workflow | 1 |
 
 | Allikas | Režiim | Staatus | Viimane edukas kontroll | Kirjeid | Vead |
@@ -27,14 +27,14 @@ Allikaid: 100.
 | [zvab](https://www.zvab.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [abebooks](https://www.abebooks.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [vialibri](https://www.vialibri.net/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-13T12:05:27.714542+00:00 | 126 | request_error: 3, host_error_cooldown: 2 |
+| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-13T12:28:55.592754+00:00 | 126 | robots_unavailable_or_disallowed: 3, request_error: 3, host_error_cooldown: 2 |
 | [ilab](https://ilab.org/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [antiquariat](https://www.antiquariat.de/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [buchfreund](https://www.buchfreund.de/) | search_radar_only | search_coverage_unmeasured | — | 1 | — |
 | [antiquechapters](https://antiquechapters.com/) | known_items | not_checked_this_run | — | 1 | — |
 | [rarebookhub](https://www.rarebookhub.com/) | separate_history_workflow | separate_workflow | — | 0 | — |
 | [Alessandro Borgato](http://www.alessandroborgato.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [Antiquariaat Forum](https://www.forumrarebooks.com/) | pilot_direct_category_and_items | partial_success | 2026-12-13T12:04:43.728820+00:00 | 12 | parse_unverified: 2 |
+| [Antiquariaat Forum](https://www.forumrarebooks.com/) | pilot_direct_category_and_items | partial_success | 2026-12-13T12:28:14.737214+00:00 | 19 | parse_unverified: 2 |
 | [Wim de Goeij](http://www.degoeijbooks.be) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Aix-la-Chapelle](http://www.aix-rarebooks.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Franz Siegle](http://www.antiquariat-siegle.de) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
@@ -43,7 +43,7 @@ Allikaid: 100.
 | [Steffen Völkel](http://steffenvoelkel.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Winfried Kuhn](http://www.kuhn-rarebooks.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Antiquates](http://www.antiquates.co.uk) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [Bernard Quaritch](http://www.quaritch.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Bernard Quaritch](https://www.quaritch.com/) | manual_reference_only | not_checked_this_run | — | 0 | — |
 | [Bryars and Bryars](http://www.bryarsandbryars.co.uk) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Robert Wölfle](http://www.woelfle-kg.de) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Christian White](http://www.modernfirsteditions.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
@@ -110,6 +110,6 @@ Allikaid: 100.
 | [Il Ponte](https://www.ponteonline.com/en/departments/books-and-manuscripts) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Frederik Muller Rare Books](http://www.frederikmuller-rarebooks.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Gilhofer & Ranschburg](http://gilburg.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [Sokol Books](http://www.sokol.co.uk) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Sokol Books](https://www.sokol.co.uk/) | manual_reference_only | not_checked_this_run | — | 0 | — |
 | [Stephen Butler Rare Books](https://butlerrarebooks.co.uk) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Zaal Books](http://www.zaalbooks.nl) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
