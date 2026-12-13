@@ -1,7 +1,7 @@
 {
   "budget_example_eur": 6000,
   "observations": 149,
-  "matched": 17,
+  "matched": 18,
   "possible_copy_duplicates": [],
   "items": [
     {
@@ -788,11 +788,21 @@
         "year_candidate": 1955,
         "year_candidate_basis": "opening_imprint_text_unverified"
       },
-      "matches": [],
+      "matches": [
+        {
+          "id": "cistercian-missal",
+          "label": "Tsistertslaste missaal",
+          "priority": 1,
+          "reference_years": [],
+          "reference_year_match": false,
+          "sales": [],
+          "distinct_lot_candidates": 0
+        }
+      ],
       "budget_share_pct_excluding_costs": "1.5",
       "era": "year_unverified",
       "year_candidate": 1955,
-      "assessment": "unclassified"
+      "assessment": "title_candidate_only"
     },
     {
       "offer": {
@@ -1256,8 +1266,12 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608826+00:00",
-        "last_observed": "2026-12-13T11:17:53.489873+00:00",
-        "last_attempt": "2026-12-13T11:17:53.471344+00:00"
+        "last_observed": "2026-12-13T12:42:21.306272+00:00",
+        "last_attempt": "2026-12-13T12:42:21.293980+00:00",
+        "seller_ref": "24499",
+        "listing_author": " ‎Missale Romanum - Ex Decreto Sacrosancti Concilii Tridentini  Restitutum S. Pii V. Pontificis Maximi Jussu Editum, Clementis VIII, Urbani VIII et Leonis XIII -  Auctoritate Recognitum, SUIVI de : Suppementum pro Diocesi Ambianensi A S. R. Congregatione Approbatum decreto  XIX Septembris M DCCC LI et de Mandato illustrissimi ac Reverendissimi DD. Joannis Baptiste Marlae Simonis JACQUENET episcopi Ambianensis  Editum",
+        "year_candidate": 1890,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [
         {
@@ -1339,7 +1353,7 @@
       ],
       "budget_share_pct_excluding_costs": "2.0",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1890,
       "assessment": "title_candidate_only"
     },
     {
@@ -1356,11 +1370,14 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608830+00:00",
-        "last_observed": "2026-12-13T11:17:56.164216+00:00",
-        "last_attempt": "2026-12-13T11:17:56.124652+00:00",
+        "last_observed": "2026-12-13T12:42:23.683267+00:00",
+        "last_attempt": "2026-12-13T12:42:23.670359+00:00",
+        "seller_ref": "15862",
+        "listing_author": " ‎MISSALE ROMANUM EX DECRETO SACRO-SANCTI CONCILII TRIDENTINI RESTITUTUM. PII V. Pont. Max. Jussu editum, et Clementis VIII. Primum nunc denuo urbani papae VIII. Auctiritate recognitum. Una com omnibus alionum sanctorum missis ab Innocentio X. Caeterisque summis pontificibus concessis.",
+        "year_candidate": 1724,
+        "year_candidate_basis": "opening_imprint_text_unverified",
         "author": null,
         "seller": "Librairie Ancienne du Vivarais",
-        "seller_ref": "15862",
         "place": "Paris",
         "printer": "Jean-Baptiste Coignard",
         "edition_note": "12mo; sheep binding with rubbing and worn corners; seller reports red/black printing and plates; completeness not independently checked.",
@@ -1457,16 +1474,20 @@
         "url": "https://www.livre-rare-book.com/book/5472273/50296aaf",
         "title": "‎Missale Romanum ex decreto SS. concilii Tridentini restitutum S. Pii V pontificis maximi, jussu editum clementis VIII et Urbani VIII auctoritate recognitum cum missis sanctorum. Novissime per summos pontifices usque ad hanc diem concessis cum textu et cantu a sacrorum rituum congregatione adprobato.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "813.18",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608834+00:00",
-        "last_observed": "2026-12-13T11:17:07.608834+00:00",
-        "last_attempt": "2026-12-13T11:18:18.173098+00:00"
+        "last_observed": "2026-12-13T12:42:26.038449+00:00",
+        "last_attempt": "2026-12-13T12:42:26.026189+00:00",
+        "seller_ref": "50296aaf",
+        "listing_author": " ‎Missale Romanum ex decreto SS. concilii Tridentini restitutum S. Pii V pontificis maximi, jussu editum clementis VIII et Urbani VIII auctoritate recognitum cum missis sanctorum. Novissime per summos pontifices usque ad hanc diem concessis cum textu et cantu a sacrorum rituum congregatione adprobato.",
+        "year_candidate": 1882,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [
         {
@@ -1546,9 +1567,9 @@
           "distinct_lot_candidates": 6
         }
       ],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "13.6",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1882,
       "assessment": "title_candidate_only"
     },
     {
@@ -1557,19 +1578,21 @@
         "url": "https://www.livre-rare-book.com/book/19891387/DEZ-875",
         "title": "‎Missel.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "180.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608837+00:00",
-        "last_observed": "2026-12-13T11:17:07.608837+00:00",
-        "last_attempt": "2026-12-13T11:18:36.730749+00:00"
+        "last_observed": "2026-12-13T12:42:28.567015+00:00",
+        "last_attempt": "2026-12-13T12:42:28.548279+00:00",
+        "seller_ref": "DEZ-875",
+        "listing_author": " ‎Missel."
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "3.0",
       "era": "year_unverified",
       "year_candidate": null,
       "assessment": "unclassified"
@@ -1580,21 +1603,25 @@
         "url": "https://www.livre-rare-book.com/book/21332054/LCI-6669",
         "title": "‎Missel de Jeanne d'Arc‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "150.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608840+00:00",
-        "last_observed": "2026-12-13T11:17:07.608840+00:00",
-        "last_attempt": "2026-12-13T11:18:58.753086+00:00"
+        "last_observed": "2026-12-13T12:42:31.019374+00:00",
+        "last_attempt": "2026-12-13T12:42:31.000256+00:00",
+        "seller_ref": "LCI-6669",
+        "listing_author": " ‎Missel de Jeanne d'Arc",
+        "year_candidate": 1894,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "2.5",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1894,
       "assessment": "unclassified"
     },
     {
@@ -1603,19 +1630,21 @@
         "url": "https://www.livre-rare-book.com/book/19759748/CZC-11874",
         "title": "‎Missel de la prière‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "55.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608842+00:00",
-        "last_observed": "2026-12-13T11:17:07.608842+00:00",
-        "last_attempt": "2026-12-13T11:19:20.774735+00:00"
+        "last_observed": "2026-12-13T12:42:33.569032+00:00",
+        "last_attempt": "2026-12-13T12:42:33.549364+00:00",
+        "seller_ref": "CZC-11874",
+        "listing_author": " ‎Missel de la prière"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.9",
       "era": "year_unverified",
       "year_candidate": null,
       "assessment": "unclassified"
@@ -1626,21 +1655,25 @@
         "url": "https://www.livre-rare-book.com/book/5472566/73275",
         "title": "‎MISSEL DE NOTRE-DAME DE LOURDES‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "20.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608846+00:00",
-        "last_observed": "2026-12-13T11:17:07.608846+00:00",
-        "last_attempt": "2026-12-13T11:19:42.797107+00:00"
+        "last_observed": "2026-12-13T12:42:36.052428+00:00",
+        "last_attempt": "2026-12-13T12:42:36.034251+00:00",
+        "seller_ref": "73275",
+        "listing_author": " ‎MISSEL DE NOTRE-DAME DE LOURDES",
+        "year_candidate": 1902,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.3",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1902,
       "assessment": "unclassified"
     },
     {
@@ -1657,8 +1690,10 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608848+00:00",
-        "last_observed": "2026-12-13T12:01:29.867332+00:00",
-        "last_attempt": "2026-12-13T12:01:29.852365+00:00"
+        "last_observed": "2026-12-13T12:42:38.537692+00:00",
+        "last_attempt": "2026-12-13T12:42:38.520625+00:00",
+        "seller_ref": "CZC-10803",
+        "listing_author": " ‎Missel de Saint Antoine de Padoue contenant les dimanches et les fêtes"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.5",
@@ -1680,13 +1715,17 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608851+00:00",
-        "last_observed": "2026-12-13T12:01:32.385089+00:00",
-        "last_attempt": "2026-12-13T12:01:32.373354+00:00"
+        "last_observed": "2026-12-13T12:42:40.896470+00:00",
+        "last_attempt": "2026-12-13T12:42:40.881849+00:00",
+        "seller_ref": "66046",
+        "listing_author": " ‎MISSEL DE SAINT JOSEPH",
+        "year_candidate": 1897,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.5",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1897,
       "assessment": "unclassified"
     },
     {
@@ -1703,13 +1742,17 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608854+00:00",
-        "last_observed": "2026-12-13T12:01:34.902788+00:00",
-        "last_attempt": "2026-12-13T12:01:34.889820+00:00"
+        "last_observed": "2026-12-13T12:42:43.268791+00:00",
+        "last_attempt": "2026-12-13T12:42:43.254521+00:00",
+        "seller_ref": "127366aaf",
+        "listing_author": " ‎Missel des Catacombes. (Approuvé par: MEIGNAN, Archevèque de Tours). Toute la Gravure de l'oeuvre est due à M. Méaulle.  ",
+        "year_candidate": 1894,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "2.7",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1894,
       "assessment": "unclassified"
     },
     {
@@ -1726,8 +1769,10 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608856+00:00",
-        "last_observed": "2026-12-13T12:01:37.687691+00:00",
-        "last_attempt": "2026-12-13T12:01:37.668661+00:00"
+        "last_observed": "2026-12-13T12:42:45.757618+00:00",
+        "last_attempt": "2026-12-13T12:42:45.717234+00:00",
+        "seller_ref": "REL315M",
+        "listing_author": " ‎MISSEL DES PELERINAGES."
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.3",
@@ -1749,13 +1794,17 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617384+00:00",
-        "last_observed": "2026-12-13T12:01:40.253220+00:00",
-        "last_attempt": "2026-12-13T12:01:40.237588+00:00"
+        "last_observed": "2026-12-13T12:42:48.121306+00:00",
+        "last_attempt": "2026-12-13T12:42:48.104614+00:00",
+        "seller_ref": "8320",
+        "listing_author": "Le Mans ‎ ‎ Livre d'église à l'usage des Laïques Contenant l'Office du matin et de l'après midi. Pour tous les dimanches et fêtes de l'année, selon le nouveau Bréviaire et Missel du Mans.",
+        "year_candidate": 1812,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.3",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1812,
       "assessment": "unclassified"
     },
     {
@@ -1772,13 +1821,17 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617408+00:00",
-        "last_observed": "2026-12-13T12:01:42.777585+00:00",
-        "last_attempt": "2026-12-13T12:01:42.764248+00:00"
+        "last_observed": "2026-12-13T12:42:50.485765+00:00",
+        "last_attempt": "2026-12-13T12:42:50.472097+00:00",
+        "seller_ref": "058116",
+        "listing_author": "L' Office De La Semaine Sainte, François et Latin, Selon Le Missel et Bréviaire Romain‎ ‎aine Sainte, François et Latin, Selon Le Missel et Bréviaire Romain",
+        "year_candidate": 1779,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "7.5",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1779,
       "assessment": "unclassified"
     },
     {
@@ -1795,13 +1848,17 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617412+00:00",
-        "last_observed": "2026-12-13T12:01:45.336808+00:00",
-        "last_attempt": "2026-12-13T12:01:45.322337+00:00"
+        "last_observed": "2026-12-13T12:42:52.851133+00:00",
+        "last_attempt": "2026-12-13T12:42:52.834867+00:00",
+        "seller_ref": "27660",
+        "listing_author": "Louis Josse,Bréviaire - BREVARIUM :‎ ‎Bréviaire tiré du romain, accomodé à l'usage des religieuses Ursulines... rare livre illustré.",
+        "year_candidate": 1714,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "5.8",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1714,
       "assessment": "unclassified"
     },
     {
@@ -1818,13 +1875,17 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617415+00:00",
-        "last_observed": "2026-12-13T12:01:47.857173+00:00",
-        "last_attempt": "2026-12-13T12:01:47.842832+00:00"
+        "last_observed": "2026-12-13T12:42:55.277640+00:00",
+        "last_attempt": "2026-12-13T12:42:55.263625+00:00",
+        "seller_ref": "51833",
+        "listing_author": "Mame‎ ‎COFFRET AVEC MISSEL XIXE.MISSEL ROMAIN.",
+        "year_candidate": 1898,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "4.2",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1898,
       "assessment": "unclassified"
     },
     {
@@ -1842,7 +1903,7 @@
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617418+00:00",
         "last_observed": "2026-12-13T12:01:50.419653+00:00",
-        "last_attempt": "2026-12-13T12:01:50.401439+00:00"
+        "last_attempt": "2026-12-13T12:42:57.367753+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.7",
@@ -1865,7 +1926,7 @@
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617421+00:00",
         "last_observed": "2026-12-13T12:01:53.021324+00:00",
-        "last_attempt": "2026-12-13T12:01:53.004466+00:00"
+        "last_attempt": "2026-12-13T12:42:59.454343+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.0",
@@ -1888,7 +1949,7 @@
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617424+00:00",
         "last_observed": "2026-12-13T12:01:55.591449+00:00",
-        "last_attempt": "2026-12-13T12:01:55.574707+00:00"
+        "last_attempt": "2026-12-13T12:43:01.539166+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.8",
@@ -1911,7 +1972,7 @@
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617429+00:00",
         "last_observed": "2026-12-13T12:01:58.145718+00:00",
-        "last_attempt": "2026-12-13T12:01:58.128177+00:00"
+        "last_attempt": "2026-12-13T12:43:01.539222+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.1",
@@ -1934,7 +1995,7 @@
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617431+00:00",
         "last_observed": "2026-12-13T12:02:00.719530+00:00",
-        "last_attempt": "2026-12-13T12:02:00.703705+00:00"
+        "last_attempt": "2026-12-13T12:43:01.539233+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "11.7",
@@ -3292,18 +3353,20 @@
         "url": "https://www.forumrarebooks.com/item/algerus_and_desiderius_erasmus_editor__de_veritate_corporis_amp_sanguinis_d_ominici_in_eucharistia_.html?c=0953FE2C125A",
         "title": "Two major Catholic polemics addressing Eucharistic and Christological controversies",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "4500",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "religioon",
         "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion.html",
         "first_seen": "2026-12-13T12:04:26.432478+00:00",
-        "last_observed": "2026-12-13T12:04:26.432478+00:00"
+        "last_observed": "2026-12-13T12:42:14.759665+00:00",
+        "last_attempt": "2026-12-13T12:42:14.747761+00:00",
+        "listing_heading": "Two major Catholic polemics addressing Eucharistic and Christological controversies"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "75.0",
       "era": "year_unverified",
       "year_candidate": null,
       "assessment": "unclassified"
@@ -3322,7 +3385,8 @@
         "discovery_topic": "religioon",
         "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion.html",
         "first_seen": "2026-12-13T12:04:26.432505+00:00",
-        "last_observed": "2026-12-13T12:04:26.432505+00:00"
+        "last_observed": "2026-12-13T12:04:26.432505+00:00",
+        "last_attempt": "2026-12-13T12:42:16.837910+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
@@ -4076,7 +4140,7 @@
         "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
         "first_seen": "2026-12-13T12:28:06.815419+00:00",
         "last_observed": "2026-12-13T12:28:14.761991+00:00",
-        "last_attempt": "2026-12-13T12:28:14.737200+00:00",
+        "last_attempt": "2026-12-13T12:42:18.937278+00:00",
         "listing_heading": "Rare devotional work with a fixed price"
       },
       "matches": [],
