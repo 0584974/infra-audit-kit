@@ -1,8 +1,8 @@
 {
-  "types": 58,
-  "types_observed": 10,
-  "types_with_sale": 9,
-  "matched_observations": 36,
+  "types": 62,
+  "types_observed": 12,
+  "types_with_sale": 11,
+  "matched_observations": 40,
   "unmatched_observations": [
     {
       "sale_id": "6970",
@@ -355,72 +355,6 @@
       "source_type": "auction_house_direct"
     },
     {
-      "issuer": "Ionian Bank",
-      "territory": "Ionian Islands",
-      "year": 1887,
-      "issue_date": null,
-      "hellas": null,
-      "quality": "Previously Mounted",
-      "status": "sold",
-      "starting_price": 400,
-      "serial": "Σ413 09341",
-      "lot_quantity": 1,
-      "source_type": "auction_house_direct",
-      "checked_date": "2026-12-13",
-      "sale_period": "2019-12-07",
-      "auction_house": "Karamitsos",
-      "sale_id": "649",
-      "sale_date_sources": [
-        "https://www.karamitsos.com/auction/postal-live-internet-auction-649/"
-      ],
-      "auction_identity_source": "https://www.karamitsos.com/el/auction/postal-live-internet-auction-649/page/37/",
-      "price_currency": "EUR",
-      "price_basis": "auction_house_price_realized_fee_basis_unverified",
-      "lot_id": "08586",
-      "denomination": 1,
-      "currency": "drachmai",
-      "pick": "S147",
-      "grading_company": "PMG",
-      "grade": "63",
-      "price": 400,
-      "object_type": "issued_note",
-      "url": "https://www.karamitsos.com/el/product/lot-08586-15/",
-      "notes": "Undated second type; 1887 assigned by auction house, law of 1885; branch unknown. Pitidis 235b."
-    },
-    {
-      "issuer": "Ionian Bank",
-      "territory": "Ionian Islands",
-      "year": 1887,
-      "issue_date": null,
-      "hellas": null,
-      "quality": "EPQ",
-      "status": "sold",
-      "starting_price": 160,
-      "serial": "Σ628 08192",
-      "lot_quantity": 1,
-      "source_type": "auction_house_direct",
-      "checked_date": "2026-12-13",
-      "sale_period": "2019-12-07",
-      "auction_house": "Karamitsos",
-      "sale_id": "649",
-      "sale_date_sources": [
-        "https://www.karamitsos.com/auction/postal-live-internet-auction-649/"
-      ],
-      "auction_identity_source": "https://www.karamitsos.com/el/auction/postal-live-internet-auction-649/page/37/",
-      "price_currency": "EUR",
-      "price_basis": "auction_house_price_realized_fee_basis_unverified",
-      "lot_id": "08587",
-      "denomination": 1,
-      "currency": "drachmai",
-      "pick": "S147",
-      "grading_company": "PMG",
-      "grade": "35",
-      "price": 160,
-      "object_type": "issued_note",
-      "url": "https://www.karamitsos.com/el/product/lot-08587-16/",
-      "notes": "Undated second type, law of 1885; branch unknown. Pitidis 235d."
-    },
-    {
       "issuer": null,
       "territory": "Epirus",
       "year": 1944,
@@ -665,68 +599,6 @@
       "object_type": "proof",
       "url": "https://spink.com/lot/14009000718",
       "notes": "Undated; no branch. Do not equate exact type with Zante specimen. Possibly repeat appearance; identity unknown."
-    },
-    {
-      "issuer": "Ionian Bank",
-      "territory": "Ionian Islands",
-      "year": 1885,
-      "issue_date": "1885-12-21",
-      "hellas": null,
-      "quality": null,
-      "status": "sold",
-      "starting_price": null,
-      "serial": null,
-      "lot_quantity": 2,
-      "source_type": "auction_house_direct",
-      "checked_date": "2026-12-13",
-      "sale_period": null,
-      "auction_house": "Spink",
-      "price_currency": "GBP",
-      "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
-      "sale_id": "17013",
-      "lot_id": "2623",
-      "denomination": 2,
-      "currency": "drachmai",
-      "pick": "S148",
-      "grading_company": "raw",
-      "grade": "VF / F",
-      "price": 250,
-      "serials": [
-        "S425-07163",
-        "S567-01028"
-      ],
-      "object_type": "issued_note",
-      "url": "https://spink.com/lot/17013002623",
-      "notes": "Two notes, one lot price; date as described, branch unknown."
-    },
-    {
-      "issuer": "Ionian Bank",
-      "territory": "Ionian Islands",
-      "year": 1885,
-      "issue_date": "1885-12-21",
-      "hellas": null,
-      "quality": null,
-      "status": "sold",
-      "starting_price": null,
-      "serial": "255 06179",
-      "lot_quantity": 1,
-      "source_type": "auction_house_direct",
-      "checked_date": "2026-12-13",
-      "sale_period": null,
-      "auction_house": "Spink",
-      "price_currency": "GBP",
-      "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
-      "sale_id": "13004",
-      "lot_id": "507",
-      "denomination": 1,
-      "currency": "drachmai",
-      "pick": "S147",
-      "grading_company": "raw",
-      "grade": "aVF",
-      "price": 180,
-      "object_type": "issued_note",
-      "url": "https://spink.com/lot/13004507",
-      "notes": "Date as described; branch unknown."
     }
   ],
   "groups": [
@@ -1702,9 +1574,9 @@
     },
     {
       "group": "ionian_bank",
-      "types": 13,
-      "types_observed": 1,
-      "types_with_sale": 0,
+      "types": 17,
+      "types_observed": 3,
+      "types_with_sale": 2,
       "details": [
         {
           "id": "ionian_bank-s111",
@@ -2027,6 +1899,228 @@
           "observed": 0,
           "sold": 0,
           "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s124",
+          "group": "ionian_bank",
+          "territory": "Corfu",
+          "issuer": "Ionian Bank",
+          "pick": "S124",
+          "denomination": 2,
+          "currency": "kolonata",
+          "period": "1869",
+          "source_urls": [
+            "https://spink.com/lot/25009000037"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Remainder evidence; no issued example verified in this source.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s125",
+          "group": "ionian_bank",
+          "territory": "Corfu",
+          "issuer": "Ionian Bank",
+          "pick": "S125",
+          "denomination": 5,
+          "currency": "kolonata",
+          "period": "1868",
+          "source_urls": [
+            "https://spink.com/lot/25009000038"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Remainder evidence; no issued example verified in this source.",
+          "observations": [],
+          "observed": 0,
+          "sold": 0,
+          "object_type_counts": {}
+        },
+        {
+          "id": "ionian_bank-s147",
+          "group": "ionian_bank",
+          "territory": "Ionian Islands",
+          "issuer": "Ionian Bank",
+          "pick": "S147",
+          "denomination": 1,
+          "currency": "drachmai",
+          "period": "Law 1885; second type ND 1887",
+          "source_urls": [
+            "https://www.karamitsos.com/el/product/lot-08587-16/"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Issuer-based grouping; branch unknown. Date as described by auction house.",
+          "observations": [
+            {
+              "issuer": "Ionian Bank",
+              "territory": "Ionian Islands",
+              "year": 1887,
+              "issue_date": null,
+              "hellas": null,
+              "quality": "Previously Mounted",
+              "status": "sold",
+              "starting_price": 400,
+              "serial": "Σ413 09341",
+              "lot_quantity": 1,
+              "source_type": "auction_house_direct",
+              "checked_date": "2026-12-13",
+              "sale_period": "2019-12-07",
+              "auction_house": "Karamitsos",
+              "sale_id": "649",
+              "sale_date_sources": [
+                "https://www.karamitsos.com/auction/postal-live-internet-auction-649/"
+              ],
+              "auction_identity_source": "https://www.karamitsos.com/el/auction/postal-live-internet-auction-649/page/37/",
+              "price_currency": "EUR",
+              "price_basis": "auction_house_price_realized_fee_basis_unverified",
+              "lot_id": "08586",
+              "denomination": 1,
+              "currency": "drachmai",
+              "pick": "S147",
+              "grading_company": "PMG",
+              "grade": "63",
+              "price": 400,
+              "object_type": "issued_note",
+              "url": "https://www.karamitsos.com/el/product/lot-08586-15/",
+              "notes": "Undated second type; 1887 assigned by auction house, law of 1885; branch unknown. Pitidis 235b."
+            },
+            {
+              "issuer": "Ionian Bank",
+              "territory": "Ionian Islands",
+              "year": 1887,
+              "issue_date": null,
+              "hellas": null,
+              "quality": "EPQ",
+              "status": "sold",
+              "starting_price": 160,
+              "serial": "Σ628 08192",
+              "lot_quantity": 1,
+              "source_type": "auction_house_direct",
+              "checked_date": "2026-12-13",
+              "sale_period": "2019-12-07",
+              "auction_house": "Karamitsos",
+              "sale_id": "649",
+              "sale_date_sources": [
+                "https://www.karamitsos.com/auction/postal-live-internet-auction-649/"
+              ],
+              "auction_identity_source": "https://www.karamitsos.com/el/auction/postal-live-internet-auction-649/page/37/",
+              "price_currency": "EUR",
+              "price_basis": "auction_house_price_realized_fee_basis_unverified",
+              "lot_id": "08587",
+              "denomination": 1,
+              "currency": "drachmai",
+              "pick": "S147",
+              "grading_company": "PMG",
+              "grade": "35",
+              "price": 160,
+              "object_type": "issued_note",
+              "url": "https://www.karamitsos.com/el/product/lot-08587-16/",
+              "notes": "Undated second type, law of 1885; branch unknown. Pitidis 235d."
+            },
+            {
+              "issuer": "Ionian Bank",
+              "territory": "Ionian Islands",
+              "year": 1885,
+              "issue_date": "1885-12-21",
+              "hellas": null,
+              "quality": null,
+              "status": "sold",
+              "starting_price": null,
+              "serial": "255 06179",
+              "lot_quantity": 1,
+              "source_type": "auction_house_direct",
+              "checked_date": "2026-12-13",
+              "sale_period": null,
+              "auction_house": "Spink",
+              "price_currency": "GBP",
+              "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
+              "sale_id": "13004",
+              "lot_id": "507",
+              "denomination": 1,
+              "currency": "drachmai",
+              "pick": "S147",
+              "grading_company": "raw",
+              "grade": "aVF",
+              "price": 180,
+              "object_type": "issued_note",
+              "url": "https://spink.com/lot/13004507",
+              "notes": "Date as described; branch unknown."
+            }
+          ],
+          "observed": 3,
+          "sold": 3,
+          "object_type_counts": {
+            "issued_note": 3
+          }
+        },
+        {
+          "id": "ionian_bank-s148",
+          "group": "ionian_bank",
+          "territory": "Ionian Islands",
+          "issuer": "Ionian Bank",
+          "pick": "S148",
+          "denomination": 2,
+          "currency": "drachmai",
+          "period": "1885",
+          "source_urls": [
+            "https://spink.com/lot/17013002623"
+          ],
+          "object_types": [
+            "issued_note",
+            "cancelled_note"
+          ],
+          "notes": "Issuer-based grouping; branch unknown. Source describes a two-note lot.",
+          "observations": [
+            {
+              "issuer": "Ionian Bank",
+              "territory": "Ionian Islands",
+              "year": 1885,
+              "issue_date": "1885-12-21",
+              "hellas": null,
+              "quality": null,
+              "status": "sold",
+              "starting_price": null,
+              "serial": null,
+              "lot_quantity": 2,
+              "source_type": "auction_house_direct",
+              "checked_date": "2026-12-13",
+              "sale_period": null,
+              "auction_house": "Spink",
+              "price_currency": "GBP",
+              "price_basis": "auction_house_reported_sold_for_fee_basis_unverified",
+              "sale_id": "17013",
+              "lot_id": "2623",
+              "denomination": 2,
+              "currency": "drachmai",
+              "pick": "S148",
+              "grading_company": "raw",
+              "grade": "VF / F",
+              "price": 250,
+              "serials": [
+                "S425-07163",
+                "S567-01028"
+              ],
+              "object_type": "issued_note",
+              "url": "https://spink.com/lot/17013002623",
+              "notes": "Two notes, one lot price; date as described, branch unknown."
+            }
+          ],
+          "observed": 1,
+          "sold": 1,
+          "object_type_counts": {
+            "issued_note": 1
+          }
         }
       ]
     },

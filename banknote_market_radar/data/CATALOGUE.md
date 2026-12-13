@@ -2,13 +2,13 @@
 
 Reference types only. Matches require catalogue number, denomination, currency, locality and allowed object class. Type-level evidence is not an authenticated variety. Cancelled notes, specimens and issued notes are distinct. Zero observations does not prove rarity. No ownership or availability inferred. No pooled prices across variants.
 
-Tüüpe: 58; vaatlusega tüüpe: 10; müügiga tüüpe: 9.
+Tüüpe: 62; vaatlusega tüüpe: 12; müügiga tüüpe: 11.
 
 | Rühm | Tüüpe | Vaatlusega | Müügiga |
 |---|---:|---:|---:|
 | crete | 2 | 2 | 2 |
 | epirus_thessaly | 9 | 1 | 1 |
-| ionian_bank | 13 | 1 | 0 |
+| ionian_bank | 17 | 3 | 2 |
 | emergency_1941 | 5 | 3 | 3 |
 | local_1944 | 19 | 2 | 2 |
 | german_occupation | 4 | 1 | 1 |
@@ -77,6 +77,14 @@ Tüüpe: 58; vaatlusega tüüpe: 10; müügiga tüüpe: 9.
 | | issued_note | PMG 12 Annotation | 2019-12-07 | [müümata](https://www.karamitsos.com/el/product/lot-08588-14/) | |
 | [S151](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 25 drachmai | 1900–1920 | 0 | 0 |
 | [S152](https://kaheido.com/catalogue/europe/greece/greece-regional-banks/) | Ionian Islands | 100 drachmai | 1903–1919 | 0 | 0 |
+| [S124](https://spink.com/lot/25009000037) | Corfu | 2 kolonata | 1869 | 0 | 0 |
+| [S125](https://spink.com/lot/25009000038) | Corfu | 5 kolonata | 1868 | 0 | 0 |
+| [S147](https://www.karamitsos.com/el/product/lot-08587-16/) | Ionian Islands | 1 drachmai | Law 1885; second type ND 1887 | 3 | 3 |
+| | issued_note | PMG 63 Previously Mounted | 2019-12-07 | [400 EUR](https://www.karamitsos.com/el/product/lot-08586-15/) | |
+| | issued_note | PMG 35 EPQ | 2019-12-07 | [160 EUR](https://www.karamitsos.com/el/product/lot-08587-16/) | |
+| | issued_note | raw aVF | — | [180 GBP](https://spink.com/lot/13004507) | |
+| [S148](https://spink.com/lot/17013002623) | Ionian Islands | 2 drachmai | 1885 | 1 | 1 |
+| | issued_note | raw VF / F | — | [250 GBP](https://spink.com/lot/17013002623) | |
 
 ## emergency_1941
 
