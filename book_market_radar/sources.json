@@ -228,7 +228,13 @@
       "mode": "search_radar_only",
       "priority": 1,
       "discovered_via": "https://ilab.org/page/affiliate-search-results?specialty=early-printing",
-      "verification": "directory_listed_site_not_tested"
+      "verification": "directory_listed_site_not_tested",
+      "catalogue_candidates": [
+        {
+          "url": "https://antiquates.co.uk/rare-books/category/23/Theology",
+          "status": "search_index_found_direct_access_unverified"
+        }
+      ]
     },
     {
       "id": "dealer-bernard-quaritch",
@@ -1002,8 +1008,57 @@
   "category_pages": [
     {
       "source": "livre-rare-book",
-      "url": "https://www.livre-rare-book.com/t/main/101129974-trappists/books/AUTHOR_AZ/75"
+      "url": "https://www.livre-rare-book.com/t/main/101129974-trappists/books/AUTHOR_AZ/75",
+      "topic": "trappistid",
+      "always_check": true
+    },
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/0",
+      "topic": "liturgia"
+    },
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
+      "topic": "liturgia"
+    },
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/1400",
+      "topic": "ordude liturgia"
+    },
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
+      "topic": "kirikuraamatud"
+    },
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
+      "topic": "kirikuraamatud"
+    },
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
+      "topic": "benediktiinid"
+    },
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
+      "topic": "benediktiinid"
+    },
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/t/main/101116932-orders/books/RELEVANCE/325",
+      "topic": "ordud"
+    },
+    {
+      "source": "livre-rare-book",
+      "url": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
+      "topic": "katoliiklus"
     }
   ],
-  "note": "Directory-listed URLs are candidates, not checked endpoints. Direct HTTP access only after site policy/robots review. Search radar mode does not imply actual search coverage."
+  "note": "Directory-listed URLs are candidates, not checked endpoints. Direct HTTP access only after site policy/robots review. Search radar mode does not imply actual search coverage.",
+  "max_rotating_category_pages": 4,
+  "max_item_checks": 20
 }
