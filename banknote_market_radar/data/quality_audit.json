@@ -1,15 +1,15 @@
 {
   "as_of": "2026-12-13",
-  "observations": 84,
+  "observations": 89,
   "errors": [],
   "flag_counts": {
     "issuer_not_recorded": 23,
-    "fee_basis_unverified": 76,
+    "fee_basis_unverified": 81,
     "lot_quantity_not_recorded": 35,
     "serial_not_recorded": 45,
     "catalogue_id_missing": 3,
     "grade_incomplete": 3,
-    "sale_period_unknown_or_unparsed": 30,
+    "sale_period_unknown_or_unparsed": 35,
     "auction_id_unresolved": 9,
     "separate_object_class": 16,
     "multi_item_lot_not_unit_price": 8
@@ -930,6 +930,56 @@
       "sale_id": "8",
       "lot_id": "06566",
       "url": "https://www.karamitsos.com/product/lot-06566-7/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "8",
+      "lot_id": "06567",
+      "url": "https://www.karamitsos.com/product/lot-06567-7/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "18",
+      "lot_id": "06618",
+      "url": "https://www.karamitsos.com/product/lot-06618-12/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "18",
+      "lot_id": "06619",
+      "url": "https://www.karamitsos.com/product/lot-06619-12/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "18",
+      "lot_id": "06620",
+      "url": "https://www.karamitsos.com/product/lot-06620-12/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "18",
+      "lot_id": "06621",
+      "url": "https://www.karamitsos.com/product/lot-06621-12/",
       "flags": [
         "sale_period_unknown_or_unparsed",
         "fee_basis_unverified"

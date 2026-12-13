@@ -19,7 +19,7 @@ Tüüpe: 62; vaatlusega tüüpe: 19; müügiga tüüpe: 18.
 
 | Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
 |---|---|---|---|---:|---:|
-| [S153](https://en.numista.com/catalogue/greece-1.html) | Crete | 25 drachmai | 1901–1917 | 25 | 25 |
+| [S153](https://en.numista.com/catalogue/greece-1.html) | Crete | 25 drachmai | 1901–1917 | 29 | 29 |
 | | cancelled_note | raw VG | 2026-05-16/17 | [70 EUR](https://www.numisbids.com/sale/10623/lot/6643) | |
 | | cancelled_note | raw VF | 2026-05-16/17 | [75 EUR](https://www.numisbids.com/sale/10623/lot/6644) | |
 | | issued_note | PMG 15 | — | [1100 EUR](https://www.karamitsos.com/product/lot-06456-47/) | |
@@ -45,13 +45,18 @@ Tüüpe: 62; vaatlusega tüüpe: 19; müügiga tüüpe: 18.
 | | cancelled_note | PMG 20 Stamp Cancelled | — | [150 EUR](https://www.karamitsos.com/product/lot-06646-38/) | |
 | | issued_note | PMG 35 EPQ | — | [150 EUR](https://www.karamitsos.com/product/lot-06507-8/) | |
 | | issued_note | PMG 30 | — | [90 EUR](https://www.karamitsos.com/product/lot-06566-7/) | |
-| [S154](https://en.numista.com/catalogue/greece-1.html) | Crete | 100 drachmai | 1901–1917 | 6 | 6 |
+| | issued_note | PMG 15 Annotations | — | [170 EUR](https://www.karamitsos.com/product/lot-06618-12/) | |
+| | issued_note | PMG 15 Rust | — | [47 EUR](https://www.karamitsos.com/product/lot-06619-12/) | |
+| | issued_note | PMG 30 | — | [78 EUR](https://www.karamitsos.com/product/lot-06620-12/) | |
+| | issued_note | raw aXF Washed and pressed | — | [80 EUR](https://www.karamitsos.com/product/lot-06621-12/) | |
+| [S154](https://en.numista.com/catalogue/greece-1.html) | Crete | 100 drachmai | 1901–1917 | 7 | 7 |
 | | issued_note | PCGS 30 | — | [213 EUR](https://www.karamitsos.com/el/product/lot-06464/) | |
 | | issued_note | raw VF | 2023-12-09 | [260 EUR](https://www.karamitsos.com/el/product/lot-6425-2/) | |
 | | issued_note | PMG 35 | — | [250 EUR](https://www.karamitsos.com/product/lot-06459-49/) | |
 | | issued_note | raw XF | 2023-12-09 | [360 EUR](https://www.karamitsos.com/el/product/lot-6426-2/) | |
 | | issued_note | raw gVF | 2017-04-27 | [190 GBP](https://spink.com/lot/17013002635) | |
 | | issued_note | raw gVF | 2017-04-27 | [180 GBP](https://spink.com/lot/17013002636) | |
+| | issued_note | PCGS 30 | — | [220 EUR](https://www.karamitsos.com/product/lot-06567-7/) | |
 
 ## epirus_thessaly
 

@@ -2,14 +2,14 @@
 
 Flags are evidence gaps, not proof of inaccurate records. Shared archive pages may contain multiple distinct lots. Repeated serials may indicate repeat sales, transcription errors or separate issues; do not merge automatically. A date absent from the source is unknown, not invented.
 
-Kirjeid: 84; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
+Kirjeid: 89; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| fee_basis_unverified | 76 |
+| fee_basis_unverified | 81 |
 | serial_not_recorded | 45 |
 | lot_quantity_not_recorded | 35 |
-| sale_period_unknown_or_unparsed | 30 |
+| sale_period_unknown_or_unparsed | 35 |
 | issuer_not_recorded | 23 |
 | separate_object_class | 16 |
 | auction_id_unresolved | 9 |
@@ -105,6 +105,11 @@ Kirjeid: 84; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
 | [Karamitsos 25/06646](https://www.karamitsos.com/product/lot-06646-38/) | sale_period_unknown_or_unparsed, fee_basis_unverified, serial_not_recorded |
 | [Karamitsos 708/06507](https://www.karamitsos.com/product/lot-06507-8/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
 | [Karamitsos 8/06566](https://www.karamitsos.com/product/lot-06566-7/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
+| [Karamitsos 8/06567](https://www.karamitsos.com/product/lot-06567-7/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
+| [Karamitsos 18/06618](https://www.karamitsos.com/product/lot-06618-12/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
+| [Karamitsos 18/06619](https://www.karamitsos.com/product/lot-06619-12/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
+| [Karamitsos 18/06620](https://www.karamitsos.com/product/lot-06620-12/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
+| [Karamitsos 18/06621](https://www.karamitsos.com/product/lot-06621-12/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
 
 ## Võimalikud korduvad seerianumbrid
 
