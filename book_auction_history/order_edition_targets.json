@@ -1225,6 +1225,314 @@
       ],
       "notes": "Imprint reported in Usuarium colophon index; full imprint to verify.",
       "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-breviary-1481",
+      "order": "Dominiiklased",
+      "work": "dominican-breviary",
+      "title": "Breviarium secundum Ordinem Sancti Dominici",
+      "years": [
+        1481
+      ],
+      "place": "Venezia",
+      "printer": "Andreas Torresanus",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/442/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "442"
+        }
+      ],
+      "notes": "Bohatta 350",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-breviary-1488",
+      "order": "Dominiiklased",
+      "work": "dominican-breviary",
+      "title": "Breviarium secundum Fratrum Ordinem Praedicatorum",
+      "years": [
+        1488
+      ],
+      "place": "Venezia",
+      "printer": "Nicolaus de Frankfordia",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/443/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "443"
+        }
+      ],
+      "notes": "Bohatta 355",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-breviary-1483",
+      "order": "Dominiiklased",
+      "work": "dominican-breviary",
+      "title": "Breviarium fratrum praedicatorum",
+      "years": [
+        1483
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/3533/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "3533"
+        }
+      ],
+      "notes": "BSB Inc.c.a. 014",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-breviary-1485",
+      "order": "Dominiiklased",
+      "work": "dominican-breviary",
+      "title": "Breviarium fratrum praedicatorum",
+      "years": [
+        1485
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/3534/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "3534"
+        }
+      ],
+      "notes": "BSB Inc.c.a. 023",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-breviary-1552",
+      "order": "Dominiiklased",
+      "work": "dominican-breviary",
+      "title": "Breviarium Ordinis Predicatorum",
+      "years": [
+        1552
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/3620/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "3620"
+        }
+      ],
+      "notes": "Bohatta 1674",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-missal-1553",
+      "order": "Dominiiklased",
+      "work": "dominican-missal",
+      "title": "Missale secundum ordinem fratrum Praedicatorum",
+      "years": [
+        1553
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/3625/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "3625"
+        }
+      ],
+      "notes": "BSB Res/2 Liturg. 232",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-missal-1530",
+      "order": "Dominiiklased",
+      "work": "dominican-missal",
+      "title": "Missale fratrum predicatorum",
+      "years": [
+        1530
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/3717/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "3717"
+        }
+      ],
+      "notes": "BU Sevilla A Res. 11/4/13",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-missal-1488",
+      "order": "Dominiiklased",
+      "work": "dominican-missal",
+      "title": "Missale Dominicanum seu Ordinis Praedicatorum",
+      "years": [
+        1488
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/4166/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "4166"
+        }
+      ],
+      "notes": "USTC 741195",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-processional-1646",
+      "order": "Dominiiklased",
+      "work": "dominican-processional",
+      "title": "Processionarium iuxta ritum Sacri Ordinis Praedicatorum",
+      "years": [
+        1646
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/453/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "453"
+        }
+      ],
+      "notes": "UB Gent",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocist-breviary-1752",
+      "order": "Tsistertslased",
+      "work": "cistercian-breviary",
+      "title": "Breviarium Cisterciense (pars hiemalis)",
+      "years": [
+        1752
+      ],
+      "place": "Paris",
+      "printer": "Michael-Antonius David senior",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/424/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "424"
+        }
+      ],
+      "notes": "Winter part; Bohatta 1436",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocist-processional-1742",
+      "order": "Tsistertslased",
+      "work": "cistercian-processional",
+      "title": "Processionale Ordinis Cisterciensis",
+      "years": [
+        1742
+      ],
+      "place": "Paris",
+      "printer": "Petrus-Ioannes Mariette",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/425/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "425"
+        }
+      ],
+      "notes": "Bodleian (Vet.) 13829 e.7",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocist-breviary-1526",
+      "order": "Tsistertslased",
+      "work": "cistercian-breviary",
+      "title": "Breuiarium ad usum cisterciensis ordinis",
+      "years": [
+        1526
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/3893/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "3893"
+        }
+      ],
+      "notes": "Complutense BH FLL Res.205",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "otrin-missal-1529",
+      "order": "Trinitaarid",
+      "work": "trinitarian-missal",
+      "title": "Missale ad usum fratrum Ordinis Sanctae Trinitatis de Redemptione Captivorum",
+      "years": [
+        1529
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/2548/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "2548"
+        }
+      ],
+      "notes": "BM Provins Impr. XVI a 8",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "osb-missal-1481",
+      "order": "Benediktiinid",
+      "work": "benedictine-missal",
+      "title": "Missale Sacerrimi Ordinis Sancti Benedicti",
+      "years": [
+        1481
+      ],
+      "place": "Bamberg",
+      "printer": "Ioannes Sensenschmidt",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/469/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "469"
+        }
+      ],
+      "notes": "Weale–Bohatta 1680",
+      "verification": "reference_metadata_only"
     }
   ],
   "source_attributions": [
