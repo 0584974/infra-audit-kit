@@ -2,7 +2,7 @@
 
 Pealkiri ja trükiaasta annavad üksnes kandidaadi, mitte kinnitatud väljaande. Sama aasta kirjed võivad tähistada erinevaid trükke või eksemplare. Puuduvad leiud ei tõenda haruldust. Ei võrrelda kontrollimata eksemplare hinnanguna.
 
-Sihte: 60; teoserühmi: 33; aktiivse pakkumise kandidaadiga: 0; ajaloolise müügi kandidaadiga: 0.
+Sihte: 76; teoserühmi: 37; aktiivse pakkumise kandidaadiga: 0; ajaloolise müügi kandidaadiga: 0.
 
 | Ordu | Väljaanne | Aasta(d) | Trükikoht | Pakkumised | Ajaloolised |
 |---|---|---|---|---:|---:|
@@ -66,12 +66,28 @@ Sihte: 60; teoserühmi: 33; aktiivse pakkumise kandidaadiga: 0; ajaloolise müü
 | Humiliaadid | [Missale Humiliatorum](https://usuarium.elte.hu/book/8571/view) | 1504 | — | 0 | 0 |
 | Benediktiinid (Cassinese) | [Missale Casinense](https://usuarium.elte.hu/book/751/view) | 1506 | — | 0 | 0 |
 | Hieronymiidid | [Missale Hieronymitanum](https://usuarium.elte.hu/book/5836/view) | 1501 | Zaragoza | 0 | 0 |
+| Dominiiklased | [Breviarium secundum Ordinem Sancti Dominici](https://usuarium.elte.hu/book/442/view) | 1481 | Venezia | 0 | 0 |
+| Dominiiklased | [Breviarium secundum Fratrum Ordinem Praedicatorum](https://usuarium.elte.hu/book/443/view) | 1488 | Venezia | 0 | 0 |
+| Dominiiklased | [Breviarium fratrum praedicatorum](https://usuarium.elte.hu/book/3533/view) | 1483 | — | 0 | 0 |
+| Dominiiklased | [Breviarium fratrum praedicatorum](https://usuarium.elte.hu/book/3534/view) | 1485 | — | 0 | 0 |
+| Dominiiklased | [Breviarium Ordinis Predicatorum](https://usuarium.elte.hu/book/3620/view) | 1552 | — | 0 | 0 |
+| Dominiiklased | [Missale secundum ordinem fratrum Praedicatorum](https://usuarium.elte.hu/book/3625/view) | 1553 | — | 0 | 0 |
+| Dominiiklased | [Missale fratrum predicatorum](https://usuarium.elte.hu/book/3717/view) | 1530 | — | 0 | 0 |
+| Dominiiklased | [Missale Dominicanum seu Ordinis Praedicatorum](https://usuarium.elte.hu/book/4166/view) | 1488 | — | 0 | 0 |
+| Dominiiklased | [Processionarium iuxta ritum Sacri Ordinis Praedicatorum](https://usuarium.elte.hu/book/453/view) | 1646 | — | 0 | 0 |
+| Tsistertslased | [Breviarium Cisterciense (pars hiemalis)](https://usuarium.elte.hu/book/424/view) | 1752 | Paris | 0 | 0 |
+| Tsistertslased | [Processionale Ordinis Cisterciensis](https://usuarium.elte.hu/book/425/view) | 1742 | Paris | 0 | 0 |
+| Tsistertslased | [Breuiarium ad usum cisterciensis ordinis](https://usuarium.elte.hu/book/3893/view) | 1526 | — | 0 | 0 |
+| Trinitaarid | [Missale ad usum fratrum Ordinis Sanctae Trinitatis de Redemptione Captivorum](https://usuarium.elte.hu/book/2548/view) | 1529 | — | 0 | 0 |
+| Benediktiinid | [Missale Sacerrimi Ordinis Sancti Benedicti](https://usuarium.elte.hu/book/469/view) | 1481 | Bamberg | 0 | 0 |
+| Dominiiklased | [Processionarium secundum usum Fratrum Praedicatorum](https://usuarium.elte.hu/book/8973/view) | 1569 | Salamanca | 0 | 0 |
+| Dominiiklased | [Processionale Sacri Ordinis Fratrum Praedicatorum](https://www.lotsearch.net/lot/processionale-sacri-ordonis-ff-praedicatorum-jussur-p-f-antonini-29568148) | 1707 | Paris | 0 | 0 |
 
 ## Välised ajaloolised müügivaatlused
 
 Separate manually checked external observations; original currencies, fee bases and lot scope retained. No pooling into Catawiki totals or price estimates.
 
-Kirjeid: 11; müügitulemusi: 10; müügivaatlusega sihte: 4.
+Kirjeid: 12; müügitulemusi: 11; müügivaatlusega sihte: 5.
 
 | Teos | Oksjon / lot | Kuupäev | Hind | Hinnaliik | Staatus ja ulatus |
 |---|---|---|---|---|---|
@@ -86,6 +102,7 @@ Kirjeid: 11; müügitulemusi: 10; müügivaatlusega sihte: 4.
 | Revelationes | [Ketterer Kunst 379/9](https://www.kettererkunst.com/details-e.php?anummer=379&detail=1&obnr=411003282) | 2011-05-23 | 2400 EUR | includes_buyer_premium | sold; two_works_bound_together; imprint_and_year_reported |
 | Revelationes Sanctae Brigittae | [PBA Galleries 653/191](https://pbagalleries.com/lot-details/index/catalog/463/lot/151495?url=/auctions/catalog/id/463?cat%3D24%252C40) | 2018-09-20 | 375 USD | includes_buyer_premium | sold; one_volume_reported; imprint_and_year_reported |
 | Revelationes Sanctae Brigittae | [Esoterica Rare Occult Books dealer_listing/1606-bridget](https://www.esotericaoccultbooks.com/shop/p/1606-st-bridget-of-swedens-revelations-and-demonology-the-editio-princeps-of-durantos-annotated-text-with-woodcut-portrait) | — | 2600 USD | asking | not_available_sale_unconfirmed; one_volume_reported; imprint_and_year_reported |
+| Processionale Sacri Ordinis Fratrum Praedicatorum | [Yann Le Mouel LIVRES-2012-04-03/100](https://www.lotsearch.net/lot/processionale-sacri-ordonis-ff-praedicatorum-jussur-p-f-antonini-29568148) | 2012-04-03 | 120 EUR | archive_reported_fee_basis_unknown | sold; two_works_bound_together; imprint_and_year_reported |
 
 ## Allika omistamine
 

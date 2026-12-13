@@ -12,7 +12,7 @@ Kirjeid: 149; struktuurivigu: 0.
 | candidate_year_unverified | 87 |
 | stock_reference_missing | 23 |
 | author_missing | 19 |
-| availability_unverified | 7 |
+| availability_unverified | 6 |
 | cached_metadata_review | 2 |
 | metadata_from_other_listing | 1 |
 
@@ -129,7 +129,7 @@ Kirjeid: 149; struktuurivigu: 0.
 | [Christianity and children's education intertwined: a very rare Italian ABC book](https://www.forumrarebooks.com/item/_abc_book__correttissima_santa_croce_per_facilissima_istruzzione_de_39_.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [The legendary book of Abraham the Jew that allegedly taught Nicolas Flamel the art of alchemy](https://www.forumrarebooks.com/item/abraham_eleazar_rabbi_julius_gervasius_von_schwarzburg_attributed__uraltes_chymisches_werk_including_idem_donum_dei_samuelis.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Well-produced gospel harmony illustrated by Urs Graf](https://www.forumrarebooks.com/item/agricola_daniel_and_urs_graf_illustrator__passio_domini_nostri_jesu_christi_s_ecundu_m_serie_m_q_ua_ttuor.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
-| [A Humanist Christmas: Rodolphus Agricola's oration on the nativity](https://www.forumrarebooks.com/item/agricola_rodolphus_and_caspar_volland_editor__longe_elegantissima_oratio_de_nativitate_christi_heydelbergae.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [A Humanist Christmas: Rodolphus Agricola's oration on the nativity](https://www.forumrarebooks.com/item/agricola_rodolphus_and_caspar_volland_editor__longe_elegantissima_oratio_de_nativitate_christi_heydelbergae.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Collected Humanist and other scholarly disputations, a sammelband of Agricola and Fugmann](https://www.forumrarebooks.com/item/agricola_rodolphus__de_inventione_dialectica_libri_omnes_et_integri_amp_recogniti_.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Parables, patristics, and humanist scholarship](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris_.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [A landmark of 16th-century Northern Renaissance scholarship by one of the first and most important Dutch humanists](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
