@@ -2,19 +2,20 @@
 
 Flags are review signals, not proof of false data. Seller-reported year and availability do not authenticate an edition or physical copy.
 
-Kirjeid: 149; struktuurivigu: 0.
+Kirjeid: 152; struktuurivigu: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| seller_missing | 137 |
-| publication_year_missing | 134 |
+| seller_missing | 136 |
+| publication_year_missing | 135 |
 | listing_heading_not_verified_author | 123 |
-| candidate_year_unverified | 87 |
-| stock_reference_missing | 23 |
+| candidate_year_unverified | 88 |
+| stock_reference_missing | 25 |
 | author_missing | 19 |
-| availability_unverified | 4 |
+| availability_unverified | 5 |
 | cached_metadata_review | 2 |
-| metadata_from_other_listing | 1 |
+| metadata_from_other_listing | 2 |
+| stock_claim_evidence_review | 1 |
 
 ## Kontrollijärjekord
 
@@ -162,9 +163,12 @@ Kirjeid: 149; struktuurivigu: 0.
 | [‎Officium trium ultimorum dierum majoris hebdomadae, incipiendo à vesperis feriae quartae, et matutinum cum laudibus diei paschae, juxta breviarium diocesis Lausannensis.‎](https://www.livre-rare-book.com/book/5472273/54775aaf) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
 | [‎Officium trium ultimorum dierum majoris hebdomadae, incipiendo à vesperis feriae quartae, et matutinum cum laudibus diei paschae, juxta breviarium diocesis Lausannensis.‎](https://www.livre-rare-book.com/book/5472273/101952aaf) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
 | [Rare devotional work with a fixed price](https://www.forumrarebooks.com/item/_andries_josse__perpetua_crux_sive_passio_iesu_christi_a_puncto_incarnationis.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
-| [A Venetian incunable of one of Aquinas’ most substantial early works](https://www.forumrarebooks.com/item/aquinas_thomas__super_quarto_libro_sententiarum_petri_lombardi_colophon_venice_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
+| [Thomas Aquinas, Super quarto libro Sententiarum Petri Lombardi](https://www.forumrarebooks.com/item/aquinas_thomas__super_quarto_libro_sententiarum_petri_lombardi_colophon_venice_.html?c=0953FE2C125A&sc=6C53EF57B109) | metadata_from_other_listing, stock_reference_missing, stock_claim_evidence_review |
 | [The Hebrew Old Testament and the Greek New Testament based on the famous Antwerp Polyglot](https://www.forumrarebooks.com/item/arias_montanus_benito_editor__novum_testamentum_graecum_geneva_petrus_de_la_roui_egrave_re_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Early Erasmus edition of Arnobius, bound in a contemporary Cologne armorial binding](https://www.forumrarebooks.com/item/arnobius_and_desiderius_erasmus_editor__arnobii_aphri_vetusti_pariter_ac_laudatissimi_scriptoris_in.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Richly illustrated manuscript teaching religion to deaf-mutes](https://www.forumrarebooks.com/item/_assarotti_ottavio_giovanno_battista__dottrina_christiana_manuscript_in_italian_genoa_ca_1815_20_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [One of the earliest printed editions of Augustine of Hippo's noteworthy exposition of the Psalms](https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine__explanatio_psalmorum_incipit_annotatio_principaliu_m_sententiariu_m_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Rare early picture Bible with 113 scenes, each with the Familist mystic Hiël’s commentary](https://www.forumrarebooks.com/item/barrefelt_hendrik_jansen_known_as_hiel_illustrations_by_pieter_van_der_borcht__figures_de_toutes_les_plus_remarquables_histoires_et_aultres.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
+| [Benedictus, Den regel van den Heyligen Vader Benedictus](https://www.livre-rare-book.com/book/31522965/120535) | publication_year_missing, candidate_year_unverified |
+| [Jacobus de Voragine, Legenda aurea](https://www.forumrarebooks.com/item/voragine_jacobus_de__legenda_sanctorum_al_ia_s_lombardica_historia_legenda_aurea.html?c=KCRG291IIT91) | stock_reference_missing |
+| [De essentia divinatis / Thomas Aquinas, De articulis fidei et ecclesiae sacramentis](https://www.forumrarebooks.com/item/jerome_hieronymus_saint_pseudo_eucherius_of_lyon_attributed__de_essentia_divinatis_including_aquinas_thomas_de_articulis.html?c=KCRG291IIT91) | publication_year_missing, stock_reference_missing, author_missing, availability_unverified |

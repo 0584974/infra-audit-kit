@@ -3741,5 +3741,75 @@
       "price_type": "asking",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/31522965/120535",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "260",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/voragine_jacobus_de__legenda_sanctorum_al_ia_s_lombardica_historia_legenda_aurea.html?c=KCRG291IIT91",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/jerome_hieronymus_saint_pseudo_eucherius_of_lyon_attributed__de_essentia_divinatis_including_aquinas_thomas_de_articulis.html?c=KCRG291IIT91",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/voragine_jacobus_de__legenda_sanctorum_al_ia_s_lombardica_historia_legenda_aurea.html?c=KCRG291IIT91",
+    "at": "2026-12-13T14:20:42.281011+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    },
+    "after": {
+      "price": "11000",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472273/138386aaf",
+    "at": "2026-12-13T14:21:26.409266+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": "1",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    },
+    "after": {
+      "price": "1626.37",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

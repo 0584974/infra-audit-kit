@@ -1,17 +1,18 @@
 {
   "as_of": "2026-12-13",
-  "observations": 149,
+  "observations": 152,
   "errors": [],
   "flag_counts": {
     "listing_heading_not_verified_author": 123,
-    "stock_reference_missing": 23,
+    "stock_reference_missing": 25,
     "author_missing": 19,
-    "availability_unverified": 4,
-    "seller_missing": 137,
-    "publication_year_missing": 134,
-    "candidate_year_unverified": 87,
+    "availability_unverified": 5,
+    "seller_missing": 136,
+    "publication_year_missing": 135,
+    "candidate_year_unverified": 88,
     "cached_metadata_review": 2,
-    "metadata_from_other_listing": 1
+    "metadata_from_other_listing": 2,
+    "stock_claim_evidence_review": 1
   },
   "review_queue": [
     {
@@ -1372,12 +1373,11 @@
     },
     {
       "url": "https://www.forumrarebooks.com/item/aquinas_thomas__super_quarto_libro_sententiarum_petri_lombardi_colophon_venice_.html?c=0953FE2C125A&sc=6C53EF57B109",
-      "title": "A Venetian incunable of one of Aquinas’ most substantial early works",
+      "title": "Thomas Aquinas, Super quarto libro Sententiarum Petri Lombardi",
       "flags": [
-        "publication_year_missing",
-        "seller_missing",
+        "metadata_from_other_listing",
         "stock_reference_missing",
-        "author_missing"
+        "stock_claim_evidence_review"
       ]
     },
     {
@@ -1430,6 +1430,31 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing"
+      ]
+    },
+    {
+      "url": "https://www.livre-rare-book.com/book/31522965/120535",
+      "title": "Benedictus, Den regel van den Heyligen Vader Benedictus",
+      "flags": [
+        "publication_year_missing",
+        "candidate_year_unverified"
+      ]
+    },
+    {
+      "url": "https://www.forumrarebooks.com/item/voragine_jacobus_de__legenda_sanctorum_al_ia_s_lombardica_historia_legenda_aurea.html?c=KCRG291IIT91",
+      "title": "Jacobus de Voragine, Legenda aurea",
+      "flags": [
+        "stock_reference_missing"
+      ]
+    },
+    {
+      "url": "https://www.forumrarebooks.com/item/jerome_hieronymus_saint_pseudo_eucherius_of_lyon_attributed__de_essentia_divinatis_including_aquinas_thomas_de_articulis.html?c=KCRG291IIT91",
+      "title": "De essentia divinatis / Thomas Aquinas, De articulis fidei et ecclesiae sacramentis",
+      "flags": [
+        "publication_year_missing",
+        "stock_reference_missing",
+        "author_missing",
+        "availability_unverified"
       ]
     }
   ],

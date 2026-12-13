@@ -239,16 +239,16 @@
       "country": null,
       "mode": "direct_category_and_known_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:19:34.785015+00:00",
-      "last_success": "2026-12-13T14:19:28.512656+00:00",
+      "last_attempt": "2026-12-13T14:22:32.458329+00:00",
+      "last_success": "2026-12-13T14:21:26.384664+00:00",
       "checks_this_run": 30,
-      "successful_checks": 20,
+      "successful_checks": 19,
       "failure_counts": {
-        "robots_unavailable_or_disallowed": 1,
+        "robots_unavailable_or_disallowed": 2,
         "request_error": 3,
         "host_error_cooldown": 6
       },
-      "registered_items": 126,
+      "registered_items": 127,
       "policy_url": null,
       "policy_note": null
     },
@@ -355,14 +355,14 @@
       "country": "NL",
       "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:18:52.546415+00:00",
-      "last_success": "2026-12-13T14:18:46.255158+00:00",
+      "last_attempt": "2026-12-13T14:20:48.661228+00:00",
+      "last_success": "2026-12-13T14:20:42.260623+00:00",
       "checks_this_run": 6,
       "successful_checks": 3,
       "failure_counts": {
         "parse_unverified": 3
       },
-      "registered_items": 19,
+      "registered_items": 21,
       "policy_url": "https://www.forumrarebooks.com/terms.html",
       "policy_note": null
     },
