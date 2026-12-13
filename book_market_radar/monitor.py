@@ -77,9 +77,9 @@ def forum_links(html,url,topic=None):
         if u.scheme!="https" or u.netloc!=urlparse(url).netloc or not re.fullmatch(r"/item/[a-zA-Z0-9_-]+\.html",u.path):continue
         title=a.get_text(" ",strip=True)
         if not title or title.lower() in ("full description","image","order","inquire"):continue
-        # Canonical item URL, independent of catalogue tracking query.
-        target=u._replace(query="",fragment="").geturl()
-        found[target]={"source":"dealer-antiquariaat-forum","url":target,"title":title,"year":None,"price":None,"currency":None,"price_type":"asking","status":"discovered_unverified","evidence":"category_link","discovery_topic":topic,"discovery_page":url}
+        # Keep the observed query: query-free item URLs are not verified.
+        target=u._replace(fragment="").geturl()
+        found[u.path]={"source":"dealer-antiquariaat-forum","url":target,"title":title,"year":None,"price":None,"currency":None,"price_type":"asking","status":"discovered_unverified","evidence":"category_link","discovery_topic":topic,"discovery_page":url}
     return list(found.values())[:30]
 def parse_forum(html,url):
     soup=BeautifulSoup(html,"html.parser")
@@ -176,7 +176,8 @@ def main():
                 found=(forum_links if page.get("adapter")=="forum" else category_links)(html,page["url"],page.get("topic"));checks[page["url"]]["candidate_links"]=len(found)
                 if not found:checks[page["url"]]["status"]="parse_unverified"
                 for row in found:
-                    if row["url"] not in state:observe(row,utc())
+                    duplicate=any(x.get("source")==row["source"] and urlparse(x["url"]).path==urlparse(row["url"]).path for x in state.values()) if row["source"]=="dealer-antiquariaat-forum" else row["url"] in state
+                    if not duplicate:observe(row,utc())
         candidates=[r for r in state.values() if r["source"] in ("livre-rare-book","antiquechapters")]
         pilot_items=pick_items([r for r in state.values() if r["source"]=="dealer-antiquariaat-forum"],config.get("max_pilot_item_checks",3))
         for row in pilot_items+pick_items(candidates,config.get("max_item_checks",20)):
