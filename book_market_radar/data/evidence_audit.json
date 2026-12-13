@@ -6,7 +6,7 @@
     "listing_heading_not_verified_author": 123,
     "stock_reference_missing": 23,
     "author_missing": 19,
-    "availability_unverified": 5,
+    "availability_unverified": 4,
     "seller_missing": 137,
     "publication_year_missing": 134,
     "candidate_year_unverified": 87,
@@ -1106,8 +1106,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified"
+        "author_missing"
       ]
     },
     {

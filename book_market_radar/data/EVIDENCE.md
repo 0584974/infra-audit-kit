@@ -12,7 +12,7 @@ Kirjeid: 149; struktuurivigu: 0.
 | candidate_year_unverified | 87 |
 | stock_reference_missing | 23 |
 | author_missing | 19 |
-| availability_unverified | 5 |
+| availability_unverified | 4 |
 | cached_metadata_review | 2 |
 | metadata_from_other_listing | 1 |
 
@@ -134,7 +134,7 @@ Kirjeid: 149; struktuurivigu: 0.
 | [Parables, patristics, and humanist scholarship](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris_.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [A landmark of 16th-century Northern Renaissance scholarship by one of the first and most important Dutch humanists](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Two major Catholic polemics addressing Eucharistic and Christological controversies](https://www.forumrarebooks.com/item/algerus_and_desiderius_erasmus_editor__de_veritate_corporis_amp_sanguinis_d_ominici_in_eucharistia_.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
-| [Very rare and exceptionally fine engraved print-series depicting the "Life of Jesus"](https://www.forumrarebooks.com/item/allard_abraham__de_groote_herschepper_der_waereld_ofte_de_monarch_des_levens_.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Very rare and exceptionally fine engraved print-series depicting the "Life of Jesus"](https://www.forumrarebooks.com/item/allard_abraham__de_groote_herschepper_der_waereld_ofte_de_monarch_des_levens_.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [‎Der Stuttgarter Bilderpsalter. Bibl. Fol. 23. - Württembergische Landesbibliothek Stuttgart. Facsimile Lichtdruck. Gestaltung Karl Keidel. 2 Bde.‎](https://www.livre-rare-book.com/book/5472273/138386aaf) | publication_year_missing, seller_missing, listing_heading_not_verified_author |
 | [‎FORMULAIRE DE PRIERES à l'usage des pensionnaires des Religieuses Ursulines. Nouvelle édition d'après celle de Paris (...) latin-français.‎](https://www.livre-rare-book.com/book/5472601/GITg759) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
 | [‎HEURES IMPERIALES ET ROYALES à l'usage de la Cour contenant l'Office des Dimanches et Fêtes de l'année, latin, françois, selon le nouveau Bréviaire de Paris et de Rome.‎](https://www.livre-rare-book.com/book/5472601/GITh161) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
