@@ -810,5 +810,180 @@
     "first_seen": "2026-12-13T14:20:36.676275+00:00",
     "status": "discovered_unverified",
     "last_catalogue_observed": "2026-12-13T14:20:36.676275+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03242-23/": {
+    "url": "https://www.karamitsos.com/product/lot-03242-23/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03242",
+    "sale_id": "526",
+    "catalogue_price": "173.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00",
+    "last_attempt": "2026-12-13T14:24:01.395242+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03243-24/": {
+    "url": "https://www.karamitsos.com/product/lot-03243-24/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03243",
+    "sale_id": "526",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03244-25/": {
+    "url": "https://www.karamitsos.com/product/lot-03244-25/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03244",
+    "sale_id": "526",
+    "catalogue_price": "135.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03245-25/": {
+    "url": "https://www.karamitsos.com/product/lot-03245-25/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03245",
+    "sale_id": "526",
+    "catalogue_price": "27.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03246-25/": {
+    "url": "https://www.karamitsos.com/product/lot-03246-25/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03246",
+    "sale_id": "526",
+    "catalogue_price": "15.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03247-25/": {
+    "url": "https://www.karamitsos.com/product/lot-03247-25/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03247",
+    "sale_id": "526",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03248-22/": {
+    "url": "https://www.karamitsos.com/product/lot-03248-22/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03248",
+    "sale_id": "526",
+    "catalogue_price": "6.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03249-25/": {
+    "url": "https://www.karamitsos.com/product/lot-03249-25/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03249",
+    "sale_id": "526",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03250-25/": {
+    "url": "https://www.karamitsos.com/product/lot-03250-25/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03250",
+    "sale_id": "526",
+    "catalogue_price": "5.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03251-25/": {
+    "url": "https://www.karamitsos.com/product/lot-03251-25/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03251",
+    "sale_id": "526",
+    "catalogue_price": "7.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03252-24/": {
+    "url": "https://www.karamitsos.com/product/lot-03252-24/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03252",
+    "sale_id": "526",
+    "catalogue_price": "4.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03253-24/": {
+    "url": "https://www.karamitsos.com/product/lot-03253-24/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03253",
+    "sale_id": "526",
+    "catalogue_price": "8.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03254-25/": {
+    "url": "https://www.karamitsos.com/product/lot-03254-25/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03254",
+    "sale_id": "526",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03255-24/": {
+    "url": "https://www.karamitsos.com/product/lot-03255-24/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03255",
+    "sale_id": "526",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03256-24/": {
+    "url": "https://www.karamitsos.com/product/lot-03256-24/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03256",
+    "sale_id": "526",
+    "catalogue_price": "15.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-03257-25/": {
+    "url": "https://www.karamitsos.com/product/lot-03257-25/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/",
+    "lot_id": "03257",
+    "sale_id": "526",
+    "first_seen": "2026-12-13T14:23:51.792211+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
   }
 }

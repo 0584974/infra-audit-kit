@@ -2,7 +2,7 @@
 
 Kandidaadid, mitte kinnitatud müügid. Ühtegi kirjet ei impordita automaatselt ajaloolisse hinnaregistrisse.
 
-Kandidaate: 77; robotipoliitika loetav: True.
+Kandidaate: 93; robotipoliitika loetav: True.
 
 | Lot | Pick | Hind EUR | Staatus |
 |---|---|---:|---|
@@ -83,9 +83,25 @@ Kandidaate: 77; robotipoliitika loetav: True.
 | [06129](https://www.karamitsos.com/product/lot-06129-49/) | — | 116.00 | discovered_unverified; positive_realized_price_candidate |
 | [06130](https://www.karamitsos.com/product/lot-06130-49/) | — | 28.00 | discovered_unverified; positive_realized_price_candidate |
 | [06154](https://www.karamitsos.com/product/lot-06154-43/) | — | 10.00 | discovered_unverified; positive_realized_price_candidate |
+| [03242](https://www.karamitsos.com/product/lot-03242-23/) | — | 173.00 | discovered_unverified; positive_realized_price_candidate |
+| [03243](https://www.karamitsos.com/product/lot-03243-24/) | — | — | discovered_unverified; — |
+| [03244](https://www.karamitsos.com/product/lot-03244-25/) | — | 135.00 | discovered_unverified; positive_realized_price_candidate |
+| [03245](https://www.karamitsos.com/product/lot-03245-25/) | — | 27.00 | discovered_unverified; positive_realized_price_candidate |
+| [03246](https://www.karamitsos.com/product/lot-03246-25/) | — | 15.00 | discovered_unverified; positive_realized_price_candidate |
+| [03247](https://www.karamitsos.com/product/lot-03247-25/) | — | — | discovered_unverified; — |
+| [03248](https://www.karamitsos.com/product/lot-03248-22/) | — | 6.00 | discovered_unverified; positive_realized_price_candidate |
+| [03249](https://www.karamitsos.com/product/lot-03249-25/) | — | — | discovered_unverified; — |
+| [03250](https://www.karamitsos.com/product/lot-03250-25/) | — | 5.00 | discovered_unverified; positive_realized_price_candidate |
+| [03251](https://www.karamitsos.com/product/lot-03251-25/) | — | 7.00 | discovered_unverified; positive_realized_price_candidate |
+| [03252](https://www.karamitsos.com/product/lot-03252-24/) | — | 4.00 | discovered_unverified; positive_realized_price_candidate |
+| [03253](https://www.karamitsos.com/product/lot-03253-24/) | — | 8.00 | discovered_unverified; positive_realized_price_candidate |
+| [03254](https://www.karamitsos.com/product/lot-03254-25/) | — | — | discovered_unverified; — |
+| [03255](https://www.karamitsos.com/product/lot-03255-24/) | — | — | discovered_unverified; — |
+| [03256](https://www.karamitsos.com/product/lot-03256-24/) | — | 15.00 | discovered_unverified; positive_realized_price_candidate |
+| [03257](https://www.karamitsos.com/product/lot-03257-25/) | — | — | discovered_unverified; — |
 
 ## Viimased päringud
 
 - [http_200](https://www.karamitsos.com/robots.txt)
-- [http_200](https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-39237_9999999/)
-- [request_error](https://www.karamitsos.com/product/lot-03809-12/)
+- [http_200](https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/)
+- [request_error](https://www.karamitsos.com/product/lot-03242-23/)
