@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:59:35.892325+00:00",
+  "generated_at": "2026-12-13T15:00:09.109795+00:00",
   "metrics": [
     {
       "label": "Orduraamatute müügitulemused",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Paberrahade ajaloolised vaatlused",
-      "value": 134,
+      "value": 143,
       "target": 500
     },
     {
@@ -43,7 +43,7 @@
   },
   "banknotes": {
     "history_report_rows": 134,
-    "history_report_in_sync": true,
+    "history_report_in_sync": false,
     "types": 62,
     "collector_candidates": 141,
     "catalogue_price_candidates": 115,

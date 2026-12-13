@@ -2,14 +2,14 @@
 
 Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded.
 
-Genereeritud: 2026-12-13T14:59:35.892325+00:00
+Genereeritud: 2026-12-13T15:00:09.109795+00:00
 
 | Näitaja | Praegu | Siht |
 |---|---:|---:|
 | Orduraamatute müügitulemused | 16 | 100 |
 | Raamatute väljaandesihtmärgid | 102 | 100 |
 | Automaatsed raamatuallikad vähemalt ühe õnnestunud kontrolliga | 3 | 10 |
-| Paberrahade ajaloolised vaatlused | 134 | 500 |
+| Paberrahade ajaloolised vaatlused | 143 | 500 |
 | Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 186 | 500 |
 
 ## Raamatute andmekvaliteet
@@ -34,7 +34,7 @@ Genereeritud: 2026-12-13T14:59:35.892325+00:00
 | Näitaja | Väärtus |
 |---|---|
 | history_report_rows | 134 |
-| history_report_in_sync | True |
+| history_report_in_sync | False |
 | types | 62 |
 | collector_candidates | 141 |
 | catalogue_price_candidates | 115 |
@@ -60,12 +60,12 @@ Olek pärineb salvestatud failidest. Edukas päring ei tõenda müügikuulutuse 
 
 | Radar | Viimane vaatlus UTC | Edukad päringud / kõik | Registrikirjed | Ilmsed kõrvalised viited | Karantiinis | Sisulise leiuga päringud |
 |---|---|---:|---:|---:|---:|---:|
-| dokumendid | 2026-12-13T14:32:01+00:00 | 3/3 | 18 | 0 | 0 | 1 |
-| kinnisvara | 2026-12-13T14:31:55+00:00 | 6/6 | 0 | 0 | 62 | 0 |
-| kirikud | 2026-12-13T14:31:58+00:00 | 4/4 | 0 | 0 | 0 | 0 |
-| kloostrid | 2026-12-13T14:32:05+00:00 | 6/6 | 4 | 0 | 49 | 3 |
-| raamatud | 2026-12-13T14:31:55+00:00 | 9/9 | 97 | 0 | 0 | 6 |
-| riigioksjonid | 2026-12-13T14:31:54+00:00 | 5/5 | 114 | 0 | 0 | 2 |
+| dokumendid | 2026-12-13T14:59:44+00:00 | 3/3 | 18 | 0 | 0 | 1 |
+| kinnisvara | 2026-12-13T14:59:37+00:00 | 6/6 | 0 | 0 | 62 | 0 |
+| kirikud | 2026-12-13T14:59:36+00:00 | 4/4 | 0 | 0 | 0 | 0 |
+| kloostrid | 2026-12-13T14:59:36+00:00 | 6/6 | 4 | 0 | 49 | 3 |
+| raamatud | 2026-12-13T14:59:36+00:00 | 1/1 | 270 | 0 | 0 | 1 |
+| riigioksjonid | 2026-12-13T14:59:37+00:00 | 5/5 | 114 | 0 | 0 | 2 |
 
 Maaritsa: partial_verified; {'kanepi': 'blocked_antibot', 'maru': 'verified'}; 2026-12-13T14:18:28+00:00.
 
