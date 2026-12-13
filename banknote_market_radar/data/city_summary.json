@@ -1,12 +1,12 @@
 {
   "as_of": "2026-12-13",
   "window_start": "2021-12-13",
-  "input_rows": 112,
+  "input_rows": 122,
   "city_targets": 20,
   "observed_cities": 10,
-  "city_observations": 23,
+  "city_observations": 25,
   "window_counts": {
-    "within": 5,
+    "within": 7,
     "date_unknown": 12,
     "outside": 6
   },
@@ -643,17 +643,17 @@
     {
       "city": "Corfu",
       "label": "Korfu",
-      "observed": 2,
-      "sold": 1,
+      "observed": 4,
+      "sold": 3,
       "window_counts": {
-        "within": 2
+        "within": 4
       },
       "types": [
         {
           "type": "treasury_note",
-          "observed": 2,
+          "observed": 4,
           "statuses": {
-            "sold": 1,
+            "sold": 3,
             "unsold": 1
           },
           "variant_candidates": [
@@ -685,6 +685,36 @@
               "observed": 1,
               "lot_refs": [
                 "10623/6793"
+              ]
+            },
+            {
+              "pick": "156",
+              "hellas": "271c2",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "750/06548"
+              ]
+            },
+            {
+              "pick": "156",
+              "hellas": "271c3",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "750/06549"
               ]
             }
           ]
@@ -738,6 +768,62 @@
           "price_basis": "source_price_realized_fee_basis_unverified",
           "url": "https://www.numisbids.com/sale/10623/lot/6793",
           "checked_date": "2026-12-13"
+        },
+        {
+          "sale_id": "750",
+          "lot_id": "06548",
+          "auction_house": "Karamitsos",
+          "sale_period": "2025-12-13",
+          "territory": "Corfu",
+          "year": 1944,
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "issuer": "Bank of Greece, Corfu branch",
+          "pick": "156",
+          "hellas": "271c2",
+          "grading_company": "PMG",
+          "grade": "55",
+          "quality": null,
+          "status": "sold",
+          "price": 42,
+          "starting_price": 30,
+          "serial": null,
+          "object_type": "treasury_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06548-40/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/35/",
+          "note": "Individual lot page and dated auction catalogue agree. Serial not recorded in text."
+        },
+        {
+          "sale_id": "750",
+          "lot_id": "06549",
+          "auction_house": "Karamitsos",
+          "sale_period": "2025-12-13",
+          "territory": "Corfu",
+          "year": 1944,
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "issuer": "Bank of Greece, Corfu branch",
+          "pick": "156",
+          "hellas": "271c3",
+          "grading_company": "PMG",
+          "grade": "64",
+          "quality": null,
+          "status": "sold",
+          "price": 110,
+          "starting_price": 100,
+          "serial": null,
+          "object_type": "treasury_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06549-40/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/35/",
+          "note": "Individual lot page and dated auction catalogue agree. Serial not recorded in text."
         }
       ]
     },

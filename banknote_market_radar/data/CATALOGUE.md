@@ -132,8 +132,10 @@ Tüüpe: 62; vaatlusega tüüpe: 19; müügiga tüüpe: 18.
 | [149](https://en.numista.com/catalogue/greece-8.html) | Agrinio | 1000000000 drachmai | 1944 | 0 | 0 |
 | [151](https://en.numista.com/catalogue/greece-8.html) | Cephalonia and Ithaca | 50000000 drachmai | 1944 | 0 | 0 |
 | [152](https://en.numista.com/catalogue/greece-8.html) | Cephalonia and Ithaca | 100000000 drachmai | 1944 | 0 | 0 |
-| [156](https://en.numista.com/catalogue/greece-8.html) | Corfu | 100000000 drachmai | 1944 | 1 | 1 |
+| [156](https://en.numista.com/catalogue/greece-8.html) | Corfu | 100000000 drachmai | 1944 | 3 | 3 |
 | | treasury_note | PMG 64 | 2026-05-16/17 | [110 EUR](https://www.numisbids.com/sale/10623/lot/6792) | |
+| | treasury_note | PMG 55 | 2025-12-13 | [42 EUR](https://www.karamitsos.com/product/lot-06548-40/) | |
+| | treasury_note | PMG 64 | 2025-12-13 | [110 EUR](https://www.karamitsos.com/product/lot-06549-40/) | |
 | [157](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 25000000 drachmai | 1944 | 1 | 1 |
 | | treasury_note | PMG 63 EPQ | — | [190 EUR](https://www.karamitsos.com/product/lot-03419-4/) | |
 | [158](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 50000000 drachmai | 1944 | 0 | 0 |

@@ -2,15 +2,15 @@
 
 Flags are evidence gaps, not proof of inaccurate records. Shared archive pages may contain multiple distinct lots. Repeated serials may indicate repeat sales, transcription errors or separate issues; do not merge automatically. A date absent from the source is unknown, not invented.
 
-Kirjeid: 112; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
+Kirjeid: 122; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| fee_basis_unverified | 104 |
+| fee_basis_unverified | 114 |
+| serial_not_recorded | 57 |
 | sale_period_unknown_or_unparsed | 49 |
-| serial_not_recorded | 47 |
 | lot_quantity_not_recorded | 35 |
-| issuer_not_recorded | 23 |
+| issuer_not_recorded | 26 |
 | separate_object_class | 16 |
 | auction_id_unresolved | 12 |
 | catalogue_id_missing | 8 |
@@ -133,6 +133,16 @@ Kirjeid: 112; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
 | [Karamitsos 665/06376](https://www.karamitsos.com/product/lot-06376-14/) | fee_basis_unverified |
 | [Karamitsos 665/06378](https://www.karamitsos.com/product/lot-06378-14/) | fee_basis_unverified |
 | [Karamitsos 665/06379](https://www.karamitsos.com/product/lot-06379-14/) | fee_basis_unverified |
+| [Karamitsos 750/06563](https://www.karamitsos.com/product/lot-06563-39/) | fee_basis_unverified, serial_not_recorded |
+| [Karamitsos 750/06564](https://www.karamitsos.com/product/lot-06564-39/) | fee_basis_unverified, serial_not_recorded |
+| [Karamitsos 750/06565](https://www.karamitsos.com/product/lot-06565-38/) | fee_basis_unverified, serial_not_recorded |
+| [Karamitsos 750/06566](https://www.karamitsos.com/product/lot-06566-38/) | fee_basis_unverified, serial_not_recorded |
+| [Karamitsos 750/06531](https://www.karamitsos.com/product/lot-06531-43/) | issuer_not_recorded, fee_basis_unverified, serial_not_recorded |
+| [Karamitsos 750/06532](https://www.karamitsos.com/product/lot-06532-42/) | issuer_not_recorded, fee_basis_unverified, serial_not_recorded |
+| [Karamitsos 750/06533](https://www.karamitsos.com/product/lot-06533-42/) | issuer_not_recorded, fee_basis_unverified, serial_not_recorded |
+| [Karamitsos 750/06547](https://www.karamitsos.com/product/lot-06547-40/) | fee_basis_unverified, serial_not_recorded |
+| [Karamitsos 750/06548](https://www.karamitsos.com/product/lot-06548-40/) | fee_basis_unverified, serial_not_recorded |
+| [Karamitsos 750/06549](https://www.karamitsos.com/product/lot-06549-40/) | fee_basis_unverified, serial_not_recorded |
 
 ## Võimalikud korduvad seerianumbrid
 
