@@ -832,6 +832,171 @@
       "mode": "search_radar_only",
       "priority": 1,
       "verification": "directory_listed_site_not_tested"
+    },
+    {
+      "id": "zwiggelaar",
+      "name": "Zwiggelaar Auctions",
+      "country": "NL",
+      "url": "https://www.zwiggelaarauctions.nl/",
+      "type": "auction_house",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://www.zwiggelaarauctions.nl/",
+      "verification": "official_page_viewed_no_collector_test"
+    },
+    {
+      "id": "burgersdijk-niermans",
+      "name": "Burgersdijk & Niermans",
+      "country": "NL",
+      "url": "https://www.burgersdijk-niermans.nl/",
+      "type": "auction_house",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://www.burgersdijk-niermans.nl/",
+      "verification": "official_page_viewed_no_collector_test"
+    },
+    {
+      "id": "arenberg",
+      "name": "Arenberg Auctions",
+      "country": "BE",
+      "url": "https://arenbergauctions.com/",
+      "type": "auction_house",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://arenbergauctions.com/",
+      "verification": "official_page_viewed_no_collector_test"
+    },
+    {
+      "id": "bubb-kuyper",
+      "name": "Bubb Kuyper",
+      "country": "NL",
+      "url": "https://www.bubbkuyper.com/",
+      "type": "auction_house",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://www.bubbkuyper.com/",
+      "verification": "official_page_viewed_no_collector_test"
+    },
+    {
+      "id": "sothebys",
+      "name": "Sotheby's Books & Manuscripts",
+      "country": "GB",
+      "url": "https://www.sothebys.com/en/departments/books-manuscripts",
+      "type": "auction_house",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://www.sothebys.com/en/departments/books-manuscripts",
+      "verification": "official_page_viewed_no_collector_test"
+    },
+    {
+      "id": "christies",
+      "name": "Christie's Books & Manuscripts",
+      "country": "GB",
+      "url": "https://www.christies.com/en/departments/books-and-manuscripts",
+      "type": "auction_house",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://www.christies.com/en/departments/books-and-manuscripts",
+      "verification": "official_page_viewed_no_collector_test"
+    },
+    {
+      "id": "fonsie-mealy",
+      "name": "Fonsie Mealy",
+      "country": "IE",
+      "url": "https://www.fonsiemealy.ie/rare-books-and-collectibles/",
+      "type": "auction_house",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://www.fonsiemealy.ie/rare-books-and-collectibles/",
+      "verification": "official_page_viewed_no_collector_test"
+    },
+    {
+      "id": "dominic-winter",
+      "name": "Dominic Winter",
+      "country": "GB",
+      "url": "https://www.dominicwinter.co.uk/books/",
+      "type": "auction_house",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://www.dominicwinter.co.uk/books/",
+      "verification": "official_page_viewed_no_collector_test"
+    },
+    {
+      "id": "forum-auctions",
+      "name": "Forum Auctions",
+      "country": "GB",
+      "url": "https://www.forumauctions.co.uk/departments/books-and-manuscripts",
+      "type": "auction_house",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://www.forumauctions.co.uk/departments/books-and-manuscripts",
+      "verification": "official_page_viewed_no_collector_test"
+    },
+    {
+      "id": "il-ponte",
+      "name": "Il Ponte",
+      "country": "IT",
+      "url": "https://www.ponteonline.com/en/departments/books-and-manuscripts",
+      "type": "auction_house",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://www.ponteonline.com/en/departments/books-and-manuscripts",
+      "verification": "official_page_viewed_no_collector_test"
+    },
+    {
+      "id": "frederik-muller",
+      "name": "Frederik Muller Rare Books",
+      "country": "NL",
+      "url": "http://www.frederikmuller-rarebooks.com",
+      "type": "dealer",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://ilab.org/page/affiliate-search-results/p3?specialty=early-printing",
+      "verification": "directory_listed_site_not_tested"
+    },
+    {
+      "id": "gilhofer-ranschburg",
+      "name": "Gilhofer & Ranschburg",
+      "country": "CH",
+      "url": "http://gilburg.com",
+      "type": "dealer",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://ilab.org/page/affiliate-search-results/p3?specialty=early-printing",
+      "verification": "directory_listed_site_not_tested"
+    },
+    {
+      "id": "sokol",
+      "name": "Sokol Books",
+      "country": "GB",
+      "url": "http://www.sokol.co.uk",
+      "type": "dealer",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://ilab.org/page/affiliate-search-results/p8?specialty=early-printing",
+      "verification": "directory_listed_site_not_tested"
+    },
+    {
+      "id": "stephen-butler",
+      "name": "Stephen Butler Rare Books",
+      "country": "GB",
+      "url": "https://butlerrarebooks.co.uk",
+      "type": "dealer",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://ilab.org/page/affiliate-search-results/p8?specialty=early-printing",
+      "verification": "directory_listed_site_not_tested"
+    },
+    {
+      "id": "zaal-books",
+      "name": "Zaal Books",
+      "country": "NL",
+      "url": "http://www.zaalbooks.nl",
+      "type": "dealer",
+      "mode": "search_radar_only",
+      "priority": 1,
+      "discovered_via": "https://ilab.org/page/affiliate-search-results/p9?specialty=early-printing",
+      "verification": "directory_listed_site_not_tested"
     }
   ],
   "category_pages": [
