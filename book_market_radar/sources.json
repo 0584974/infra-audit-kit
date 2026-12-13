@@ -135,12 +135,14 @@
       "id": "dealer-antiquariaat-forum",
       "name": "Antiquariaat Forum",
       "country": "NL",
-      "url": "http://www.forumrarebooks.com",
+      "url": "https://www.forumrarebooks.com/",
       "type": "dealer",
-      "mode": "search_radar_only",
+      "mode": "pilot_direct_category_and_items",
       "priority": 1,
       "discovered_via": "https://ilab.org/page/affiliate-search-results?specialty=early-printing",
-      "verification": "directory_listed_site_not_tested"
+      "verification": "public_catalogue_viewed_robots_and_collector_not_yet_verified",
+      "policy_url": "https://www.forumrarebooks.com/terms.html",
+      "adapter": "forum"
     },
     {
       "id": "dealer-wim-de-goeij",
@@ -1056,9 +1058,27 @@
       "source": "livre-rare-book",
       "url": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
       "topic": "katoliiklus"
+    },
+    {
+      "source": "dealer-antiquariaat-forum",
+      "url": "https://www.forumrarebooks.com/category/religion_devotion.html",
+      "topic": "religioon",
+      "adapter": "forum",
+      "pilot": true
+    },
+    {
+      "source": "dealer-antiquariaat-forum",
+      "url": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
+      "topic": "liturgia",
+      "adapter": "forum",
+      "pilot": true
     }
   ],
   "note": "Directory-listed URLs are candidates, not checked endpoints. Direct HTTP access only after site policy/robots review. Search radar mode does not imply actual search coverage.",
   "max_rotating_category_pages": 4,
-  "max_item_checks": 20
+  "max_item_checks": 20,
+  "max_pilot_category_pages": 1,
+  "max_pilot_item_checks": 3,
+  "max_consecutive_request_errors": 3,
+  "max_request_budget_seconds": 720
 }
