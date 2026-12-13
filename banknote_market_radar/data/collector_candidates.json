@@ -288,7 +288,8 @@
     "sale_id": "739",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00",
+    "last_attempt": "2026-12-13T14:18:23.233391+00:00"
   },
   "https://www.karamitsos.com/product/lot-06359-3/": {
     "url": "https://www.karamitsos.com/product/lot-06359-3/",
@@ -463,5 +464,161 @@
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
     "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-6499/": {
+    "url": "https://www.karamitsos.com/product/lot-6499/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+    "lot_id": "06499",
+    "sale_id": "732",
+    "catalogue_price": "120.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:18:15.200005+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:18:15.200005+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-6500/": {
+    "url": "https://www.karamitsos.com/product/lot-6500/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+    "lot_id": "06500",
+    "sale_id": "732",
+    "catalogue_price": "90.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:18:15.200005+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:18:15.200005+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-6501/": {
+    "url": "https://www.karamitsos.com/product/lot-6501/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+    "lot_id": "06501",
+    "sale_id": "732",
+    "catalogue_price": "170.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:18:15.200005+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:18:15.200005+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-6554-6/": {
+    "url": "https://www.karamitsos.com/product/lot-6554-6/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+    "lot_id": "06554",
+    "sale_id": "15",
+    "catalogue_price": "320.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:18:15.200005+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:18:15.200005+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-6555-6/": {
+    "url": "https://www.karamitsos.com/product/lot-6555-6/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+    "lot_id": "06555",
+    "sale_id": "15",
+    "catalogue_price": "61.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:18:15.200005+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:18:15.200005+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-6599-4/": {
+    "url": "https://www.karamitsos.com/product/lot-6599-4/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+    "lot_id": "06599",
+    "sale_id": "718",
+    "catalogue_price": "641.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:18:15.200005+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:18:15.200005+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-6600-4/": {
+    "url": "https://www.karamitsos.com/product/lot-6600-4/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+    "lot_id": "06600",
+    "sale_id": "718",
+    "catalogue_price": "300.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:18:15.200005+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:18:15.200005+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-6601-4/": {
+    "url": "https://www.karamitsos.com/product/lot-6601-4/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+    "lot_id": "06601",
+    "sale_id": "718",
+    "catalogue_price": "220.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:18:15.200005+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:18:15.200005+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06666-4/": {
+    "url": "https://www.karamitsos.com/product/lot-06666-4/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+    "lot_id": "06666",
+    "sale_id": "3",
+    "catalogue_price": "55.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:18:15.200005+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:18:15.200005+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06667-4/": {
+    "url": "https://www.karamitsos.com/product/lot-06667-4/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+    "lot_id": "06667",
+    "sale_id": "3",
+    "catalogue_price": "75.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:18:15.200005+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:18:15.200005+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-6741-4/": {
+    "url": "https://www.karamitsos.com/product/lot-6741-4/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+    "lot_id": "06741",
+    "sale_id": "12",
+    "catalogue_price": "75.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:18:15.200005+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:18:15.200005+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-6742-4/": {
+    "url": "https://www.karamitsos.com/product/lot-6742-4/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+    "lot_id": "06742",
+    "sale_id": "12",
+    "catalogue_price": "50.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:18:15.200005+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:18:15.200005+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-6743-4/": {
+    "url": "https://www.karamitsos.com/product/lot-6743-4/",
+    "category_url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/",
+    "lot_id": "06743",
+    "sale_id": "12",
+    "catalogue_price": "260.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-13T14:18:15.200005+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-13T14:18:15.200005+00:00"
   }
 }
