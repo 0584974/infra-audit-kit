@@ -2,7 +2,7 @@
 
 Curated sample, not market coverage. Missing grade, quality or variety is unknown, not equivalent. Reported realized prices may include fees; no currency conversion. No automation retrieves data from NumisBids.
 
-Vaatlusi: 104; müüdud: 100; müümata: 4.
+Vaatlusi: 112; müüdud: 108; müümata: 4.
 
 | Piirkond | Aasta | Nimiväärtus | Pick / Hellas | Säilivus | Tulemus |
 |---|---:|---|---|---|---|
@@ -67,7 +67,15 @@ Vaatlusi: 104; müüdud: 100; müümata: 4.
 | Greece | 1928 | 50 drachmai | — / — | raw A/VF | [10 EUR](https://www.karamitsos.com/product/lot-06154-43/) |
 | Greece | 1928 | 1000 drachmai | 100c / — | raw F | [450 EUR](https://www.karamitsos.com/product/lot-06208-39/) |
 | Greece | 1928 | 1000 drachmai | 100b / — | PMG 63 | [60 EUR](https://www.karamitsos.com/product/lot-06276-21/) |
+| Greece | 1928 | 50 drachmai | 97 / 119a | PMG 55 EPQ | [130 EUR](https://www.karamitsos.com/product/lot-06369-14/) |
+| Greece | 1928 | 50 drachmai | 97a / 119b | PMG 64 | [300 EUR](https://www.karamitsos.com/product/lot-06370-14/) |
+| Greece | 1928 | 100 drachmai | 98a / 120b | PCGS 45 Details / pinhole | [44 EUR](https://www.karamitsos.com/product/lot-06372-14/) |
+| Greece | 1928 | 100 drachmai | 98a / 120c | PMG 58 | [90 EUR](https://www.karamitsos.com/product/lot-06373-14/) |
+| Greece | 1928 | 1000 drachmai | 100b / 121c | PMG 65 EPQ | [105 EUR](https://www.karamitsos.com/product/lot-06375-14/) |
 | Greece | 1928 | 100 drachmai | 98a / — | PMG 35 | [22 EUR](https://www.karamitsos.com/product/lot-08234-21/) |
+| Greece | 1932 | 500 drachmai | 102a / 123 | PMG 55 | [32 EUR](https://www.karamitsos.com/product/lot-06376-14/) |
+| Greece | 1932 | 5000 drachmai | 103a / 124 | PMG 67 EPQ | [400 EUR](https://www.karamitsos.com/product/lot-06378-14/) |
+| Greece | 1935 | 50 drachmai | 104a / 125 | PMG 66 EPQ | [260 EUR](https://www.karamitsos.com/product/lot-06379-14/) |
 | Greece | 1939 | 1000 drachmai | 110a / — | PMG 58 | [38 EUR](https://www.numisbids.com/sale/10585/lot/2267) |
 | Greece | 1939 | 1000 drachmai | 110a / — | raw UNC | [17 EUR](https://www.numisbids.com/sale/8576/lot/227) |
 | Greece | 1939 | 1000 drachmai | 110a / — | PMG 65 EPQ | [28 EUR](https://www.numisbids.com/sale/6970/lot/462) |

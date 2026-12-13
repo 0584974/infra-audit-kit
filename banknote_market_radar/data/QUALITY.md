@@ -2,11 +2,11 @@
 
 Flags are evidence gaps, not proof of inaccurate records. Shared archive pages may contain multiple distinct lots. Repeated serials may indicate repeat sales, transcription errors or separate issues; do not merge automatically. A date absent from the source is unknown, not invented.
 
-Kirjeid: 104; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
+Kirjeid: 112; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| fee_basis_unverified | 96 |
+| fee_basis_unverified | 104 |
 | sale_period_unknown_or_unparsed | 49 |
 | serial_not_recorded | 47 |
 | lot_quantity_not_recorded | 35 |
@@ -125,6 +125,14 @@ Kirjeid: 104; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
 | [Karamitsos 521/06129](https://www.karamitsos.com/product/lot-06129-49/) | sale_period_unknown_or_unparsed, catalogue_id_missing, fee_basis_unverified |
 | [Karamitsos 521/06130](https://www.karamitsos.com/product/lot-06130-49/) | sale_period_unknown_or_unparsed, catalogue_id_missing, fee_basis_unverified |
 | [Karamitsos 534/06154](https://www.karamitsos.com/product/lot-06154-43/) | sale_period_unknown_or_unparsed, catalogue_id_missing, fee_basis_unverified |
+| [Karamitsos 665/06369](https://www.karamitsos.com/product/lot-06369-14/) | fee_basis_unverified |
+| [Karamitsos 665/06370](https://www.karamitsos.com/product/lot-06370-14/) | fee_basis_unverified |
+| [Karamitsos 665/06372](https://www.karamitsos.com/product/lot-06372-14/) | fee_basis_unverified |
+| [Karamitsos 665/06373](https://www.karamitsos.com/product/lot-06373-14/) | fee_basis_unverified |
+| [Karamitsos 665/06375](https://www.karamitsos.com/product/lot-06375-14/) | fee_basis_unverified |
+| [Karamitsos 665/06376](https://www.karamitsos.com/product/lot-06376-14/) | fee_basis_unverified |
+| [Karamitsos 665/06378](https://www.karamitsos.com/product/lot-06378-14/) | fee_basis_unverified |
+| [Karamitsos 665/06379](https://www.karamitsos.com/product/lot-06379-14/) | fee_basis_unverified |
 
 ## Võimalikud korduvad seerianumbrid
 
