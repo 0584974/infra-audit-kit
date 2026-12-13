@@ -1,0 +1,548 @@
+{
+  "reference_targets": 26,
+  "work_groups": 10,
+  "orders": {
+    "Benediktiinid": 4,
+    "Dominiiklased": 12,
+    "Frantsiskaanid": 4,
+    "Birgitiinid": 1,
+    "Tsistertslased": 2,
+    "Premonstratensid": 3
+  },
+  "targets_with_offer_candidate": 0,
+  "targets_with_sale_candidate": 0,
+  "entries": [
+    {
+      "id": "benedict-venice-1489-90",
+      "order": "Benediktiinid",
+      "work": "benedictine-rule",
+      "title": "Regula",
+      "years": [
+        1489,
+        1490
+      ],
+      "place": "Venice",
+      "printer": "Bernardinus Benalius",
+      "source_urls": [
+        "https://www.swanngalleries.com/auction-lot/incunabula-benedictus-saint.-regula.-1489-90-g_5C9423B9D3"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "ISTC",
+          "id": "ib00306000"
+        }
+      ],
+      "notes": "21 January 1489/90; dual year notation, not two editions.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "benedict-milan-1490-95",
+      "order": "Benediktiinid",
+      "work": "benedictine-rule",
+      "title": "Regula",
+      "years": [
+        1490,
+        1491,
+        1492,
+        1493,
+        1494,
+        1495
+      ],
+      "place": "Milan",
+      "printer": "Jacopo Sannazzaro",
+      "source_urls": [
+        "https://libriantiqui.it/database-incunaboli-milanesi/database-incunaboli-milanesi.html"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "ISTC",
+          "id": "ib00307000"
+        }
+      ],
+      "notes": "Approximate date range; not six editions.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "benedict-milan-1495",
+      "order": "Benediktiinid",
+      "work": "benedictine-rule",
+      "title": "Regula",
+      "years": [
+        1495
+      ],
+      "place": "Milan",
+      "printer": "Leonard Pachel",
+      "source_urls": [
+        "https://libriantiqui.it/database-incunaboli-milanesi/database-incunaboli-milanesi.html"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "ISTC",
+          "id": "ib00307500"
+        }
+      ],
+      "notes": "12 November.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "benedict-italian-1493",
+      "order": "Benediktiinid",
+      "work": "benedictine-rule",
+      "title": "Regula (Italian)",
+      "years": [
+        1493
+      ],
+      "place": "Milan",
+      "printer": "Jacopo Sannazzaro",
+      "source_urls": [
+        "https://libriantiqui.it/database-incunaboli-milanesi/database-incunaboli-milanesi.html"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "ISTC",
+          "id": "ib00308500"
+        }
+      ],
+      "notes": "15 February; Italian translation.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "op-constitutions-1505",
+      "order": "Dominiiklased",
+      "work": "dominican-constitutions",
+      "title": "Constitutiones fratrum Ordinis Praedicatorum",
+      "years": [
+        1505
+      ],
+      "place": "Milan",
+      "printer": "Joannes Angelus Scinzenzeler",
+      "source_urls": [
+        "https://data.bnf.fr/fr/date/1505/publications/page2"
+      ],
+      "catalogue_refs": [],
+      "notes": "10 May; full imprint and contents to verify on copy.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "op-constitutions-1507",
+      "order": "Dominiiklased",
+      "work": "dominican-constitutions",
+      "title": "Constitutiones Ordinis Praedicatorum",
+      "years": [
+        1507
+      ],
+      "place": "Venice",
+      "printer": "Lazarus de Soardis",
+      "source_urls": [
+        "https://archivio.smn.it/emiliopanella/governo/cop03.htm"
+      ],
+      "catalogue_refs": [],
+      "notes": "",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "op-constitutions-1566",
+      "order": "Dominiiklased",
+      "work": "dominican-constitutions",
+      "title": "Constitutiones Ordinis Praedicatorum",
+      "years": [
+        1566
+      ],
+      "place": "Rome",
+      "printer": null,
+      "source_urls": [
+        "https://archivio.smn.it/emiliopanella/governo/cop03.htm"
+      ],
+      "catalogue_refs": [],
+      "notes": "",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "ofm-constitutions-1501",
+      "order": "Frantsiskaanid",
+      "work": "franciscan-constitutions",
+      "title": "Constitutiones Alexandrinae Ordinis Minorum",
+      "years": [
+        1501
+      ],
+      "place": "Rome",
+      "printer": "Eucharius Silber",
+      "source_urls": [
+        "https://www.academia.edu/21462991/La_legislazione_dei_Minori_conventuali_sugli_studi_e_sulle_biblioteche_secoli_XVI_XVII"
+      ],
+      "catalogue_refs": [],
+      "notes": "",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "ofm-constitutions-1540",
+      "order": "Frantsiskaanid",
+      "work": "franciscan-constitutions",
+      "title": "Incipiunt novae reformationes sanctionum seu constitutionum fratrum conventualium Ordinis Minorum",
+      "years": [
+        1540
+      ],
+      "place": "Barcelona",
+      "printer": "Carles Amorós",
+      "source_urls": [
+        "https://www.academia.edu/21462991/La_legislazione_dei_Minori_conventuali_sugli_studi_e_sulle_biblioteche_secoli_XVI_XVII"
+      ],
+      "catalogue_refs": [],
+      "notes": "",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "ofm-constitutions-1587",
+      "order": "Frantsiskaanid",
+      "work": "franciscan-constitutions",
+      "title": "Constitutiones Alexandrinae fratrum minorum",
+      "years": [
+        1587
+      ],
+      "place": "Bologna",
+      "printer": "Alessandro Benacci",
+      "source_urls": [
+        "https://platforma.bk.pan.pl/en/search_results/1248823"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "EDIT16",
+          "id": "CNCE 15112"
+        }
+      ],
+      "notes": "",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "ofm-constitutions-1628",
+      "order": "Frantsiskaanid",
+      "work": "franciscan-constitutions",
+      "title": "Constitutiones Urbanae",
+      "years": [
+        1628
+      ],
+      "place": "Rome",
+      "printer": "Stamperia Camerale",
+      "source_urls": [
+        "https://www.academia.edu/21462991/La_legislazione_dei_Minori_conventuali_sugli_studi_e_sulle_biblioteche_secoli_XVI_XVII"
+      ],
+      "catalogue_refs": [],
+      "notes": "",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "birgitta-lubeck-1492",
+      "order": "Birgitiinid",
+      "work": "birgitta-revelationes",
+      "title": "Revelationes",
+      "years": [
+        1492
+      ],
+      "place": "Lübeck",
+      "printer": "Bartholomaeus Ghotan",
+      "source_urls": [
+        "https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record%3A581347"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "GW",
+          "id": "4391"
+        }
+      ],
+      "notes": "422 leaves; Vadstena commission, before 25 November; no Livonian copy provenance established.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "op-missal-1482",
+      "order": "Dominiiklased",
+      "work": "dominican-missal",
+      "title": "Missale Dominicanum",
+      "years": [
+        1482
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 448; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "op-missal-1484",
+      "order": "Dominiiklased",
+      "work": "dominican-missal",
+      "title": "Missale Dominicanum",
+      "years": [
+        1484
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 449/451; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "op-missal-1494",
+      "order": "Dominiiklased",
+      "work": "dominican-missal",
+      "title": "Missale Dominicanum",
+      "years": [
+        1494
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 440/452; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "op-missal-1500",
+      "order": "Dominiiklased",
+      "work": "dominican-missal",
+      "title": "Missale Dominicanum",
+      "years": [
+        1500
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 441; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "op-missal-1562",
+      "order": "Dominiiklased",
+      "work": "dominican-missal",
+      "title": "Missale Dominicanum",
+      "years": [
+        1562
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 3626; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "op-missal-1596",
+      "order": "Dominiiklased",
+      "work": "dominican-missal",
+      "title": "Missale Dominicanum",
+      "years": [
+        1596
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 4565; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "op-breviary-1492",
+      "order": "Dominiiklased",
+      "work": "dominican-breviary",
+      "title": "Breviarium Dominicanum",
+      "years": [
+        1492
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 444; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "op-processional-1494",
+      "order": "Dominiiklased",
+      "work": "dominican-processional",
+      "title": "Processionale Dominicanum",
+      "years": [
+        1494
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 8985/8986/8998/8999; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "op-processional-1545",
+      "order": "Dominiiklased",
+      "work": "dominican-processional",
+      "title": "Processionale Dominicanum",
+      "years": [
+        1545
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 8975; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "ocist-missal-1486-87",
+      "order": "Tsistertslased",
+      "work": "cistercian-missal",
+      "title": "Missale Cisterciense",
+      "years": [
+        1486,
+        1487
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 423; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "ocist-missal-1606",
+      "order": "Tsistertslased",
+      "work": "cistercian-missal",
+      "title": "Missale Cisterciense",
+      "years": [
+        1606
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 422; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "praem-missal-1530",
+      "order": "Premonstratensid",
+      "work": "premonstratensian-missal",
+      "title": "Missale Praemonstratense",
+      "years": [
+        1530
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 457; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "praem-missal-1578",
+      "order": "Premonstratensid",
+      "work": "premonstratensian-missal",
+      "title": "Missale Praemonstratense",
+      "years": [
+        1578
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 458; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    },
+    {
+      "id": "praem-breviary-1490",
+      "order": "Premonstratensid",
+      "work": "premonstratensian-breviary",
+      "title": "Breviarium Praemonstratense",
+      "years": [
+        1490
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Usuarium source record(s) 459; same-year records may be distinct editions or copies; imprint not verified.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": []
+    }
+  ],
+  "warning": "Pealkiri ja trükiaasta annavad üksnes kandidaadi, mitte kinnitatud väljaande. Sama aasta kirjed võivad tähistada erinevaid trükke või eksemplare. Puuduvad leiud ei tõenda haruldust. Ei võrrelda kontrollimata eksemplare hinnanguna."
+}

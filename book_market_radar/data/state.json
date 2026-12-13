@@ -1164,8 +1164,12 @@
     "discovery_topic": "kirikuraamatud",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
     "first_seen": "2026-12-13T11:17:10.617434+00:00",
-    "last_observed": "2026-12-13T12:02:03.372746+00:00",
-    "last_attempt": "2026-12-13T12:02:03.334796+00:00"
+    "last_observed": "2026-12-13T12:43:41.743054+00:00",
+    "last_attempt": "2026-12-13T12:43:41.720472+00:00",
+    "seller_ref": "60335",
+    "listing_author": "Missel‎ ‎L'Office complet du paroissien. Suivant le Bréviaire de Paris et celui de Rome, contenant les Primes, Tierces, Messes, Sextes, Nones, Vêpres & Complies, les Antiennes & Répons de toute l’Année, avec les Matines & les Laudes de Noël & des Morts. Nouvelle édition",
+    "year_candidate": 1774,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472345/183796": {
     "source": "livre-rare-book",
@@ -1180,88 +1184,108 @@
     "discovery_topic": "kirikuraamatud",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
     "first_seen": "2026-12-13T11:17:10.617437+00:00",
-    "last_observed": "2026-12-13T12:02:06.070048+00:00",
-    "last_attempt": "2026-12-13T12:02:06.051310+00:00"
+    "last_observed": "2026-12-13T12:43:44.329827+00:00",
+    "last_attempt": "2026-12-13T12:43:44.300037+00:00",
+    "seller_ref": "183796",
+    "listing_author": "MISSEL ‎ ‎Missale Romanum",
+    "year_candidate": 1892,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472562/144610": {
     "source": "livre-rare-book",
     "url": "https://www.livre-rare-book.com/book/5472562/144610",
     "title": "‎Missale Romanum […] S. Pii V. Pontificis Maximi […]‎",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "112.00",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "discovery_topic": "kirikuraamatud",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
     "first_seen": "2026-12-13T11:17:10.617440+00:00",
-    "last_observed": "2026-12-13T11:17:10.617440+00:00",
-    "last_attempt": "2026-12-13T12:02:28.076468+00:00"
+    "last_observed": "2026-12-13T12:43:46.875752+00:00",
+    "last_attempt": "2026-12-13T12:43:46.843979+00:00",
+    "seller_ref": "144610",
+    "listing_author": "[Missel]‎ ‎Missale Romanum […] S. Pii V. Pontificis Maximi […]",
+    "year_candidate": 1912,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472668/LFA-126745061": {
     "source": "livre-rare-book",
     "url": "https://www.livre-rare-book.com/book/5472668/LFA-126745061",
     "title": "‎MISSEL BIBLIQUE de TOUS les JOURS‎",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "8.00",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "discovery_topic": "kirikuraamatud",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
     "first_seen": "2026-12-13T11:17:10.617443+00:00",
-    "last_observed": "2026-12-13T11:17:10.617443+00:00",
-    "last_attempt": "2026-12-13T12:02:50.091725+00:00"
+    "last_observed": "2026-12-13T12:43:49.403348+00:00",
+    "last_attempt": "2026-12-13T12:43:49.372627+00:00",
+    "seller_ref": "LFA-126745061",
+    "listing_author": "[Missel]‎ ‎MISSEL BIBLIQUE de TOUS les JOURS"
   },
   "https://www.livre-rare-book.com/book/5472668/LFA-126748442": {
     "source": "livre-rare-book",
     "url": "https://www.livre-rare-book.com/book/5472668/LFA-126748442",
     "title": "‎MISSEL BIBLIQUE de TOUS les JOURS‎",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "8.00",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "discovery_topic": "kirikuraamatud",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
     "first_seen": "2026-12-13T11:17:10.617446+00:00",
-    "last_observed": "2026-12-13T11:17:10.617446+00:00",
-    "last_attempt": "2026-12-13T12:03:12.106971+00:00"
+    "last_observed": "2026-12-13T12:43:51.937738+00:00",
+    "last_attempt": "2026-12-13T12:43:51.906700+00:00",
+    "seller_ref": "LFA-126748442",
+    "listing_author": "[Missel]‎ ‎MISSEL BIBLIQUE de TOUS les JOURS"
   },
   "https://www.livre-rare-book.com/book/5472345/122989": {
     "source": "livre-rare-book",
     "url": "https://www.livre-rare-book.com/book/5472345/122989",
     "title": "‎Missel de la terre sainte ‎",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "50.00",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "discovery_topic": "kirikuraamatud",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
     "first_seen": "2026-12-13T11:17:10.617449+00:00",
-    "last_observed": "2026-12-13T11:17:10.617449+00:00",
-    "last_attempt": "2026-12-13T12:03:34.122283+00:00"
+    "last_observed": "2026-12-13T12:43:54.391708+00:00",
+    "last_attempt": "2026-12-13T12:43:54.360513+00:00",
+    "seller_ref": "122989",
+    "listing_author": "MISSEL‎ ‎Missel de la terre sainte ",
+    "year_candidate": 1890,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472837/013297": {
     "source": "livre-rare-book",
     "url": "https://www.livre-rare-book.com/book/5472837/013297",
     "title": "‎missel De l' Enfant Jésus‎",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "85.00",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "discovery_topic": "kirikuraamatud",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
     "first_seen": "2026-12-13T11:17:10.617451+00:00",
-    "last_observed": "2026-12-13T11:17:10.617451+00:00",
-    "last_attempt": "2026-12-13T12:03:56.137444+00:00"
+    "last_observed": "2026-12-13T12:43:56.927356+00:00",
+    "last_attempt": "2026-12-13T12:43:56.894538+00:00",
+    "seller_ref": "013297",
+    "listing_author": "Missel‎ ‎missel De l' Enfant Jésus",
+    "year_candidate": 1923,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472459/52669": {
     "source": "livre-rare-book",
@@ -1324,8 +1348,10 @@
     "discovery_topic": "benediktiinid",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T11:17:16.619487+00:00",
-    "last_observed": "2026-12-13T12:04:50.746667+00:00",
-    "last_attempt": "2026-12-13T12:04:50.729336+00:00"
+    "last_observed": "2026-12-13T12:43:59.382532+00:00",
+    "last_attempt": "2026-12-13T12:43:59.329821+00:00",
+    "seller_ref": "61471",
+    "listing_author": "ANONYME‎ ‎Une visite à la Bénédictine Fécamp."
   },
   "https://www.livre-rare-book.com/book/5472588/34636": {
     "source": "livre-rare-book",
@@ -1512,8 +1538,12 @@
     "discovery_topic": "benediktiinid",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T11:17:16.619524+00:00",
-    "last_observed": "2026-12-13T12:04:58.542553+00:00",
-    "last_attempt": "2026-12-13T12:04:58.530217+00:00"
+    "last_observed": "2026-12-13T12:44:06.764216+00:00",
+    "last_attempt": "2026-12-13T12:44:06.740042+00:00",
+    "seller_ref": "025763",
+    "listing_author": "collectief‎ ‎Kunstschatten uit de Benedictijnerabdij van Admont , Europalia 87 österreuch",
+    "year_candidate": 1987,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/11993095/64774": {
     "source": "livre-rare-book",
@@ -1528,8 +1558,10 @@
     "discovery_topic": "benediktiinid",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T11:17:16.619526+00:00",
-    "last_observed": "2026-12-13T12:04:53.284870+00:00",
-    "last_attempt": "2026-12-13T12:04:53.273097+00:00"
+    "last_observed": "2026-12-13T12:44:01.856497+00:00",
+    "last_attempt": "2026-12-13T12:44:01.832733+00:00",
+    "seller_ref": "64774",
+    "listing_author": "COLLECTIF.‎ ‎Carte des vins. Bénédictine."
   },
   "https://www.livre-rare-book.com/book/30607419/057552": {
     "source": "livre-rare-book",
@@ -1609,7 +1641,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
     "first_seen": "2026-12-13T12:01:24.468833+00:00",
     "last_observed": "2026-12-13T12:05:11.794335+00:00",
-    "last_attempt": "2026-12-13T12:05:11.780609+00:00"
+    "last_attempt": "2026-12-13T12:44:38.608301+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R102451": {
     "source": "livre-rare-book",
@@ -1624,8 +1656,10 @@
     "discovery_topic": "benediktiinid",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
     "first_seen": "2026-12-13T12:01:24.468837+00:00",
-    "last_observed": "2026-12-13T12:05:06.452535+00:00",
-    "last_attempt": "2026-12-13T12:05:06.438634+00:00"
+    "last_observed": "2026-12-13T12:44:14.080882+00:00",
+    "last_attempt": "2026-12-13T12:44:14.056671+00:00",
+    "seller_ref": "R102451",
+    "listing_author": "GERTRUDE D'HELFTA [GERTRUDIS] (& HOURLIER Jacques & SCHMITT Albert & DOYERE Pierre, eds.)‎ ‎Oeuvres spirituelles [3 volumes] I: Les exercices, II-III: Le héraut, livres 1I-II-III. Introduction, txte critique, traduction et notes [Sources chrétiennes, 127-139-143]"
   },
   "https://www.livre-rare-book.com/book/30345129/R63475": {
     "source": "livre-rare-book",
@@ -1641,7 +1675,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
     "first_seen": "2026-12-13T12:01:24.468840+00:00",
     "last_observed": "2026-12-13T12:05:14.503515+00:00",
-    "last_attempt": "2026-12-13T12:05:14.465935+00:00"
+    "last_attempt": "2026-12-13T12:45:00.630795+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/H59598": {
     "source": "livre-rare-book",
@@ -1656,8 +1690,12 @@
     "discovery_topic": "benediktiinid",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
     "first_seen": "2026-12-13T12:01:24.468843+00:00",
-    "last_observed": "2026-12-13T12:05:01.203235+00:00",
-    "last_attempt": "2026-12-13T12:05:01.189783+00:00"
+    "last_observed": "2026-12-13T12:44:09.208786+00:00",
+    "last_attempt": "2026-12-13T12:44:09.183555+00:00",
+    "seller_ref": "H59598",
+    "listing_author": "GERTRUDE sainte‎ ‎Les insinuations de la divine piété de sainte Gertrude, vierge, abbesse de l'ordre de S.Benoit. Avec l'abbregé de sa vie (traduction nouvelle)",
+    "year_candidate": 1671,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472284/9164": {
     "source": "livre-rare-book",
@@ -1689,7 +1727,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
     "first_seen": "2026-12-13T12:01:24.468847+00:00",
     "last_observed": "2026-12-13T12:05:22.501721+00:00",
-    "last_attempt": "2026-12-13T12:05:22.488024+00:00"
+    "last_attempt": "2026-12-13T12:45:22.652967+00:00"
   },
   "https://www.livre-rare-book.com/book/29950017/16219": {
     "source": "livre-rare-book",
@@ -1704,8 +1742,12 @@
     "discovery_topic": "benediktiinid",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
     "first_seen": "2026-12-13T12:01:24.468850+00:00",
-    "last_observed": "2026-12-13T12:04:55.937954+00:00",
-    "last_attempt": "2026-12-13T12:04:55.924460+00:00"
+    "last_observed": "2026-12-13T12:44:04.302250+00:00",
+    "last_attempt": "2026-12-13T12:44:04.276402+00:00",
+    "seller_ref": "16219",
+    "listing_author": "HIMMELSTOSS, Ute e.a.;‎ ‎KUNSTSCHATTEN UIT DE BENDIKTIJNERABDIJ VAN ADMONT / MERVEILLES DE L'ABBAYE BENEDICTINE D'ADMONT / KUNSTSCHATZE AUS DEM ADMONTER BENDIKTINERSTIFT,",
+    "year_candidate": 1987,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/5472417/5890": {
     "source": "livre-rare-book",
@@ -2075,8 +2117,12 @@
     "discovery_topic": "ordude liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/1400",
     "first_seen": "2026-12-13T12:04:35.652936+00:00",
-    "last_observed": "2026-12-13T12:05:03.851430+00:00",
-    "last_attempt": "2026-12-13T12:05:03.837658+00:00"
+    "last_observed": "2026-12-13T12:44:11.637445+00:00",
+    "last_attempt": "2026-12-13T12:44:11.610672+00:00",
+    "seller_ref": "R101514",
+    "listing_author": "NN‎ ‎Caeremoniale Romano-Seraphicum ordinis Fratrum Minorum",
+    "year_candidate": 1908,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/30345129/R108748": {
     "source": "livre-rare-book",
@@ -2091,8 +2137,12 @@
     "discovery_topic": "ordude liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/1400",
     "first_seen": "2026-12-13T12:04:35.652954+00:00",
-    "last_observed": "2026-12-13T12:05:09.149569+00:00",
-    "last_attempt": "2026-12-13T12:05:09.134683+00:00"
+    "last_observed": "2026-12-13T12:44:16.585221+00:00",
+    "last_attempt": "2026-12-13T12:44:16.558650+00:00",
+    "seller_ref": "R108748",
+    "listing_author": "NN‎ ‎Caeremoniale Romano-Seraphicum ordinis Fratrum Minorum",
+    "year_candidate": 1927,
+    "year_candidate_basis": "opening_imprint_text_unverified"
   },
   "https://www.livre-rare-book.com/book/30345129/R74474": {
     "source": "livre-rare-book",
@@ -2108,7 +2158,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/1400",
     "first_seen": "2026-12-13T12:04:35.652957+00:00",
     "last_observed": "2026-12-13T12:05:17.182602+00:00",
-    "last_attempt": "2026-12-13T12:05:17.168888+00:00"
+    "last_attempt": "2026-12-13T12:45:22.652893+00:00"
   },
   "https://www.livre-rare-book.com/book/30345129/R79946": {
     "source": "livre-rare-book",
@@ -2124,7 +2174,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/1400",
     "first_seen": "2026-12-13T12:04:35.652960+00:00",
     "last_observed": "2026-12-13T12:05:19.833695+00:00",
-    "last_attempt": "2026-12-13T12:05:19.818953+00:00"
+    "last_attempt": "2026-12-13T12:45:22.652948+00:00"
   },
   "https://www.livre-rare-book.com/book/5472273/50803aaf": {
     "source": "livre-rare-book",
@@ -2472,15 +2522,17 @@
     "url": "https://www.forumrarebooks.com/item/aquinas_thomas__super_quarto_libro_sententiarum_petri_lombardi_colophon_venice_.html?c=0953FE2C125A&sc=6C53EF57B109",
     "title": "A Venetian incunable of one of Aquinas’ most substantial early works",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "7500",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
     "first_seen": "2026-12-13T12:28:06.815478+00:00",
-    "last_observed": "2026-12-13T12:28:06.815478+00:00"
+    "last_observed": "2026-12-13T12:43:35.082276+00:00",
+    "last_attempt": "2026-12-13T12:43:35.062374+00:00",
+    "listing_heading": "A Venetian incunable of one of Aquinas’ most substantial early works"
   },
   "https://www.forumrarebooks.com/item/arias_montanus_benito_editor__novum_testamentum_graecum_geneva_petrus_de_la_roui_egrave_re_.html?c=0953FE2C125A&sc=6C53EF57B109": {
     "source": "dealer-antiquariaat-forum",
@@ -2495,7 +2547,8 @@
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
     "first_seen": "2026-12-13T12:28:06.815521+00:00",
-    "last_observed": "2026-12-13T12:28:06.815521+00:00"
+    "last_observed": "2026-12-13T12:28:06.815521+00:00",
+    "last_attempt": "2026-12-13T12:43:37.185682+00:00"
   },
   "https://www.forumrarebooks.com/item/arnobius_and_desiderius_erasmus_editor__arnobii_aphri_vetusti_pariter_ac_laudatissimi_scriptoris_in.html?c=0953FE2C125A&sc=6C53EF57B109": {
     "source": "dealer-antiquariaat-forum",
@@ -2526,7 +2579,7 @@
     "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
     "first_seen": "2026-12-13T12:28:06.815612+00:00",
     "last_observed": "2026-12-13T12:28:06.815612+00:00",
-    "last_attempt": "2026-12-13T12:28:16.848512+00:00"
+    "last_attempt": "2026-12-13T12:43:39.319766+00:00"
   },
   "https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine__explanatio_psalmorum_incipit_annotatio_principaliu_m_sententiariu_m_.html?c=0953FE2C125A&sc=6C53EF57B109": {
     "source": "dealer-antiquariaat-forum",
