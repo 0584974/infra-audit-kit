@@ -2,17 +2,20 @@
 
 City links and sale outcomes are sourced observations, not an exhaustive catalogue. Zero means no entry, not absence from market. Unknown sale dates excluded from five-year counts. Variant signatures are provisional, not authenticated varieties or unique physical copies. No pooled price medians across grades or different issues.
 
-Sihtlinnu: 17; linnu vaatlustega: 7; linnavaatlusi: 17.
+Sihtlinnu: 20; linnu vaatlustega: 10; linnavaatlusi: 23.
 Viie aasta aken: 2021-12-13 — 2026-12-13.
 
 | Linn | Vaatlusi | Müüdud | Viie aasta sees | Vanemad | Kuupäev teadmata |
 |---|---:|---:|---:|---:|---:|
 | Thessaloníki | 6 | 6 | 0 | 1 | 5 |
+| Zagora | 4 | 4 | 0 | 2 | 2 |
 | Kalamata | 3 | 3 | 0 | 0 | 3 |
 | Korfu | 2 | 1 | 2 | 0 | 0 |
 | Nafplio | 2 | 2 | 2 | 0 | 0 |
 | Patras | 2 | 1 | 1 | 1 | 0 |
+| Agrinio | 1 | 1 | 0 | 0 | 1 |
 | Kavala | 1 | 1 | 0 | 1 | 0 |
+| Trikala | 1 | 1 | 0 | 0 | 1 |
 | Xanthi | 1 | 1 | 0 | 1 | 0 |
 | Ateena | 0 | 0 | 0 | 0 | 0 |
 | Chania | 0 | 0 | 0 | 0 | 0 |
@@ -76,3 +79,24 @@ Viie aasta aken: 2021-12-13 — 2026-12-13.
 | treasury_note | 1944-10-05, 200000000 drachmai | 161a / — / — | PMG 30 NET; corner missing | [45 EUR](https://www.karamitsos.com/product/lot-03422-3/) | — |
 | treasury_note | 1944-09-20, 100000000 drachmai | 159 / — / — | PMG 63 EPQ | [190 EUR](https://www.karamitsos.com/product/lot-03420-4/) | — |
 | treasury_note | 1944-09-20, 25000000 drachmai | 157 / — / — | PMG 63 EPQ | [190 EUR](https://www.karamitsos.com/product/lot-03419-4/) | — |
+
+## Agrinio
+
+| Tüüp | Emissioon | Pick / Hellas / Grabowski | Seisukord | Tulemus | Müügiperiood |
+|---|---|---|---|---|---|
+| treasury_note | 1944-10-05, 300000000 drachmai | 147 / 276c / — | PMG 25 NET; repaired; tears | [750 EUR](https://www.karamitsos.com/product/lot-6680/) | — |
+
+## Trikala
+
+| Tüüp | Emissioon | Pick / Hellas / Grabowski | Seisukord | Tulemus | Müügiperiood |
+|---|---|---|---|---|---|
+| treasury_note | 1944-09-29, 200000000 drachmai | 167 / — / — | PMG 25 NET; tears; pinholes | [1100 EUR](https://www.karamitsos.com/product/lot-03428-3/) | — |
+
+## Zagora
+
+| Tüüp | Emissioon | Pick / Hellas / Grabowski | Seisukord | Tulemus | Müügiperiood |
+|---|---|---|---|---|---|
+| local_payment_order | 1945-07-01, 50000 drachmai | — / 298b / — | PMG 63 EPQ | [100 EUR](https://www.karamitsos.com/el/product/lot-6765-3/) | — |
+| local_payment_order_set | 1945, None drachmai | — / — / — | raw gEF | [950 GBP](https://www.spink.com/lot/17013002809) | 2017-04-27 |
+| local_payment_order | 1945, 50000 drachmai | — / — / — | raw gEF | [4000 GBP](https://www.spink.com/lot/17013002810) | 2017-04-27 |
+| local_payment_order_set | 1945, None drachmai | — / — / — | raw gEF | [260 GBP](https://www.spink.com/lot/17009001783) | — |
