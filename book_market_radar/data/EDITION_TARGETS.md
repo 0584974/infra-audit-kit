@@ -2,7 +2,7 @@
 
 Pealkiri ja trükiaasta annavad üksnes kandidaadi, mitte kinnitatud väljaande. Sama aasta kirjed võivad tähistada erinevaid trükke või eksemplare. Puuduvad leiud ei tõenda haruldust. Ei võrrelda kontrollimata eksemplare hinnanguna.
 
-Sihte: 42; teoserühmi: 17; aktiivse pakkumise kandidaadiga: 0; ajaloolise müügi kandidaadiga: 0.
+Sihte: 60; teoserühmi: 33; aktiivse pakkumise kandidaadiga: 0; ajaloolise müügi kandidaadiga: 0.
 
 | Ordu | Väljaanne | Aasta(d) | Trükikoht | Pakkumised | Ajaloolised |
 |---|---|---|---|---:|---:|
@@ -48,6 +48,24 @@ Sihte: 42; teoserühmi: 17; aktiivse pakkumise kandidaadiga: 0; ajaloolise müü
 | Birgitiinid | [Revelationes Sanctae Brigittae](https://birgitta.hf.uio.no/printedbooks/) | 1628 | Rome | 0 | 0 |
 | Birgitiinid | [Officium S. Birgittae viduae regni Sueciae patronae](https://birgitta.hf.uio.no/printedbooks/) | 1623 | Rome | 0 | 0 |
 | Birgitiinid | [Vita abbreviata praedilectae sponsae Christi sanctae Birgittae](https://birgitta.hf.uio.no/printedbooks/) | 1553 | Rome | 0 | 0 |
+| Kartuuslased | [Missale Carthusiense](https://usuarium.elte.hu/book/414/view) | 1496 | — | 0 | 0 |
+| Kartuuslased | [Missale secundum ordinem Carthusiensium](https://usuarium.elte.hu/book/413/view) | 1509 | — | 0 | 0 |
+| Kartuuslased | [Exsequiale Carthusiense](https://usuarium.elte.hu/book/10219/view) | 1516 | — | 0 | 0 |
+| Saksa ordu | [Missale secundum notulam Dominorum Teutonicorum](https://usuarium.elte.hu/book/137/view) | 1499 | Nürnberg | 0 | 0 |
+| Saksa ordu | [Breviarium secundum notulam et ritum dominorum Theutonicorum](https://usuarium.elte.hu/book/474/view) | 1500 | Basel | 0 | 0 |
+| Cluny kongregatsioon | [Missale Cluniacense](https://usuarium.elte.hu/book/272/view) | 1493 | — | 0 | 0 |
+| Cluny kongregatsioon | [Missale ordinis Cluniacensis](https://usuarium.elte.hu/book/5837/view) | 1510 | — | 0 | 0 |
+| Pauliinid | [Missale Paulinum](https://usuarium.elte.hu/book/472/view) | 1514 | — | 0 | 0 |
+| Pauliinid | [Breviarium Paulinum](https://usuarium.elte.hu/book/473/view) | 1540 | — | 0 | 0 |
+| Pauliinid | [Epitoma et Directorium Paulinum](https://usuarium.elte.hu/book/9039/view) | 1514, 1515, 1516, 1517, 1518, 1519, 1520 | — | 0 | 0 |
+| Pauliinid | [Declarationes constitutionum](https://usuarium.elte.hu/book/9085/view) | 1514, 1515, 1516, 1517, 1518, 1519, 1520 | — | 0 | 0 |
+| Benediktiinid | [Missale Romano-Mellicense](https://usuarium.elte.hu/book/379/view) | 1499 | — | 0 | 0 |
+| Benediktiinid | [Breviarium Sancti Martini Montis Pannoniae](https://usuarium.elte.hu/book/4966/view) | 1506 | — | 0 | 0 |
+| Frantsiskaanid | [Missale Franciscanum](https://usuarium.elte.hu/book/5840/view) | 1482 | — | 0 | 0 |
+| Frantsiskaanid | [Viaticum Franciscanum](https://usuarium.elte.hu/book/436/view) | 1669 | — | 0 | 0 |
+| Humiliaadid | [Missale Humiliatorum](https://usuarium.elte.hu/book/8571/view) | 1504 | — | 0 | 0 |
+| Benediktiinid (Cassinese) | [Missale Casinense](https://usuarium.elte.hu/book/751/view) | 1506 | — | 0 | 0 |
+| Hieronymiidid | [Missale Hieronymitanum](https://usuarium.elte.hu/book/5836/view) | 1501 | Zaragoza | 0 | 0 |
 
 ## Välised ajaloolised müügivaatlused
 

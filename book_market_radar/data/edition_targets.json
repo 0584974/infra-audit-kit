@@ -1,16 +1,22 @@
 {
-  "reference_targets": 42,
-  "work_groups": 17,
+  "reference_targets": 60,
+  "work_groups": 33,
   "orders": {
-    "Benediktiinid": 4,
+    "Benediktiinid": 6,
     "Dominiiklased": 12,
-    "Frantsiskaanid": 4,
+    "Frantsiskaanid": 6,
     "Birgitiinid": 8,
     "Tsistertslased": 2,
     "Premonstratensid": 3,
-    "Kartuuslased": 1,
+    "Kartuuslased": 4,
     "Augustiinlased (eremiidid)": 2,
-    "Karmeliidid": 6
+    "Karmeliidid": 6,
+    "Saksa ordu": 2,
+    "Cluny kongregatsioon": 2,
+    "Pauliinid": 4,
+    "Humiliaadid": 1,
+    "Benediktiinid (Cassinese)": 1,
+    "Hieronymiidid": 1
   },
   "targets_with_offer_candidate": 0,
   "targets_with_sale_candidate": 0,
@@ -1105,6 +1111,486 @@
       ],
       "catalogue_refs": [],
       "notes": "Edited by Olaus Magnus.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ocart-missal-1496",
+      "order": "Kartuuslased",
+      "work": "carthusian-missal",
+      "title": "Missale Carthusiense",
+      "years": [
+        1496
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/414/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "414"
+        }
+      ],
+      "notes": "Imprint not yet checked.",
+      "verification": "approximate_reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ocart-missal-1509",
+      "order": "Kartuuslased",
+      "work": "carthusian-missal",
+      "title": "Missale secundum ordinem Carthusiensium",
+      "years": [
+        1509
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/413/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "413"
+        }
+      ],
+      "notes": "Imprint not yet checked.",
+      "verification": "approximate_reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ocart-exsequial-ca1516",
+      "order": "Kartuuslased",
+      "work": "carthusian-exsequial",
+      "title": "Exsequiale Carthusiense",
+      "years": [
+        1516
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/10219/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "10219"
+        }
+      ],
+      "notes": "Approximate date, ritual for sick and dead; print status and imprint require review.",
+      "verification": "approximate_reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ot-missal-1499",
+      "order": "Saksa ordu",
+      "work": "teutonic-missal",
+      "title": "Missale secundum notulam Dominorum Teutonicorum",
+      "years": [
+        1499
+      ],
+      "place": "Nürnberg",
+      "printer": "Georg Stuchs",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/137/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "137"
+        }
+      ],
+      "notes": "BSB 2 Inc.s.a. 880 m; Weale–Bohatta 1936. No Livonian ownership proven.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ot-breviary-1500",
+      "order": "Saksa ordu",
+      "work": "teutonic-breviary",
+      "title": "Breviarium secundum notulam et ritum dominorum Theutonicorum",
+      "years": [
+        1500
+      ],
+      "place": "Basel",
+      "printer": "Jakob Wolff of Pforzheim",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/474/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "474"
+        }
+      ],
+      "notes": "UB Basel AN VIII 24; Bohatta 1911 no. 508. No Livonian ownership proven.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "cluny-missal-1493",
+      "order": "Cluny kongregatsioon",
+      "work": "cluniac-missal",
+      "title": "Missale Cluniacense",
+      "years": [
+        1493
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/272/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "272"
+        }
+      ],
+      "notes": "Imprint not yet checked.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "cluny-missal-1510",
+      "order": "Cluny kongregatsioon",
+      "work": "cluniac-missal",
+      "title": "Missale ordinis Cluniacensis",
+      "years": [
+        1510
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/5837/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "5837"
+        }
+      ],
+      "notes": "Imprint not yet checked.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "osppe-missal-1514",
+      "order": "Pauliinid",
+      "work": "pauline-missal",
+      "title": "Missale Paulinum",
+      "years": [
+        1514
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/472/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "472"
+        }
+      ],
+      "notes": "Imprint not yet checked.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "osppe-breviary-1540",
+      "order": "Pauliinid",
+      "work": "pauline-breviary",
+      "title": "Breviarium Paulinum",
+      "years": [
+        1540
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/473/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "473"
+        }
+      ],
+      "notes": "Imprint not yet checked.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "osppe-directorium-ca1514-20",
+      "order": "Pauliinid",
+      "work": "pauline-directorium",
+      "title": "Epitoma et Directorium Paulinum",
+      "years": [
+        1514,
+        1515,
+        1516,
+        1517,
+        1518,
+        1519,
+        1520
+      ],
+      "place": null,
+      "printer": "Antonio Blado",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/9039/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "9039"
+        }
+      ],
+      "notes": "Historical date range; catalogue refers to modern critical edition; original printing date and independent publication to verify.",
+      "verification": "approximate_reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "osppe-constitutions-ca1514-20",
+      "order": "Pauliinid",
+      "work": "pauline-constitutions",
+      "title": "Declarationes constitutionum",
+      "years": [
+        1514,
+        1515,
+        1516,
+        1517,
+        1518,
+        1519,
+        1520
+      ],
+      "place": null,
+      "printer": "Antonio Blado",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/9085/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "9085"
+        }
+      ],
+      "notes": "Historical date range; catalogue refers to modern critical edition; original printing date to verify.",
+      "verification": "approximate_reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "osb-melk-missal-ca1499",
+      "order": "Benediktiinid",
+      "work": "melk-missal",
+      "title": "Missale Romano-Mellicense",
+      "years": [
+        1499
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/379/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "379"
+        }
+      ],
+      "notes": "Approximate date.",
+      "verification": "approximate_reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "osb-pannonhalma-breviary-1506",
+      "order": "Benediktiinid",
+      "work": "pannonhalma-breviary",
+      "title": "Breviarium Sancti Martini Montis Pannoniae",
+      "years": [
+        1506
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/4966/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "4966"
+        }
+      ],
+      "notes": "Monastic use distinct from place of printing.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ofm-missal-1482",
+      "order": "Frantsiskaanid",
+      "work": "franciscan-missal",
+      "title": "Missale Franciscanum",
+      "years": [
+        1482
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/5840/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "5840"
+        }
+      ],
+      "notes": "Imprint not yet checked.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ofm-viaticum-1669",
+      "order": "Frantsiskaanid",
+      "work": "franciscan-viaticum",
+      "title": "Viaticum Franciscanum",
+      "years": [
+        1669
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/436/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "436"
+        }
+      ],
+      "notes": "Ritual; imprint not yet checked.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "ohum-missal-1504",
+      "order": "Humiliaadid",
+      "work": "humiliati-missal",
+      "title": "Missale Humiliatorum",
+      "years": [
+        1504
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/8571/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "8571"
+        }
+      ],
+      "notes": "Imprint not yet checked.",
+      "verification": "reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "cassinese-missal-1506",
+      "order": "Benediktiinid (Cassinese)",
+      "work": "cassinese-missal",
+      "title": "Missale Casinense",
+      "years": [
+        1506
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/751/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "751"
+        }
+      ],
+      "notes": "Use of Santa Giustina; imprint not yet checked.",
+      "verification": "approximate_reference_metadata_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": []
+    },
+    {
+      "id": "osh-missal-1501",
+      "order": "Hieronymiidid",
+      "work": "hieronymite-missal",
+      "title": "Missale Hieronymitanum",
+      "years": [
+        1501
+      ],
+      "place": "Zaragoza",
+      "printer": "Georgius Coci",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/5836/view",
+        "https://usuarium.elte.hu/indexlabel/174/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Usuarium",
+          "id": "5836"
+        }
+      ],
+      "notes": "Imprint reported in Usuarium colophon index; full imprint to verify.",
       "verification": "reference_metadata_only",
       "offer_candidates": [],
       "history_candidates": [],

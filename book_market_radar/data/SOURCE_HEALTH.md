@@ -28,14 +28,14 @@ Allikaid: 100.
 | [zvab](https://www.zvab.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [abebooks](https://www.abebooks.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [vialibri](https://www.vialibri.net/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-13T13:45:23.914614+00:00 | 126 | request_error: 4, host_error_cooldown: 2 |
+| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-13T13:47:58.211657+00:00 | 126 | request_error: 3, host_error_cooldown: 2 |
 | [ilab](https://ilab.org/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [antiquariat](https://www.antiquariat.de/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [buchfreund](https://www.buchfreund.de/) | search_radar_only | search_coverage_unmeasured | — | 1 | — |
 | [antiquechapters](https://antiquechapters.com/) | known_items | not_checked_this_run | — | 1 | — |
 | [rarebookhub](https://www.rarebookhub.com/) | separate_history_workflow | separate_workflow | — | 0 | — |
 | [Alessandro Borgato](http://www.alessandroborgato.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [Antiquariaat Forum](https://www.forumrarebooks.com/) | pilot_direct_category_and_items | partial_success | 2026-12-13T13:44:43.168049+00:00 | 19 | parse_unverified: 2 |
+| [Antiquariaat Forum](https://www.forumrarebooks.com/) | pilot_direct_category_and_items | partial_success | 2026-12-13T13:47:13.594151+00:00 | 19 | parse_unverified: 2 |
 | [Wim de Goeij](http://www.degoeijbooks.be) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Aix-la-Chapelle](http://www.aix-rarebooks.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Franz Siegle](http://www.antiquariat-siegle.de) | search_radar_only | search_coverage_unmeasured | — | 0 | — |

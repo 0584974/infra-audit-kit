@@ -201,6 +201,7 @@ Kirjeid: 149; sihtteose kandidaate: 18. Näitlik aastaeelarve: 6000 EUR.
 | [‎Missel des Catacombes. (Approuvé par: MEIGNAN, Archevèque de Tours). Toute la Gravure de l'oeuvre est due à M. Méaulle.  ‎](https://www.livre-rare-book.com/book/5472273/127366aaf) | 1894 | listed_subject_to_prior_sale |
 | [‎Missel de la France Chrétienne.‎](https://www.livre-rare-book.com/book/5472320/14175) | 1895 | listed_subject_to_prior_sale |
 | [‎UNE VISITE A LA BÉNÉDICTINE DE FÉCAMP (1895)‎](https://www.livre-rare-book.com/book/5472284/26888) | 1895 | listed_subject_to_prior_sale |
+| [‎MISSEL DES CATACOMBES‎](https://www.livre-rare-book.com/book/5472549/50189) | 1896 | listed_subject_to_prior_sale |
 | [‎Missel romain, à l'usage des fidèles du Diocèse de Rouen.‎](https://www.livre-rare-book.com/book/5472297/582687) | 1896 | listed_subject_to_prior_sale |
 | [‎MISSEL DE SAINT JOSEPH‎](https://www.livre-rare-book.com/book/5472566/66046) | 1897 | listed_subject_to_prior_sale |
 | [‎COFFRET AVEC MISSEL XIXE.MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472549/51833) | 1898 | listed_subject_to_prior_sale |
@@ -209,6 +210,8 @@ Kirjeid: 149; sihtteose kandidaate: 18. Näitlik aastaeelarve: 6000 EUR.
 | [‎MISSEL DES SAINTES FEMMES DE FRANCE.‎](https://www.livre-rare-book.com/book/5472601/GITj407) | 1900 | listed_subject_to_prior_sale |
 | [‎MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472601/GITj410) | 1900 | listed_subject_to_prior_sale |
 | [‎MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472601/GITj409) | 1900 | listed_subject_to_prior_sale |
+| [‎Missel avec Illustrations d' Elisabeth Sonrel.‎](https://www.livre-rare-book.com/book/5472275/22848) | 1900 | listed_subject_to_prior_sale |
+| [‎Missel avec Illustrations de Elisabeth Sonrel.‎](https://www.livre-rare-book.com/book/5472275/15494) | 1900 | listed_subject_to_prior_sale |
 | [‎MISSEL DE NOTRE-DAME DE LOURDES‎](https://www.livre-rare-book.com/book/5472566/73275) | 1902 | listed_subject_to_prior_sale |
 | [‎Caeremoniale Romano-Seraphicum ordinis Fratrum Minorum‎](https://www.livre-rare-book.com/book/30345129/R101514) | 1908 | listed_subject_to_prior_sale |
 | [‎Célébrités contemporaines et la Bénédictine.‎](https://www.livre-rare-book.com/book/5472962/10763) | 1910 | listed_subject_to_prior_sale |
@@ -233,6 +236,7 @@ Kirjeid: 149; sihtteose kandidaate: 18. Näitlik aastaeelarve: 6000 EUR.
 | [‎La Bénédictine face à ses contrefacteurs.‎](https://www.livre-rare-book.com/book/5472417/9339) | 1959 | listed_subject_to_prior_sale |
 | [‎Cause de Béatification et Canonisation de la Servante de Dieu Elisabeth de la Trinité Carmélite Déchaussée du Monastère de Dijon. Articles pour le Procès Apostolique sur les vertus et les miracles en particulier.‎](https://www.livre-rare-book.com/book/5473185/91534-C1703) | 1962 | listed_subject_to_prior_sale |
 | [‎De cura infirmorum et mortuorum secundum Ritum Cisterciensem‎](https://www.livre-rare-book.com/book/30345129/R117500) | 1965 | listed_subject_to_prior_sale |
+| [‎Extrait du missel communautaire. Manuel des paroisses ‎](https://www.livre-rare-book.com/book/5472345/99941848) | 1966 | listed_subject_to_prior_sale |
 | [‎Histoire de la Stricte Observance de l'Ordre Cistercien depuis ses débuts jusqu'au généralat du cardinal de Richelieu (1606-1635)‎](https://www.livre-rare-book.com/book/30345129/R118163) | 1966 | listed_subject_to_prior_sale |
 | [‎Missel biblique des Dimanches et des fêtes. Nouvelle édition conforme à la Constitution du 2e Concile du Vatican et aux ordonnances et traductions de l'épiscopat‎](https://www.livre-rare-book.com/book/5473185/99626-) | 1967 | listed_subject_to_prior_sale |
 | [‎Bulletin de la Bibliothèque nationale de France - N° 1 de 1981 Une affiche de Steinlen entre à la Bibliothèque Nationale - La restauration à la BN - La réforme bénédictine au XVIIème siècle en Franche-Comté - Flaubert et le monde des images - Bernard Villemot, peintre-affichiste - Henri Matisse, gravures et monotypes ( donation de Madame Jean Matisse ) - Nicolas Evreïnoff ( Moscou, 1879 - Paris, 1953 )‎](https://www.livre-rare-book.com/book/5472524/18174) | 1981 | listed_subject_to_prior_sale |
@@ -265,7 +269,6 @@ Kirjeid: 149; sihtteose kandidaate: 18. Näitlik aastaeelarve: 6000 EUR.
 | [‎Carte des vins. Bénédictine.‎](https://www.livre-rare-book.com/book/11993095/64774) | — | listed_subject_to_prior_sale |
 | [‎Causeries du Dimanche. Les contemporains. Echos de Notre-Dame de France.‎](https://www.livre-rare-book.com/book/5473185/92375-C1965) | — | listed_subject_to_prior_sale |
 | [‎Der Stuttgarter Bilderpsalter. Bibl. Fol. 23. - Württembergische Landesbibliothek Stuttgart. Facsimile Lichtdruck. Gestaltung Karl Keidel. 2 Bde.‎](https://www.livre-rare-book.com/book/5472273/138386aaf) | — | listed_subject_to_prior_sale |
-| [‎Extrait du missel communautaire. Manuel des paroisses ‎](https://www.livre-rare-book.com/book/5472345/99941848) | — | listed_subject_to_prior_sale |
 | [‎Formulaire des prières communes à l'usage des Carmélites déchaussées, extrait des constitutions du cérémonial et du bréviaire romain‎](https://www.livre-rare-book.com/book/30345129/R79946) | — | listed_subject_to_prior_sale |
 | [‎Frowini abbatis Montis Angelorum Explanatio Dominicae Orationis, additus Tractatus de Veritate (in: Corpus Christianorum, Continuatio Mediaevalis, 134)‎](https://www.livre-rare-book.com/book/30345129/R118824) | — | listed_subject_to_prior_sale |
 | [‎L'ABBAYE BÉNÉDICTINE DE FÉCAMP. Ouvrage scientifique du XIIIe centenaire, 658-1958. Tomes I-III et T (volume d'index et de tables) ‎](https://www.livre-rare-book.com/book/30607419/057552) | — | listed_subject_to_prior_sale |
@@ -275,7 +278,6 @@ Kirjeid: 149; sihtteose kandidaate: 18. Näitlik aastaeelarve: 6000 EUR.
 | [‎MISSEL BIBLIQUE de TOUS les JOURS‎](https://www.livre-rare-book.com/book/5472668/LFA-126745061) | — | listed_subject_to_prior_sale |
 | [‎MISSEL BIBLIQUE de TOUS les JOURS‎](https://www.livre-rare-book.com/book/5472668/LFA-126748442) | — | listed_subject_to_prior_sale |
 | [‎MISSEL DE LA SAINTE COMMUNION contenant l'Office des Dimanches, les Epîtres, les Evangiles, les principales fêtes de l'année. Latin-français.‎](https://www.livre-rare-book.com/book/5472601/GITj421) | — | listed_subject_to_prior_sale |
-| [‎MISSEL DES CATACOMBES‎](https://www.livre-rare-book.com/book/5472549/50189) | — | listed_subject_to_prior_sale |
 | [‎MISSEL DES PELERINAGES.‎](https://www.livre-rare-book.com/book/18940042/REL315M) | — | listed_subject_to_prior_sale |
 | [‎MISSEL ROMAIN dit de Jeanne d'Arc.‎](https://www.livre-rare-book.com/book/5472601/GITj420) | — | listed_subject_to_prior_sale |
 | [‎MISSEL ROMAIN à l'usage des Fidèles approuvé par Monseigneur l'Archevêque de Tours.‎](https://www.livre-rare-book.com/book/5472601/GITj419) | — | listed_subject_to_prior_sale |
@@ -283,8 +285,6 @@ Kirjeid: 149; sihtteose kandidaate: 18. Näitlik aastaeelarve: 6000 EUR.
 | [‎MISSEL ROMAIN à l'usage des Fidèles du Diocèse de Rouen.‎](https://www.livre-rare-book.com/book/5472601/GITj434) | — | listed_subject_to_prior_sale |
 | [‎MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472601/GITj426) | — | listed_subject_to_prior_sale |
 | [‎Missale Aurelianense.‎](https://www.livre-rare-book.com/book/29917375/WOC-2644) | — | listed_subject_to_prior_sale |
-| [‎Missel avec Illustrations d' Elisabeth Sonrel.‎](https://www.livre-rare-book.com/book/5472275/22848) | — | listed_subject_to_prior_sale |
-| [‎Missel avec Illustrations de Elisabeth Sonrel.‎](https://www.livre-rare-book.com/book/5472275/15494) | — | listed_subject_to_prior_sale |
 | [‎Missel de Saint Antoine de Padoue contenant les dimanches et les fêtes‎](https://www.livre-rare-book.com/book/19759748/CZC-10803) | — | listed_subject_to_prior_sale |
 | [‎Missel de la prière‎](https://www.livre-rare-book.com/book/19759748/CZC-11874) | — | listed_subject_to_prior_sale |
 | [‎Missel.‎](https://www.livre-rare-book.com/book/19891387/DEZ-875) | — | listed_subject_to_prior_sale |
