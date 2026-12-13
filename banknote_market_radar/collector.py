@@ -27,7 +27,7 @@ def discover(html,url):
             t=parent.get_text(" ",strip=True)
             pairs=set(re.findall(r"\bLot\s+(\d+)\s+Auction Number:\s*(\d+)\b",t,re.I))
             # Auction archive pages carry the sale number in the verified URL.
-            archive=re.fullmatch(r"/auction/postal-live-internet-auction-(\d+)(?:/page/\d+)?/?",urlparse(url).path)
+            archive=re.fullmatch(r"/auction/postal-live-internet-auction-(\d+)(?:-part-[a-z])?(?:/page/\d+)?/?",urlparse(url).path)
             if not pairs and archive:
                 lots=set(re.findall(r"\bLot\s+(\d+)\b",t,re.I))
                 if len(lots)==1:pairs={(next(iter(lots)),archive.group(1))}
