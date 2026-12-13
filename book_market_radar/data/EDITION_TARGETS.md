@@ -49,6 +49,26 @@ Sihte: 42; teoserühmi: 17; aktiivse pakkumise kandidaadiga: 0; ajaloolise müü
 | Birgitiinid | [Officium S. Birgittae viduae regni Sueciae patronae](https://birgitta.hf.uio.no/printedbooks/) | 1623 | Rome | 0 | 0 |
 | Birgitiinid | [Vita abbreviata praedilectae sponsae Christi sanctae Birgittae](https://birgitta.hf.uio.no/printedbooks/) | 1553 | Rome | 0 | 0 |
 
+## Välised ajaloolised müügivaatlused
+
+Separate manually checked external observations; original currencies, fee bases and lot scope retained. No pooling into Catawiki totals or price estimates.
+
+Kirjeid: 11; müügitulemusi: 10; müügivaatlusega sihte: 4.
+
+| Teos | Oksjon / lot | Kuupäev | Hind | Hinnaliik | Staatus ja ulatus |
+|---|---|---|---|---|---|
+| Statuta ordinis cartusiensis a domno Guigone priore Cartusie edita | [Conan Belleville 184775/27](https://www.conanauction.fr/lot/184775/35184528-chartreux-statuta-ordinis-cartusiensis-a-domino-guigone) | 2026-10-13 | 2800 EUR | hammer_excludes_fees | sold; six_parts_one_volume; imprint_and_year_reported |
+| Statuta ordinis cartusiensis a domno Guigone priore Cartusie edita | [DognyAuction V140/790](https://encheres-lausanne.ch/lots/view/detail/statuta-ordinis-cartusiensis) | 2017-12-05 | 492 CHF | reported_result_fee_basis_unknown | sold; completeness_unverified; possible_edition |
+| Statuta ordinis cartusiensis a domno Guigone priore Cartusie edita | [Rare Book Hub archive (underlying house unverified) 29866/133](https://www.rarebookhub.com/auction_reports/29866/view_all_auction_lots?page=2) | 1991-06-01 | 2640 USD | archive_reported_fee_basis_unknown | sold; completeness_unverified; imprint_and_year_reported |
+| Revelationes | [Ketterer Kunst 353/8](https://www.kettererkunst.com/details-e.php?anummer=379&detail=1&obnr=411003282) | — | 18000 EUR | reported_result_fee_basis_unknown | sold; completeness_unverified; title_and_year_only |
+| Revelationes | [Ketterer Kunst 391/446](https://www.kettererkunst.com/details-e.php?anummer=379&detail=1&obnr=411003282) | — | 10200 EUR | reported_result_fee_basis_unknown | sold; completeness_unverified; title_and_year_only |
+| Revelationes | [Ketterer Kunst 366/129](https://www.kettererkunst.com/details-e.php?anummer=379&detail=1&obnr=411003282) | — | 8640 EUR | reported_result_fee_basis_unknown | sold; completeness_unverified; title_and_year_only |
+| Revelationes | [Ketterer Kunst 491/17](https://www.kettererkunst.com/details-e.php?anummer=379&detail=1&obnr=411003282) | — | 8375 EUR | reported_result_fee_basis_unknown | sold; completeness_unverified; title_and_year_only |
+| Revelationes | [Ketterer Kunst 516/15](https://www.kettererkunst.com/details-e.php?anummer=379&detail=1&obnr=411003282) | — | 6250 EUR | reported_result_fee_basis_unknown | sold; completeness_unverified; title_and_year_only |
+| Revelationes | [Ketterer Kunst 379/9](https://www.kettererkunst.com/details-e.php?anummer=379&detail=1&obnr=411003282) | 2011-05-23 | 2400 EUR | includes_buyer_premium | sold; two_works_bound_together; imprint_and_year_reported |
+| Revelationes Sanctae Brigittae | [PBA Galleries 653/191](https://pbagalleries.com/lot-details/index/catalog/463/lot/151495?url=/auctions/catalog/id/463?cat%3D24%252C40) | 2018-09-20 | 375 USD | includes_buyer_premium | sold; one_volume_reported; imprint_and_year_reported |
+| Revelationes Sanctae Brigittae | [Esoterica Rare Occult Books dealer_listing/1606-bridget](https://www.esotericaoccultbooks.com/shop/p/1606-st-bridget-of-swedens-revelations-and-demonology-the-editio-princeps-of-durantos-annotated-text-with-woodcut-portrait) | — | 2600 USD | asking | not_available_sale_unconfirmed; one_volume_reported; imprint_and_year_reported |
+
 ## Allika omistamine
 
 Data retrieved from USUARIUM: A Digital Library and Database for the Study of Latin Liturgical History in the Middle Ages and Early Modern Period (http://usuarium.elte.hu) built by Miklós István Földváry et al. at Eötvös Loránd University (Budapest, Hungary), Research Group of Liturgical History—from 2015 onwards.
