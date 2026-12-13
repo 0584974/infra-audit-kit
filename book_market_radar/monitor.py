@@ -138,7 +138,10 @@ def lrb_metadata(soup,url):
                 result["year_candidate_basis"]="opening_imprint_text_unverified"
     return result
 def change(old,new):
-    return any(old.get(k)!=new.get(k) for k in ("price","currency","price_type","status"))
+    def canonical_price(r):
+        try:return Decimal(str(r.get("price"))) if r.get("price") is not None else None
+        except Exception:return r.get("price")
+    return canonical_price(old)!=canonical_price(new) or any(old.get(k)!=new.get(k) for k in ("currency","price_type","status"))
 def request(session,url,robots,blocked):
     u=urlparse(url);host=u.netloc;origin=f"{u.scheme}://{host}"
     if u.scheme!="https" or host in blocked:return None,"host_unavailable"
@@ -168,7 +171,8 @@ def main():
         assert parse_lrb("<h1>Author</h1><p>€350.00</p><p>Add to cart</p>","")["price"]=="350.00"
         assert parse_lrb("<h1>Author</h1><p>€350.00 €450.00 Add to cart</p>","") is None
         assert change({"price":"100","currency":"EUR"},{"price":"100","currency":"USD"})
-        assert not change({"price":"100"},{"price":"100","last_checked":"new"})
+        assert not change({"price":"100"},{"price":"100.00","last_checked":"new"})
+        assert change({"price":"100","price_type":"asking"},{"price":"100","price_type":"current_bid"})
         assert len(category_links('<h4><a href="/book/1/2">La Trappe</a></h4>',"https://www.livre-rare-book.com/t"))==1
         assert parse_lrb("<h1>Book</h1><p>CHF1,500.00 (€1618.82)</p><p>Add to cart</p>","")["currency"]=="CHF"
         assert len(category_links('<h4><a href="/book/1/2">Caeremoniale Fratrum Minorum</a></h4>',"https://www.livre-rare-book.com/t","liturgia"))==1
@@ -194,7 +198,7 @@ def main():
         new["first_seen"]=old["first_seen"] if old else stamp
         new["last_observed"]=stamp
         if old is None or change(old,new):
-            events.append({"url":key,"at":stamp,"event":"first_seen" if old is None else "observed_change","before":{k:old.get(k) for k in ("price","currency","status")} if old else None,"after":{k:new.get(k) for k in ("price","currency","status")}})
+            events.append({"url":key,"at":stamp,"event":"first_seen" if old is None else "observed_change","before":{k:old.get(k) for k in ("price","currency","price_type","status")} if old else None,"after":{k:new.get(k) for k in ("price","currency","price_type","status")}})
         state[key]=new
     for row in seeds:
         previous=state.get(row["url"])
