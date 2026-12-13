@@ -84,7 +84,7 @@
     "id": "franciscan-constitutions",
     "label": "Frantsiskaanide konstitutsioonid",
     "priority": 1,
-    "pattern": "constitutiones.*(?:fratrum minorum|franciscan)"
+    "pattern": "constitution(?:es|um).*?(?:fratrum minorum|franciscan|ordinis minorum|ordinis.*minorum)|constitutiones alexandrinae.*minorum|(?:constitutiones urbanae)"
   },
   {
     "id": "cistercian-constitutions",
@@ -110,5 +110,48 @@
     "priority": 2,
     "pattern": "(?:caeremoniale|caerimoniale|ceremoniale).*fratrum minorum|caeremoniale romano seraphicum",
     "category": "supporting_collection"
+  },
+  {
+    "id": "birgitta-revelationes",
+    "label": "Birgitta – Revelationes",
+    "priority": 1,
+    "pattern": "revelationes|reuelaciones|revelaciones|revelations",
+    "author_pattern": "birgitt|brigit|bridget"
+  },
+  {
+    "id": "dominican-missal",
+    "label": "Dominiiklaste missaal",
+    "priority": 1,
+    "pattern": "missal.*(?:dominici|dominican|praedicator|predicator)|missel.*dominic"
+  },
+  {
+    "id": "dominican-breviary",
+    "label": "Dominiiklaste breviaar",
+    "priority": 1,
+    "pattern": "breviari.*(?:dominici|dominican|praedicator|predicator)|breviaire.*dominic"
+  },
+  {
+    "id": "dominican-processional",
+    "label": "Dominiiklaste protsessionaal",
+    "priority": 1,
+    "pattern": "procession.*(?:dominici|dominican|praedicator|predicator)"
+  },
+  {
+    "id": "cistercian-missal",
+    "label": "Tsistertslaste missaal",
+    "priority": 1,
+    "pattern": "missal.*cisterci|missel.*cisterci"
+  },
+  {
+    "id": "premonstratensian-missal",
+    "label": "Premonstratenside missaal",
+    "priority": 1,
+    "pattern": "missal.*(?:praemonstrat|premonstrat)|missel.*premontre"
+  },
+  {
+    "id": "premonstratensian-breviary",
+    "label": "Premonstratenside breviaar",
+    "priority": 1,
+    "pattern": "breviari.*(?:praemonstrat|premonstrat|candidi ordinis)|breviaire.*premontre"
   }
 ]
