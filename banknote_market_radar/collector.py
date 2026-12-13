@@ -47,17 +47,25 @@ def parse(html,url):
     if len(lots)!=1:return None
     t=soup.get_text(" ",strip=True)
     # Strictly require type number and denomination, not category label alone.
-    picks=set(re.findall(r"\bPick\s+(S15[34][a-z]?)\b",t,re.I))
-    ds=set(re.findall(r"\b(25|100)\s+Drachm(?:as|ai)\b",t,re.I))
+    picks=set(x.upper() for x in re.findall(r"\bPick\s*#?\s*(S15[34][a-z]?|98a|100[bc])\b",t,re.I))
+    # Prefer the denomination at the start of the description. Any later
+    # competing denomination makes the lot ambiguous and is rejected.
+    ds=set(re.findall(r"\b(25|100|1000)\s*(?:Drachm(?:as|ai)|drx)\b",t,re.I))
     if len(picks)!=1 or len(ds)!=1:return None
-    pick=next(iter(picks)).upper();den=int(next(iter(ds)))
-    if (pick.startswith("S153") and den!=25) or (pick.startswith("S154") and den!=100):return None
+    pick=next(iter(picks));den=int(next(iter(ds)))
+    if pick.startswith(("S153","S154")):
+        if (pick.startswith("S153") and den!=25) or (pick.startswith("S154") and den!=100):return None
+        issuer="Bank of Crete candidate"
+    else:
+        expected={"98A":100,"100B":1000,"100C":1000}
+        if expected.get(pick)!=den or not re.search(r"1928\s+Third Provisional issue",t,re.I):return None
+        issuer="Bank of Greece provisional issue candidate"
     # Match the entire US-style EUR monetary token, reject malformed or ambiguous values.
     prices=set(re.findall(r"Price realized\s*:\s*€\s*((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{2})?)(?![\d.,])",t,re.I))
     if len(prices)!=1:return {"lot_id":next(iter(lots)),"pick":pick,"denomination":den,"status":"price_unverified"}
     price=Decimal(next(iter(prices)).replace(",",""))
     if not price.is_finite() or price<=0:return {"lot_id":next(iter(lots)),"pick":pick,"denomination":den,"status":"zero_or_uncertain_no_sale_inferred"}
-    return {"lot_id":next(iter(lots)),"pick":pick,"denomination":den,"currency":"drachmai","price":str(price),"price_currency":"EUR","price_basis":"reported_realized_fee_basis_unverified","status":"positive_realized_price_candidate","object_type":"unverified_review_required"}
+    return {"lot_id":next(iter(lots)),"pick":pick,"denomination":den,"currency":"drachmai","price":str(price),"price_currency":"EUR","price_basis":"reported_realized_fee_basis_unverified","status":"positive_realized_price_candidate","object_type":"unverified_review_required","issuer_candidate":issuer}
 def request(session,url,policy):
     if not samehost(url) or not policy.can_fetch(UA,url):return None,"robots_disallowed"
     delay=max(3,policy.crawl_delay(UA) or policy.crawl_delay("*") or 0)
@@ -73,6 +81,10 @@ def main():
         assert parse(html,BASE)["price"]=="1300.00"
         assert parse(html.replace("€1,300.00","€0.00"),BASE)["status"]=="zero_or_uncertain_no_sale_inferred"
         assert parse(html.replace("S153b","97a"),BASE) is None
+        provisional='<h1>Lot 01235</h1><p>1000 drx of 1928 Third Provisional issue (Pick 100b)</p><p>Price realized: €60.00</p>'
+        assert parse(provisional,BASE)["denomination"]==1000
+        assert parse(provisional.replace("1000 drx","100 drx"),BASE) is None
+        assert parse(provisional.replace("1928 Third Provisional issue","unknown issue"),BASE) is None
         assert parse(html.replace("€1,300.00","€1,30"),BASE)["status"]=="price_unverified"
         assert len(discover('<a href="/product/lot-123-4/">A</a><a href="https://other.invalid/product/lot-4/">B</a>',BASE))==1
         card='<li><a href="/product/lot-123-4/">Lot 00123 Auction Number: 750</a><p>Price realized: €1,300.00</p></li>'
