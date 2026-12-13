@@ -8,7 +8,7 @@ ROOT=Path(__file__).parent
 HIST=ROOT.parent/"book_auction_history"
 def load(p):return json.loads(p.read_text(encoding="utf-8"))
 def norm(s):
-    return " ".join(re.sub(r"[^a-z0-9]+"," ",unicodedata.normalize("NFKD",str(s or "")).encode("ascii","ignore").decode().lower()).split())
+    return " ".join(re.sub(r"[^a-z0-9]+"," ",unicodedata.normalize("NFKD",str(s or "").replace("’"," ").replace("‘"," ")).encode("ascii","ignore").decode().lower()).split())
 def money(v):
     try:
         d=Decimal(str(v))
@@ -62,6 +62,7 @@ def main():
         r={"url":"https://example.com/1","title":"Les Règlemens de l’abbaye de La Trappe","year":1698,"status":"listed_subject_to_prior_sale","price":"300","currency":"EUR","price_type":"asking"}
         h={"lot":"1","day":"2025-01-01","title":r["title"],"year":"1698","status":"sold","archive_price_eur":"200"}
         o=analyze([r],[h],[],[rule])
+        assert norm("Description de l’abbaye")=="description de l abbaye"
         assert o["matched"]==1 and o["items"][0]["budget_share_pct_excluding_costs"]=="5.0"
         assert o["items"][0]["matches"][0]["sales"][0]["same_print_year"]
         assert not copy_candidates([dict(r,seller="A",seller_ref="1"),dict(r,seller="A",seller_ref="2")])
