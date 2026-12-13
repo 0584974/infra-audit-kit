@@ -8,6 +8,7 @@ on:
       - "book_market_radar/monitor.py"
       - "book_market_radar/offer_analysis.py"
       - "book_market_radar/offer_rules.json"
+      - "book_market_radar/offer_metadata.json"
       - "book_auction_history/collection_targets.json"
       - "book_auction_history/trappist_targets.json"
       - "book_auction_history/direct_sales.csv"
