@@ -126,5 +126,39 @@
     "observed_date": "2026-12-13",
     "object_type": "printed_book",
     "notes": "Seller describes 588 pages, contemporary binding, Latin; Franciscan ceremonial; 19th-century supporting collection, not an early print."
+  },
+  {
+    "source": "dealer-antiquariaat-forum",
+    "seller": "Antiquariaat Forum",
+    "price_type": "asking",
+    "currency": "EUR",
+    "object_type": "printed_book",
+    "observed_date": "2026-12-13",
+    "url": "https://www.forumrarebooks.com/item/rosemondt_godschalc__confessionale_sive_libellus_modum_confitendi_pulcherrime_co_m_plecte_n_s_.html?c=0953FE2C125A",
+    "title": "Confessionale sive libellus modum confitendi",
+    "author": "Godschalc Rosemondt",
+    "year": 1519,
+    "place": "Antwerp",
+    "price": "7500.00",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "web_listing_viewed_2026-12-13",
+    "notes": "Third edition, confession manual; asking price, not sold result."
+  },
+  {
+    "source": "dealer-antiquariaat-forum",
+    "seller": "Antiquariaat Forum",
+    "price_type": "asking",
+    "currency": "EUR",
+    "object_type": "printed_book",
+    "observed_date": "2026-12-13",
+    "url": "https://www.forumrarebooks.com/item/herp_hendrik__den_spieghel_der_volmaecktheydt_seer_profijtelijck_allen_menschen_.html?c=0953FE2C125A",
+    "title": "Den spieghel der volmaecktheydt",
+    "author": "Hendrik Herp",
+    "year": 1607,
+    "place": "Antwerp",
+    "price": "1450.00",
+    "status": "indexed_unverified",
+    "evidence": "cached_listing_viewed_2026-12-13_crawled_last_month",
+    "notes": "Franciscan mystical theology; availability unverified."
   }
 ]
