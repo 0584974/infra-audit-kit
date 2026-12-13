@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-13T14:58:26.561771+00:00",
+  "generated_at": "2026-12-13T14:59:35.892325+00:00",
   "metrics": [
     {
       "label": "Orduraamatute müügitulemused",
-      "value": 15,
+      "value": 16,
       "target": 100
     },
     {
       "label": "Raamatute väljaandesihtmärgid",
-      "value": 101,
+      "value": 102,
       "target": 100
     },
     {
@@ -42,8 +42,8 @@
     "evidence_audit_errors": 0
   },
   "banknotes": {
-    "history_report_rows": 122,
-    "history_report_in_sync": false,
+    "history_report_rows": 134,
+    "history_report_in_sync": true,
     "types": 62,
     "collector_candidates": 141,
     "catalogue_price_candidates": 115,
@@ -55,13 +55,13 @@
       "possible_cross_archive_duplicate": 2
     },
     "collector_last_check": "2026-12-13T14:52:28.893120+00:00",
-    "quality_audit_rows": 122,
+    "quality_audit_rows": 134,
     "quality_audit_errors": 0
   },
   "changes": {
     "baseline_exists": true,
     "baseline_created_this_run": false,
-    "new_events": 37,
+    "new_events": 0,
     "total_events": 154,
     "possible_book_duplicate_groups": 0
   },

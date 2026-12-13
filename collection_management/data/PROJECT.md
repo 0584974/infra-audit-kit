@@ -2,12 +2,12 @@
 
 Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded.
 
-Genereeritud: 2026-12-13T14:58:26.561771+00:00
+Genereeritud: 2026-12-13T14:59:35.892325+00:00
 
 | Näitaja | Praegu | Siht |
 |---|---:|---:|
-| Orduraamatute müügitulemused | 15 | 100 |
-| Raamatute väljaandesihtmärgid | 101 | 100 |
+| Orduraamatute müügitulemused | 16 | 100 |
+| Raamatute väljaandesihtmärgid | 102 | 100 |
 | Automaatsed raamatuallikad vähemalt ühe õnnestunud kontrolliga | 3 | 10 |
 | Paberrahade ajaloolised vaatlused | 134 | 500 |
 | Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 186 | 500 |
@@ -33,15 +33,15 @@ Genereeritud: 2026-12-13T14:58:26.561771+00:00
 
 | Näitaja | Väärtus |
 |---|---|
-| history_report_rows | 122 |
-| history_report_in_sync | False |
+| history_report_rows | 134 |
+| history_report_in_sync | True |
 | types | 62 |
 | collector_candidates | 141 |
 | catalogue_price_candidates | 115 |
 | detail_price_candidates | 0 |
 | collector_reconciliation | {'needs_individual_lot_validation': 69, 'no_positive_catalogue_evidence': 26, 'already_registered': 44, 'possible_cross_archive_duplicate': 2} |
 | collector_last_check | 2026-12-13T14:52:28.893120+00:00 |
-| quality_audit_rows | 122 |
+| quality_audit_rows | 134 |
 | quality_audit_errors | 0 |
 
 ## Turumuutused
@@ -50,7 +50,7 @@ Genereeritud: 2026-12-13T14:58:26.561771+00:00
 |---|---|
 | baseline_exists | True |
 | baseline_created_this_run | False |
-| new_events | 37 |
+| new_events | 0 |
 | total_events | 154 |
 | possible_book_duplicate_groups | 0 |
 
