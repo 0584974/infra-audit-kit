@@ -8,6 +8,8 @@ import re
 import sys
 import time
 import urllib.parse
+import urllib.robotparser
+from zoneinfo import ZoneInfo
 import xml.etree.ElementTree as ET
 from pathlib import Path
 import requests
@@ -212,7 +214,62 @@ def book_registry(session,source):
         if rec["url"]:out.append(rec)
     return out,{"result_count":len(out),"fresh_collector_sources":sorted(eligible),"registry_read_only":True}
 
-HANDLERS={'book_registry':book_registry,'rss':rss,'property_page':property_page,'maru_pdr':maru_pdr,'official_notices':official_notices}
+
+def maru_sale_links(html,base,now):
+    soup=BeautifulSoup(html,'html.parser')
+    if 'hetkel käimasolevad enampakkumised' not in clean(soup.get_text(' ',strip=True)).casefold():
+        raise ValueError('Missing active-auction heading')
+    out={}
+    for a in soup.select('a[href]'):
+        u=urllib.parse.urlsplit(urllib.parse.urljoin(base,a['href']))
+        if u.scheme!='https' or u.netloc!='maamyyk.maaruum.ee' or u.path!='/index.php':continue
+        q=urllib.parse.parse_qs(u.query)
+        if not re.fullmatch(r'\d+',q.get('e_id',[''])[0]):continue
+        label=clean(a.get_text(' ',strip=True))
+        if not re.fullmatch(r'\d{2}\.\d{2}\.\d{4} \d{2}:\d{2}',label):continue
+        end=dt.datetime.strptime(label,'%d.%m.%Y %H:%M').replace(tzinfo=ZoneInfo('Europe/Tallinn'))
+        if end>now:out[urllib.parse.urlunsplit((u.scheme,u.netloc,u.path,u.query,''))]=end
+    return out
+
+def maru_sale_objects(html,source_id,deadline):
+    soup=BeautifulSoup(html,'html.parser')
+    out={}
+    for a in soup.select('a[href]'):
+        u=urllib.parse.urlsplit(a['href'])
+        if u.scheme!='https' or u.netloc!='riigimaaoksjon.ee' or not re.fullmatch(r'/public/auction/\d+/object/\d+/?',u.path):continue
+        title=clean(a.get_text(' ',strip=True))
+        if not title:continue
+        link=urllib.parse.urlunsplit((u.scheme,u.netloc,u.path,'',''))
+        rec=item(title,link,source_id,'MaRu avalik müügiloend; alghind eraldi kontrollida',deadline.isoformat())
+        out[rec['url']]=rec
+    if not out:raise ValueError('No object links on active auction page')
+    return out
+
+def maru_active_sales(session,source):
+    base='https://maamyyk.maaruum.ee/'
+    robots=session.get(base+'robots.txt',timeout=(9,20),allow_redirects=False)
+    rp=urllib.robotparser.RobotFileParser()
+    if robots.status_code==200:rp.parse(robots.text.splitlines())
+    elif robots.status_code!=404:raise RuntimeError('Robots policy unavailable: '+str(robots.status_code))
+    agent=session.headers.get('User-Agent','PublicPropertyRadar/1.0')
+    def get(url):
+        if robots.status_code==200 and not rp.can_fetch(agent,url):raise RuntimeError('Robots policy disallows auction page')
+        time.sleep(max(2,(rp.crawl_delay(agent) or rp.crawl_delay('*') or 0)))
+        response=session.get(url,timeout=(9,20),allow_redirects=False)
+        if response.status_code!=200:raise RuntimeError('Auction page HTTP '+str(response.status_code))
+        return response.text
+    html=get(base)
+    links=maru_sale_links(html,base,dt.datetime.now(dt.timezone.utc))
+    if not links:
+        if not re.search(r'(hetkel (?:käimasolevaid )?enampakkumisi (?:ei ole|pole)|müügiobjekte on kokku\s+0\b)',clean(BeautifulSoup(html,'html.parser').get_text(' ',strip=True)),re.I):
+            raise ValueError('No recognized active auction links; empty state unconfirmed')
+        return [],{'result_count':0,'valid_empty_search':True}
+    if len(links)>12:raise ValueError('Unexpected number of active auctions; review required')
+    out={}
+    for url,end in links.items():out.update(maru_sale_objects(get(url),source['id'],end))
+    return list(out.values()),{'result_count':len(out),'active_auctions':len(links),'official_index':base}
+
+HANDLERS={'maru_active_sales':maru_active_sales,'book_registry':book_registry,'rss':rss,'property_page':property_page,'maru_pdr':maru_pdr,'official_notices':official_notices}
 
 def run(radar,session,before):
     now=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
@@ -266,6 +323,13 @@ def main():
         assert len(q)==2 and len(seen)==1
         assert not relevant_link({},'https://en.wikipedia.org/wiki/Katerini','Katerini')
         assert relevant_link({'listing_only':True,'allowed_domains':['spitogatos.gr']},'https://www.spitogatos.gr/en/property/123','sale')
+        base='https://maamyyk.maaruum.ee/'
+        sample='<h2>Hetkel käimasolevad enampakkumised:</h2><a href="index.php?e_id=495&amp;lang_id=1">09.02.2027 10:00</a><a href="https://other.invalid/index.php?e_id=1">09.02.2027 10:00</a>'
+        links=maru_sale_links(sample,base,dt.datetime(2026,12,13,tzinfo=dt.timezone.utc))
+        assert len(links)==1
+        assert not maru_sale_links(sample,base,dt.datetime(2027,3,1,tzinfo=dt.timezone.utc))
+        objects=maru_sale_objects('<a href="https://riigimaaoksjon.ee/public/auction/1/object/2">Põltsamaa</a><a href="https://riigimaaoksjon.ee/">avaleht</a>','test',next(iter(links.values())))
+        assert len(objects)==1 and next(iter(objects.values()))['title']=='Põltsamaa'
         print('Radar quality self-test passed');return 0
     if radar not in CONFIG:
         print('Valid radars: '+', '.join(CONFIG),file=sys.stderr)
