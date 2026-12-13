@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-13T13:44:07.823307+00:00",
+  "checks": [
+    {
+      "url": "https://www.karamitsos.com/robots.txt",
+      "status": "http_200"
+    },
+    {
+      "url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/",
+      "status": "http_200",
+      "discovered": 16
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06362-57/",
+      "status": "request_error"
+    }
+  ],
+  "policy_available": true
+}
