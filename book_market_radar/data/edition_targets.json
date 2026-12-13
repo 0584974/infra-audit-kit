@@ -1212,10 +1212,29 @@
         {
           "scheme": "Usuarium",
           "id": "137"
+        },
+        {
+          "scheme": "GW",
+          "id": "M24184",
+          "status": "auction_catalogue_reported"
         }
       ],
       "notes": "BSB 2 Inc.s.a. 880 m; Weale–Bohatta 1936. No Livonian ownership proven.",
       "verification": "reference_metadata_only",
+      "historical_catalogue_appearances": [
+        {
+          "house": "Koller",
+          "sale": "A202",
+          "lot": "226",
+          "date": "2022-09-21",
+          "estimate_low": 4000,
+          "estimate_high": 6000,
+          "currency": "CHF",
+          "sale_status": "unknown",
+          "source": "https://de.slideshare.net/slideshow/bcher-autographen-auction-21-september-2022/252986268",
+          "condition": "Late nineteenth-century leather binding; repaired losses, some text loss."
+        }
+      ],
       "offer_candidates": [],
       "history_candidates": [],
       "external_observations": []
@@ -1232,7 +1251,8 @@
       "printer": "Jakob Wolff of Pforzheim",
       "source_urls": [
         "https://usuarium.elte.hu/book/474/view",
-        "https://usuarium.elte.hu/indexlabel/174/view"
+        "https://usuarium.elte.hu/indexlabel/174/view",
+        "https://www.e-rara.ch/bau_1/content/structure/1813639"
       ],
       "catalogue_refs": [
         {
