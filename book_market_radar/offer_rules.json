@@ -103,5 +103,12 @@
     "label": "Rancé – Relation de la vie et de la mort",
     "priority": 2,
     "pattern": "relations? de la vie et de la mort.*religieux.*trappe"
+  },
+  {
+    "id": "franciscan-ceremonial",
+    "label": "Frantsiskaanide tseremoniaal (täiendav kogumissuund)",
+    "priority": 2,
+    "pattern": "(?:caeremoniale|caerimoniale|ceremoniale).*fratrum minorum|caeremoniale romano seraphicum",
+    "category": "supporting_collection"
   }
 ]
