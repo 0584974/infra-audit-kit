@@ -4237,5 +4237,22 @@
       "price_type": "asking",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/durand_guillaume_guillelmus_durandus_or_duranti__rationale_divinorum_officiorum_strasbourg_johann_pr_uuml_ss_.html?c=KCRG291IIT91&sc=KCRG29QJ1311",
+    "at": "2026-12-13T14:34:57.197383+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "13500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

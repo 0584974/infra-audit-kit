@@ -12,7 +12,7 @@ Kirjeid: 179; struktuurivigu: 0.
 | candidate_year_unverified | 88 |
 | stock_reference_missing | 49 |
 | author_missing | 39 |
-| availability_unverified | 22 |
+| availability_unverified | 21 |
 | cached_metadata_review | 5 |
 | stock_claim_evidence_review | 4 |
 | metadata_from_other_listing | 2 |
@@ -181,7 +181,7 @@ Kirjeid: 179; struktuurivigu: 0.
 | [Very rare and beautiful, with wide margins, incunable copy of one of the earliest Dutch editions of De ludo scachorum printed in 1479 by Geraert Leeu in Gouda](https://www.forumrarebooks.com/item/_cessolis_jacobus_de_and_franco_translator___drop_title_a1v_boeck_dat_men_hiet_dat_scaecspel_incipit.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Promissory note for Venetian customs taxes in Damascus in 1488](https://www.forumrarebooks.com/item/_damascus_venetian_taxes___promissory_note_for_venetian_customs_taxes_on_goods_from_damascus_venice_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Incunable edition of an influential second century description of the antique world, including early mentions of China and Arabia](https://www.forumrarebooks.com/item/dionysius_periegetes___incipit_de_situ_orbis_habitabilis_colophon_venice_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
-| [1486 edition of the most influential work about Mediaeval liturgy in contemporary blind-tooled pigskin for Georg Waser, a patron of the Scheyern Abbey](https://www.forumrarebooks.com/item/durand_guillaume_guillelmus_durandus_or_duranti__rationale_divinorum_officiorum_strasbourg_johann_pr_uuml_ss_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [1486 edition of the most influential work about Mediaeval liturgy in contemporary blind-tooled pigskin for Georg Waser, a patron of the Scheyern Abbey](https://www.forumrarebooks.com/item/durand_guillaume_guillelmus_durandus_or_duranti__rationale_divinorum_officiorum_strasbourg_johann_pr_uuml_ss_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Satire in exile: Filelfo’s politically charged Satyrae](https://www.forumrarebooks.com/item/filelfo_francesco__satyrarum_hecatostichon_prima_decas_colophon_milan_christophorus.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [All the world is a chessboard: the first mention of chess in a printed work](https://www.forumrarebooks.com/item/gallensis_johannes_john_of_wales__co_m_muniloquium_sive_su_m_ma_collationu_m_colophon_strasbourg_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [The early medieval papacy in nearly 700 letters](https://www.forumrarebooks.com/item/gregorius_i_pope_gregory_i__epistolae_augsburg_g_uuml_nther_zainer_1474_76_folio_with.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |

@@ -2,8 +2,7 @@
   "sources": 100,
   "statuses": {
     "search_coverage_unmeasured": 94,
-    "partial_success": 2,
-    "not_checked_this_run": 1,
+    "partial_success": 3,
     "separate_workflow": 1,
     "manual_only_policy": 2
   },
@@ -239,13 +238,13 @@
       "country": null,
       "mode": "direct_category_and_known_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:33:28.352481+00:00",
-      "last_success": "2026-12-13T14:32:22.281246+00:00",
+      "last_attempt": "2026-12-13T14:36:49.421013+00:00",
+      "last_success": "2026-12-13T14:35:43.360655+00:00",
       "checks_this_run": 30,
-      "successful_checks": 18,
+      "successful_checks": 19,
       "failure_counts": {
         "request_error": 4,
-        "robots_unavailable_or_disallowed": 2,
+        "robots_unavailable_or_disallowed": 1,
         "host_error_cooldown": 6
       },
       "registered_items": 127,
@@ -306,12 +305,14 @@
       "url": "https://antiquechapters.com/",
       "country": null,
       "mode": "known_items",
-      "status": "not_checked_this_run",
-      "last_attempt": "2026-12-13T14:27:16.907577+00:00",
-      "last_success": "2026-12-13T14:26:52.008354+00:00",
-      "checks_this_run": 0,
-      "successful_checks": 0,
-      "failure_counts": {},
+      "status": "partial_success",
+      "last_attempt": "2026-12-13T14:34:55.038890+00:00",
+      "last_success": "2026-12-13T14:34:52.717523+00:00",
+      "checks_this_run": 3,
+      "successful_checks": 2,
+      "failure_counts": {
+        "http_502": 1
+      },
       "registered_items": 3,
       "policy_url": null,
       "policy_note": null
@@ -355,8 +356,8 @@
       "country": "NL",
       "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:31:45.622146+00:00",
-      "last_success": "2026-12-13T14:31:39.308694+00:00",
+      "last_attempt": "2026-12-13T14:35:03.680753+00:00",
+      "last_success": "2026-12-13T14:34:57.180010+00:00",
       "checks_this_run": 6,
       "successful_checks": 3,
       "failure_counts": {
