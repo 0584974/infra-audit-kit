@@ -20,8 +20,25 @@ def discover(html,url):
         target=urljoin(url,a["href"]);u=urlparse(target)
         if not samehost(target) or not re.fullmatch(r"/(?:el/)?product/lot-[a-zA-Z0-9-]+/?",u.path):continue
         target=u._replace(query="",fragment="").geturl()
-        # Do not infer price from adjacent catalogue cards.
-        out[target]={"url":target,"category_url":url}
+        row=out.setdefault(target,{"url":target,"category_url":url})
+        # Use only an ancestor with a single explicitly labelled auction/lot pair.
+        for parent in a.parents:
+            if parent.name in ("body","html","[document]"):break
+            t=parent.get_text(" ",strip=True)
+            pairs=set(re.findall(r"\bLot\s+(\d+)\s+Auction Number:\s*(\d+)\b",t,re.I))
+            if len(pairs)>1:break
+            if len(pairs)!=1:continue
+            lot,sale=next(iter(pairs))
+            prices=set(re.findall(r"Price realized\s*:\s*€\s*((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{2})?)(?![\d.,])",t,re.I))
+            # Refuse a container with links to multiple distinct lots.
+            links={urlparse(urljoin(url,b["href"])).path for b in parent.select("a[href]") if re.fullmatch(r"/(?:el/)?product/lot-[a-zA-Z0-9-]+/?",urlparse(urljoin(url,b["href"])).path)}
+            if len(links)!=1:break
+            row.update(lot_id=lot,sale_id=sale)
+            if len(prices)==1:
+                v=Decimal(next(iter(prices)).replace(",",""))
+                if v>0:row.update(catalogue_price=str(v),catalogue_price_currency="EUR",catalogue_evidence="positive_realized_price_candidate")
+                else:row["catalogue_evidence"]="zero_or_uncertain_no_sale_inferred"
+                break
     return list(out.values())
 def parse(html,url):
     soup=BeautifulSoup(html,"html.parser")
@@ -58,6 +75,11 @@ def main():
         assert parse(html.replace("S153b","97a"),BASE) is None
         assert parse(html.replace("€1,300.00","€1,30"),BASE)["status"]=="price_unverified"
         assert len(discover('<a href="/product/lot-123-4/">A</a><a href="https://other.invalid/product/lot-4/">B</a>',BASE))==1
+        card='<li><a href="/product/lot-123-4/">Lot 00123 Auction Number: 750</a><p>Price realized: €1,300.00</p></li>'
+        found=discover(card,BASE)
+        assert found[0]["sale_id"]=="750" and found[0]["catalogue_price"]=="1300.00"
+        mixed=discover(card+'<li><a href="/product/lot-124/">Lot 00124 Auction Number: 750</a><p>Price realized: €99.00</p></li>',BASE)
+        assert len(mixed)==2 and mixed[1]["catalogue_price"]=="99.00"
         print("Banknote collector self-test passed");return
     cfg=load(ROOT/"collector_config.json",{});d=ROOT/"data";d.mkdir(exist_ok=True)
     state=load(d/"collector_candidates.json",{});checks=[];stamp=now()
@@ -77,7 +99,9 @@ def main():
         if html:
             rotation[page]=stamp
             found=discover(html,page);checks[-1]["discovered"]=len(found)
-            for x in found:state.setdefault(x["url"],dict(x,first_seen=stamp,status="discovered_unverified"))
+            for x in found:
+                current=state.setdefault(x["url"],dict(x,first_seen=stamp,status="discovered_unverified"))
+                current.update(x,last_catalogue_observed=stamp)
             save(d/"collector_rotation.json",rotation)
             for x in sorted(state.values(),key=lambda x:(x.get("last_attempt",""),x["url"]))[:cfg.get("max_detail_checks",3)]:
                 html,status=request(session,x["url"],policy);x["last_attempt"]=now()
@@ -89,7 +113,7 @@ def main():
                     else:checks[-1]["status"]="parse_unverified"
     save(d/"collector_candidates.json",state);save(d/"collector_checks.json",{"at":stamp,"checks":checks,"policy_available":allowed})
     md=["# Paberrahade sõltumatu andmekogumise piloot","","Kandidaadid, mitte kinnitatud müügid. Ühtegi kirjet ei impordita automaatselt ajaloolisse hinnaregistrisse.","",f"Kandidaate: {len(state)}; robotipoliitika loetav: {allowed}.","","| Lot | Pick | Hind EUR | Staatus |","|---|---|---:|---|"]
-    for x in state.values():md.append(f"| [{x.get('lot_id','—')}]({x['url']}) | {x.get('pick','—')} | {x.get('price','—')} | {x['status']} |")
+    for x in state.values():md.append(f"| [{x.get('lot_id','—')}]({x['url']}) | {x.get('pick','—')} | {x.get('price',x.get('catalogue_price','—'))} | {x['status']}; {x.get('catalogue_evidence','—')} |")
     md+=["","## Viimased päringud",""]+[f"- [{c['status']}]({c['url']})" for c in checks]
     (d/"COLLECTOR.md").write_text("\n".join(md)+"\n",encoding="utf-8")
 if __name__=="__main__":main()
