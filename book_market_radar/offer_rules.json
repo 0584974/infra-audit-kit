@@ -195,5 +195,101 @@
     "label": "Birgitta – Vita abbreviata",
     "pattern": "vita abbreviata.*?(?:birgitt|brigitt|brigit)",
     "priority": 1
+  },
+  {
+    "id": "carthusian-missal",
+    "label": "Kartuuslaste missaal",
+    "pattern": "missal.*(?:carthus|cartus)|(?:carthus|cartus).*missal",
+    "priority": 1
+  },
+  {
+    "id": "carthusian-exsequial",
+    "label": "Kartuuslaste matuse- ja haigeterituaal",
+    "pattern": "(?:exsequi|exsequ|ritual|ordo).*?(?:carthus|cartus)",
+    "priority": 1
+  },
+  {
+    "id": "teutonic-missal",
+    "label": "Saksa ordu missaal",
+    "pattern": "missal.*(?:teutonic|theutonic)|(?:teutonic|theutonic).*missal",
+    "priority": 1
+  },
+  {
+    "id": "teutonic-breviary",
+    "label": "Saksa ordu breviaar",
+    "pattern": "breviari.*(?:teutonic|theutonic)|(?:teutonic|theutonic).*breviari",
+    "priority": 1
+  },
+  {
+    "id": "cluniac-missal",
+    "label": "Cluny missaal",
+    "pattern": "missal.*cluniac|cluniac.*missal",
+    "priority": 1
+  },
+  {
+    "id": "pauline-missal",
+    "label": "Pauliinide missaal",
+    "pattern": "missal.*(?:paulin|pauli primi eremit)",
+    "priority": 1
+  },
+  {
+    "id": "pauline-breviary",
+    "label": "Pauliinide breviaar",
+    "pattern": "breviari.*(?:paulin|pauli primi eremit)",
+    "priority": 1
+  },
+  {
+    "id": "pauline-directorium",
+    "label": "Pauliinide direktoriaal",
+    "pattern": "(?:directorium|epitoma).*?(?:paulin|pauli primi eremit)|epitoma et directorium",
+    "priority": 1
+  },
+  {
+    "id": "pauline-constitutions",
+    "label": "Pauliinide konstitutsioonide seletused",
+    "pattern": "declarationes constitutionum.*(?:pauli primi eremit|paulin)",
+    "priority": 1
+  },
+  {
+    "id": "melk-missal",
+    "label": "Melki benediktiini missaal",
+    "pattern": "missal.*(?:mellicense|mellicens|melk)",
+    "priority": 1
+  },
+  {
+    "id": "pannonhalma-breviary",
+    "label": "Pannonhalma benediktiini breviaar",
+    "pattern": "breviari.*(?:montis pannon|pannoniae|pannonhalma)",
+    "priority": 1
+  },
+  {
+    "id": "franciscan-missal",
+    "label": "Frantsiskaanide missaal",
+    "pattern": "missal.*(?:franciscan|fratrum minorum)",
+    "priority": 1
+  },
+  {
+    "id": "franciscan-viaticum",
+    "label": "Frantsiskaanide viaticum",
+    "pattern": "viaticum.*franciscan",
+    "priority": 1
+  },
+  {
+    "id": "humiliati-missal",
+    "label": "Humiliaatide missaal",
+    "pattern": "missal.*humiliator",
+    "priority": 1
+  },
+  {
+    "id": "cassinese-missal",
+    "label": "Cassinese kongregatsiooni missaal",
+    "pattern": "missal.*(?:casinens|cassinens|sanctae iustinae)",
+    "priority": 1
+  },
+  {
+    "id": "hieronymite-missal",
+    "label": "Hieronymiitide missaal",
+    "pattern": "missal.*(?:hieronymit|jeronim|hieronim)",
+    "priority": 1
   }
 ]
