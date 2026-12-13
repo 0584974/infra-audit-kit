@@ -481,6 +481,307 @@
       "catalogue_refs": [],
       "notes": "Usuarium source record(s) 459; same-year records may be distinct editions or copies; imprint not verified.",
       "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocart-statuta-1510",
+      "order": "Kartuuslased",
+      "work": "carthusian-statutes",
+      "title": "Statuta ordinis cartusiensis a domno Guigone priore Cartusie edita",
+      "years": [
+        1510
+      ],
+      "place": "Basel",
+      "printer": "Johann Petri, Johann Amerbach, Johann Froben",
+      "source_urls": [
+        "https://www.ustc.ac.uk/editions/694589"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "USTC",
+          "id": "694589"
+        }
+      ],
+      "notes": "USTC imprint also names Freiburg Kartause.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "osa-constitutions-1508",
+      "order": "Augustiinlased (eremiidid)",
+      "work": "augustinian-constitutions",
+      "title": "Regula beati Augustini ... Constitutiones fratrum heremitarum sancti Augustini",
+      "years": [
+        1508
+      ],
+      "place": "Venice",
+      "printer": "Gregorius de Gregoriis",
+      "source_urls": [
+        "https://catalogue.bnf.fr/ark:/12148/cb42069062q"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "BnF",
+          "id": "cb42069062q"
+        }
+      ],
+      "notes": "Composite normative collection; related BnF record cb300392101 has 1507 colophon and 1508 publication date. Check individual components.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "osa-constitutions-1581",
+      "order": "Augustiinlased (eremiidid)",
+      "work": "augustinian-constitutions",
+      "title": "Constitutiones ordinis fratrum eremitarum sancti Augustini",
+      "years": [
+        1581
+      ],
+      "place": "Rome",
+      "printer": "Heirs of Antonio Blado",
+      "source_urls": [
+        "https://books.google.com/books?id=b-hWhNEQzUwC"
+      ],
+      "catalogue_refs": [],
+      "notes": "Digital bibliographic record; 226 pages.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocarm-missal-1490",
+      "order": "Karmeliidid",
+      "work": "carmelite-missal",
+      "title": "Missale secundum ordinem Fratrum Carmelitarum",
+      "years": [
+        1490
+      ],
+      "place": "Brescia",
+      "printer": "Boninus de Boninis",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/409/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Imprint corroborated by Braidense catalogue related record; 14 August.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocarm-missal-1500",
+      "order": "Karmeliidid",
+      "work": "carmelite-missal",
+      "title": "Missale Carmelitarum",
+      "years": [
+        1500
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/4913/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Berlin Staatsbibliothek 2° Inc 4457.7; imprint unverified.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocarm-breviary-1495-96",
+      "order": "Karmeliidid",
+      "work": "carmelite-breviary",
+      "title": "Breviarium secundum ordinem Fratrum BMV de Monte Carmelo",
+      "years": [
+        1495,
+        1496
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/3818/view"
+      ],
+      "catalogue_refs": [],
+      "notes": "Zaragoza university library I 60; approximate date, not two editions.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocarm-breviary-1515",
+      "order": "Karmeliidid",
+      "work": "carmelite-breviary",
+      "title": "Breviarium secundum ordinem fratrum ... Marie de Monte Carmelo",
+      "years": [
+        1515
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/4963/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "USTC",
+          "id": "818994"
+        }
+      ],
+      "notes": "Regensburg 999/Liturg.083.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocarm-breviary-1543",
+      "order": "Karmeliidid",
+      "work": "carmelite-breviary",
+      "title": "Breviarium Carmelitarum",
+      "years": [
+        1543
+      ],
+      "place": "Venice",
+      "printer": "Heirs of Lucantonio Giunta",
+      "source_urls": [
+        "https://usuarium.elte.hu/book/412/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Bohatta 1937",
+          "id": "1543"
+        }
+      ],
+      "notes": "Includes novice reception and other practical rites; BSB Res/Liturg.0104.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "ocarm-breviary-1568",
+      "order": "Karmeliidid",
+      "work": "carmelite-breviary",
+      "title": "Breviarium secundum sacrum ordinem fratrum ... Marie de Monte Carmelo",
+      "years": [
+        1568
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://usuarium.elte.hu/book/3718/view"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Bohatta 1937",
+          "id": "1546"
+        }
+      ],
+      "notes": "Seville A Res. 16/6/10; imprint unverified.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "birgitta-onus-1485",
+      "order": "Birgitiinid",
+      "work": "birgitta-onus",
+      "title": "Onus mundi, alieque reuelationes quarti libri",
+      "years": [
+        1485
+      ],
+      "place": "Rome",
+      "printer": "Eucharius Silber",
+      "source_urls": [
+        "https://birgitta.hf.uio.no/printedbooks/"
+      ],
+      "catalogue_refs": [],
+      "notes": "Extracts from fourth book, not complete Revelationes.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "birgitta-nuremberg-1500",
+      "order": "Birgitiinid",
+      "work": "birgitta-revelationes",
+      "title": "Revelationes",
+      "years": [
+        1500
+      ],
+      "place": "Nuremberg",
+      "printer": "Anton Koberger",
+      "source_urls": [
+        "https://www.ub.uni-heidelberg.de/ausstellungen/buchkunst2014/sektion2/II_21.html"
+      ],
+      "catalogue_refs": [],
+      "notes": "Latin; USTC warns that some copies catalogued as 1521 are this edition. Do not create a separate 1521 target without evidence.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "birgitta-rome-1557",
+      "order": "Birgitiinid",
+      "work": "birgitta-revelationes",
+      "title": "Revelationes",
+      "years": [
+        1557
+      ],
+      "place": "Rome",
+      "printer": "Franciscus de Ferrariis",
+      "source_urls": [
+        "https://birgitta.hf.uio.no/printedbooks/"
+      ],
+      "catalogue_refs": [],
+      "notes": "Edited by Olaus Magnus.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "birgitta-rome-1606",
+      "order": "Birgitiinid",
+      "work": "birgitta-revelationes",
+      "title": "Revelationes Sanctae Brigittae",
+      "years": [
+        1606
+      ],
+      "place": "Rome",
+      "printer": null,
+      "source_urls": [
+        "https://birgitta.hf.uio.no/works/153/"
+      ],
+      "catalogue_refs": [],
+      "notes": "Consalvo Durante edition; includes Regula Salvatoris pp. 751–770; do not treat embedded rule as separate book.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "birgitta-rome-1628",
+      "order": "Birgitiinid",
+      "work": "birgitta-revelationes",
+      "title": "Revelationes Sanctae Brigittae",
+      "years": [
+        1628
+      ],
+      "place": "Rome",
+      "printer": null,
+      "source_urls": [
+        "https://birgitta.hf.uio.no/printedbooks/"
+      ],
+      "catalogue_refs": [],
+      "notes": "Consalvo Durante edition.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "birgitta-officium-1623",
+      "order": "Birgitiinid",
+      "work": "birgitta-officium",
+      "title": "Officium S. Birgittae viduae regni Sueciae patronae",
+      "years": [
+        1623
+      ],
+      "place": "Rome",
+      "printer": "Typographia Reverendae Camerae Apostolicae",
+      "source_urls": [
+        "https://birgitta.hf.uio.no/printedbooks/"
+      ],
+      "catalogue_refs": [],
+      "notes": "Office for the saint; not necessarily an entire order breviary.",
+      "verification": "reference_metadata_only"
+    },
+    {
+      "id": "birgitta-vita-1553",
+      "order": "Birgitiinid",
+      "work": "birgitta-vita",
+      "title": "Vita abbreviata praedilectae sponsae Christi sanctae Birgittae",
+      "years": [
+        1553
+      ],
+      "place": "Rome",
+      "printer": null,
+      "source_urls": [
+        "https://birgitta.hf.uio.no/printedbooks/"
+      ],
+      "catalogue_refs": [],
+      "notes": "Edited by Olaus Magnus.",
+      "verification": "reference_metadata_only"
     }
+  ],
+  "source_attributions": [
+    "Data retrieved from USUARIUM: A Digital Library and Database for the Study of Latin Liturgical History in the Middle Ages and Early Modern Period (http://usuarium.elte.hu) built by Miklós István Földváry et al. at Eötvös Loránd University (Budapest, Hungary), Research Group of Liturgical History—from 2015 onwards."
   ]
 }
