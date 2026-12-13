@@ -2,7 +2,7 @@
   "types": 62,
   "types_observed": 19,
   "types_with_sale": 18,
-  "matched_observations": 62,
+  "matched_observations": 63,
   "unmatched_observations": [
     {
       "sale_id": "6970",
@@ -873,7 +873,11 @@
               "price_basis": "source_price_realized_fee_basis_unverified",
               "url": "https://www.numisbids.com/sale/10623/lot/6643",
               "checked_date": "2026-12-13",
-              "notes": "Printed date; cancellation overprints; margin damage"
+              "notes": "Printed date; cancellation overprints; margin damage",
+              "additional_source_urls": [
+                "https://www.karamitsos.com/product/lot-06643-38/"
+              ],
+              "cross_archive_match_note": "Auction-house lot number, date of issue, denomination, cancellation, grade and reported price agree; source auction-number mapping still needs independent verification."
             },
             {
               "sale_id": "10623",
@@ -899,7 +903,11 @@
               "price_basis": "source_price_realized_fee_basis_unverified",
               "url": "https://www.numisbids.com/sale/10623/lot/6644",
               "checked_date": "2026-12-13",
-              "notes": "Printed date; cancellation perfin; pressed"
+              "notes": "Printed date; cancellation perfin; pressed",
+              "additional_source_urls": [
+                "https://www.karamitsos.com/product/lot-06644-39/"
+              ],
+              "cross_archive_match_note": "Auction-house lot number, date of issue, denomination, cancellation, grade and reported price agree; source auction-number mapping still needs independent verification."
             },
             {
               "sale_id": "750",
@@ -1756,13 +1764,44 @@
               "starting_price": 80,
               "serial": "A002 283471",
               "url": "https://www.karamitsos.com/product/lot-06621-12/"
+            },
+            {
+              "auction_house": "Karamitsos",
+              "sale_id": "739",
+              "lot_id": "06357",
+              "sale_period": "2024-12-14/15",
+              "territory": "Crete",
+              "issuer": "Bank of Crete",
+              "year": 1915,
+              "issue_date": "1915-09-26",
+              "denomination": 25,
+              "currency": "drachmai",
+              "pick": "S153",
+              "hellas": "CB.1b",
+              "grading_company": "PCGS",
+              "grade": "25",
+              "quality": null,
+              "status": "sold",
+              "price": 70,
+              "starting_price": 40,
+              "serial": "A003 277638",
+              "lot_quantity": 1,
+              "object_type": "issued_note",
+              "price_currency": "EUR",
+              "price_basis": "auction_house_price_realized_fee_basis_unverified",
+              "url": "https://www.karamitsos.com/product/lot-06357-3/",
+              "checked_date": "2026-12-13",
+              "source_type": "auction_house_direct",
+              "auction_identity_source": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/3/",
+              "validation": "catalogue_and_lot_page_agree",
+              "notes": "Sale period as recorded for auction 739 in existing registry; not independently rechecked."
             }
           ],
-          "observed": 29,
-          "sold": 29,
+          "observed": 30,
+          "sold": 30,
           "object_type_counts": {
             "cancelled_note": 5,
-            "issued_note": 24
+            "issued_note": 25
           }
         },
         {

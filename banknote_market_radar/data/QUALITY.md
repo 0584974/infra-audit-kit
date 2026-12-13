@@ -2,11 +2,11 @@
 
 Flags are evidence gaps, not proof of inaccurate records. Shared archive pages may contain multiple distinct lots. Repeated serials may indicate repeat sales, transcription errors or separate issues; do not merge automatically. A date absent from the source is unknown, not invented.
 
-Kirjeid: 89; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
+Kirjeid: 90; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| fee_basis_unverified | 81 |
+| fee_basis_unverified | 82 |
 | serial_not_recorded | 45 |
 | lot_quantity_not_recorded | 35 |
 | sale_period_unknown_or_unparsed | 35 |
@@ -110,6 +110,7 @@ Kirjeid: 89; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
 | [Karamitsos 18/06619](https://www.karamitsos.com/product/lot-06619-12/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
 | [Karamitsos 18/06620](https://www.karamitsos.com/product/lot-06620-12/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
 | [Karamitsos 18/06621](https://www.karamitsos.com/product/lot-06621-12/) | sale_period_unknown_or_unparsed, fee_basis_unverified |
+| [Karamitsos 739/06357](https://www.karamitsos.com/product/lot-06357-3/) | fee_basis_unverified |
 
 ## Võimalikud korduvad seerianumbrid
 

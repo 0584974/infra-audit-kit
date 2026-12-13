@@ -2,7 +2,7 @@
 
 Curated sample, not market coverage. Missing grade, quality or variety is unknown, not equivalent. Reported realized prices may include fees; no currency conversion. No automation retrieves data from NumisBids.
 
-Vaatlusi: 89; müüdud: 85; müümata: 4.
+Vaatlusi: 90; müüdud: 86; müümata: 4.
 
 | Piirkond | Aasta | Nimiväärtus | Pick / Hellas | Säilivus | Tulemus |
 |---|---:|---|---|---|---|
@@ -22,6 +22,7 @@ Vaatlusi: 89; müüdud: 85; müümata: 4.
 | Crete | 1914 | 100 drachmai | S154b / CB.2b | PCGS 30 | [213 EUR](https://www.karamitsos.com/el/product/lot-06464/) |
 | Crete | 1914 | 25 drachmai | S153 / CB.1b | raw F | [35 EUR](https://www.karamitsos.com/el/product/lot-6498-2/) |
 | Crete | 1914 | 25 drachmai | S153 / — | raw XF | [220 GBP](https://spink.com/lot/17013002630) |
+| Crete | 1915 | 25 drachmai | S153 / CB.1b | PCGS 25 | [70 EUR](https://www.karamitsos.com/product/lot-06357-3/) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 55 | [260 EUR](https://www.karamitsos.com/el/product/lot-6423-2/) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 30 | [85 EUR](https://www.karamitsos.com/el/product/lot-06424-6/) |
 | Crete | 1915 | 100 drachmai | S154b / CB.2b | raw VF | [260 EUR](https://www.karamitsos.com/el/product/lot-6425-2/) |

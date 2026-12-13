@@ -19,7 +19,7 @@ Tüüpe: 62; vaatlusega tüüpe: 19; müügiga tüüpe: 18.
 
 | Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
 |---|---|---|---|---:|---:|
-| [S153](https://en.numista.com/catalogue/greece-1.html) | Crete | 25 drachmai | 1901–1917 | 29 | 29 |
+| [S153](https://en.numista.com/catalogue/greece-1.html) | Crete | 25 drachmai | 1901–1917 | 30 | 30 |
 | | cancelled_note | raw VG | 2026-05-16/17 | [70 EUR](https://www.numisbids.com/sale/10623/lot/6643) | |
 | | cancelled_note | raw VF | 2026-05-16/17 | [75 EUR](https://www.numisbids.com/sale/10623/lot/6644) | |
 | | issued_note | PMG 15 | — | [1100 EUR](https://www.karamitsos.com/product/lot-06456-47/) | |
@@ -49,6 +49,7 @@ Tüüpe: 62; vaatlusega tüüpe: 19; müügiga tüüpe: 18.
 | | issued_note | PMG 15 Rust | — | [47 EUR](https://www.karamitsos.com/product/lot-06619-12/) | |
 | | issued_note | PMG 30 | — | [78 EUR](https://www.karamitsos.com/product/lot-06620-12/) | |
 | | issued_note | raw aXF Washed and pressed | — | [80 EUR](https://www.karamitsos.com/product/lot-06621-12/) | |
+| | issued_note | PCGS 25 | 2024-12-14/15 | [70 EUR](https://www.karamitsos.com/product/lot-06357-3/) | |
 | [S154](https://en.numista.com/catalogue/greece-1.html) | Crete | 100 drachmai | 1901–1917 | 7 | 7 |
 | | issued_note | PCGS 30 | — | [213 EUR](https://www.karamitsos.com/el/product/lot-06464/) | |
 | | issued_note | raw VF | 2023-12-09 | [260 EUR](https://www.karamitsos.com/el/product/lot-6425-2/) | |
