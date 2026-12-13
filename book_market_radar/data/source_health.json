@@ -1,9 +1,9 @@
 {
   "sources": 100,
   "statuses": {
-    "search_coverage_unmeasured": 92,
+    "search_coverage_unmeasured": 91,
     "manual_only_policy": 4,
-    "partial_success": 3,
+    "partial_success": 4,
     "separate_workflow": 1
   },
   "results": [
@@ -238,13 +238,13 @@
       "country": null,
       "mode": "direct_category_and_known_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T15:02:10.930451+00:00",
-      "last_success": "2026-12-13T15:01:04.834564+00:00",
+      "last_attempt": "2026-12-13T15:04:24.968544+00:00",
+      "last_success": "2026-12-13T15:04:18.458366+00:00",
       "checks_this_run": 30,
       "successful_checks": 19,
       "failure_counts": {
-        "robots_unavailable_or_disallowed": 2,
-        "request_error": 3,
+        "request_error": 4,
+        "robots_unavailable_or_disallowed": 1,
         "host_error_cooldown": 6
       },
       "registered_items": 132,
@@ -306,12 +306,12 @@
       "country": null,
       "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T15:00:16.808216+00:00",
-      "last_success": "2026-12-13T15:00:16.808216+00:00",
+      "last_attempt": "2026-12-13T15:03:29.747723+00:00",
+      "last_success": "2026-12-13T15:03:23.337375+00:00",
       "checks_this_run": 4,
       "successful_checks": 3,
       "failure_counts": {
-        "parse_unverified": 1
+        "http_502": 1
       },
       "registered_items": 6,
       "policy_url": null,
@@ -356,14 +356,14 @@
       "country": "NL",
       "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T15:00:25.491709+00:00",
-      "last_success": "2026-12-13T15:00:18.963419+00:00",
+      "last_attempt": "2026-12-13T15:03:38.413529+00:00",
+      "last_success": "2026-12-13T15:03:31.896622+00:00",
       "checks_this_run": 6,
       "successful_checks": 3,
       "failure_counts": {
         "parse_unverified": 3
       },
-      "registered_items": 64,
+      "registered_items": 81,
       "policy_url": "https://www.forumrarebooks.com/terms.html",
       "policy_note": null
     },
@@ -418,18 +418,20 @@
     {
       "id": "dealer-inlibris",
       "name": "Inlibris",
-      "url": "http://www.inlibris.com",
+      "url": "https://inlibris.com/",
       "country": "AT",
-      "mode": "search_radar_only",
-      "status": "search_coverage_unmeasured",
-      "last_attempt": null,
-      "last_success": null,
-      "checks_this_run": 0,
-      "successful_checks": 0,
-      "failure_counts": {},
-      "registered_items": 0,
-      "policy_url": null,
-      "policy_note": null
+      "mode": "pilot_direct_category_and_items",
+      "status": "partial_success",
+      "last_attempt": "2026-12-13T15:03:14.684157+00:00",
+      "last_success": "2026-12-13T15:03:12.249585+00:00",
+      "checks_this_run": 3,
+      "successful_checks": 2,
+      "failure_counts": {
+        "http_301": 1
+      },
+      "registered_items": 9,
+      "policy_url": "https://inlibris.com/terms-of-business/",
+      "policy_note": "Public business terms reviewed; no automated-extraction restriction identified there. Runtime robots check required; one category and at most two detail requests per run; only factual metadata, no copied catalogue prose."
     },
     {
       "id": "dealer-antiquariat-schramm",

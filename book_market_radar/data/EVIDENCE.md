@@ -2,17 +2,17 @@
 
 Flags are review signals, not proof of false data. Seller-reported year and availability do not authenticate an edition or physical copy.
 
-Kirjeid: 211; struktuurivigu: 0.
+Kirjeid: 237; struktuurivigu: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| publication_year_missing | 181 |
-| seller_missing | 181 |
+| publication_year_missing | 206 |
+| seller_missing | 202 |
 | listing_heading_not_verified_author | 128 |
+| stock_reference_missing | 94 |
 | candidate_year_unverified | 92 |
-| stock_reference_missing | 73 |
-| author_missing | 62 |
-| availability_unverified | 41 |
+| author_missing | 88 |
+| availability_unverified | 65 |
 | cached_metadata_review | 6 |
 | stock_claim_evidence_review | 4 |
 | metadata_from_other_listing | 2 |
@@ -231,3 +231,29 @@ Kirjeid: 211; struktuurivigu: 0.
 | [‎Rituale Basileense. -  Collectio Rituum in usum Cleri Dioecesis Basileensis ex venia et approbatione Apostolicae Sedis ad instar appendicis Ritualis Romani, jussu et auctoritate illustrissimi et reverendissimi D.D. Leonardi (Haas) Episcopi Basileensis et Luganensis edita.‎](https://www.livre-rare-book.com/book/5472273/6636aaf) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
 | [‎Rituale romano-curiense, editum et promulgatum jussu et authoritate Celsissimi, ac Reverendissimi Domini Domini Josephi Benedicti, Sacri Romani Imperii Principis et Episcopi Curiensis, Domini in Fürstenburg et Fürstenau etc. etc..... Appendix continens cantum choralum qui certis diebus in Ecclesis adhiberi solet (musique et paroles).‎](https://www.livre-rare-book.com/book/5472273/94354aaf) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
 | [‎Rituale Romanum, >Pauli V, Pontificis maximi, jussu editum ad usum ecclesiae Lingonensis...‎](https://www.livre-rare-book.com/book/5473185/90187-C3110) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
+| [Georg Morgenstern, Sermones contra omnem mundi perversum statum](https://inlibris.com/item/bn57158/) | author_missing |
+| [Thomas Aquinas, Summa contra gentiles](https://inlibris.com/item/bn59890/) | publication_year_missing, author_missing, availability_unverified |
+| [Dominicus Capranica, Speculum artis bene moriendi](https://inlibris.com/item/bn53700/) | publication_year_missing, author_missing, availability_unverified |
+| [Andreas de Escobar, Modus confitendi](https://inlibris.com/item/bn50493/) | publication_year_missing, author_missing, availability_unverified |
+| [Astesanus de Ast, Canones poenitentiales](https://inlibris.com/item/bn17343/) | publication_year_missing, author_missing, availability_unverified |
+| [Antoninus Florentinus. Chronicon (Summa historialis). Partes I-III. Nuremberg, 31 Jul 1484.](https://inlibris.com/item/bn68857/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Arinze, Francis Kardinal, Erzbischof von Onitsha und Kurienkardinal (geb. 1932). Ms. Brief mit eigenh. U. Vatikan, Weihnachten 2010.](https://inlibris.com/item/bn56267/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [[Arma Christi]. Exhortatio S. Augustini Psal. 36. Conc. 2. post init. Ad Patientia[m] Exemplo … Austria or Bohemia, ca. 1650-1720.](https://inlibris.com/item/bn67628/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [[Ars moriendi]. Novum calendarium ad bene moriendum perquam utile a quodam sacerdote de … Steyr, 1753.](https://inlibris.com/item/bn22225/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [A rare survival of a printing device: a woodblock for the cross-cultural printing of a Hebrew publication of the Song of Solomon](https://www.forumrarebooks.com/item/_arabic_script_printer_s_woodblock__hand_cut_woodblock_bearing_the_text_safr_nishd_al_nishad_li_s_uuml_leyman.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| ["As famous for its unintelligibility, as it is sought after for its rarity"](https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Emblem book engraved by some of the best Antwerp artists of its time](https://www.forumrarebooks.com/item/biverus_pierre__sacrum_oratorium_piarum_imaginum_immaculatae_mariae_et_animae.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [1511 Paris book of hours printed on vellum, with 17 large & 27 small illustrations plus more in the borders: only known complete copy of this edition, possibly from the great Harleian Library](https://www.forumrarebooks.com/item/_book_of_hours__hore_horae_beate_marie_virginis_secundum_usum_romanum_ad.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Edition of the famous Plantin-Book of Hours with 16 engraved illustrations](https://www.forumrarebooks.com/item/_book_of_hours__officium_b_eatae_mariae_virg_inis_nuper_reformatum_et_pii.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Extremely rare breviary from the late Plantin press, with 17 plates](https://www.forumrarebooks.com/item/_breviary__breviarium_romanum_ex_decreto_sacrosancti_concilii_tridentini.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Prayer in Maori for adults seeking baptism](https://www.forumrarebooks.com/item/_colenso_william___drop_title_he_inoinga_ma_te_tangate_e_wakaaro_atu_ana_ki_te.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Chromolithographed Art Nouveau prayer book in a high relief hallmarked silver binding](https://www.forumrarebooks.com/item/condio_luigi__preghiere_miniature_di_vittorio_vulten_torino_carlo_de_martini.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Beautifully illustrated prayers for practically every day of the liturgical year](https://www.forumrarebooks.com/item/_devotional_prints___gebeden_en_evangelien_op_de_zondagen_antwerp_johannes_carolus.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Fables for Christians, by one of the founders of Rosicrucianism](https://www.forumrarebooks.com/item/_andreae_johann_valentin__mythologiae_christianae_sive_virtutum_amp_vitiorum_vitae_humanae.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
+| [Two 17th-century commentaries on the Ten Commandments and the Seven Sacraments by an Italian Jesuit](https://www.forumrarebooks.com/item/aranea_vincenzo__in_praecepta_decalogi_secundae_tabulae_dicta_tractatus_including_.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [The hexameter acts of the apostles by Arator](https://www.forumrarebooks.com/item/arator__acta_apostolica_carmine_heroico_descripta_colophon_antwerp_.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Biography of a famous abbess and reformer of Port-Royal. With notes on the history of Port-Royal, Maubuisson and other monasteries](https://www.forumrarebooks.com/item/arnauld_d_andilly_angelique_de_saint_jean__relations_sur_la_vie_de_la_reverende_mere_angelique_de_sainte.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [First edition of the first Italian translation of Augustine's "De civitate Dei"](https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine__de_la_cita_d_39_dio_venice_antonio_di_bartolommeo_miscomini_.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [A complete set of the 1569 Froben edition of the complete works of Saint Augustine of Hippo edited by Erasmus and others, in uniform contemporary bindings](https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine_desiderius_erasmus_editor_and_others__primus_decimus_tomus_eximii_patris_inter_summa_latinae_ecclesiae.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Two rare editions of sermons, printed and published at Cologne ca. 1502 and in 1505](https://www.forumrarebooks.com/item/augustinus_de_leonissa__sermones_pulcherrimi_sup_er_d_omi_nica_m_or_ati_o_n_em_pater.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Against Portugal's centralized power in Brazil](https://www.forumrarebooks.com/item/azeredo_coutinho_jose_joaquim_da_cunha_de__alegasa_otilde_juridica_na_qual_se_mostra_que_sa_otilde_do.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |

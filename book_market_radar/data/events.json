@@ -4876,5 +4876,334 @@
       "price_type": "asking",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://inlibris.com/item/bn57158/",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "3500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://inlibris.com/item/bn59890/",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    }
+  },
+  {
+    "url": "https://inlibris.com/item/bn53700/",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "12500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    }
+  },
+  {
+    "url": "https://inlibris.com/item/bn50493/",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "7500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    }
+  },
+  {
+    "url": "https://inlibris.com/item/bn17343/",
+    "at": "2026-12-13",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "3500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "indexed_unverified"
+    }
+  },
+  {
+    "url": "https://inlibris.com/item/bn68857/",
+    "at": "2026-12-13T15:02:39.534523+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://inlibris.com/item/bn56267/",
+    "at": "2026-12-13T15:02:39.534537+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://inlibris.com/item/bn67628/",
+    "at": "2026-12-13T15:02:39.534541+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://inlibris.com/item/bn22225/",
+    "at": "2026-12-13T15:02:39.534544+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_arabic_script_printer_s_woodblock__hand_cut_woodblock_bearing_the_text_safr_nishd_al_nishad_li_s_uuml_leyman.html?c=0953FE2C125A&sc=432EEB2B78CB",
+    "at": "2026-12-13T15:02:50.997122+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html?c=0953FE2C125A&sc=432EEB2B78CB",
+    "at": "2026-12-13T15:02:50.997266+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/biverus_pierre__sacrum_oratorium_piarum_imaginum_immaculatae_mariae_et_animae.html?c=0953FE2C125A&sc=432EEB2B78CB",
+    "at": "2026-12-13T15:02:50.997393+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_book_of_hours__hore_horae_beate_marie_virginis_secundum_usum_romanum_ad.html?c=0953FE2C125A&sc=432EEB2B78CB",
+    "at": "2026-12-13T15:02:50.997518+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_book_of_hours__officium_b_eatae_mariae_virg_inis_nuper_reformatum_et_pii.html?c=0953FE2C125A&sc=432EEB2B78CB",
+    "at": "2026-12-13T15:02:50.997643+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_breviary__breviarium_romanum_ex_decreto_sacrosancti_concilii_tridentini.html?c=0953FE2C125A&sc=432EEB2B78CB",
+    "at": "2026-12-13T15:02:50.997768+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_colenso_william___drop_title_he_inoinga_ma_te_tangate_e_wakaaro_atu_ana_ki_te.html?c=0953FE2C125A&sc=432EEB2B78CB",
+    "at": "2026-12-13T15:02:50.997895+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/condio_luigi__preghiere_miniature_di_vittorio_vulten_torino_carlo_de_martini.html?c=0953FE2C125A&sc=432EEB2B78CB",
+    "at": "2026-12-13T15:02:50.998024+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_devotional_prints___gebeden_en_evangelien_op_de_zondagen_antwerp_johannes_carolus.html?c=0953FE2C125A&sc=432EEB2B78CB",
+    "at": "2026-12-13T15:02:50.998154+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_andreae_johann_valentin__mythologiae_christianae_sive_virtutum_amp_vitiorum_vitae_humanae.html?c=0953FE2C125A&sc=G21IZ5T53226",
+    "at": "2026-12-13T15:02:55.484168+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/aranea_vincenzo__in_praecepta_decalogi_secundae_tabulae_dicta_tractatus_including_.html?c=0953FE2C125A&sc=G21IZ5T53226",
+    "at": "2026-12-13T15:02:55.484361+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/arator__acta_apostolica_carmine_heroico_descripta_colophon_antwerp_.html?c=0953FE2C125A&sc=G21IZ5T53226",
+    "at": "2026-12-13T15:02:55.484502+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/arnauld_d_andilly_angelique_de_saint_jean__relations_sur_la_vie_de_la_reverende_mere_angelique_de_sainte.html?c=0953FE2C125A&sc=G21IZ5T53226",
+    "at": "2026-12-13T15:02:55.484643+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine__de_la_cita_d_39_dio_venice_antonio_di_bartolommeo_miscomini_.html?c=0953FE2C125A&sc=G21IZ5T53226",
+    "at": "2026-12-13T15:02:55.484784+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine_desiderius_erasmus_editor_and_others__primus_decimus_tomus_eximii_patris_inter_summa_latinae_ecclesiae.html?c=0953FE2C125A&sc=G21IZ5T53226",
+    "at": "2026-12-13T15:02:55.484929+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/augustinus_de_leonissa__sermones_pulcherrimi_sup_er_d_omi_nica_m_or_ati_o_n_em_pater.html?c=0953FE2C125A&sc=G21IZ5T53226",
+    "at": "2026-12-13T15:02:55.485074+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/azeredo_coutinho_jose_joaquim_da_cunha_de__alegasa_otilde_juridica_na_qual_se_mostra_que_sa_otilde_do.html?c=0953FE2C125A&sc=G21IZ5T53226",
+    "at": "2026-12-13T15:02:55.485220+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_andreae_johann_valentin__mythologiae_christianae_sive_virtutum_amp_vitiorum_vitae_humanae.html?c=0953FE2C125A&sc=G21IZ5T53226",
+    "at": "2026-12-13T15:03:31.908813+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "7500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]
