@@ -22,5 +22,29 @@
     "metadata_evidence": "cached_related_seller_description",
     "metadata_checked": "2026-12-13",
     "metadata_url": "https://www.livre-rare-book.com/book/30345129/R119471"
+  },
+  "https://www.livre-rare-book.com/book/5472326/15862": {
+    "year": 1724,
+    "author": null,
+    "seller": "Librairie Ancienne du Vivarais",
+    "seller_ref": "15862",
+    "place": "Paris",
+    "printer": "Jean-Baptiste Coignard",
+    "edition_note": "12mo; sheep binding with rubbing and worn corners; seller reports red/black printing and plates; completeness not independently checked.",
+    "metadata_evidence": "seller_listing_viewed",
+    "metadata_checked": "2026-12-13",
+    "metadata_url": "https://www.livre-rare-book.com/book/5472326/15862"
+  },
+  "https://www.livre-rare-book.com/book/5472266/R42": {
+    "year": 1718,
+    "author": "Daniel de Cigongne",
+    "seller": "Jean-Marc Boudier",
+    "seller_ref": "R42",
+    "place": "Lyon",
+    "printer": "Pierre Valfray",
+    "edition_note": "Holy Week office; contemporary black morocco, gilt edges; 7 leaves + 752 pages; seller reports light wear and worming; not a complete missal or breviary.",
+    "metadata_evidence": "seller_listing_viewed",
+    "metadata_checked": "2026-12-13",
+    "metadata_url": "https://www.livre-rare-book.com/book/5472266/R42"
   }
 }
