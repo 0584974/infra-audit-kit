@@ -20,8 +20,8 @@
         "notes": "Seller describes complete 4 volumes; shipping extra.",
         "observed_date": "2026-12-13",
         "first_seen": "2026-12-13",
-        "last_observed": "2026-12-13T10:34:16.369150+00:00",
-        "last_attempt": "2026-12-13T10:34:16.355020+00:00"
+        "last_observed": "2026-12-13T11:00:42.905566+00:00",
+        "last_attempt": "2026-12-13T11:00:42.893190+00:00"
       },
       "matches": [
         {
@@ -52,8 +52,8 @@
         "evidence": "direct_http_listing",
         "observed_date": "2026-12-13",
         "first_seen": "2026-12-13",
-        "last_observed": "2026-12-13T10:34:34.760160+00:00",
-        "last_attempt": "2026-12-13T10:34:34.746044+00:00"
+        "last_observed": "2026-12-13T11:00:45.400767+00:00",
+        "last_attempt": "2026-12-13T11:00:45.372957+00:00"
       },
       "matches": [
         {
@@ -86,8 +86,8 @@
         "evidence": "direct_http_listing",
         "observed_date": "2026-12-13",
         "first_seen": "2026-12-13",
-        "last_observed": "2026-12-13T10:34:37.196410+00:00",
-        "last_attempt": "2026-12-13T10:34:37.187181+00:00"
+        "last_observed": "2026-12-13T11:00:47.871262+00:00",
+        "last_attempt": "2026-12-13T11:00:47.858256+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "2.5",
@@ -110,7 +110,7 @@
         "observed_date": "2026-12-13",
         "first_seen": "2026-12-13",
         "last_observed": "2026-12-13",
-        "last_attempt": "2026-12-13T10:34:40.695373+00:00"
+        "last_attempt": "2026-12-13T11:00:52.391439+00:00"
       },
       "matches": [
         {
@@ -259,8 +259,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723541+00:00",
-        "last_observed": "2026-12-13T10:34:43.157535+00:00",
-        "last_attempt": "2026-12-13T10:34:43.147726+00:00"
+        "last_observed": "2026-12-13T11:00:54.852279+00:00",
+        "last_attempt": "2026-12-13T11:00:54.838300+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
@@ -278,8 +278,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723564+00:00",
-        "last_observed": "2026-12-13T10:34:45.531925+00:00",
-        "last_attempt": "2026-12-13T10:34:45.521035+00:00"
+        "last_observed": "2026-12-13T11:00:57.335211+00:00",
+        "last_attempt": "2026-12-13T11:00:57.321044+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
@@ -297,8 +297,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723568+00:00",
-        "last_observed": "2026-12-13T10:34:47.906966+00:00",
-        "last_attempt": "2026-12-13T10:34:47.895874+00:00"
+        "last_observed": "2026-12-13T11:00:59.822344+00:00",
+        "last_attempt": "2026-12-13T11:00:59.806970+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
@@ -316,8 +316,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723572+00:00",
-        "last_observed": "2026-12-13T10:34:50.259505+00:00",
-        "last_attempt": "2026-12-13T10:34:50.249104+00:00"
+        "last_observed": "2026-12-13T11:01:02.342180+00:00",
+        "last_attempt": "2026-12-13T11:01:02.328678+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.0",
@@ -468,8 +468,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723587+00:00",
-        "last_observed": "2026-12-13T10:34:05.732264+00:00",
-        "last_attempt": "2026-12-13T10:34:05.719075+00:00"
+        "last_observed": "2026-12-13T11:00:33.048075+00:00",
+        "last_attempt": "2026-12-13T11:00:33.035482+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
@@ -487,8 +487,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723589+00:00",
-        "last_observed": "2026-12-13T10:34:08.542711+00:00",
-        "last_attempt": "2026-12-13T10:34:08.524820+00:00"
+        "last_observed": "2026-12-13T11:00:35.534719+00:00",
+        "last_attempt": "2026-12-13T11:00:35.518535+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.2",
@@ -506,8 +506,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723591+00:00",
-        "last_observed": "2026-12-13T10:34:11.139425+00:00",
-        "last_attempt": "2026-12-13T10:34:11.125205+00:00"
+        "last_observed": "2026-12-13T11:00:38.035110+00:00",
+        "last_attempt": "2026-12-13T11:00:38.022640+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.7",
@@ -525,8 +525,8 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723593+00:00",
-        "last_observed": "2026-12-13T10:34:13.758216+00:00",
-        "last_attempt": "2026-12-13T10:34:13.744641+00:00"
+        "last_observed": "2026-12-13T11:00:40.475771+00:00",
+        "last_attempt": "2026-12-13T11:00:40.462713+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.7",
