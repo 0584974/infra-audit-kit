@@ -207,6 +207,40 @@
       "evidence": "secondary_archive",
       "url": "https://www.lotsearch.net/lot/processionale-sacri-ordonis-ff-praedicatorum-jussur-p-f-antonini-29568148",
       "note": "Processional Paris 1707 bound with Holy Week office Paris 1711; title-page and upper-margin defects reported. Price is for both."
+    },
+    {
+      "house": "Swann Galleries",
+      "sale": "2018-10-16",
+      "lot": "78",
+      "date": "2018-10-16",
+      "edition_id": "benedict-venice-1489-90",
+      "year": 1490,
+      "price": "7500",
+      "currency": "USD",
+      "price_basis": "includes_buyer_premium",
+      "status": "sold",
+      "scope": "two_works_bound_together",
+      "match_level": "imprint_and_year_reported",
+      "evidence": "auction_house_lot",
+      "url": "https://www.swanngalleries.com/auction-lot/incunabula-benedictus-saint.-regula.-1489-90-g_5C9423B9D3",
+      "note": "Rule dated 21 January 1489/90, bound with Gregory's Dialogorum, dated 17 February 1490. Price covers both works; not a standalone Rule price."
+    },
+    {
+      "house": "Ketterer Kunst",
+      "sale": "516",
+      "lot": "118",
+      "date": "2021-05-31",
+      "edition_id": "osb-antiphonale-toul-1625",
+      "year": 1625,
+      "price": "2000",
+      "currency": "EUR",
+      "price_basis": "includes_buyer_premium",
+      "status": "sold",
+      "scope": "one_volume_reported",
+      "match_level": "imprint_and_year_reported",
+      "evidence": "auction_house_lot",
+      "url": "https://www.kettererkunst.com/result.php?limit_von_details=34582&objsei=1&shw=1",
+      "note": "Monastic antiphonal; buyer surcharge included; 16 leaves of manuscript additions."
     }
   ]
 }

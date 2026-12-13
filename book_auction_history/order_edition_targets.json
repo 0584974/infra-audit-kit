@@ -1591,6 +1591,23 @@
       "catalogue_refs": [],
       "notes": "Secondary archive describes a copy bound with Officium Hebdomadae Sanctae (1711); separate works; bibliographic catalogue check pending.",
       "verification": "auction_description_reference_only"
+    },
+    {
+      "id": "osb-antiphonale-toul-1625",
+      "order": "Benediktiinid",
+      "work": "benedictine-antiphonale",
+      "title": "Antiphonale diurnum dispositum iuxta breviarium monasticum",
+      "years": [
+        1625
+      ],
+      "place": "Toul",
+      "printer": "S. Belgrand",
+      "source_urls": [
+        "https://www.kettererkunst.com/result.php?limit_von_details=34582&objsei=1&shw=1"
+      ],
+      "catalogue_refs": [],
+      "notes": "Monastic antiphonal for Benedictine rule; auction-house metadata.",
+      "verification": "reference_metadata_only"
     }
   ],
   "source_attributions": [

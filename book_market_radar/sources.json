@@ -1113,6 +1113,20 @@
       "topic": "benediktiinid 17. saj",
       "verification": "observed_filter_link_direct_access_unverified",
       "priority_discovery": true
+    },
+    {
+      "source": "dealer-antiquariaat-forum",
+      "url": "https://www.forumrarebooks.com/category/early_printing_manuscripts_15th_16th_century_/15th_century.html?page=2",
+      "topic": "15. sajand",
+      "adapter": "forum",
+      "pilot": true
+    },
+    {
+      "source": "dealer-antiquariaat-forum",
+      "url": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=7",
+      "topic": "varane liturgia",
+      "adapter": "forum",
+      "pilot": true
     }
   ],
   "note": "Directory-listed URLs are candidates, not checked endpoints. Direct HTTP access only after site policy/robots review. Search radar mode does not imply actual search coverage.",

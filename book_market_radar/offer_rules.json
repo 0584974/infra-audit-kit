@@ -309,5 +309,28 @@
     "label": "Benediktiinide missaal",
     "pattern": "missal.*(?:benedictin|ordinis.*benedicti)",
     "priority": 1
+  },
+  {
+    "id": "benedictine-antiphonale",
+    "label": "Benediktiinide antifonaal",
+    "priority": 1,
+    "pattern": "antiphonal.*(?:monastic|benedict)|antiphonal.*breviari.*monastic"
+  },
+  {
+    "id": "carthusian-priesthood",
+    "label": "Dionysius Carthusianus – Vita sacerdotum",
+    "priority": 2,
+    "pattern": "vita sacerdotum",
+    "author_pattern": "(?:dionys|denis).*cart[h]?us"
+  },
+  {
+    "id": "early-estonian-bible",
+    "label": "Eestikeelse Piibli varased trükid",
+    "priority": 1,
+    "pattern": "piibli ramat|piibli raamat|piibli r[aá]mat|eesti.*piibel|estonian bible",
+    "years": [
+      1739,
+      1773
+    ]
   }
 ]
