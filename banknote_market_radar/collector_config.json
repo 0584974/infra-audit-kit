@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "enabled": true,
+  "policy_reviewed": true,
+  "policy_review_date": "2026-12-13",
+  "policy_url": "https://www.karamitsos.com/oroi-chrisis/",
+  "policy_note": "Published auction terms reviewed; automated access not explicitly authorized. Pilot must fail closed if robots.txt unavailable or path disallowed; no login, bypass or bulk copying; factual candidate metadata only.",
+  "category_pages": [
+    "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/",
+    "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/2/",
+    "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/3/"
+  ],
+  "max_detail_checks": 3
+}
