@@ -23,10 +23,11 @@ def report(cfg,checks,state,previous):
         last_success=max(success+[old["last_success"]] if old.get("last_success") else success,default=None)
         last_attempt=max(dates+[old["last_attempt"]] if old.get("last_attempt") else dates,default=None)
         if mode=="separate_history_workflow":status="separate_workflow"
+        elif mode=="manual_reference_only":status="manual_only_policy"
         elif mode=="search_radar_only":status="search_coverage_unmeasured"
         elif cs:status="partial_success" if success and failures else "parsed" if success else "failed_or_unverified"
         else:status="not_checked_this_run"
-        results.append({"id":sid,"name":s.get("name",sid),"url":s["url"],"country":s.get("country"),"mode":mode,"status":status,"last_attempt":last_attempt,"last_success":last_success,"checks_this_run":len(cs),"successful_checks":len(success),"failure_counts":dict(Counter(c["status"] for c in failures)),"registered_items":len(owned)})
+        results.append({"id":sid,"name":s.get("name",sid),"url":s["url"],"country":s.get("country"),"mode":mode,"status":status,"last_attempt":last_attempt,"last_success":last_success,"checks_this_run":len(cs),"successful_checks":len(success),"failure_counts":dict(Counter(c["status"] for c in failures)),"registered_items":len(owned),"policy_url":s.get("policy_url"),"policy_note":s.get("policy_note")})
     return {"sources":len(results),"statuses":dict(Counter(r["status"] for r in results)),"results":results,"warning":"Registered source ≠ active coverage. Search radar coverage is not measured by this HTTP workflow. Parsed listing does not prove stock or completeness."}
 def main():
     a=argparse.ArgumentParser();a.add_argument("--self-test",action="store_true");args=a.parse_args()
