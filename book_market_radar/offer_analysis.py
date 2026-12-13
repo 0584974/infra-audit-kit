@@ -20,6 +20,10 @@ def match(rule,row):
 def year(row):
     y=str(row.get("year") or "")
     return int(y) if re.fullmatch(r"[12]\d{3}",y) else None
+def printed_year(row):
+    # Direct sales CSV has printed_raw, not year. Only exact four-digit years qualify.
+    raw=str(row.get("printed_raw") or "").strip()
+    return int(raw) if re.fullmatch(r"[12]\d{3}",raw) else None
 def lotid(url):
     m=re.search(r"catawiki\.com/[^/]+/l/(\d+)(?:[-/?]|$)",url or "")
     return m.group(1) if m else None
@@ -49,7 +53,7 @@ def analyze(offers,history,direct,rules,budget=6000):
                     if not match(rule,h):continue
                     p=money(h.get("hammer_eur"))
                     if not p:continue
-                    sales.append({"lot":h.get("lot"),"date":h.get("sale_date") or None,"title":h.get("title"),"year":None,"price_eur":str(p),"price_basis":h.get("price_basis") or "direct_unspecified","url":h.get("source"),"same_print_year":False,"same_lot":bool(lotid(r["url"]) and lotid(r["url"])==h.get("lot"))})
+                    sales.append({"lot":h.get("lot"),"date":h.get("sale_date") or None,"title":h.get("title"),"year":printed_year(h),"price_eur":str(p),"price_basis":h.get("price_basis") or "direct_unspecified","url":h.get("source"),"same_print_year":bool(year(r) and year(r)==printed_year(h)),"same_lot":bool(lotid(r["url"]) and lotid(r["url"])==h.get("lot"))})
                 matches.append({"id":rule["id"],"label":rule["label"],"priority":rule["priority"],"reference_years":rule.get("years",[]),"reference_year_match":bool(year(r) and year(r) in rule.get("years",[])),"sales":sales,"distinct_lot_candidates":len({s["lot"] for s in sales if s["lot"]})})
         p=money(r.get("price"));eligible=r.get("status") in ("listed_subject_to_prior_sale","auction_open_at_observation")
         share=str((p*100/Decimal(budget)).quantize(Decimal("0.1"))) if p and r.get("currency")=="EUR" and eligible and r.get("price_type") in ("asking","current_bid") else None
@@ -71,6 +75,8 @@ def main():
         assert not copy_candidates([dict(r,seller="A",seller_ref="1"),dict(r,seller="A",seller_ref="2")])
         assert len(copy_candidates([dict(r,seller="A",seller_ref="1"),dict(r,url="https://example.org/2",seller="A",seller_ref="1")]))==1
         assert analyze([dict(r,status="sold")],[],[],[rule])["items"][0]["budget_share_pct_excluding_costs"] is None
+        assert printed_year({"printed_raw":"1671"})==1671
+        assert printed_year({"printed_raw":"ca. 1559"}) is None
         print("Offer analysis self-test passed");return
     state=load(ROOT/"data/state.json")
     with (HIST/"data/lots.csv").open(encoding="utf-8",newline="") as f:history=list(csv.DictReader(f))
