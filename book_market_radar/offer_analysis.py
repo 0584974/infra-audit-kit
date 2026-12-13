@@ -53,7 +53,10 @@ def analyze(offers,history,direct,rules,budget=6000):
                 matches.append({"id":rule["id"],"label":rule["label"],"priority":rule["priority"],"reference_years":rule.get("years",[]),"reference_year_match":bool(year(r) and year(r) in rule.get("years",[])),"sales":sales,"distinct_lot_candidates":len({s["lot"] for s in sales if s["lot"]})})
         p=money(r.get("price"));eligible=r.get("status") in ("listed_subject_to_prior_sale","auction_open_at_observation")
         share=str((p*100/Decimal(budget)).quantize(Decimal("0.1"))) if p and r.get("currency")=="EUR" and eligible and r.get("price_type") in ("asking","current_bid") else None
-        out.append({"offer":r,"matches":matches,"budget_share_pct_excluding_costs":share,"assessment":"title_candidate_only" if matches else "unclassified"})
+        y=year(r)
+        candidate=r.get("year_candidate") if y is None else None
+        era=("before_1600" if y<1600 else "1600_1700" if y<=1700 else "1701_1900" if y<=1900 else "after_1900") if y else "year_unverified"
+        out.append({"offer":r,"matches":matches,"budget_share_pct_excluding_costs":share,"era":era,"year_candidate":candidate,"assessment":"title_candidate_only" if matches else "unclassified"})
     return {"budget_example_eur":budget,"observations":len(offers),"matched":sum(bool(x["matches"]) for x in out),"possible_copy_duplicates":copy_candidates(offers),"items":out,"warning":"Pealkirjapõhised kandidaadid, mitte kinnitatud väljaanded või hinnangud. Sama aasta ei tõenda sama väljaannet. Arhiivihind võib sisaldada tasusid; haamrihinnad eraldi. Sama loti mitu allikat ei ole mitu müüki. Pakkumise staatus on viimase vaatluse seisuga; kulude osakaal ei sisalda transporti ega tasusid. Ei ole ostusoovitus."}
 def main():
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");a=p.parse_args()
@@ -84,6 +87,10 @@ def main():
     for x in sorted(out["items"],key=lambda x:(not bool(x["matches"]),min([m["priority"] for m in x["matches"]] or [99]),x["offer"]["title"])):
         r=x["offer"];price=f"{r['price']} {r['currency']} ({r['price_type']})" if r.get("price") else "—"
         md.append(f"| [{safe(r['title'])}]({r['url']}) | {year(r) or '—'} | {price} | {r['status']} | {', '.join(m['id'] for m in x['matches']) or '—'} | {x['budget_share_pct_excluding_costs'] or '—'} |")
+    md+=["","## Trükiaasta kontrollimise järjekord","","| Teos | Aasta kandidaat (kontrollimata) | Staatus |","|---|---:|---|"]
+    pending=[x for x in out["items"] if x.get("era")=="year_unverified"]
+    for x in sorted(pending,key=lambda x:(x.get("year_candidate") or 9999,not bool(x["matches"]),x["offer"]["title"])):
+        r=x["offer"];md.append(f"| [{safe(r['title'])}]({r['url']}) | {x.get('year_candidate') or '—'} | {r['status']} |")
     md+=["","## Väljaande täpsustused",""]
     for x in out["items"]:
         r=x["offer"]
