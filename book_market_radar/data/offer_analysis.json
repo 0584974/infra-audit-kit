@@ -2357,7 +2357,7 @@
         "discovery_page": "https://www.livre-rare-book.com/t/main/101116932-orders/books/RELEVANCE/325",
         "first_seen": "2026-12-13T11:17:13.629582+00:00",
         "last_observed": "2026-12-13T12:28:40.892323+00:00",
-        "last_attempt": "2026-12-13T12:28:40.876792+00:00"
+        "last_attempt": "2026-12-13T13:00:23.612879+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "4.2",
@@ -2380,7 +2380,7 @@
         "discovery_page": "https://www.livre-rare-book.com/t/main/101116932-orders/books/RELEVANCE/325",
         "first_seen": "2026-12-13T11:17:13.629605+00:00",
         "last_observed": "2026-12-13T12:28:43.275441+00:00",
-        "last_attempt": "2026-12-13T12:28:43.260769+00:00"
+        "last_attempt": "2026-12-13T13:00:45.631550+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.3",
@@ -2501,7 +2501,7 @@
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619498+00:00",
         "last_observed": "2026-12-13T12:28:45.666284+00:00",
-        "last_attempt": "2026-12-13T12:28:45.651187+00:00"
+        "last_attempt": "2026-12-13T13:01:07.653602+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.3",
@@ -2576,7 +2576,7 @@
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619507+00:00",
         "last_observed": "2026-12-13T12:28:50.603661+00:00",
-        "last_attempt": "2026-12-13T12:28:50.588336+00:00"
+        "last_attempt": "2026-12-13T13:01:07.653669+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.5",
@@ -2599,7 +2599,7 @@
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619510+00:00",
         "last_observed": "2026-12-13T12:28:48.064014+00:00",
-        "last_attempt": "2026-12-13T12:28:48.048880+00:00"
+        "last_attempt": "2026-12-13T13:01:07.653657+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.4",
@@ -2621,13 +2621,17 @@
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619513+00:00",
-        "last_observed": "2026-12-13T12:28:36.036045+00:00",
-        "last_attempt": "2026-12-13T12:28:36.021107+00:00"
+        "last_observed": "2026-12-13T12:59:59.069106+00:00",
+        "last_attempt": "2026-12-13T12:59:59.052735+00:00",
+        "seller_ref": "9339",
+        "listing_author": "Bénédictine - Fécamp.‎ ‎La Bénédictine face à ses contrefacteurs.",
+        "year_candidate": 1959,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.0",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1959,
       "assessment": "unclassified"
     },
     {
@@ -2744,8 +2748,10 @@
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619529+00:00",
-        "last_observed": "2026-12-13T12:05:25.078997+00:00",
-        "last_attempt": "2026-12-13T12:05:25.064305+00:00"
+        "last_observed": "2026-12-13T12:59:25.713800+00:00",
+        "last_attempt": "2026-12-13T12:59:25.690468+00:00",
+        "seller_ref": "057552",
+        "listing_author": "Collectif  ‎ ‎L'ABBAYE BÉNÉDICTINE DE FÉCAMP. Ouvrage scientifique du XIIIe centenaire, 658-1958. Tomes I-III et T (volume d'index et de tables) "
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.0",
@@ -2767,13 +2773,17 @@
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619532+00:00",
-        "last_observed": "2026-12-13T12:28:21.354223+00:00",
-        "last_attempt": "2026-12-13T12:28:21.342049+00:00"
+        "last_observed": "2026-12-13T12:59:43.586867+00:00",
+        "last_attempt": "2026-12-13T12:59:43.572102+00:00",
+        "seller_ref": "26888",
+        "listing_author": "collectif‎ ‎UNE VISITE A LA BÉNÉDICTINE DE FÉCAMP (1895)",
+        "year_candidate": 1895,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1895,
       "assessment": "unclassified"
     },
     {
@@ -2790,13 +2800,17 @@
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
         "first_seen": "2026-12-13T12:01:24.468805+00:00",
-        "last_observed": "2026-12-13T12:05:27.733649+00:00",
-        "last_attempt": "2026-12-13T12:05:27.714522+00:00"
+        "last_observed": "2026-12-13T12:59:28.271606+00:00",
+        "last_attempt": "2026-12-13T12:59:28.254386+00:00",
+        "seller_ref": "4306",
+        "listing_author": "Edouard Schneider‎ ‎Les Heures Bénédictines",
+        "year_candidate": 1925,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.2",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1925,
       "assessment": "unclassified"
     },
     {
@@ -2805,21 +2819,25 @@
         "url": "https://www.livre-rare-book.com/book/5472284/26773",
         "title": "‎PHOTOGRAPHIE STÉRÉO ORIGINALE : FÉCAMP - DÉPENDANCE DE LA BÉNÉDICTINE - VILLA VINCELLI-LA-GRANDIÈRE  1880‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "40.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
         "first_seen": "2026-12-13T12:01:24.468827+00:00",
-        "last_observed": "2026-12-13T12:01:24.468827+00:00",
-        "last_attempt": "2026-12-13T12:05:34.211432+00:00"
+        "last_observed": "2026-12-13T12:59:41.013929+00:00",
+        "last_attempt": "2026-12-13T12:59:41.000110+00:00",
+        "seller_ref": "26773",
+        "listing_author": "[FECAMP - SEINE-MARITIME] photographe inconnu‎ ‎PHOTOGRAPHIE STÉRÉO ORIGINALE : FÉCAMP - DÉPENDANCE DE LA BÉNÉDICTINE - VILLA VINCELLI-LA-GRANDIÈRE  1880",
+        "year_candidate": 1880,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.7",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1880,
       "assessment": "unclassified"
     },
     {
@@ -2934,13 +2952,17 @@
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
         "first_seen": "2026-12-13T12:01:24.468845+00:00",
-        "last_observed": "2026-12-13T12:28:23.836509+00:00",
-        "last_attempt": "2026-12-13T12:28:23.819829+00:00"
+        "last_observed": "2026-12-13T12:59:46.319716+00:00",
+        "last_attempt": "2026-12-13T12:59:46.301090+00:00",
+        "seller_ref": "9164",
+        "listing_author": "GOYAU Georges‎ ‎LA NORMANDIE BENEDICTINE - PIRATES VIKINGS ET MOINES NORMANDS",
+        "year_candidate": 1940,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.7",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1940,
       "assessment": "unclassified"
     },
     {
@@ -3007,13 +3029,17 @@
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
         "first_seen": "2026-12-13T12:01:24.468853+00:00",
-        "last_observed": "2026-12-13T12:28:33.657082+00:00",
-        "last_attempt": "2026-12-13T12:28:33.642771+00:00"
+        "last_observed": "2026-12-13T12:59:56.541152+00:00",
+        "last_attempt": "2026-12-13T12:59:56.524447+00:00",
+        "seller_ref": "5890",
+        "listing_author": "[Historique d'entreprise] - Bénédictine à Fécamp.‎ ‎Le cinquantenaire de la Bénédictine Fécamp 1863-1913.",
+        "year_candidate": 1913,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "2.0",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1913,
       "assessment": "unclassified"
     },
     {
@@ -3030,13 +3056,17 @@
         "discovery_topic": "katoliiklus",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
         "first_seen": "2026-12-13T12:01:27.314424+00:00",
-        "last_observed": "2026-12-13T12:28:28.715603+00:00",
-        "last_attempt": "2026-12-13T12:28:28.702973+00:00"
+        "last_observed": "2026-12-13T12:59:51.377921+00:00",
+        "last_attempt": "2026-12-13T12:59:51.362279+00:00",
+        "seller_ref": "42295",
+        "listing_author": " ‎[Bible. Psaumes. Livres sapientiaux (latin). 1653]. Psalterium Davidis, et libri sapientiales, id est, Proverbia. Ecclesiastes. Sapientia. Ecclesiasticus. Juxta editionem vulgatam Sixti V jussu editam.",
+        "year_candidate": 1653,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.0",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1653,
       "assessment": "unclassified"
     },
     {
@@ -3111,13 +3141,17 @@
         "discovery_topic": "katoliiklus",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
         "first_seen": "2026-12-13T12:01:27.314447+00:00",
-        "last_observed": "2026-12-13T12:28:31.175658+00:00",
-        "last_attempt": "2026-12-13T12:28:31.161794+00:00"
+        "last_observed": "2026-12-13T12:59:53.951199+00:00",
+        "last_attempt": "2026-12-13T12:59:53.935964+00:00",
+        "seller_ref": "43484",
+        "listing_author": " ‎[Caricature. Révocation de l'Édit de Nantes. Louis XIV. Amsterdam, 1691]. Les Héros de la ligue, ou La procession monacale, conduite par Louis XIV, pour la conversion des protestants de son royaume.",
+        "year_candidate": 1691,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.0",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1691,
       "assessment": "unclassified"
     },
     {
@@ -3287,7 +3321,7 @@
         "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion.html",
         "first_seen": "2026-12-13T12:04:26.432361+00:00",
         "last_observed": "2026-12-13T12:04:26.432361+00:00",
-        "last_attempt": "2026-12-13T12:28:18.951556+00:00"
+        "last_attempt": "2026-12-13T12:59:23.211585+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
@@ -3442,19 +3476,21 @@
         "url": "https://www.livre-rare-book.com/book/5472273/138386aaf",
         "title": "‎Der Stuttgarter Bilderpsalter. Bibl. Fol. 23. - Württembergische Landesbibliothek Stuttgart. Facsimile Lichtdruck. Gestaltung Karl Keidel. 2 Bde.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "1",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T12:04:32.763805+00:00",
-        "last_observed": "2026-12-13T12:04:32.763805+00:00",
-        "last_attempt": "2026-12-13T12:05:32.053288+00:00"
+        "last_observed": "2026-12-13T12:59:33.369012+00:00",
+        "last_attempt": "2026-12-13T12:59:33.355532+00:00",
+        "seller_ref": "138386aaf",
+        "listing_author": " ‎Der Stuttgarter Bilderpsalter. Bibl. Fol. 23. - Württembergische Landesbibliothek Stuttgart. Facsimile Lichtdruck. Gestaltung Karl Keidel. 2 Bde."
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.0",
       "era": "year_unverified",
       "year_candidate": null,
       "assessment": "unclassified"
@@ -3654,16 +3690,20 @@
         "url": "https://www.livre-rare-book.com/book/5472273/50803aaf",
         "title": "‎Missale Romanum, ex Decreto Sacrosancti Concilii Tridentini restitutum, S. Pii Quinti jussu editum, Clementis VIII et Urbani VIII Papae auctoritate recognitum. Et novis Missis ex indulto apostolico hucusque concessis auctum.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "325.27",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531272+00:00",
-        "last_observed": "2026-12-13T12:04:38.531272+00:00",
-        "last_attempt": "2026-12-13T12:05:34.211343+00:00"
+        "last_observed": "2026-12-13T12:59:35.896944+00:00",
+        "last_attempt": "2026-12-13T12:59:35.881054+00:00",
+        "seller_ref": "50803aaf",
+        "listing_author": " ‎Missale Romanum, ex Decreto Sacrosancti Concilii Tridentini restitutum, S. Pii Quinti jussu editum, Clementis VIII et Urbani VIII Papae auctoritate recognitum. Et novis Missis ex indulto apostolico hucusque concessis auctum.",
+        "year_candidate": 1856,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [
         {
@@ -3743,9 +3783,9 @@
           "distinct_lot_candidates": 6
         }
       ],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "5.4",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1856,
       "assessment": "title_candidate_only"
     },
     {
@@ -4074,13 +4114,17 @@
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531321+00:00",
-        "last_observed": "2026-12-13T12:28:26.327188+00:00",
-        "last_attempt": "2026-12-13T12:28:26.309241+00:00"
+        "last_observed": "2026-12-13T12:59:48.850307+00:00",
+        "last_attempt": "2026-12-13T12:59:48.830678+00:00",
+        "seller_ref": "582687",
+        "listing_author": " ‎Missel romain, à l'usage des fidèles du Diocèse de Rouen.",
+        "year_candidate": 1896,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.1",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1896,
       "assessment": "unclassified"
     },
     {
@@ -4120,13 +4164,17 @@
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531326+00:00",
-        "last_observed": "2026-12-13T12:28:38.425400+00:00",
-        "last_attempt": "2026-12-13T12:28:38.411935+00:00"
+        "last_observed": "2026-12-13T13:00:01.596899+00:00",
+        "last_attempt": "2026-12-13T13:00:01.581454+00:00",
+        "seller_ref": "62402",
+        "listing_author": " ‎Officium Majoris Hebdomadae a Dominica in Palmis usque ad Sabbatum in Albis juxta Ordinem Breviarii, Missalis et Pontificalis Romani cum Cantu ex editionibus authenticis quas curavit Sacrorum Rituum Congregatio.",
+        "year_candidate": 1898,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.6",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1898,
       "assessment": "unclassified"
     },
     {
@@ -4135,21 +4183,25 @@
         "url": "https://www.livre-rare-book.com/book/5472273/54775aaf",
         "title": "‎Officium trium ultimorum dierum majoris hebdomadae, incipiendo à vesperis feriae quartae, et matutinum cum laudibus diei paschae, juxta breviarium diocesis Lausannensis.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "108.42",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531329+00:00",
-        "last_observed": "2026-12-13T12:04:38.531329+00:00",
-        "last_attempt": "2026-12-13T12:05:34.211406+00:00"
+        "last_observed": "2026-12-13T12:59:38.451328+00:00",
+        "last_attempt": "2026-12-13T12:59:38.436064+00:00",
+        "seller_ref": "54775aaf",
+        "listing_author": " ‎Officium trium ultimorum dierum majoris hebdomadae, incipiendo à vesperis feriae quartae, et matutinum cum laudibus diei paschae, juxta breviarium diocesis Lausannensis.",
+        "year_candidate": 1792,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "1.8",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1792,
       "assessment": "unclassified"
     },
     {
@@ -4158,21 +4210,25 @@
         "url": "https://www.livre-rare-book.com/book/5472273/101952aaf",
         "title": "‎Officium trium ultimorum dierum majoris hebdomadae, incipiendo à vesperis feriae quartae, et matutinum cum laudibus diei paschae, juxta breviarium diocesis Lausannensis.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "108.42",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531331+00:00",
-        "last_observed": "2026-12-13T12:04:38.531331+00:00",
-        "last_attempt": "2026-12-13T12:05:29.894743+00:00"
+        "last_observed": "2026-12-13T12:59:30.797116+00:00",
+        "last_attempt": "2026-12-13T12:59:30.782269+00:00",
+        "seller_ref": "101952aaf",
+        "listing_author": " ‎Officium trium ultimorum dierum majoris hebdomadae, incipiendo à vesperis feriae quartae, et matutinum cum laudibus diei paschae, juxta breviarium diocesis Lausannensis.",
+        "year_candidate": 1792,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "1.8",
       "era": "year_unverified",
-      "year_candidate": null,
+      "year_candidate": 1792,
       "assessment": "unclassified"
     },
     {
@@ -4252,18 +4308,20 @@
         "url": "https://www.forumrarebooks.com/item/arnobius_and_desiderius_erasmus_editor__arnobii_aphri_vetusti_pariter_ac_laudatissimi_scriptoris_in.html?c=0953FE2C125A&sc=6C53EF57B109",
         "title": "Early Erasmus edition of Arnobius, bound in a contemporary Cologne armorial binding",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "3500",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
         "first_seen": "2026-12-13T12:28:06.815567+00:00",
-        "last_observed": "2026-12-13T12:28:06.815567+00:00"
+        "last_observed": "2026-12-13T12:59:18.906687+00:00",
+        "last_attempt": "2026-12-13T12:59:18.893604+00:00",
+        "listing_heading": "Early Erasmus edition of Arnobius, bound in a contemporary Cologne armorial binding"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "58.3",
       "era": "year_unverified",
       "year_candidate": null,
       "assessment": "unclassified"
@@ -4305,7 +4363,8 @@
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1",
         "first_seen": "2026-12-13T12:28:06.815659+00:00",
-        "last_observed": "2026-12-13T12:28:06.815659+00:00"
+        "last_observed": "2026-12-13T12:28:06.815659+00:00",
+        "last_attempt": "2026-12-13T12:59:21.053143+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
