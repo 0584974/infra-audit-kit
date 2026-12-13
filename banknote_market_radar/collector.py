@@ -26,6 +26,11 @@ def discover(html,url):
             if parent.name in ("body","html","[document]"):break
             t=parent.get_text(" ",strip=True)
             pairs=set(re.findall(r"\bLot\s+(\d+)\s+Auction Number:\s*(\d+)\b",t,re.I))
+            # Auction archive pages carry the sale number in the verified URL.
+            archive=re.fullmatch(r"/auction/postal-live-internet-auction-(\d+)(?:/page/\d+)?/?",urlparse(url).path)
+            if not pairs and archive:
+                lots=set(re.findall(r"\bLot\s+(\d+)\b",t,re.I))
+                if len(lots)==1:pairs={(next(iter(lots)),archive.group(1))}
             if len(pairs)>1:break
             if len(pairs)!=1:continue
             lot,sale=next(iter(pairs))
@@ -47,18 +52,20 @@ def parse(html,url):
     if len(lots)!=1:return None
     t=soup.get_text(" ",strip=True)
     # Strictly require type number and denomination, not category label alone.
-    picks=set(x.upper() for x in re.findall(r"\bPick\s*#?\s*(S15[34][a-z]?|98a|100[bc])\b",t,re.I))
+    picks=set(x.upper() for x in re.findall(r"\bPick\s*#?\s*(S15[34][a-z]?|93a|94a|97a|98a|100[bc])\b",t,re.I))
     # Prefer the denomination at the start of the description. Any later
     # competing denomination makes the lot ambiguous and is rejected.
-    ds=set(re.findall(r"\b(25|100|1000)\s*(?:Drachm(?:as|ai)|drx)\b",t,re.I))
+    ds=set(x.replace(".","").replace(",","") for x in re.findall(r"(?<![\d.,])(5|25|50|100|500|1[.,]?000)\s*(?:Drachm(?:as|ai)|drx|dr)\b",t,re.I))
     if len(picks)!=1 or len(ds)!=1:return None
     pick=next(iter(picks));den=int(next(iter(ds)))
     if pick.startswith(("S153","S154")):
         if (pick.startswith("S153") and den!=25) or (pick.startswith("S154") and den!=100):return None
         issuer="Bank of Crete candidate"
     else:
-        expected={"98A":100,"100B":1000,"100C":1000}
-        if expected.get(pick)!=den or not re.search(r"1928\s+Third Provisional issue",t,re.I):return None
+        expected={"93A":100,"94A":5,"97A":50,"98A":100,"100B":1000,"100C":1000}
+        issue={"93A":"First","94A":"Second","97A":"Third","98A":"Third","100B":"Third","100C":"Third"}.get(pick)
+        if expected.get(pick)!=den or not issue or not re.search(r"\b"+issue+r" Provisional issue\b",t,re.I):return None
+        if not re.search(r"\b1928\b|\b1927\b",t):return None
         issuer="Bank of Greece provisional issue candidate"
     # Match the entire US-style EUR monetary token, reject malformed or ambiguous values.
     prices=set(re.findall(r"Price realized\s*:\s*€\s*((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{2})?)(?![\d.,])",t,re.I))
@@ -92,6 +99,13 @@ def main():
         assert found[0]["sale_id"]=="750" and found[0]["catalogue_price"]=="1300.00"
         mixed=discover(card+'<li><a href="/product/lot-124/">Lot 00124 Auction Number: 750</a><p>Price realized: €99.00</p></li>',BASE)
         assert len(mixed)==2 and mixed[1]["catalogue_price"]=="99.00"
+        archive=BASE+"/auction/postal-live-internet-auction-631/page/21/"
+        archived=discover('<li><a href="/product/lot-03325/">Lot 03325</a><p>Price realized: €75.00</p></li>',archive)
+        assert archived[0]["sale_id"]=="631" and archived[0]["catalogue_price"]=="75.00"
+        fifty='<h1>Lot 01236</h1><p>50 drx (1928 Third Provisional issue) (Pick 97a)</p><p>Price realized: €22.00</p>'
+        assert parse(fifty,BASE)["denomination"]==50
+        assert parse(fifty.replace("50 drx","500 drx"),BASE) is None
+        assert parse(fifty.replace("50 drx","2 x 50 drx + 100 drx"),BASE) is None
         print("Banknote collector self-test passed");return
     cfg=load(ROOT/"collector_config.json",{});d=ROOT/"data";d.mkdir(exist_ok=True)
     state=load(d/"collector_candidates.json",{});checks=[];stamp=now()
