@@ -1,7 +1,7 @@
 {
   "budget_example_eur": 6000,
-  "observations": 90,
-  "matched": 13,
+  "observations": 104,
+  "matched": 14,
   "possible_copy_duplicates": [],
   "items": [
     {
@@ -1420,18 +1420,19 @@
         "url": "https://www.livre-rare-book.com/book/19759748/CZC-10803",
         "title": "‎Missel de Saint Antoine de Padoue contenant les dimanches et les fêtes‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "90.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608848+00:00",
-        "last_observed": "2026-12-13T11:17:07.608848+00:00"
+        "last_observed": "2026-12-13T12:01:29.867332+00:00",
+        "last_attempt": "2026-12-13T12:01:29.852365+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "1.5",
       "assessment": "unclassified"
     },
     {
@@ -1440,18 +1441,19 @@
         "url": "https://www.livre-rare-book.com/book/5472566/66046",
         "title": "‎MISSEL DE SAINT JOSEPH‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "30.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608851+00:00",
-        "last_observed": "2026-12-13T11:17:07.608851+00:00"
+        "last_observed": "2026-12-13T12:01:32.385089+00:00",
+        "last_attempt": "2026-12-13T12:01:32.373354+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.5",
       "assessment": "unclassified"
     },
     {
@@ -1460,18 +1462,19 @@
         "url": "https://www.livre-rare-book.com/book/5472273/127366aaf",
         "title": "‎Missel des Catacombes. (Approuvé par: MEIGNAN, Archevèque de Tours). Toute la Gravure de l'oeuvre est due à M. Méaulle.  ‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "162.64",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608854+00:00",
-        "last_observed": "2026-12-13T11:17:07.608854+00:00"
+        "last_observed": "2026-12-13T12:01:34.902788+00:00",
+        "last_attempt": "2026-12-13T12:01:34.889820+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "2.7",
       "assessment": "unclassified"
     },
     {
@@ -1480,18 +1483,19 @@
         "url": "https://www.livre-rare-book.com/book/18940042/REL315M",
         "title": "‎MISSEL DES PELERINAGES.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "200.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608856+00:00",
-        "last_observed": "2026-12-13T11:17:07.608856+00:00"
+        "last_observed": "2026-12-13T12:01:37.687691+00:00",
+        "last_attempt": "2026-12-13T12:01:37.668661+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "3.3",
       "assessment": "unclassified"
     },
     {
@@ -1500,18 +1504,19 @@
         "url": "https://www.livre-rare-book.com/book/5472898/8320",
         "title": "‎ Livre d'église à l'usage des Laïques Contenant l'Office du matin et de l'après midi. Pour tous les dimanches et fêtes de l'année, selon le nouveau Bréviaire et Missel du Mans.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "80.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617384+00:00",
-        "last_observed": "2026-12-13T11:17:10.617384+00:00"
+        "last_observed": "2026-12-13T12:01:40.253220+00:00",
+        "last_attempt": "2026-12-13T12:01:40.237588+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "1.3",
       "assessment": "unclassified"
     },
     {
@@ -1520,18 +1525,19 @@
         "url": "https://www.livre-rare-book.com/book/5472837/058116",
         "title": "‎aine Sainte, François et Latin, Selon Le Missel et Bréviaire Romain‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "450.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617408+00:00",
-        "last_observed": "2026-12-13T11:17:10.617408+00:00"
+        "last_observed": "2026-12-13T12:01:42.777585+00:00",
+        "last_attempt": "2026-12-13T12:01:42.764248+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "7.5",
       "assessment": "unclassified"
     },
     {
@@ -1540,18 +1546,19 @@
         "url": "https://www.livre-rare-book.com/book/5472275/27660",
         "title": "‎Bréviaire tiré du romain, accomodé à l'usage des religieuses Ursulines... rare livre illustré.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "350.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617412+00:00",
-        "last_observed": "2026-12-13T11:17:10.617412+00:00"
+        "last_observed": "2026-12-13T12:01:45.336808+00:00",
+        "last_attempt": "2026-12-13T12:01:45.322337+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "5.8",
       "assessment": "unclassified"
     },
     {
@@ -1560,18 +1567,19 @@
         "url": "https://www.livre-rare-book.com/book/5472549/51833",
         "title": "‎COFFRET AVEC MISSEL XIXE.MISSEL ROMAIN.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "250.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617415+00:00",
-        "last_observed": "2026-12-13T11:17:10.617415+00:00"
+        "last_observed": "2026-12-13T12:01:47.857173+00:00",
+        "last_attempt": "2026-12-13T12:01:47.842832+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "4.2",
       "assessment": "unclassified"
     },
     {
@@ -1580,18 +1588,19 @@
         "url": "https://www.livre-rare-book.com/book/5472549/50189",
         "title": "‎MISSEL DES CATACOMBES‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "220.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617418+00:00",
-        "last_observed": "2026-12-13T11:17:10.617418+00:00"
+        "last_observed": "2026-12-13T12:01:50.419653+00:00",
+        "last_attempt": "2026-12-13T12:01:50.401439+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "3.7",
       "assessment": "unclassified"
     },
     {
@@ -1600,18 +1609,19 @@
         "url": "https://www.livre-rare-book.com/book/5472275/15494",
         "title": "‎Missel avec Illustrations de Elisabeth Sonrel.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "180.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617421+00:00",
-        "last_observed": "2026-12-13T11:17:10.617421+00:00"
+        "last_observed": "2026-12-13T12:01:53.021324+00:00",
+        "last_attempt": "2026-12-13T12:01:53.004466+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "3.0",
       "assessment": "unclassified"
     },
     {
@@ -1620,18 +1630,19 @@
         "url": "https://www.livre-rare-book.com/book/5472275/22848",
         "title": "‎Missel avec Illustrations d' Elisabeth Sonrel.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "230.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617424+00:00",
-        "last_observed": "2026-12-13T11:17:10.617424+00:00"
+        "last_observed": "2026-12-13T12:01:55.591449+00:00",
+        "last_attempt": "2026-12-13T12:01:55.574707+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "3.8",
       "assessment": "unclassified"
     },
     {
@@ -1640,18 +1651,19 @@
         "url": "https://www.livre-rare-book.com/book/5472345/99941848",
         "title": "‎Extrait du missel communautaire. Manuel des paroisses ‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "5.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617429+00:00",
-        "last_observed": "2026-12-13T11:17:10.617429+00:00"
+        "last_observed": "2026-12-13T12:01:58.145718+00:00",
+        "last_attempt": "2026-12-13T12:01:58.128177+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.1",
       "assessment": "unclassified"
     },
     {
@@ -1660,18 +1672,19 @@
         "url": "https://www.livre-rare-book.com/book/29917375/WOC-2644",
         "title": "‎Missale Aurelianense.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "700.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617431+00:00",
-        "last_observed": "2026-12-13T11:17:10.617431+00:00"
+        "last_observed": "2026-12-13T12:02:00.719530+00:00",
+        "last_attempt": "2026-12-13T12:02:00.703705+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "11.7",
       "assessment": "unclassified"
     },
     {
@@ -1680,18 +1693,19 @@
         "url": "https://www.livre-rare-book.com/book/5472562/60335",
         "title": "‎L'Office complet du paroissien. Suivant le Bréviaire de Paris et celui de Rome, contenant les Primes, Tierces, Messes, Sextes, Nones, Vêpres & Complies, les Antiennes & Répons de toute l’Année, avec les Matines & les Laudes de Noël & des Morts. Nouvelle édition‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "157.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617434+00:00",
-        "last_observed": "2026-12-13T11:17:10.617434+00:00"
+        "last_observed": "2026-12-13T12:02:03.372746+00:00",
+        "last_attempt": "2026-12-13T12:02:03.334796+00:00"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "2.6",
       "assessment": "unclassified"
     },
     {
@@ -1700,15 +1714,16 @@
         "url": "https://www.livre-rare-book.com/book/5472345/183796",
         "title": "‎Missale Romanum‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "100.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617437+00:00",
-        "last_observed": "2026-12-13T11:17:10.617437+00:00"
+        "last_observed": "2026-12-13T12:02:06.070048+00:00",
+        "last_attempt": "2026-12-13T12:02:06.051310+00:00"
       },
       "matches": [
         {
@@ -1788,7 +1803,7 @@
           "distinct_lot_candidates": 6
         }
       ],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "1.7",
       "assessment": "title_candidate_only"
     },
     {
@@ -1805,7 +1820,8 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617440+00:00",
-        "last_observed": "2026-12-13T11:17:10.617440+00:00"
+        "last_observed": "2026-12-13T11:17:10.617440+00:00",
+        "last_attempt": "2026-12-13T12:02:28.076468+00:00"
       },
       "matches": [
         {
@@ -1902,7 +1918,8 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617443+00:00",
-        "last_observed": "2026-12-13T11:17:10.617443+00:00"
+        "last_observed": "2026-12-13T11:17:10.617443+00:00",
+        "last_attempt": "2026-12-13T12:02:50.091725+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
@@ -1922,7 +1939,8 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617446+00:00",
-        "last_observed": "2026-12-13T11:17:10.617446+00:00"
+        "last_observed": "2026-12-13T11:17:10.617446+00:00",
+        "last_attempt": "2026-12-13T12:03:12.106971+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
@@ -1942,7 +1960,8 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617449+00:00",
-        "last_observed": "2026-12-13T11:17:10.617449+00:00"
+        "last_observed": "2026-12-13T11:17:10.617449+00:00",
+        "last_attempt": "2026-12-13T12:03:34.122283+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
@@ -1962,7 +1981,8 @@
         "discovery_topic": "kirikuraamatud",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150",
         "first_seen": "2026-12-13T11:17:10.617451+00:00",
-        "last_observed": "2026-12-13T11:17:10.617451+00:00"
+        "last_observed": "2026-12-13T11:17:10.617451+00:00",
+        "last_attempt": "2026-12-13T12:03:56.137444+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
@@ -2323,6 +2343,319 @@
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619532+00:00",
         "last_observed": "2026-12-13T11:17:16.619532+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/31424634/4306",
+        "title": "‎Les Heures Bénédictines‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "benediktiinid",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
+        "first_seen": "2026-12-13T12:01:24.468805+00:00",
+        "last_observed": "2026-12-13T12:01:24.468805+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472284/26773",
+        "title": "‎PHOTOGRAPHIE STÉRÉO ORIGINALE : FÉCAMP - DÉPENDANCE DE LA BÉNÉDICTINE - VILLA VINCELLI-LA-GRANDIÈRE  1880‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "benediktiinid",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
+        "first_seen": "2026-12-13T12:01:24.468827+00:00",
+        "last_observed": "2026-12-13T12:01:24.468827+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/30345129/R118824",
+        "title": "‎Frowini abbatis Montis Angelorum Explanatio Dominicae Orationis, additus Tractatus de Veritate (in: Corpus Christianorum, Continuatio Mediaevalis, 134)‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "benediktiinid",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
+        "first_seen": "2026-12-13T12:01:24.468833+00:00",
+        "last_observed": "2026-12-13T12:01:24.468833+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/30345129/R102451",
+        "title": "‎Oeuvres spirituelles [3 volumes] I: Les exercices, II-III: Le héraut, livres 1I-II-III. Introduction, txte critique, traduction et notes [Sources chrétiennes, 127-139-143]‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "benediktiinid",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
+        "first_seen": "2026-12-13T12:01:24.468837+00:00",
+        "last_observed": "2026-12-13T12:01:24.468837+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/30345129/R63475",
+        "title": "‎Oeuvres spirituelles Tome I. Les exercices‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "benediktiinid",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
+        "first_seen": "2026-12-13T12:01:24.468840+00:00",
+        "last_observed": "2026-12-13T12:01:24.468840+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/30345129/H59598",
+        "title": "‎Les insinuations de la divine piété de sainte Gertrude, vierge, abbesse de l'ordre de S.Benoit. Avec l'abbregé de sa vie (traduction nouvelle)‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "benediktiinid",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
+        "first_seen": "2026-12-13T12:01:24.468843+00:00",
+        "last_observed": "2026-12-13T12:01:24.468843+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472284/9164",
+        "title": "‎LA NORMANDIE BENEDICTINE - PIRATES VIKINGS ET MOINES NORMANDS‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "benediktiinid",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
+        "first_seen": "2026-12-13T12:01:24.468845+00:00",
+        "last_observed": "2026-12-13T12:01:24.468845+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/30345129/R92033",
+        "title": "‎Vie de la très révérende mère Mechtilde du Saint-Sacrement fondatrice de l'institut des Bénédictines de l'Adoration perpétuelle du Très-Saint-Sacrement‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "benediktiinid",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
+        "first_seen": "2026-12-13T12:01:24.468847+00:00",
+        "last_observed": "2026-12-13T12:01:24.468847+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/29950017/16219",
+        "title": "‎KUNSTSCHATTEN UIT DE BENDIKTIJNERABDIJ VAN ADMONT / MERVEILLES DE L'ABBAYE BENEDICTINE D'ADMONT / KUNSTSCHATZE AUS DEM ADMONTER BENDIKTINERSTIFT,‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "benediktiinid",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
+        "first_seen": "2026-12-13T12:01:24.468850+00:00",
+        "last_observed": "2026-12-13T12:01:24.468850+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472417/5890",
+        "title": "‎Le cinquantenaire de la Bénédictine Fécamp 1863-1913.‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "benediktiinid",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25",
+        "first_seen": "2026-12-13T12:01:24.468853+00:00",
+        "last_observed": "2026-12-13T12:01:24.468853+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472391/42295",
+        "title": "‎[Bible. Psaumes. Livres sapientiaux (latin). 1653]. Psalterium Davidis, et libri sapientiales, id est, Proverbia. Ecclesiastes. Sapientia. Ecclesiasticus. Juxta editionem vulgatam Sixti V jussu editam.‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "katoliiklus",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
+        "first_seen": "2026-12-13T12:01:27.314424+00:00",
+        "last_observed": "2026-12-13T12:01:27.314424+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5473185/90356-C939",
+        "title": "‎Breviarium romanum ex decreto sacrosancti concilii tridentini restitutum...Pars hiemalis.‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "katoliiklus",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
+        "first_seen": "2026-12-13T12:01:27.314442+00:00",
+        "last_observed": "2026-12-13T12:01:27.314442+00:00"
+      },
+      "matches": [
+        {
+          "id": "roman-breviary",
+          "label": "Breviarium Romanum",
+          "priority": 3,
+          "reference_years": [],
+          "reference_year_match": false,
+          "sales": [
+            {
+              "lot": "107232179",
+              "date": "2026-10-12",
+              "title": "Breviarium Romanum Ex Decreto Sacrosancti Concilij Trid. Restitutum PII V. Pontificis Max.Jussu",
+              "year": 1694,
+              "price_eur": "201.65",
+              "price_basis": "archive_reported_may_include_fee",
+              "url": "https://www.catawiki.com/en/l/107232179",
+              "same_print_year": false,
+              "same_lot": false
+            },
+            {
+              "lot": "108147189",
+              "date": "2026-11-13",
+              "title": "Breviarium Romanum, ex decreto sacrosancti Concilij Tridentini restitutum. Pii V. pont. maximi iussu",
+              "year": 1584,
+              "price_eur": "372.78",
+              "price_basis": "archive_reported_may_include_fee",
+              "url": "https://www.catawiki.com/en/l/108147189",
+              "same_print_year": false,
+              "same_lot": false
+            }
+          ],
+          "distinct_lot_candidates": 2
+        }
+      ],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "title_candidate_only"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472391/43484",
+        "title": "‎[Caricature. Révocation de l'Édit de Nantes. Louis XIV. Amsterdam, 1691]. Les Héros de la ligue, ou La procession monacale, conduite par Louis XIV, pour la conversion des protestants de son royaume.‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "katoliiklus",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
+        "first_seen": "2026-12-13T12:01:27.314447+00:00",
+        "last_observed": "2026-12-13T12:01:27.314447+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5473185/91534-C1703",
+        "title": "‎Cause de Béatification et Canonisation de la Servante de Dieu Elisabeth de la Trinité Carmélite Déchaussée du Monastère de Dijon. Articles pour le Procès Apostolique sur les vertus et les miracles en particulier.‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "discovery_topic": "katoliiklus",
+        "discovery_page": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
+        "first_seen": "2026-12-13T12:01:27.314450+00:00",
+        "last_observed": "2026-12-13T12:01:27.314450+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,

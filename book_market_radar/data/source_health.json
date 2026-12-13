@@ -1,10 +1,11 @@
 {
   "sources": 100,
   "statuses": {
-    "search_coverage_unmeasured": 97,
+    "search_coverage_unmeasured": 96,
     "partial_success": 1,
     "not_checked_this_run": 1,
-    "separate_workflow": 1
+    "separate_workflow": 1,
+    "failed_or_unverified": 1
   },
   "results": [
     {
@@ -210,14 +211,14 @@
       "country": null,
       "mode": "direct_category_and_known_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T11:19:42.797124+00:00",
-      "last_success": "2026-12-13T11:17:56.124672+00:00",
-      "checks_this_run": 25,
-      "successful_checks": 20,
+      "last_attempt": "2026-12-13T12:03:56.137460+00:00",
+      "last_success": "2026-12-13T12:02:06.051329+00:00",
+      "checks_this_run": 23,
+      "successful_checks": 18,
       "failure_counts": {
         "request_error": 5
       },
-      "registered_items": 86
+      "registered_items": 100
     },
     {
       "id": "ilab",
@@ -306,15 +307,17 @@
     {
       "id": "dealer-antiquariaat-forum",
       "name": "Antiquariaat Forum",
-      "url": "http://www.forumrarebooks.com",
+      "url": "https://www.forumrarebooks.com/",
       "country": "NL",
-      "mode": "search_radar_only",
-      "status": "search_coverage_unmeasured",
-      "last_attempt": null,
+      "mode": "pilot_direct_category_and_items",
+      "status": "failed_or_unverified",
+      "last_attempt": "2026-12-13T12:01:21.643824+00:00",
       "last_success": null,
-      "checks_this_run": 0,
+      "checks_this_run": 2,
       "successful_checks": 0,
-      "failure_counts": {},
+      "failure_counts": {
+        "parse_unverified": 2
+      },
       "registered_items": 0
     },
     {
