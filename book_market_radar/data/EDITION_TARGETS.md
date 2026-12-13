@@ -2,7 +2,7 @@
 
 Pealkiri ja trükiaasta annavad üksnes kandidaadi, mitte kinnitatud väljaande. Sama aasta kirjed võivad tähistada erinevaid trükke või eksemplare. Puuduvad leiud ei tõenda haruldust. Ei võrrelda kontrollimata eksemplare hinnanguna.
 
-Sihte: 101; teoserühmi: 42; aktiivse pakkumise kandidaadiga: 1; ajaloolise müügi kandidaadiga: 0.
+Sihte: 102; teoserühmi: 42; aktiivse pakkumise kandidaadiga: 1; ajaloolise müügi kandidaadiga: 0.
 
 | Ordu | Väljaanne | Aasta(d) | Trükikoht | Pakkumised | Ajaloolised |
 |---|---|---|---|---:|---:|
@@ -107,6 +107,7 @@ Sihte: 101; teoserühmi: 42; aktiivse pakkumise kandidaadiga: 1; ajaloolise mü�
 | Tsistertslased | [Breviarium ad usum ordinis Cisterciensis](https://bp16.bnf.fr/13369771/breviaire_cisterciens/) | 1506 | — | 0 | 0 |
 | Tsistertslased | [Breviarium ad usum Cisterciensis ordinis](https://bp16.bnf.fr/13369771/breviaire_cisterciens/) | 1515 | — | 0 | 0 |
 | Dominiiklased | [Breviarium praedicatorum](https://www.christies.com/en/lot/lot-2071877) | 1516 | Venice | 0 | 0 |
+| Tsistertslased | [Missale ordinis Cisterciensis](https://www.rarebookhub.com/auction_reports/620) | 1526 | — | 0 | 0 |
 
 ## ocart-statuta-1510
 - [Repertorium statutorum ordinis cartusiensis; Statuta antiqua, nova, Tertia compilatio, Statuta a domno Guigone, Repertorium privilegiorum](https://www.abebooks.com/signed/Repertorium-statutorum-ordinis-cartusiensis-ordinem-alphabeti/32399561404/bd) — 9538.69 USD, indexed_unverified; asking.
@@ -115,7 +116,7 @@ Sihte: 101; teoserühmi: 42; aktiivse pakkumise kandidaadiga: 1; ajaloolise mü�
 
 Separate manually checked external observations; original currencies, fee bases and lot scope retained. No pooling into Catawiki totals or price estimates.
 
-Kirjeid: 16; müügitulemusi: 15; müügivaatlusega sihte: 9.
+Kirjeid: 17; müügitulemusi: 16; müügivaatlusega sihte: 10.
 
 | Teos | Oksjon / lot | Kuupäev | Hind | Hinnaliik | Staatus ja ulatus |
 |---|---|---|---|---|---|
@@ -135,6 +136,7 @@ Kirjeid: 16; müügitulemusi: 15; müügivaatlusega sihte: 9.
 | Antiphonale diurnum dispositum iuxta breviarium monasticum | [Ketterer Kunst 516/118](https://www.kettererkunst.com/result.php?limit_von_details=34582&objsei=1&shw=1) | 2021-05-31 | 2000 EUR | includes_buyer_premium | sold; one_volume_reported; imprint_and_year_reported |
 | Missale ad usum Cisterciensis ordinis | [Artcurial 2285/109](https://www.artcurial.com/en/sales/2285/lots/109-a) | 2013-05-27 | 1643 EUR | reported_result_fee_basis_unknown | sold; one_volume_reported; imprint_and_year_reported |
 | Breviarium praedicatorum | [Christie's 9122/114](https://www.christies.com/en/lot/lot-2071877) | — | 5640 GBP | reported_result_fee_basis_unknown | sold; one_volume_reported; imprint_and_year_reported |
+| Missale ordinis Cisterciensis | [Christie's 6996/83](https://www.rarebookhub.com/auction_reports/620) | 2004-07-07 | 16730 GBP | archive_reported_fee_basis_unknown | sold; completeness_unverified; title_and_year_only |
 
 ## Allika omistamine
 

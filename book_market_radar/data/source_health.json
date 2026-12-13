@@ -1,10 +1,10 @@
 {
   "sources": 100,
   "statuses": {
-    "search_coverage_unmeasured": 94,
+    "search_coverage_unmeasured": 92,
+    "manual_only_policy": 4,
     "partial_success": 3,
-    "separate_workflow": 1,
-    "manual_only_policy": 2
+    "separate_workflow": 1
   },
   "results": [
     {
@@ -188,32 +188,32 @@
       "name": "zvab",
       "url": "https://www.zvab.com/",
       "country": null,
-      "mode": "search_radar_only",
-      "status": "search_coverage_unmeasured",
+      "mode": "manual_reference_only",
+      "status": "manual_only_policy",
       "last_attempt": null,
       "last_success": null,
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
       "registered_items": 0,
-      "policy_url": null,
-      "policy_note": null
+      "policy_url": "https://www.abebooks.co.uk/docs/legal/termsandconditions.shtml",
+      "policy_note": "AbeBooks EU terms restrict automated scraping and data mining; use approved Search Web Services only after authorization. No new direct HTTP collection."
     },
     {
       "id": "abebooks",
       "name": "abebooks",
       "url": "https://www.abebooks.com/",
       "country": null,
-      "mode": "search_radar_only",
-      "status": "search_coverage_unmeasured",
+      "mode": "manual_reference_only",
+      "status": "manual_only_policy",
       "last_attempt": null,
       "last_success": null,
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
       "registered_items": 2,
-      "policy_url": null,
-      "policy_note": null
+      "policy_url": "https://www.abebooks.co.uk/docs/legal/termsandconditions.shtml",
+      "policy_note": "AbeBooks EU terms restrict automated scraping and data mining; use approved Search Web Services only after authorization. No new direct HTTP collection."
     },
     {
       "id": "vialibri",
@@ -238,15 +238,16 @@
       "country": null,
       "mode": "direct_category_and_known_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:54:39.186438+00:00",
-      "last_success": "2026-12-13T14:53:33.118730+00:00",
+      "last_attempt": "2026-12-13T15:02:10.930451+00:00",
+      "last_success": "2026-12-13T15:01:04.834564+00:00",
       "checks_this_run": 30,
-      "successful_checks": 20,
+      "successful_checks": 19,
       "failure_counts": {
-        "request_error": 4,
+        "robots_unavailable_or_disallowed": 2,
+        "request_error": 3,
         "host_error_cooldown": 6
       },
-      "registered_items": 127,
+      "registered_items": 132,
       "policy_url": null,
       "policy_note": null
     },
@@ -305,12 +306,12 @@
       "country": null,
       "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:52:44.887793+00:00",
-      "last_success": "2026-12-13T14:52:39.457831+00:00",
+      "last_attempt": "2026-12-13T15:00:16.808216+00:00",
+      "last_success": "2026-12-13T15:00:16.808216+00:00",
       "checks_this_run": 4,
       "successful_checks": 3,
       "failure_counts": {
-        "http_502": 1
+        "parse_unverified": 1
       },
       "registered_items": 6,
       "policy_url": null,
@@ -355,14 +356,14 @@
       "country": "NL",
       "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T14:52:53.538823+00:00",
-      "last_success": "2026-12-13T14:52:47.039313+00:00",
+      "last_attempt": "2026-12-13T15:00:25.491709+00:00",
+      "last_success": "2026-12-13T15:00:18.963419+00:00",
       "checks_this_run": 6,
       "successful_checks": 3,
       "failure_counts": {
         "parse_unverified": 3
       },
-      "registered_items": 44,
+      "registered_items": 64,
       "policy_url": "https://www.forumrarebooks.com/terms.html",
       "policy_note": null
     },

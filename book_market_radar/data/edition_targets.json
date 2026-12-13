@@ -1,12 +1,12 @@
 {
-  "reference_targets": 101,
+  "reference_targets": 102,
   "work_groups": 42,
   "orders": {
     "Benediktiinid": 8,
     "Dominiiklased": 32,
     "Frantsiskaanid": 6,
     "Birgitiinid": 8,
-    "Tsistertslased": 13,
+    "Tsistertslased": 14,
     "Premonstratensid": 3,
     "Kartuuslased": 7,
     "Augustiinlased (eremiidid)": 2,
@@ -2766,12 +2766,50 @@
           "note": "Indexed auction page states price realised GBP 5640; accessible detail confirms edition, contemporary coloring and missing final blank. Exact sale date not recovered."
         }
       ]
+    },
+    {
+      "id": "ocist-missal-1526",
+      "order": "Tsistertslased",
+      "work": "cistercian-missal",
+      "title": "Missale ordinis Cisterciensis",
+      "years": [
+        1526
+      ],
+      "place": null,
+      "printer": null,
+      "source_urls": [
+        "https://www.rarebookhub.com/auction_reports/620"
+      ],
+      "catalogue_refs": [],
+      "notes": "15 March 1526 as reported in Christie's sale 6996 archival row; imprint not independently recovered.",
+      "verification": "auction_description_reference_only",
+      "offer_candidates": [],
+      "history_candidates": [],
+      "external_observations": [
+        {
+          "house": "Christie's",
+          "sale": "6996",
+          "lot": "83",
+          "date": "2004-07-07",
+          "edition_id": "ocist-missal-1526",
+          "year": 1526,
+          "price": "16730",
+          "currency": "GBP",
+          "price_basis": "archive_reported_fee_basis_unknown",
+          "status": "sold",
+          "scope": "completeness_unverified",
+          "match_level": "title_and_year_only",
+          "evidence": "secondary_archive",
+          "url": "https://www.rarebookhub.com/auction_reports/620",
+          "note": "The Michel Wittock Collection, part I; sale report identifies this lot and actual price, but detailed collation/imprint unavailable."
+        }
+      ]
     }
   ],
   "warning": "Pealkiri ja trükiaasta annavad üksnes kandidaadi, mitte kinnitatud väljaande. Sama aasta kirjed võivad tähistada erinevaid trükke või eksemplare. Puuduvad leiud ei tõenda haruldust. Ei võrrelda kontrollimata eksemplare hinnanguna.",
-  "external_observations": 16,
-  "external_sold_observations": 15,
-  "external_targets_with_sales": 9,
+  "external_observations": 17,
+  "external_sold_observations": 16,
+  "external_targets_with_sales": 10,
   "external_targets_with_imprint_reported_sales": 8,
   "external_note": "Separate manually checked external observations; original currencies, fee bases and lot scope retained. No pooling into Catawiki totals or price estimates.",
   "source_attributions": [

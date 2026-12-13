@@ -2,17 +2,17 @@
 
 Flags are review signals, not proof of false data. Seller-reported year and availability do not authenticate an edition or physical copy.
 
-Kirjeid: 186; struktuurivigu: 0.
+Kirjeid: 211; struktuurivigu: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| publication_year_missing | 156 |
-| seller_missing | 156 |
-| listing_heading_not_verified_author | 123 |
-| candidate_year_unverified | 88 |
-| stock_reference_missing | 53 |
-| author_missing | 42 |
-| availability_unverified | 22 |
+| publication_year_missing | 181 |
+| seller_missing | 181 |
+| listing_heading_not_verified_author | 128 |
+| candidate_year_unverified | 92 |
+| stock_reference_missing | 73 |
+| author_missing | 62 |
+| availability_unverified | 41 |
 | cached_metadata_review | 6 |
 | stock_claim_evidence_review | 4 |
 | metadata_from_other_listing | 2 |
@@ -206,3 +206,28 @@ Kirjeid: 186; struktuurivigu: 0.
 | [Summa de potestate ecclesiastica](https://www.quaritch.com/books/augustinus-triumphus-i-i-e-i-augustinus-de-ancona/summa-de-potestate-ecclesiastica/G973/) | availability_unverified |
 | [Franciscus GOMARUS - OPERA THEOLOGICA OMNIA - 1644](https://antiquechapters.com/books/franciscus-gomarus-opera-theologica-omnia-1644) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Biblia latina Incunable Venice Italy - 1482](https://antiquechapters.com/books/biblia-latina-incunable-venice-italy-1482) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
+| [Very rare 1662 pictorial Bible with 97 engraved scenes, with the Familist mystic Hiël’s commentary](https://www.forumrarebooks.com/item/barrefelt_hendrik_jansen_known_as_hiel_illustrations_by_pieter_van_der_borcht__bibelsche_figueren_ofte_afbeeldingen_van_al_de_gedenckweerdige.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Treatise on education and pedagogy based on the Christian religion](https://www.forumrarebooks.com/item/basedow_johann_bernhard__methodischer_unterricht_der_jugend_in_der_religion_und_sittenlehre.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Second known copy of the Mons issue of the first edition, the only known Claude Bronchin imprint](https://www.forumrarebooks.com/item/beauxamis_thomas__in_sacro_sancta_coenae_mysteria_passionem_et_resurrectionem.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [First edition of a metrical translation of the Psalms in Latin](https://www.forumrarebooks.com/item/beze_theodore_de__psalmorum_davidis_et_aliorum_prophetarum_libri_quinque_argumentis.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Unrecorded issue of important 1590 edition of Dutch "deux aes" Bible in a magnificent contemporary panel-stamped binding with engraved silver furnishings](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_h_schrift_grondelick_ende_trouwelick.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Large folio Bible with 6 maps and 336 illustrations, in contemporary colouring with extensive gold](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_h_schrifture_vervattende_alle_de.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Large folio Bible with 6 maps and 96 illustrations, in contemporary colouring with extensive gold](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_h_schrifture_vervattende_alle_de_2.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Keur Bible with 6 maps and 51 plates](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_h_schrifture_vervattende_alle_de_3.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [With the 6 large Daniel Stoopendaal maps and the series of 212 prints by Picard and others](https://www.forumrarebooks.com/item/_bible_dutch_keur__biblia_dat_is_de_gantsche_h_schrifture_vervattende_alle_de.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [With the 6 large Daniel Stoopendaal maps](https://www.forumrarebooks.com/item/_bible_dutch_keur__biblia_dat_is_de_gantsche_h_schrifture_vervattende_alle_de_2.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Rare Catholic Arabic Bible, based on the very first printed Arabic translation of the Bible](https://www.forumrarebooks.com/item/_bible_arabic_old_and_new_testament__kitab_al_muqaddas_al_mushtamil_39_ala_kutub_al_39_ahd_al_39_atiq.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
+| [Royal folio Elzevier Bible with maps and a rare print series: its Rotterdam binder ranks with Magnus](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_heylige_schrifture_vervattende_alle_2.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [The famous Elzevier Dutch States Bible in a magnificent contemporary binding, the elaborately decorated gilt edges showing the coat-of-arms of the De Bont family](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_heylige_schrifture_vervattende_alle.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [The beautifully bound 17th-century States Bible of Catharina Maria Daey, presumably presented to her upon her marriage to Captain Peter Ebels](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_h_schrifture_vervattende_alle_de_4.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Extra illustrated "Staten Bijbel"](https://www.forumrarebooks.com/item/_bible_dutch__bybel_dat_is_de_gansche_h_schrift_vervattende_alle_de_kanonyke.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Very rare 18th-century Dutch pocket Bible, enlarged with rare series of 42 engraved plates](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_h_schrift_vervattende_alle_canonyke.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Bible bound in "sharkskin", including a psalmbook published by the Nederlandsche Bijbel-Compagnie](https://www.forumrarebooks.com/item/_bible_old_testament_dutch__biblia_dat_is_de_gantsche_heylige_schrifture_vervattende_alle.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Lavishly and vividly hand-coloured copy of the famous Moerentorf Bible by Moretus & Keerberghen, the standard Dutch translation of the Vulgate for centuries, in contemporary, richly blind-tooled calf](https://www.forumrarebooks.com/item/_bible_dutch_vulgate__biblia_sacra_dat_is_de_geheele_heylighe_schrifture_bedeylt_int.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Estienne's monumental Bible](https://www.forumrarebooks.com/item/_bible_estienne_robert_editor__biblia_breves_in_eadem_annotationes_ex_doctis_including_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [First Hawaiian language Bible published in a single volume](https://www.forumrarebooks.com/item/_bible_hawaiian__ka_palapala_hemolele_a_iehova_ko_kakou_akua_o_ke_kauoha_kahiko.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [‎PETIT MISSEL illustré.‎](https://www.livre-rare-book.com/book/5472601/GITj413) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
+| [‎RECUEIL DE CANTIQUES spirituels à l'usage des Missions, seuls approuvés par Mgr Jérôme marie Champion de Cicé Archevêque d'Aix et d'Arles pour être seuls en usage dans toute l'étendue de son diocèse. RECUEIL DE CANTIQUES à l'usage des Missions de France. nouvelle édition corrigée soigneusement, augmentée d'un supplément et mise dans un meilleur ordre avec les airs notés.‎](https://www.livre-rare-book.com/book/5472601/GITg754) | publication_year_missing, seller_missing, listing_heading_not_verified_author |
+| [‎Rituale Basileense. -  Collectio Rituum in usum Cleri Dioecesis Basileensis ex venia et approbatione Apostolicae Sedis ad instar appendicis Ritualis Romani, jussu et auctoritate illustrissimi et reverendissimi D.D. Leonardi (Haas) Episcopi Basileensis et Luganensis edita.‎](https://www.livre-rare-book.com/book/5472273/6636aaf) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
+| [‎Rituale romano-curiense, editum et promulgatum jussu et authoritate Celsissimi, ac Reverendissimi Domini Domini Josephi Benedicti, Sacri Romani Imperii Principis et Episcopi Curiensis, Domini in Fürstenburg et Fürstenau etc. etc..... Appendix continens cantum choralum qui certis diebus in Ecclesis adhiberi solet (musique et paroles).‎](https://www.livre-rare-book.com/book/5472273/94354aaf) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
+| [‎Rituale Romanum, >Pauli V, Pontificis maximi, jussu editum ad usum ecclesiae Lingonensis...‎](https://www.livre-rare-book.com/book/5473185/90187-C3110) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
