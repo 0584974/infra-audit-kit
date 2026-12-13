@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:10:57.470578+00:00",
+  "generated_at": "2026-12-13T14:18:12.589429+00:00",
   "metrics": [
     {
       "label": "Orduraamatute müügitulemused",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Paberrahade ajaloolised vaatlused",
-      "value": 90,
+      "value": 93,
       "target": 500
     },
     {
@@ -39,7 +39,7 @@
     "evidence_audit_errors": 0
   },
   "banknotes": {
-    "history_report_rows": 89,
+    "history_report_rows": 90,
     "types": 62,
     "collector_candidates": 48,
     "catalogue_price_candidates": 26,
@@ -50,13 +50,14 @@
       "possible_cross_archive_duplicate": 2
     },
     "collector_last_check": "2026-12-13T13:48:57.096077+00:00",
-    "quality_audit_rows": 89,
+    "quality_audit_rows": 90,
     "quality_audit_errors": 0
   },
   "changes": {
-    "baseline_created": false,
-    "new_events": 0,
-    "total_events": 0,
+    "baseline_exists": true,
+    "baseline_created_this_run": false,
+    "new_events": 1,
+    "total_events": 1,
     "possible_book_duplicate_groups": 0
   },
   "warning": "Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded."

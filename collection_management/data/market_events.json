@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "kind": "status_changed",
+    "key": "book:https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html",
+    "at": "2026-12-13T14:10:13.853604+00:00",
+    "before": {
+      "domain": "book",
+      "url": "https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A",
+      "title": "A landmark of 16th-century Northern Renaissance scholarship by one of the first and most important Dutch humanists",
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified",
+      "evidence": "category_link",
+      "observed": "2026-12-13T12:04:26.432454+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "dealer-antiquariaat-forum"
+    },
+    "after": {
+      "domain": "book",
+      "url": "https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A",
+      "title": "A landmark of 16th-century Northern Renaissance scholarship by one of the first and most important Dutch humanists",
+      "price": "1250",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale",
+      "evidence": "direct_http_listing",
+      "observed": "2026-12-13T14:10:13.853604+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "dealer-antiquariaat-forum"
+    },
+    "id": "713db2f02a6e5bb82596e42c"
+  }
+]

@@ -1,11 +1,50 @@
 {
-  "generated_at": "2026-12-13T14:10:57.331978+00:00",
+  "generated_at": "2026-12-13T14:18:12.484721+00:00",
   "baseline_created": false,
+  "baseline_exists": true,
+  "baseline_created_this_run": false,
   "book_observations": 149,
   "banknote_historical_candidates": 48,
-  "new_events": [],
-  "event_counts": {},
-  "total_events": 0,
+  "new_events": [
+    {
+      "kind": "status_changed",
+      "key": "book:https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html",
+      "at": "2026-12-13T14:10:13.853604+00:00",
+      "before": {
+        "domain": "book",
+        "url": "https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A",
+        "title": "A landmark of 16th-century Northern Renaissance scholarship by one of the first and most important Dutch humanists",
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "observed": "2026-12-13T12:04:26.432454+00:00",
+        "seller": null,
+        "seller_ref": null,
+        "source": "dealer-antiquariaat-forum"
+      },
+      "after": {
+        "domain": "book",
+        "url": "https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A",
+        "title": "A landmark of 16th-century Northern Renaissance scholarship by one of the first and most important Dutch humanists",
+        "price": "1250",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "observed": "2026-12-13T14:10:13.853604+00:00",
+        "seller": null,
+        "seller_ref": null,
+        "source": "dealer-antiquariaat-forum"
+      },
+      "id": "713db2f02a6e5bb82596e42c"
+    }
+  ],
+  "event_counts": {
+    "status_changed": 1
+  },
+  "total_events": 1,
   "possible_book_duplicates": [],
   "warning": "Baseline is not a new offer notification. Historical banknote candidates are not active offers. Source absence or failed requests never imply sale or removal. No price comparison across currencies or price types."
 }
