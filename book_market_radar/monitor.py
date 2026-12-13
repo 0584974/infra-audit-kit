@@ -89,6 +89,21 @@ def forum_links(html,url,topic=None):
         target=u._replace(fragment="").geturl()
         found[u.path]={"source":"dealer-antiquariaat-forum","url":target,"title":title,"year":None,"price":None,"currency":None,"price_type":"asking","status":"discovered_unverified","evidence":"category_link","discovery_topic":topic,"discovery_page":url}
     return list(found.values())[:30]
+def antique_links(html,url,topic=None):
+    soup=BeautifulSoup(html,"html.parser")
+    found={}
+    for a in soup.select("a[href]"):
+        target=urljoin(url,a["href"]);u=urlparse(target)
+        if u.scheme!="https" or u.hostname!=urlparse(url).hostname or not re.fullmatch(r"/books/[a-zA-Z0-9_-]+",u.path):continue
+        title=" ".join(a.get_text(" ",strip=True).split())
+        title=re.sub(r"^View\s*→\s*","",title)
+        title=re.sub(r"\s*(?:US\$|€|EUR|GBP|£)\s*[\d,.]+(?:\s*View\s*→)?$","",title).strip()
+        normalized=unicodedata.normalize("NFKD",title).encode("ascii","ignore").decode().lower()
+        if len(title)<8 or not re.search(r"missal|missel|breviari|breviaire|antiphon|graduale|procession|monast|benedict|cisterci|carthus|chartreu|trappe|aquin|francis|praedicator|dominic|theologi|biblia|bible|bijbel|piibel|rituale|patrum|regula|barbancon|psalter",normalized):continue
+        if re.search(r"facsimil|faksimil|reprint|single leaf|loose leaf|print.on.demand",normalized):continue
+        target=u._replace(query="",fragment="").geturl()
+        found[target]={"source":"antiquechapters","url":target,"title":title,"year":None,"price":None,"currency":None,"price_type":"asking","status":"discovered_unverified","evidence":"category_link","discovery_topic":topic,"discovery_page":url}
+    return list(found.values())[:30]
 def parse_forum(html,url):
     soup=BeautifulSoup(html,"html.parser")
     t=soup.get_text(" ",strip=True)
@@ -176,6 +191,7 @@ def main():
         assert len(category_links('<h4><a href="/book/1/2">La Trappe</a></h4>',"https://www.livre-rare-book.com/t"))==1
         assert parse_lrb("<h1>Book</h1><p>CHF1,500.00 (€1618.82)</p><p>Add to cart</p>","")["currency"]=="CHF"
         assert len(category_links('<h4><a href="/book/1/2">Caeremoniale Fratrum Minorum</a></h4>',"https://www.livre-rare-book.com/t","liturgia"))==1
+        assert len(antique_links('<a href="/books/missale-1722">View → Missale Romanum 1722 €399.00</a><a href="/books/modern">Modern novel</a><a href="https://elsewhere.test/books/missale">Missale Romanum</a>',"https://antiquechapters.com/books"))==1
         assert parse_forum("<h2>Rare book</h2><p>€ 0</p><p>€ 1,450</p><button>Order</button><button>Inquire</button>","")["price"]=="1450"
         assert parse_forum("<p>€ 12 € 15 Order Inquire</p>","") is None
         assert parse_forum("<h2>This item has been removed from our website</h2>","")["status"]=="availability_unknown"
@@ -223,19 +239,22 @@ def main():
         fixed=[p for p in pages if p.get("always_check") and not p.get("pilot")]
         rotating=sorted([p for p in pages if not p.get("always_check") and not p.get("pilot")],key=lambda p:(page_attempts.get(p["url"],""),not p.get("priority_discovery",False),p["url"]))
         pilots=sorted([p for p in pages if p.get("pilot")],key=lambda p:(page_attempts.get(p["url"],""),p["url"]))
-        selected=pilots[:config.get("max_pilot_category_pages",1)]+fixed+rotating[:config.get("max_rotating_category_pages",4)]
+        antique_pages=[p for p in pilots if p.get("adapter")=="antique"]
+        other_pilots=[p for p in pilots if p.get("adapter")!="antique"]
+        selected=antique_pages[:1]+other_pilots[:config.get("max_pilot_category_pages",1)]+fixed+rotating[:config.get("max_rotating_category_pages",4)]
         for page in selected:
             page_attempts[page["url"]]=utc()
             html,status=guarded(page["url"]);checks[page["url"]]={"status":status,"at":utc()}
             if html:
-                found=(forum_links if page.get("adapter")=="forum" else category_links)(html,page["url"],page.get("topic"));checks[page["url"]]["candidate_links"]=len(found)
+                found=(forum_links if page.get("adapter")=="forum" else antique_links if page.get("adapter")=="antique" else category_links)(html,page["url"],page.get("topic"));checks[page["url"]]["candidate_links"]=len(found)
                 if not found:checks[page["url"]]["status"]="parse_unverified"
                 for row in found:
                     duplicate=any(x.get("source")==row["source"] and urlparse(x["url"]).path==urlparse(row["url"]).path for x in state.values()) if row["source"]=="dealer-antiquariaat-forum" else row["url"] in state
                     if not duplicate:observe(row,utc())
-        candidates=[r for r in state.values() if r["source"] in ("livre-rare-book","antiquechapters") and r["source"] in allowed]
+        candidates=[r for r in state.values() if r["source"]=="livre-rare-book" and r["source"] in allowed]
+        antique_items=pick_items([r for r in state.values() if r["source"]=="antiquechapters" and r["source"] in allowed],3)
         pilot_items=pick_items([r for r in state.values() if r["source"]=="dealer-antiquariaat-forum" and r["source"] in allowed],config.get("max_pilot_item_checks",3))
-        for row in pilot_items+pick_items(candidates,config.get("max_item_checks",20)):
+        for row in antique_items+pilot_items+pick_items(candidates,config.get("max_item_checks",20)):
             url=row["url"];html,status=guarded(url)
             state[url]["last_attempt"]=utc();checks[url]={"status":status,"at":utc()}
             if html:
