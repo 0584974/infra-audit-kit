@@ -2942,5 +2942,230 @@
       "currency": "EUR",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/herp_hendrik__den_spieghel_der_volmaecktheydt_seer_profijtelijck_allen_menschen_.html?c=0953FE2C125A",
+    "at": "2026-12-13T12:30:33.699170+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": "1450.00",
+      "currency": "EUR",
+      "status": "indexed_unverified"
+    },
+    "after": {
+      "price": "1450",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472601/GITj409",
+    "at": "2026-12-13T12:30:40.400266+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "250.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472601/GITj410",
+    "at": "2026-12-13T12:30:42.961066+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "250.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472601/GITj418",
+    "at": "2026-12-13T12:30:45.452151+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "35.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472601/GITj419",
+    "at": "2026-12-13T12:30:47.831399+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "35.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472601/GITj420",
+    "at": "2026-12-13T12:30:50.217228+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "35.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472601/GITj421",
+    "at": "2026-12-13T12:30:52.787030+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "30.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472601/GITj426",
+    "at": "2026-12-13T12:30:55.280708+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "30.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472601/GITj434",
+    "at": "2026-12-13T12:30:57.858487+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "40.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472601/GITj436",
+    "at": "2026-12-13T12:31:00.432849+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "80.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472926/CD2436",
+    "at": "2026-12-13T12:31:02.794967+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "15.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472962/10763",
+    "at": "2026-12-13T12:31:05.186677+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "140.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472962/1470",
+    "at": "2026-12-13T12:31:07.646166+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "150.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5473185/90356-C939",
+    "at": "2026-12-13T12:31:10.106738+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "40.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5473185/91534-C1703",
+    "at": "2026-12-13T12:31:12.509613+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "12.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

@@ -21,7 +21,7 @@
         "observed_date": "2026-12-13",
         "first_seen": "2026-12-13",
         "last_observed": "2026-12-13T11:01:42.967062+00:00",
-        "last_attempt": "2026-12-13T11:01:42.949628+00:00"
+        "last_attempt": "2026-12-13T12:31:58.953791+00:00"
       },
       "matches": [
         {
@@ -35,6 +35,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": "5.8",
+      "era": "1701_1900",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -53,7 +55,7 @@
         "observed_date": "2026-12-13",
         "first_seen": "2026-12-13",
         "last_observed": "2026-12-13T11:01:45.659883+00:00",
-        "last_attempt": "2026-12-13T11:01:45.637148+00:00"
+        "last_attempt": "2026-12-13T12:32:20.976168+00:00"
       },
       "matches": [
         {
@@ -69,6 +71,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": "2.5",
+      "era": "1701_1900",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -87,10 +91,12 @@
         "observed_date": "2026-12-13",
         "first_seen": "2026-12-13",
         "last_observed": "2026-12-13T11:01:48.130985+00:00",
-        "last_attempt": "2026-12-13T11:01:48.112708+00:00"
+        "last_attempt": "2026-12-13T12:32:20.976227+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "2.5",
+      "era": "1701_1900",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -110,7 +116,7 @@
         "observed_date": "2026-12-13",
         "first_seen": "2026-12-13",
         "last_observed": "2026-12-13",
-        "last_attempt": "2026-12-13T11:02:06.732787+00:00"
+        "last_attempt": "2026-12-13T12:32:25.578875+00:00"
       },
       "matches": [
         {
@@ -136,6 +142,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": null,
+      "era": "before_1600",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -169,6 +177,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": null,
+      "era": "1600_1700",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -219,6 +229,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": null,
+      "era": "1600_1700",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -245,6 +257,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.3",
+      "era": "1701_1900",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -264,6 +278,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -283,6 +299,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -302,6 +320,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -321,6 +341,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -359,6 +381,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": "10.0",
+      "era": "1701_1900",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -397,6 +421,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": "13.3",
+      "era": "1701_1900",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -416,6 +442,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -435,6 +463,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.4",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -454,6 +484,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -473,6 +505,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -492,6 +526,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -506,11 +542,17 @@
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723591+00:00",
-        "last_observed": "2026-12-13T11:01:37.948031+00:00",
-        "last_attempt": "2026-12-13T11:01:37.931025+00:00"
+        "last_observed": "2026-12-13T12:31:14.908133+00:00",
+        "last_attempt": "2026-12-13T12:31:14.892743+00:00",
+        "seller_ref": "R47994",
+        "listing_author": "VILLEFRANCHE J.-M.‎ ‎Vie de dom Marie-Augustin (Marquis de Ladouze) premier abbé de la Trappe de N.-D. des Dombes",
+        "year_candidate": 1886,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.7",
+      "era": "year_unverified",
+      "year_candidate": 1886,
       "assessment": "unclassified"
     },
     {
@@ -526,10 +568,12 @@
         "evidence": "direct_http_listing",
         "first_seen": "2026-12-12T23:37:52.723593+00:00",
         "last_observed": "2026-12-13T11:01:40.499746+00:00",
-        "last_attempt": "2026-12-13T11:01:40.470797+00:00"
+        "last_attempt": "2026-12-13T12:31:36.931272+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.7",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -549,6 +593,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.3",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -568,6 +614,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -587,6 +635,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -606,6 +656,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "2.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -625,6 +677,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.6",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -644,6 +698,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -663,6 +719,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "5.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -682,6 +740,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -701,6 +761,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -720,6 +782,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "2.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -739,6 +803,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -758,6 +824,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "4.7",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -777,6 +845,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "5.3",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -796,6 +866,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "10.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -815,6 +887,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -834,6 +908,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.3",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -853,6 +929,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "2.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -872,6 +950,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.3",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -908,6 +988,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": "2.3",
+      "era": "1701_1900",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -929,6 +1011,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -950,6 +1034,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -971,6 +1057,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.6",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -992,6 +1080,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.3",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1013,6 +1103,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "6.7",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1020,7 +1112,7 @@
         "source": "livre-rare-book",
         "url": "https://www.livre-rare-book.com/book/5472266/R42",
         "title": "‎L’Office de la Semaine Sainte, selon le Missel & Breviaire Romain : Avec la Concordance du Missel et Breviaire de Paris. Ensemble l’explication des sacrez Mysteres representez par les Ceremonies de cet Ordre. Par Fr. Daniel de Cigongne, de l’Ordre de Saint François.‎",
-        "year": null,
+        "year": 1718,
         "price": "140.00",
         "currency": "EUR",
         "price_type": "asking",
@@ -1030,10 +1122,21 @@
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608823+00:00",
         "last_observed": "2026-12-13T11:17:50.866435+00:00",
-        "last_attempt": "2026-12-13T11:17:50.845549+00:00"
+        "last_attempt": "2026-12-13T11:17:50.845549+00:00",
+        "author": "Daniel de Cigongne",
+        "seller": "Jean-Marc Boudier",
+        "seller_ref": "R42",
+        "place": "Lyon",
+        "printer": "Pierre Valfray",
+        "edition_note": "Holy Week office; contemporary black morocco, gilt edges; 7 leaves + 752 pages; seller reports light wear and worming; not a complete missal or breviary.",
+        "metadata_evidence": "seller_listing_viewed",
+        "metadata_checked": "2026-12-13",
+        "metadata_url": "https://www.livre-rare-book.com/book/5472266/R42"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "2.3",
+      "era": "1701_1900",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1132,6 +1235,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": "2.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -1139,7 +1244,7 @@
         "source": "livre-rare-book",
         "url": "https://www.livre-rare-book.com/book/5472326/15862",
         "title": "‎MISSALE ROMANUM EX DECRETO SACRO-SANCTI CONCILII TRIDENTINI RESTITUTUM. PII V. Pont. Max. Jussu editum, et Clementis VIII. Primum nunc denuo urbani papae VIII. Auctiritate recognitum. Una com omnibus alionum sanctorum missis ab Innocentio X. Caeterisque summis pontificibus concessis.‎",
-        "year": null,
+        "year": 1724,
         "price": "150.00",
         "currency": "EUR",
         "price_type": "asking",
@@ -1149,7 +1254,16 @@
         "discovery_page": "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:07.608830+00:00",
         "last_observed": "2026-12-13T11:17:56.164216+00:00",
-        "last_attempt": "2026-12-13T11:17:56.124652+00:00"
+        "last_attempt": "2026-12-13T11:17:56.124652+00:00",
+        "author": null,
+        "seller": "Librairie Ancienne du Vivarais",
+        "seller_ref": "15862",
+        "place": "Paris",
+        "printer": "Jean-Baptiste Coignard",
+        "edition_note": "12mo; sheep binding with rubbing and worn corners; seller reports red/black printing and plates; completeness not independently checked.",
+        "metadata_evidence": "seller_listing_viewed",
+        "metadata_checked": "2026-12-13",
+        "metadata_url": "https://www.livre-rare-book.com/book/5472326/15862"
       },
       "matches": [
         {
@@ -1230,6 +1344,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": "2.5",
+      "era": "1701_1900",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -1328,6 +1444,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -1349,6 +1467,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1370,6 +1490,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1391,6 +1513,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1412,6 +1536,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1433,6 +1559,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1454,6 +1582,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1475,6 +1605,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "2.7",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1496,6 +1628,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.3",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1517,6 +1651,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.3",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1538,6 +1674,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "7.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1559,6 +1697,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "5.8",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1580,6 +1720,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "4.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1601,6 +1743,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.7",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1622,6 +1766,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1643,6 +1789,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.8",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1664,6 +1812,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.1",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1685,6 +1835,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "11.7",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1706,6 +1858,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "2.6",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1804,6 +1958,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": "1.7",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -1902,6 +2058,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -1923,6 +2081,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1944,6 +2104,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1965,6 +2127,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -1986,6 +2150,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2007,6 +2173,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "4.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2028,6 +2196,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.3",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2049,6 +2219,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2070,6 +2242,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2091,6 +2265,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2111,6 +2287,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2132,6 +2310,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.3",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2140,18 +2320,23 @@
         "url": "https://www.livre-rare-book.com/book/5472962/1470",
         "title": "‎La Bénédictine de l'ancienne abbaye de Fécamp. Rouen, Lecerf, 1905, in-folio, percaline. verte illustrée en couleurs, 48 pages.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "150.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619501+00:00",
-        "last_observed": "2026-12-13T11:17:16.619501+00:00"
+        "last_observed": "2026-12-13T12:31:07.646166+00:00",
+        "last_attempt": "2026-12-13T12:31:07.630827+00:00",
+        "seller_ref": "1470",
+        "listing_author": "BENEDICTINE (LA). LE ROUX (H. et A.).  ‎ ‎La Bénédictine de l'ancienne abbaye de Fécamp. Rouen, Lecerf, 1905, in-folio, percaline. verte illustrée en couleurs, 48 pages."
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "2.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2160,18 +2345,25 @@
         "url": "https://www.livre-rare-book.com/book/5472962/10763",
         "title": "‎Célébrités contemporaines et la Bénédictine.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "140.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619503+00:00",
-        "last_observed": "2026-12-13T11:17:16.619503+00:00"
+        "last_observed": "2026-12-13T12:31:05.186677+00:00",
+        "last_attempt": "2026-12-13T12:31:05.164959+00:00",
+        "seller_ref": "10763",
+        "listing_author": "BENEDICTINE.  SEM.‎ ‎Célébrités contemporaines et la Bénédictine.",
+        "year_candidate": 1910,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "2.3",
+      "era": "year_unverified",
+      "year_candidate": 1910,
       "assessment": "unclassified"
     },
     {
@@ -2193,6 +2385,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2214,6 +2408,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.4",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2235,6 +2431,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2243,18 +2441,23 @@
         "url": "https://www.livre-rare-book.com/book/5472926/CD2436",
         "title": "‎Pax Et Caritas, L'année Liturgique - Choeur Benédictin & Schola Du Saint-Esprit‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "15.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "benediktiinid",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
         "first_seen": "2026-12-13T11:17:16.619516+00:00",
-        "last_observed": "2026-12-13T11:17:16.619516+00:00"
+        "last_observed": "2026-12-13T12:31:02.794967+00:00",
+        "last_attempt": "2026-12-13T12:31:02.778842+00:00",
+        "seller_ref": "CD2436",
+        "listing_author": "Choeur des moines et moniales de l'Abbaye bénédictine du Bec Hellouin‎ ‎Pax Et Caritas, L'année Liturgique - Choeur Benédictin & Schola Du Saint-Esprit"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2276,6 +2479,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.6",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2297,6 +2502,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.3",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2318,6 +2525,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2339,6 +2548,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2360,6 +2571,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2381,6 +2594,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2402,6 +2617,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2423,6 +2640,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "3.3",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2444,6 +2663,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2465,6 +2686,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2486,6 +2709,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "5.8",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2507,6 +2732,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.7",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2528,6 +2755,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.8",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2549,6 +2778,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.2",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2570,6 +2801,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "2.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2591,6 +2824,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2599,15 +2834,18 @@
         "url": "https://www.livre-rare-book.com/book/5473185/90356-C939",
         "title": "‎Breviarium romanum ex decreto sacrosancti concilii tridentini restitutum...Pars hiemalis.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "40.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "katoliiklus",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
         "first_seen": "2026-12-13T12:01:27.314442+00:00",
-        "last_observed": "2026-12-13T12:01:27.314442+00:00"
+        "last_observed": "2026-12-13T12:31:10.106738+00:00",
+        "last_attempt": "2026-12-13T12:31:10.086696+00:00",
+        "seller_ref": "90356-C939",
+        "listing_author": " ‎Breviarium romanum ex decreto sacrosancti concilii tridentini restitutum...Pars hiemalis."
       },
       "matches": [
         {
@@ -2643,7 +2881,9 @@
           "distinct_lot_candidates": 2
         }
       ],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.7",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -2665,6 +2905,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2673,18 +2915,25 @@
         "url": "https://www.livre-rare-book.com/book/5473185/91534-C1703",
         "title": "‎Cause de Béatification et Canonisation de la Servante de Dieu Elisabeth de la Trinité Carmélite Déchaussée du Monastère de Dijon. Articles pour le Procès Apostolique sur les vertus et les miracles en particulier.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "12.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "katoliiklus",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
         "first_seen": "2026-12-13T12:01:27.314450+00:00",
-        "last_observed": "2026-12-13T12:01:27.314450+00:00"
+        "last_observed": "2026-12-13T12:31:12.509613+00:00",
+        "last_attempt": "2026-12-13T12:31:12.493905+00:00",
+        "seller_ref": "91534-C1703",
+        "listing_author": " ‎Cause de Béatification et Canonisation de la Servante de Dieu Elisabeth de la Trinité Carmélite Déchaussée du Monastère de Dijon. Articles pour le Procès Apostolique sur les vertus et les miracles en particulier.",
+        "year_candidate": 1962,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.2",
+      "era": "year_unverified",
+      "year_candidate": 1962,
       "assessment": "unclassified"
     },
     {
@@ -2705,10 +2954,13 @@
         "evidence": "web_listing_viewed_2026-12-13",
         "notes": "Third edition, confession manual; asking price, not sold result.",
         "first_seen": "2026-12-13",
-        "last_observed": "2026-12-13"
+        "last_observed": "2026-12-13",
+        "last_attempt": "2026-12-13T12:30:35.791196+00:00"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "125.0",
+      "era": "before_1600",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2724,15 +2976,19 @@
         "author": "Hendrik Herp",
         "year": 1607,
         "place": "Antwerp",
-        "price": "1450.00",
-        "status": "indexed_unverified",
-        "evidence": "cached_listing_viewed_2026-12-13_crawled_last_month",
+        "price": "1450",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "notes": "Franciscan mystical theology; availability unverified.",
         "first_seen": "2026-12-13",
-        "last_observed": "2026-12-13"
+        "last_observed": "2026-12-13T12:30:33.699170+00:00",
+        "last_attempt": "2026-12-13T12:30:33.687534+00:00",
+        "listing_heading": "Important work on mystic theology"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "24.2",
+      "era": "1600_1700",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2750,11 +3006,13 @@
         "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion.html",
         "first_seen": "2026-12-13T12:04:26.432295+00:00",
         "last_observed": "2026-12-13T12:04:43.740032+00:00",
-        "last_attempt": "2026-12-13T12:04:43.728803+00:00",
+        "last_attempt": "2026-12-13T12:30:37.898096+00:00",
         "listing_heading": "Nice set of 3 well-preserved altarcards, calligraphed in red and black and profusely illustrated from around 1850"
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "41.7",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2776,6 +3034,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2797,6 +3057,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2818,6 +3080,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2838,6 +3102,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2858,6 +3124,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2878,6 +3146,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2898,6 +3168,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2918,6 +3190,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2938,6 +3212,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2959,6 +3235,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -2980,6 +3258,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3001,6 +3281,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3022,6 +3304,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3053,6 +3337,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": "1.0",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -3084,6 +3370,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": "0.6",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -3105,6 +3393,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.4",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3126,6 +3416,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3224,6 +3516,8 @@
         }
       ],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "title_candidate_only"
     },
     {
@@ -3244,6 +3538,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3264,6 +3560,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3272,18 +3570,23 @@
         "url": "https://www.livre-rare-book.com/book/5472601/GITj421",
         "title": "‎MISSEL DE LA SAINTE COMMUNION contenant l'Office des Dimanches, les Epîtres, les Evangiles, les principales fêtes de l'année. Latin-français.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "30.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531299+00:00",
-        "last_observed": "2026-12-13T12:04:38.531299+00:00"
+        "last_observed": "2026-12-13T12:30:52.787030+00:00",
+        "last_attempt": "2026-12-13T12:30:52.768377+00:00",
+        "seller_ref": "GITj421",
+        "listing_author": " ‎MISSEL DE LA SAINTE COMMUNION contenant l'Office des Dimanches, les Epîtres, les Evangiles, les principales fêtes de l'année. Latin-français."
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3292,18 +3595,25 @@
         "url": "https://www.livre-rare-book.com/book/5472601/GITj436",
         "title": "‎MISSEL DES CATACOMBES.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "80.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531302+00:00",
-        "last_observed": "2026-12-13T12:04:38.531302+00:00"
+        "last_observed": "2026-12-13T12:31:00.432849+00:00",
+        "last_attempt": "2026-12-13T12:31:00.390081+00:00",
+        "seller_ref": "GITj436",
+        "listing_author": "[ciappori merson] - ‎\n\t\t\t‎‎ ‎MISSEL DES CATACOMBES.",
+        "year_candidate": 1894,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "1.3",
+      "era": "year_unverified",
+      "year_candidate": 1894,
       "assessment": "unclassified"
     },
     {
@@ -3324,6 +3634,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3332,18 +3644,25 @@
         "url": "https://www.livre-rare-book.com/book/5472601/GITj410",
         "title": "‎MISSEL ROMAIN.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "250.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531306+00:00",
-        "last_observed": "2026-12-13T12:04:38.531306+00:00"
+        "last_observed": "2026-12-13T12:30:42.961066+00:00",
+        "last_attempt": "2026-12-13T12:30:42.941585+00:00",
+        "seller_ref": "GITj410",
+        "listing_author": " ‎MISSEL ROMAIN.",
+        "year_candidate": 1900,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "4.2",
+      "era": "year_unverified",
+      "year_candidate": 1900,
       "assessment": "unclassified"
     },
     {
@@ -3352,18 +3671,25 @@
         "url": "https://www.livre-rare-book.com/book/5472601/GITj409",
         "title": "‎MISSEL ROMAIN.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "250.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531309+00:00",
-        "last_observed": "2026-12-13T12:04:38.531309+00:00"
+        "last_observed": "2026-12-13T12:30:40.400266+00:00",
+        "last_attempt": "2026-12-13T12:30:40.380037+00:00",
+        "seller_ref": "GITj409",
+        "listing_author": " ‎MISSEL ROMAIN.",
+        "year_candidate": 1900,
+        "year_candidate_basis": "opening_imprint_text_unverified"
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "4.2",
+      "era": "year_unverified",
+      "year_candidate": 1900,
       "assessment": "unclassified"
     },
     {
@@ -3372,18 +3698,23 @@
         "url": "https://www.livre-rare-book.com/book/5472601/GITj426",
         "title": "‎MISSEL ROMAIN.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "30.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531311+00:00",
-        "last_observed": "2026-12-13T12:04:38.531311+00:00"
+        "last_observed": "2026-12-13T12:30:55.280708+00:00",
+        "last_attempt": "2026-12-13T12:30:55.260940+00:00",
+        "seller_ref": "GITj426",
+        "listing_author": " ‎MISSEL ROMAIN."
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3392,18 +3723,23 @@
         "url": "https://www.livre-rare-book.com/book/5472601/GITj420",
         "title": "‎MISSEL ROMAIN dit de Jeanne d'Arc.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "35.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531313+00:00",
-        "last_observed": "2026-12-13T12:04:38.531313+00:00"
+        "last_observed": "2026-12-13T12:30:50.217228+00:00",
+        "last_attempt": "2026-12-13T12:30:50.196948+00:00",
+        "seller_ref": "GITj420",
+        "listing_author": "[giraldon merson] - ‎\n\t\t\t‎‎ ‎MISSEL ROMAIN dit de Jeanne d'Arc."
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.6",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3412,18 +3748,23 @@
         "url": "https://www.livre-rare-book.com/book/5472601/GITj419",
         "title": "‎MISSEL ROMAIN à l'usage des Fidèles approuvé par Monseigneur l'Archevêque de Tours.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "35.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531315+00:00",
-        "last_observed": "2026-12-13T12:04:38.531315+00:00"
+        "last_observed": "2026-12-13T12:30:47.831399+00:00",
+        "last_attempt": "2026-12-13T12:30:47.816315+00:00",
+        "seller_ref": "GITj419",
+        "listing_author": " ‎MISSEL ROMAIN à l'usage des Fidèles approuvé par Monseigneur l'Archevêque de Tours."
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.6",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3432,18 +3773,23 @@
         "url": "https://www.livre-rare-book.com/book/5472601/GITj418",
         "title": "‎MISSEL ROMAIN à l'usage des Fidèles du Diocèse de Rouen.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "35.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531317+00:00",
-        "last_observed": "2026-12-13T12:04:38.531317+00:00"
+        "last_observed": "2026-12-13T12:30:45.452151+00:00",
+        "last_attempt": "2026-12-13T12:30:45.432195+00:00",
+        "seller_ref": "GITj418",
+        "listing_author": " ‎MISSEL ROMAIN à l'usage des Fidèles du Diocèse de Rouen."
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.6",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3452,18 +3798,23 @@
         "url": "https://www.livre-rare-book.com/book/5472601/GITj434",
         "title": "‎MISSEL ROMAIN à l'usage des Fidèles du Diocèse de Rouen.‎",
         "year": null,
-        "price": null,
-        "currency": null,
+        "price": "40.00",
+        "currency": "EUR",
         "price_type": "asking",
-        "status": "discovered_unverified",
-        "evidence": "category_link",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
         "discovery_topic": "liturgia",
         "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
         "first_seen": "2026-12-13T12:04:38.531319+00:00",
-        "last_observed": "2026-12-13T12:04:38.531319+00:00"
+        "last_observed": "2026-12-13T12:30:57.858487+00:00",
+        "last_attempt": "2026-12-13T12:30:57.837693+00:00",
+        "seller_ref": "GITj434",
+        "listing_author": " ‎MISSEL ROMAIN à l'usage des Fidèles du Diocèse de Rouen."
       },
       "matches": [],
-      "budget_share_pct_excluding_costs": null,
+      "budget_share_pct_excluding_costs": "0.7",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3485,6 +3836,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.1",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3506,6 +3859,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3527,6 +3882,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "0.6",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3548,6 +3905,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3569,6 +3928,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3591,6 +3952,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "62.5",
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3611,6 +3974,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3631,6 +3996,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3651,6 +4018,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3672,6 +4041,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3692,6 +4063,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     },
     {
@@ -3712,6 +4085,8 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": null,
+      "era": "year_unverified",
+      "year_candidate": null,
       "assessment": "unclassified"
     }
   ],

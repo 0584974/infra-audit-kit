@@ -3,8 +3,9 @@
   "statuses": {
     "search_coverage_unmeasured": 94,
     "partial_success": 2,
-    "not_checked_this_run": 3,
-    "separate_workflow": 1
+    "failed_or_unverified": 1,
+    "separate_workflow": 1,
+    "manual_only_policy": 2
   },
   "results": [
     {
@@ -19,7 +20,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 2
+      "registered_items": 2,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "drouot",
@@ -33,7 +36,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "lot-tissimo",
@@ -47,7 +52,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "invaluable",
@@ -61,7 +68,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "auctionet",
@@ -75,7 +84,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "interencheres",
@@ -89,7 +100,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "bassenge",
@@ -103,7 +116,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "kiefer",
@@ -117,7 +132,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "reiss",
@@ -131,7 +148,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "ketterer",
@@ -145,7 +164,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "biblio",
@@ -159,7 +180,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "zvab",
@@ -173,7 +196,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "abebooks",
@@ -187,7 +212,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "vialibri",
@@ -201,7 +228,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "livre-rare-book",
@@ -210,16 +239,17 @@
       "country": null,
       "mode": "direct_category_and_known_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T12:30:01.675742+00:00",
-      "last_success": "2026-12-13T12:28:55.592754+00:00",
-      "checks_this_run": 25,
-      "successful_checks": 17,
+      "last_attempt": "2026-12-13T12:32:20.976229+00:00",
+      "last_success": "2026-12-13T12:31:14.892763+00:00",
+      "checks_this_run": 24,
+      "successful_checks": 20,
       "failure_counts": {
-        "robots_unavailable_or_disallowed": 3,
         "request_error": 3,
-        "host_error_cooldown": 2
+        "host_error_cooldown": 1
       },
-      "registered_items": 126
+      "registered_items": 126,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "ilab",
@@ -233,7 +263,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "antiquariat",
@@ -247,7 +279,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "buchfreund",
@@ -261,7 +295,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 1
+      "registered_items": 1,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "antiquechapters",
@@ -269,13 +305,17 @@
       "url": "https://antiquechapters.com/",
       "country": null,
       "mode": "known_items",
-      "status": "not_checked_this_run",
-      "last_attempt": "2026-12-13T11:02:06.732809+00:00",
+      "status": "failed_or_unverified",
+      "last_attempt": "2026-12-13T12:32:25.578895+00:00",
       "last_success": null,
-      "checks_this_run": 0,
+      "checks_this_run": 1,
       "successful_checks": 0,
-      "failure_counts": {},
-      "registered_items": 1
+      "failure_counts": {
+        "http_502": 1
+      },
+      "registered_items": 1,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "rarebookhub",
@@ -289,7 +329,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-alessandro-borgato",
@@ -303,7 +345,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-antiquariaat-forum",
@@ -312,14 +356,16 @@
       "country": "NL",
       "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-13T12:28:18.951572+00:00",
-      "last_success": "2026-12-13T12:28:14.737214+00:00",
+      "last_attempt": "2026-12-13T12:30:37.898113+00:00",
+      "last_success": "2026-12-13T12:30:33.687573+00:00",
       "checks_this_run": 4,
       "successful_checks": 2,
       "failure_counts": {
         "parse_unverified": 2
       },
-      "registered_items": 19
+      "registered_items": 19,
+      "policy_url": "https://www.forumrarebooks.com/terms.html",
+      "policy_note": null
     },
     {
       "id": "dealer-wim-de-goeij",
@@ -333,7 +379,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-aix-la-chapelle",
@@ -347,7 +395,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-franz-siegle",
@@ -361,7 +411,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-inlibris",
@@ -375,7 +427,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-antiquariat-schramm",
@@ -389,7 +443,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-steffen-volkel",
@@ -403,7 +459,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-winfried-kuhn",
@@ -417,7 +475,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-antiquates",
@@ -431,7 +491,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-bernard-quaritch",
@@ -439,13 +501,15 @@
       "url": "https://www.quaritch.com/",
       "country": "GB",
       "mode": "manual_reference_only",
-      "status": "not_checked_this_run",
+      "status": "manual_only_policy",
       "last_attempt": null,
       "last_success": null,
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": "https://www.quaritch.com/terms-and-conditions/",
+      "policy_note": "Website materials use subject to permission; automation authorization unclear. Keep factual individual references only; no HTTP collector."
     },
     {
       "id": "dealer-bryars-and-bryars",
@@ -459,7 +523,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-robert-wolfle",
@@ -473,7 +539,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-christian-white",
@@ -487,7 +555,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-comellas-livres-rares",
@@ -501,7 +571,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-gonnelli",
@@ -515,7 +587,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-libreria-govi",
@@ -529,7 +603,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-hartung-hartung",
@@ -543,7 +619,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-henry-sotheran",
@@ -557,7 +635,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-jurgen-dinter",
@@ -571,7 +651,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-k-books",
@@ -585,7 +667,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-konstantinopel",
@@ -599,7 +683,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-leo-cadogan",
@@ -613,7 +699,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-eric-casteran",
@@ -627,7 +715,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-kronis-livres-anciens",
@@ -641,7 +731,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-le-feu-follet",
@@ -655,7 +747,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-librairie-lhomme",
@@ -669,7 +763,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-pierre-coumans",
@@ -683,7 +779,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-garcia-prieto",
@@ -697,7 +795,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-mundus-libri",
@@ -711,7 +811,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-libreria-studio",
@@ -725,7 +827,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-mediolanum",
@@ -739,7 +843,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-jose-porrua-turanzas",
@@ -753,7 +859,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-castro-e-silva",
@@ -767,7 +875,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-delstres",
@@ -781,7 +891,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-maggs-bros",
@@ -795,7 +907,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-meda-riquier",
@@ -809,7 +923,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-miqueleiz",
@@ -823,7 +939,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-moirandat",
@@ -837,7 +955,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-orsi-libri",
@@ -851,7 +971,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-richard-c-ramer",
@@ -865,7 +987,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-robin-halwas",
@@ -879,7 +1003,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-unsworths",
@@ -893,7 +1019,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-wolfgang-friebes",
@@ -907,7 +1035,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-demian-books",
@@ -921,7 +1051,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-p-l-m-dullaert",
@@ -935,7 +1067,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-fokas-holthuis",
@@ -949,7 +1083,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-antiquariat-kainbacher",
@@ -963,7 +1099,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-de-kloof",
@@ -977,7 +1115,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-knuf-rare-books",
@@ -991,7 +1131,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-a-kok",
@@ -1005,7 +1147,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-koenitz",
@@ -1019,7 +1163,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-hans-lindner",
@@ -1033,7 +1179,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-herman-lynge",
@@ -1047,7 +1195,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-mc-rare-books",
@@ -1061,7 +1211,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-de-roo",
@@ -1075,7 +1227,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-rotes-antiquariat",
@@ -1089,7 +1243,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-sophie-schneideman",
@@ -1103,7 +1259,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-de-slegte",
@@ -1117,7 +1275,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-michael-solder",
@@ -1131,7 +1291,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-benjamin-spademan",
@@ -1145,7 +1307,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-arine-van-der-steur",
@@ -1159,7 +1323,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-erik-tonen",
@@ -1173,7 +1339,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dealer-graham-york",
@@ -1187,7 +1355,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "ilab-book-search",
@@ -1201,7 +1371,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "zwiggelaar",
@@ -1215,7 +1387,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "burgersdijk-niermans",
@@ -1229,7 +1403,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "arenberg",
@@ -1243,7 +1419,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "bubb-kuyper",
@@ -1257,7 +1435,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "sothebys",
@@ -1271,7 +1451,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "christies",
@@ -1285,7 +1467,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "fonsie-mealy",
@@ -1299,7 +1483,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "dominic-winter",
@@ -1313,7 +1499,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "forum-auctions",
@@ -1327,7 +1515,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "il-ponte",
@@ -1341,7 +1531,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "frederik-muller",
@@ -1355,7 +1547,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "gilhofer-ranschburg",
@@ -1369,7 +1563,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "sokol",
@@ -1377,13 +1573,15 @@
       "url": "https://www.sokol.co.uk/",
       "country": "GB",
       "mode": "manual_reference_only",
-      "status": "not_checked_this_run",
+      "status": "manual_only_policy",
       "last_attempt": null,
       "last_success": null,
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": "https://www.sokol.co.uk/policies/terms-of-service",
+      "policy_note": "Sections 13–14 restrict automated extraction and agent access; no unattended collector without explicit authorization."
     },
     {
       "id": "stephen-butler",
@@ -1397,7 +1595,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     },
     {
       "id": "zaal-books",
@@ -1411,7 +1611,9 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 0
+      "registered_items": 0,
+      "policy_url": null,
+      "policy_note": null
     }
   ],
   "warning": "Registered source ≠ active coverage. Search radar coverage is not measured by this HTTP workflow. Parsed listing does not prove stock or completeness."
