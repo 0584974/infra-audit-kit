@@ -38,4 +38,8 @@ def render(root):
         if s["name"] in ("Attica Auctions","Heritage","Katz","Spink","Stack's Bowers"):
             md.append(f"| [{s['name']}]({s.get('archive_url',s['url'])}) | Bank of Crete; Salonica; Ionian Bank; Greece 1822–1944 |")
     md+=["","### Orduraamatute täiendav müügitõend","","- [Reiss & Sohn, 28.10.2025, lot 381](https://www.reiss-sohn.de/en/lots/9454-A226-381/): Guigo, Privilegia ordinis Cartusiensis, Basel 1510, üksnes VI osa, puuduvad lehed. Märgitud müüduks, hind puudub; ei loeta hinnavaatlusena ega tervikkomplekti müügiks."]
+    manual=read(root,"monitoring/radars/manual_observations.json",{})
+    md+=["","### Käsitsi kontrollitud kinnisvaraobjektid","","Ei loeta automaatse allikakatte hulka.","","| Objekt | Pakkumishind EUR | Staatus |","|---|---:|---|"]
+    for row in manual.get("observations",[]):
+        md.append(f"| [{row['name']}]({row['url']}) | {row.get('asking_eur','—')} | {row['status']} |")
     return md

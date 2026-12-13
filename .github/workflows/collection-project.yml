@@ -7,6 +7,8 @@ on:
     paths:
       - "collection_management/inventory.py"
       - "collection_management/project_report.py"
+      - "collection_management/radar_quality.py"
+      - "monitoring/radars/manual_observations.json"
       - "collection_management/market_changes.py"
       - "banknote_market_radar/reconcile.py"
       - "banknote_market_radar/historical_sales.json"
@@ -51,6 +53,13 @@ jobs:
           git add collection_management/data/PROJECT.md collection_management/data/project_status.json collection_management/data/market_snapshot.json collection_management/data/market_events.json collection_management/data/market_alerts.json collection_management/data/ALERTS.md collection_management/data/vialibri_wants.csv banknote_market_radar/data/reconciliation.json banknote_market_radar/data/RECONCILIATION.md
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Update collection project status"
-          git fetch origin main
-          git rebase origin/main
-          git push origin HEAD:main
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort
+              exit 1
+            fi
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 2))
+          done
+          exit 1

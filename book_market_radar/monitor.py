@@ -104,6 +104,20 @@ def antique_links(html,url,topic=None):
         target=u._replace(query="",fragment="").geturl()
         found[target]={"source":"antiquechapters","url":target,"title":title,"year":None,"price":None,"currency":None,"price_type":"asking","status":"discovered_unverified","evidence":"category_link","discovery_topic":topic,"discovery_page":url}
     return list(found.values())[:30]
+def parse_quaritch(html,url):
+    soup=BeautifulSoup(html,"html.parser")
+    if not soup.find("h1"):return None
+    t=soup.get_text(" ",strip=True)
+    main=t.split("You may also be interested in:")[0]
+    native=main.split("Approximately:",1)[0]
+    prices=set()
+    for raw in re.findall(r"£\s*([0-9][0-9,]*(?:\.\d{2})?)(?![\d.,])",native):
+        p=parse_money_token(raw)
+        if p is not None and p>0:prices.add(p)
+    if len(prices)!=1:return None
+    status="listed_subject_to_prior_sale" if re.search(r"\bAdd to basket\b",main,re.I) else "availability_unknown"
+    return {"price":str(prices.pop()),"currency":"GBP","price_type":"asking","status":status,"evidence":"direct_http_listing"}
+
 def parse_forum(html,url):
     soup=BeautifulSoup(html,"html.parser")
     t=soup.get_text(" ",strip=True)
@@ -192,6 +206,9 @@ def main():
         assert parse_lrb("<h1>Book</h1><p>CHF1,500.00 (€1618.82)</p><p>Add to cart</p>","")["currency"]=="CHF"
         assert len(category_links('<h4><a href="/book/1/2">Caeremoniale Fratrum Minorum</a></h4>',"https://www.livre-rare-book.com/t","liturgia"))==1
         assert len(antique_links('<a href="/books/missale-1722">View → Missale Romanum 1722 €399.00</a><a href="/books/modern">Modern novel</a><a href="https://elsewhere.test/books/missale">Missale Romanum</a>',"https://antiquechapters.com/books"))==1
+        assert parse_quaritch("<h1>Book</h1><p>£1,550</p><p>Approximately: US $2076</p><button>Add to basket</button>","")["price"]=="1550"
+        assert parse_quaritch("<h1>Book</h1><p>£750</p><a>Make an enquiry</a>","")["status"]=="availability_unknown"
+        assert parse_quaritch("<h1>Book</h1><p>£750 £950</p>","") is None
         assert parse_forum("<h2>Rare book</h2><p>€ 0</p><p>€ 1,450</p><button>Order</button><button>Inquire</button>","")["price"]=="1450"
         assert parse_forum("<p>€ 12 € 15 Order Inquire</p>","") is None
         assert parse_forum("<h2>This item has been removed from our website</h2>","")["status"]=="availability_unknown"
@@ -254,11 +271,12 @@ def main():
         candidates=[r for r in state.values() if r["source"]=="livre-rare-book" and r["source"] in allowed]
         antique_items=pick_items([r for r in state.values() if r["source"]=="antiquechapters" and r["source"] in allowed],3)
         pilot_items=pick_items([r for r in state.values() if r["source"]=="dealer-antiquariaat-forum" and r["source"] in allowed],config.get("max_pilot_item_checks",3))
-        for row in antique_items+pilot_items+pick_items(candidates,config.get("max_item_checks",20)):
+        quaritch_items=pick_items([r for r in state.values() if r["source"]=="dealer-bernard-quaritch" and r["source"] in allowed],3)
+        for row in quaritch_items+antique_items+pilot_items+pick_items(candidates,config.get("max_item_checks",20)):
             url=row["url"];html,status=guarded(url)
             state[url]["last_attempt"]=utc();checks[url]={"status":status,"at":utc()}
             if html:
-                parsed=(parse_lrb if row["source"]=="livre-rare-book" else parse_forum if row["source"]=="dealer-antiquariaat-forum" else parse_dealer)(html,url)
+                parsed=(parse_lrb if row["source"]=="livre-rare-book" else parse_forum if row["source"]=="dealer-antiquariaat-forum" else parse_quaritch if row["source"]=="dealer-bernard-quaritch" else parse_dealer)(html,url)
                 if parsed:
                     observe(dict(url=url,**parsed),utc());checks[url]["status"]="parsed" if parsed.get("price") else "availability_unknown"
                 else:checks[url]["status"]="parse_unverified"
