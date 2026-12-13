@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_utc": "2026-12-13T14:18:13+00:00",
+  "last_checked_utc": "2026-12-13T14:31:58+00:00",
   "overall_health": "verified",
   "source_health": {
     "maru_juuru_kastolatsi": "verified",
@@ -14,5 +14,40 @@
     "kirikud_news",
     "maru_juuru_kastolatsi"
   ],
-  "seen": {}
+  "seen": {},
+  "quarantined": {},
+  "source_evidence": {
+    "maru_juuru_kastolatsi": {
+      "source": "maru_juuru_kastolatsi",
+      "status": "verified",
+      "records": 0,
+      "result_count": 0,
+      "queries": 5,
+      "evidence_status": "parsed_empty"
+    },
+    "kirikud_bing_juuru": {
+      "source": "kirikud_bing_juuru",
+      "status": "verified",
+      "records": 0,
+      "result_count": 0,
+      "feed_items": 0,
+      "evidence_status": "no_relevant_feed_results"
+    },
+    "kirikud_bing_kastolatsi": {
+      "source": "kirikud_bing_kastolatsi",
+      "status": "verified",
+      "records": 0,
+      "result_count": 0,
+      "feed_items": 0,
+      "evidence_status": "no_relevant_feed_results"
+    },
+    "kirikud_news": {
+      "source": "kirikud_news",
+      "status": "verified",
+      "records": 0,
+      "result_count": 0,
+      "feed_items": 0,
+      "evidence_status": "no_relevant_feed_results"
+    }
+  }
 }
