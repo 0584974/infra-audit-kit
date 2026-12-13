@@ -118,6 +118,31 @@ def parse_quaritch(html,url):
     status="listed_subject_to_prior_sale" if re.search(r"\bAdd to basket\b",main,re.I) else "availability_unknown"
     return {"price":str(prices.pop()),"currency":"GBP","price_type":"asking","status":status,"evidence":"direct_http_listing"}
 
+def inlibris_links(html,url,topic=None):
+    soup=BeautifulSoup(html,"html.parser");out={}
+    for a in soup.select("a[href]"):
+        target=urljoin(url,a["href"]);u=urlparse(target)
+        if u.scheme!="https" or u.hostname!="inlibris.com" or not re.fullmatch(r"/item/bn\d+/?",u.path):continue
+        title=" ".join(a.get_text(" ",strip=True).split()).split("€",1)[0].strip()
+        n=unicodedata.normalize("NFKD",title).encode("ascii","ignore").decode().lower()
+        if not re.search(r"aquin|augustin|benedict|cisterci|carthus|dominic|francis|praedicator|breviari|missal|missel|sermon|regula|biblia|bible|psalter|procession|monast|canones poenitentiales|moriendi|modus confitendi|antoninus florentinus",n):continue
+        if re.search(r"einzelblatt|single.leaf|facsimil|faksimil|fragment|print.on.demand",n):continue
+        if len(title)<8:continue
+        target=u._replace(query="",fragment="").geturl()
+        out[target]={"source":"dealer-inlibris","url":target,"title":title,"year":None,"price":None,"currency":None,"price_type":"asking","status":"discovered_unverified","evidence":"category_link","discovery_topic":topic,"discovery_page":url}
+    return list(out.values())[:20]
+def parse_inlibris(html,url):
+    soup=BeautifulSoup(html,"html.parser");h=soup.find("h1")
+    if not h:return None
+    t=soup.get_text(" ",strip=True)
+    main=t.split("Related",1)[0].split("Login",1)[0]
+    if not re.search(r"\bAdd to cart\b",main,re.I):return None
+    prices=set()
+    for raw in re.findall(r"€\s*([0-9][0-9,]*(?:\.\d{2})?)(?![\d.,])",main):
+        p=parse_money_token(raw)
+        if p is not None and p>0:prices.add(p)
+    if len(prices)!=1:return None
+    return {"price":str(prices.pop()),"currency":"EUR","price_type":"asking","status":"listed_subject_to_prior_sale","evidence":"direct_http_listing"}
 def parse_forum(html,url):
     soup=BeautifulSoup(html,"html.parser")
     t=soup.get_text(" ",strip=True)
@@ -209,6 +234,9 @@ def main():
         assert parse_quaritch("<h1>Book</h1><p>£1,550</p><p>Approximately: US $2076</p><button>Add to basket</button>","")["price"]=="1550"
         assert parse_quaritch("<h1>Book</h1><p>£750</p><a>Make an enquiry</a>","")["status"]=="availability_unknown"
         assert parse_quaritch("<h1>Book</h1><p>£750 £950</p>","") is None
+        assert len(inlibris_links('<a href="/item/bn123/">Thomas Aquinas, Summa contra gentiles € 1000.00</a><a href="/item/bn124/">Modern novel</a>',"https://inlibris.com/shop/"))==1
+        assert parse_inlibris("<h1>Rare work</h1><p>€ 3,500.00$3,770.00</p><button>Add to cart</button>","")["price"]=="3500.00"
+        assert parse_inlibris("<h1>Rare work</h1><p>€ 1000.00</p><button>Inquire</button>","") is None
         assert parse_forum("<h2>Rare book</h2><p>€ 0</p><p>€ 1,450</p><button>Order</button><button>Inquire</button>","")["price"]=="1450"
         assert parse_forum("<p>€ 12 € 15 Order Inquire</p>","") is None
         assert parse_forum("<h2>This item has been removed from our website</h2>","")["status"]=="availability_unknown"
@@ -257,13 +285,14 @@ def main():
         rotating=sorted([p for p in pages if not p.get("always_check") and not p.get("pilot")],key=lambda p:(page_attempts.get(p["url"],""),not p.get("priority_discovery",False),p["url"]))
         pilots=sorted([p for p in pages if p.get("pilot")],key=lambda p:(page_attempts.get(p["url"],""),p["url"]))
         antique_pages=[p for p in pilots if p.get("adapter")=="antique"]
-        other_pilots=[p for p in pilots if p.get("adapter")!="antique"]
-        selected=antique_pages[:1]+other_pilots[:config.get("max_pilot_category_pages",1)]+fixed+rotating[:config.get("max_rotating_category_pages",4)]
+        inlibris_pages=[p for p in pilots if p.get("adapter")=="inlibris"]
+        other_pilots=[p for p in pilots if p.get("adapter") not in ("antique","inlibris")]
+        selected=inlibris_pages[:1]+antique_pages[:1]+other_pilots[:config.get("max_pilot_category_pages",1)]+fixed+rotating[:config.get("max_rotating_category_pages",4)]
         for page in selected:
             page_attempts[page["url"]]=utc()
             html,status=guarded(page["url"]);checks[page["url"]]={"status":status,"at":utc()}
             if html:
-                found=(forum_links if page.get("adapter")=="forum" else antique_links if page.get("adapter")=="antique" else category_links)(html,page["url"],page.get("topic"));checks[page["url"]]["candidate_links"]=len(found)
+                found=(forum_links if page.get("adapter")=="forum" else antique_links if page.get("adapter")=="antique" else inlibris_links if page.get("adapter")=="inlibris" else category_links)(html,page["url"],page.get("topic"));checks[page["url"]]["candidate_links"]=len(found)
                 if not found:checks[page["url"]]["status"]="parse_unverified"
                 for row in found:
                     duplicate=any(x.get("source")==row["source"] and urlparse(x["url"]).path==urlparse(row["url"]).path for x in state.values()) if row["source"]=="dealer-antiquariaat-forum" else row["url"] in state
@@ -272,11 +301,12 @@ def main():
         antique_items=pick_items([r for r in state.values() if r["source"]=="antiquechapters" and r["source"] in allowed],3)
         pilot_items=pick_items([r for r in state.values() if r["source"]=="dealer-antiquariaat-forum" and r["source"] in allowed],config.get("max_pilot_item_checks",3))
         quaritch_items=pick_items([r for r in state.values() if r["source"]=="dealer-bernard-quaritch" and r["source"] in allowed],3)
-        for row in quaritch_items+antique_items+pilot_items+pick_items(candidates,config.get("max_item_checks",20)):
+        inlibris_items=pick_items([r for r in state.values() if r["source"]=="dealer-inlibris" and r["source"] in allowed],2)
+        for row in inlibris_items+quaritch_items+antique_items+pilot_items+pick_items(candidates,config.get("max_item_checks",20)):
             url=row["url"];html,status=guarded(url)
             state[url]["last_attempt"]=utc();checks[url]={"status":status,"at":utc()}
             if html:
-                parsed=(parse_lrb if row["source"]=="livre-rare-book" else parse_forum if row["source"]=="dealer-antiquariaat-forum" else parse_quaritch if row["source"]=="dealer-bernard-quaritch" else parse_dealer)(html,url)
+                parsed=(parse_lrb if row["source"]=="livre-rare-book" else parse_forum if row["source"]=="dealer-antiquariaat-forum" else parse_quaritch if row["source"]=="dealer-bernard-quaritch" else parse_inlibris if row["source"]=="dealer-inlibris" else parse_dealer)(html,url)
                 if parsed:
                     observe(dict(url=url,**parsed),utc());checks[url]["status"]="parsed" if parsed.get("price") else "availability_unknown"
                 else:checks[url]["status"]="parse_unverified"

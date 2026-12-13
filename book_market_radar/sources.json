@@ -188,12 +188,16 @@
       "id": "dealer-inlibris",
       "name": "Inlibris",
       "country": "AT",
-      "url": "http://www.inlibris.com",
+      "url": "https://inlibris.com/",
       "type": "dealer",
-      "mode": "search_radar_only",
+      "mode": "pilot_direct_category_and_items",
       "priority": 1,
       "discovered_via": "https://ilab.org/page/affiliate-search-results?specialty=early-printing",
-      "verification": "directory_listed_site_not_tested"
+      "verification": "directory_listed_site_not_tested",
+      "adapter": "inlibris",
+      "policy_url": "https://inlibris.com/terms-of-business/",
+      "policy_checked": "2026-12-13",
+      "policy_note": "Public business terms reviewed; no automated-extraction restriction identified there. Runtime robots check required; one category and at most two detail requests per run; only factual metadata, no copied catalogue prose."
     },
     {
       "id": "dealer-antiquariat-schramm",
@@ -1193,6 +1197,13 @@
       "url": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/75",
       "topic": "liturgia",
       "verification": "public_category_viewed_2026-12-13"
+    },
+    {
+      "source": "dealer-inlibris",
+      "url": "https://inlibris.com/shop/?_product_tags=theology&post_type=product",
+      "topic": "teoloogia",
+      "adapter": "inlibris",
+      "pilot": true
     }
   ],
   "note": "Directory-listed URLs are candidates, not checked endpoints. Direct HTTP access only after site policy/robots review. Search radar mode does not imply actual search coverage.",
