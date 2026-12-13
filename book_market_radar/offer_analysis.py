@@ -74,13 +74,19 @@ def main():
     rules=load(ROOT/"offer_rules.json")
     for t in load(HIST/"trappist_targets.json")["targets"]:
         rules.append(dict(t,label=t["title"]))
-    out=analyze(list(state.values()),history,direct,rules)
+    metadata=load(ROOT/"offer_metadata.json")
+    offers=[dict(row,**metadata.get(row["url"],{})) for row in state.values()]
+    out=analyze(offers,history,direct,rules)
     d=ROOT/"data";(d/"offer_analysis.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     md=["# Aktiivsete ja ajalooliste pakkumiste võrdlus","",out["warning"],"",f"Kirjeid: {out['observations']}; sihtteose kandidaate: {out['matched']}. Näitlik aastaeelarve: 6000 EUR.","","| Pakkumine | Aasta | Hind | Staatus | Siht | Eelarvest |","|---|---:|---|---|---|---:|"]
     def safe(s):return str(s or "—").replace("|","/").replace("\n"," ")
     for x in sorted(out["items"],key=lambda x:(not bool(x["matches"]),min([m["priority"] for m in x["matches"]] or [99]),x["offer"]["title"])):
         r=x["offer"];price=f"{r['price']} {r['currency']} ({r['price_type']})" if r.get("price") else "—"
         md.append(f"| [{safe(r['title'])}]({r['url']}) | {year(r) or '—'} | {price} | {r['status']} | {', '.join(m['id'] for m in x['matches']) or '—'} | {x['budget_share_pct_excluding_costs'] or '—'} |")
+    md+=["","## Väljaande täpsustused",""]
+    for x in out["items"]:
+        r=x["offer"]
+        if r.get("edition_note"):md.append(f"- [{safe(r['title'])}]({r['url']}) — {safe(r['edition_note'])}; [kirjelduse allikas]({r['metadata_url']}).")
     md+=["","## Ajaloolised teosekandidaadid (mitte võrreldava eksemplari hinnang)",""]
     for x in out["items"]:
         for m in x["matches"]:
