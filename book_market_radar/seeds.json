@@ -108,5 +108,23 @@
     "following_count": 12,
     "relative_end": "Tomorrow 21:41 as displayed; exact timestamp unverified",
     "notes": "Rome; Latin printed form with handwritten entries, signature and embossed seal according to listing. Relics of Francis de Sales and Francis Xavier according to listing; document only, not relics. Authenticity not independently verified."
+  },
+  {
+    "source": "livre-rare-book",
+    "url": "https://www.livre-rare-book.com/book/30345129/R101068",
+    "title": "Caeremoniale juxta Ritum Romanum ad usum Fratrum Minorum de Observantia Recollectorum provinciae Belgii Sancti Joseph",
+    "year": 1869,
+    "place": "Sint-Truiden",
+    "printer": "Vanwest-Pluymers",
+    "seller": "Antiquariaat Pieter Judo",
+    "seller_ref": "R101068",
+    "price": "140.00",
+    "currency": "EUR",
+    "price_type": "asking",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "listing_page",
+    "observed_date": "2026-12-13",
+    "object_type": "printed_book",
+    "notes": "Seller describes 588 pages, contemporary binding, Latin; Franciscan ceremonial; 19th-century supporting collection, not an early print."
   }
 ]
