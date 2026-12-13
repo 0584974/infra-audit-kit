@@ -394,5 +394,40 @@
     "metadata_evidence": "cached_seller_description",
     "metadata_url": "https://www.abebooks.com/signed/Repertorium-statutorum-ordinis-cartusiensis-ordinem-alphabeti/32399561404/bd",
     "object_type": "printed_book"
+  },
+  {
+    "source": "antiquechapters",
+    "url": "https://antiquechapters.com/books/eglise-catholique-pape-pie-v-et-clement-viii-urbain-viii-missale-romanum-ex-typo",
+    "title": "Missale Romanum",
+    "year": 1722,
+    "place": "Antwerp",
+    "printer": "Ex Typographia Plantiniana",
+    "price": null,
+    "currency": null,
+    "status": "not_listed_as_in_stock",
+    "notes": "Detail page marked Sold; category still displayed a price. No realized price or transaction date, so not counted as a sale.",
+    "seller": "Antique Chapters",
+    "price_type": "asking",
+    "evidence": "listing_page",
+    "observed_date": "2026-12-13",
+    "metadata_evidence": "seller_listing_viewed",
+    "metadata_url": "https://antiquechapters.com/books/eglise-catholique-pape-pie-v-et-clement-viii-urbain-viii-missale-romanum-ex-typo"
+  },
+  {
+    "source": "antiquechapters",
+    "url": "https://antiquechapters.com/books/theologie-xviie-constantin-de-barbancon-secrets-sentiers-de-l-amour-divin-1634",
+    "title": "Secrets sentiers de l’amour divin",
+    "author": "Constantin de Barbançon",
+    "year": 1634,
+    "price": "499.00",
+    "currency": "EUR",
+    "status": "listed_subject_to_prior_sale",
+    "notes": "Detail page showed one available and add-to-basket; seller-reported date, 451 pages.",
+    "seller": "Antique Chapters",
+    "price_type": "asking",
+    "evidence": "listing_page",
+    "observed_date": "2026-12-13",
+    "metadata_evidence": "seller_listing_viewed",
+    "metadata_url": "https://antiquechapters.com/books/theologie-xviie-constantin-de-barbancon-secrets-sentiers-de-l-amour-divin-1634"
   }
 ]
