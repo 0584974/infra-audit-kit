@@ -30,11 +30,12 @@ def main():
         assert compare([e],rules,[dict(r,title="Missale Romanum")],[])["targets_with_offer_candidate"]==0
         print("Edition target self-test passed");return
     def load(p):return json.loads(p.read_text(encoding="utf-8"))
-    d=ROOT/"data";entries=load(HIST/"order_edition_targets.json")["entries"]
+    d=ROOT/"data";registry=load(HIST/"order_edition_targets.json");entries=registry["entries"]
     rules={r["id"]:r for r in load(ROOT/"offer_rules.json")}
     offers=[x["offer"] for x in load(d/"offer_analysis.json")["items"]]
     with (HIST/"data/lots.csv").open(encoding="utf-8",newline="") as f:history=list(csv.DictReader(f))
     out=compare(entries,rules,offers,history)
+    out["source_attributions"]=registry.get("source_attributions",[])
     (d/"edition_targets.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     md=["# Ordude ajalooliste väljaannete otsingusihid","",out["warning"],"",f"Sihte: {out['reference_targets']}; teoserühmi: {out['work_groups']}; aktiivse pakkumise kandidaadiga: {out['targets_with_offer_candidate']}; ajaloolise müügi kandidaadiga: {out['targets_with_sale_candidate']}.","","| Ordu | Väljaanne | Aasta(d) | Trükikoht | Pakkumised | Ajaloolised |","|---|---|---|---|---:|---:|"]
     for e in out["entries"]:
@@ -44,5 +45,6 @@ def main():
         md+=["",f"## {e['id']}"]
         for r in e["offer_candidates"]:md.append(f"- [{r['title']}]({r['url']}) — {r['price']} {r['currency']}, {r['status']}; {r['price_type']}.")
         for r in e["history_candidates"]:md.append(f"- [{r['title']}]({r['url']}) — {r['price']} EUR, {r['date']}; arhiivihind, tasude alus teadmata.")
+    if out["source_attributions"]:md+=["","## Allika omistamine","",*out["source_attributions"]]
     (d/"EDITION_TARGETS.md").write_text("\n".join(md)+"\n",encoding="utf-8")
 if __name__=="__main__":main()
