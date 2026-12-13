@@ -4,11 +4,16 @@
   "policy_reviewed": true,
   "policy_review_date": "2026-12-13",
   "policy_url": "https://www.karamitsos.com/oroi-chrisis/",
-  "policy_note": "Published auction terms reviewed; automated access not explicitly authorized. Pilot must fail closed if robots.txt unavailable or path disallowed; no login, bypass or bulk copying; factual candidate metadata only.",
+  "policy_note": "Public www.karamitsos.com catalogue only; auction conditions reviewed 2026-12-13. No login, bidding, bypass or bulk copying; factual candidate metadata only. BidInside separately prohibits scraping and bot use; never access it. Fail closed if robots unavailable or disallowed.",
   "category_pages": [
     "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/",
     "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/2/",
-    "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/3/"
+    "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/3/",
+    "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/4/"
   ],
-  "max_detail_checks": 3
+  "max_detail_checks": 3,
+  "excluded_hosts": [
+    "karamitsos.bidinside.com"
+  ],
+  "excluded_host_policy": "https://karamitsos.bidinside.com/en/register/1/"
 }
