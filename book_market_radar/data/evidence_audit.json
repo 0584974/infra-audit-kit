@@ -1,14 +1,14 @@
 {
   "as_of": "2026-12-13",
-  "observations": 181,
+  "observations": 186,
   "errors": [],
   "flag_counts": {
     "listing_heading_not_verified_author": 123,
-    "stock_reference_missing": 51,
-    "author_missing": 40,
-    "availability_unverified": 20,
-    "seller_missing": 154,
-    "publication_year_missing": 154,
+    "stock_reference_missing": 53,
+    "author_missing": 42,
+    "availability_unverified": 22,
+    "seller_missing": 156,
+    "publication_year_missing": 156,
     "candidate_year_unverified": 88,
     "cached_metadata_review": 6,
     "metadata_from_other_listing": 2,
@@ -1674,8 +1674,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified"
+        "author_missing"
       ]
     },
     {
@@ -1730,6 +1729,47 @@
     {
       "url": "https://antiquechapters.com/books/funeral-oration-nicolaas-arnoldi-memoria-magni-theologi-admodum-reverendi-c-scho",
       "title": "[Funeral oration] Nicolaas Arnoldi - Memoria Magni theologi admodum reverendi C. Schotani - 1671",
+      "flags": [
+        "publication_year_missing",
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing"
+      ]
+    },
+    {
+      "url": "https://www.quaritch.com/books/acquaviva-claudio/meditationes-in-psalmum-xliv-cxviii/C3815/",
+      "title": "Meditationes in Psalmum XLIV, & CXVIII",
+      "flags": [
+        "availability_unverified"
+      ]
+    },
+    {
+      "url": "https://www.quaritch.com/books/augustine-pseudo-et-al/opusculum-multarum-bonaru-m-rerum-refertum-ut-sunt-diui-augustini-meditationes-et-eiusde-m-soliloquia-et-manuale/G2292/",
+      "title": "Opusculum multarum bonarum rerum refertum",
+      "flags": [
+        "availability_unverified"
+      ]
+    },
+    {
+      "url": "https://www.quaritch.com/books/augustinus-triumphus-i-i-e-i-augustinus-de-ancona/summa-de-potestate-ecclesiastica/G973/",
+      "title": "Summa de potestate ecclesiastica",
+      "flags": [
+        "availability_unverified"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/franciscus-gomarus-opera-theologica-omnia-1644",
+      "title": "Franciscus GOMARUS - OPERA THEOLOGICA OMNIA - 1644",
+      "flags": [
+        "publication_year_missing",
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/biblia-latina-incunable-venice-italy-1482",
+      "title": "Biblia latina Incunable Venice Italy - 1482",
       "flags": [
         "publication_year_missing",
         "seller_missing",

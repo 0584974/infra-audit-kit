@@ -2,17 +2,17 @@
 
 Flags are review signals, not proof of false data. Seller-reported year and availability do not authenticate an edition or physical copy.
 
-Kirjeid: 181; struktuurivigu: 0.
+Kirjeid: 186; struktuurivigu: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| publication_year_missing | 154 |
-| seller_missing | 154 |
+| publication_year_missing | 156 |
+| seller_missing | 156 |
 | listing_heading_not_verified_author | 123 |
 | candidate_year_unverified | 88 |
-| stock_reference_missing | 51 |
-| author_missing | 40 |
-| availability_unverified | 20 |
+| stock_reference_missing | 53 |
+| author_missing | 42 |
+| availability_unverified | 22 |
 | cached_metadata_review | 6 |
 | stock_claim_evidence_review | 4 |
 | metadata_from_other_listing | 2 |
@@ -193,7 +193,7 @@ Kirjeid: 181; struktuurivigu: 0.
 | [One of the most beautifully illustrated editions of the Leuven Vulgate](https://www.forumrarebooks.com/item/_henten_johannes_editor_and_jost_amman_illustrator__sacra_biblia_ad_vetustissima_exemplaria_castigata_frankfurt_am.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [A very rare critical edition of an almost unknown Samaritan Pentateuch manuscript](https://www.forumrarebooks.com/item/hwiid_andreas_christian__specimen_ineditae_versionis_arabico_samaritanae_pentateuchi_e.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [ca. 1493/97 Cologne edition of The art of dying, with a woodcut of Gregory the Great teaching in a classroom](https://www.forumrarebooks.com/item/_incunable_cologne_edition_of_the_ars_moriendi__speculu_m_artis_bene_morie_n_di_ars_moriendi_cologne_heinrich.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
-| [One of the last Carolingian codices before 850 in private hands](https://www.forumrarebooks.com/item/jerome_hieronymus_saint__explanationum_in_esaiam_prophetam_libri_ix_xvi_southwestern_germany_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [One of the last Carolingian codices before 850 in private hands](https://www.forumrarebooks.com/item/jerome_hieronymus_saint__explanationum_in_esaiam_prophetam_libri_ix_xvi_southwestern_germany_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Processionale Cisterciense](https://www.abebooks.com/Processionale-Cisterciense-Authoritate-Reverendissimi-Abbatis-Cisterciensis/30647822384/bd) | cached_metadata_review, author_missing, availability_unverified |
 | [Antiphonale diurnum dispositum iuxta breviarium monasticum](https://www.buchfreund.de/de/d/p/87577356/antiphonale-diurnum-dispositum-iuxta-breviarium) | cached_metadata_review, author_missing, availability_unverified |
 | [Repertorium statutorum ordinis cartusiensis; Statuta antiqua, nova, Tertia compilatio, Statuta a domno Guigone, Repertorium privilegiorum](https://www.abebooks.com/signed/Repertorium-statutorum-ordinis-cartusiensis-ordinem-alphabeti/32399561404/bd) | cached_metadata_review, availability_unverified |
@@ -201,3 +201,8 @@ Kirjeid: 181; struktuurivigu: 0.
 | [Secrets sentiers de l’amour divin](https://antiquechapters.com/books/theologie-xviie-constantin-de-barbancon-secrets-sentiers-de-l-amour-divin-1634) | stock_reference_missing |
 | [Berthold Pürstinger, Theologia Germanica](https://www.forumrarebooks.com/item/puerstinger_berthold__theologia_germanica_in_qua_continentur_articuli_de_fide_evangelio_.html?c=0953FE2C125A) | cached_metadata_review, stock_reference_missing |
 | [[Funeral oration] Nicolaas Arnoldi - Memoria Magni theologi admodum reverendi C. Schotani - 1671](https://antiquechapters.com/books/funeral-oration-nicolaas-arnoldi-memoria-magni-theologi-admodum-reverendi-c-scho) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
+| [Meditationes in Psalmum XLIV, & CXVIII](https://www.quaritch.com/books/acquaviva-claudio/meditationes-in-psalmum-xliv-cxviii/C3815/) | availability_unverified |
+| [Opusculum multarum bonarum rerum refertum](https://www.quaritch.com/books/augustine-pseudo-et-al/opusculum-multarum-bonaru-m-rerum-refertum-ut-sunt-diui-augustini-meditationes-et-eiusde-m-soliloquia-et-manuale/G2292/) | availability_unverified |
+| [Summa de potestate ecclesiastica](https://www.quaritch.com/books/augustinus-triumphus-i-i-e-i-augustinus-de-ancona/summa-de-potestate-ecclesiastica/G973/) | availability_unverified |
+| [Franciscus GOMARUS - OPERA THEOLOGICA OMNIA - 1644](https://antiquechapters.com/books/franciscus-gomarus-opera-theologica-omnia-1644) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
+| [Biblia latina Incunable Venice Italy - 1482](https://antiquechapters.com/books/biblia-latina-incunable-venice-italy-1482) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
