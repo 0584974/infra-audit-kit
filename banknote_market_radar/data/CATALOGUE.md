@@ -19,7 +19,7 @@ Tüüpe: 62; vaatlusega tüüpe: 19; müügiga tüüpe: 18.
 
 | Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
 |---|---|---|---|---:|---:|
-| [S153](https://en.numista.com/catalogue/greece-1.html) | Crete | 25 drachmai | 1901–1917 | 21 | 21 |
+| [S153](https://en.numista.com/catalogue/greece-1.html) | Crete | 25 drachmai | 1901–1917 | 25 | 25 |
 | | cancelled_note | raw VG | 2026-05-16/17 | [70 EUR](https://www.numisbids.com/sale/10623/lot/6643) | |
 | | cancelled_note | raw VF | 2026-05-16/17 | [75 EUR](https://www.numisbids.com/sale/10623/lot/6644) | |
 | | issued_note | PMG 15 | — | [1100 EUR](https://www.karamitsos.com/product/lot-06456-47/) | |
@@ -41,6 +41,10 @@ Tüüpe: 62; vaatlusega tüüpe: 19; müügiga tüüpe: 18.
 | | issued_note | raw XF | 2017-04-27 | [220 GBP](https://spink.com/lot/17013002630) | |
 | | issued_note | raw VF | 2017-04-27 | [100 GBP](https://spink.com/lot/17013002631) | |
 | | issued_note | raw VF | 2017-04-27 | [110 GBP](https://spink.com/lot/17013002632) | |
+| | issued_note | PCGS 25 | — | [70 EUR](https://www.karamitsos.com/product/lot-06645-37/) | |
+| | cancelled_note | PMG 20 Stamp Cancelled | — | [150 EUR](https://www.karamitsos.com/product/lot-06646-38/) | |
+| | issued_note | PMG 35 EPQ | — | [150 EUR](https://www.karamitsos.com/product/lot-06507-8/) | |
+| | issued_note | PMG 30 | — | [90 EUR](https://www.karamitsos.com/product/lot-06566-7/) | |
 | [S154](https://en.numista.com/catalogue/greece-1.html) | Crete | 100 drachmai | 1901–1917 | 6 | 6 |
 | | issued_note | PCGS 30 | — | [213 EUR](https://www.karamitsos.com/el/product/lot-06464/) | |
 | | issued_note | raw VF | 2023-12-09 | [260 EUR](https://www.karamitsos.com/el/product/lot-6425-2/) | |

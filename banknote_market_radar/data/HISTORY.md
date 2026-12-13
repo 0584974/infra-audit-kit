@@ -2,7 +2,7 @@
 
 Curated sample, not market coverage. Missing grade, quality or variety is unknown, not equivalent. Reported realized prices may include fees; no currency conversion. No automation retrieves data from NumisBids.
 
-Vaatlusi: 80; müüdud: 76; müümata: 4.
+Vaatlusi: 84; müüdud: 80; müümata: 4.
 
 | Piirkond | Aasta | Nimiväärtus | Pick / Hellas | Säilivus | Tulemus |
 |---|---:|---|---|---|---|
@@ -28,7 +28,11 @@ Vaatlusi: 80; müüdud: 76; müümata: 4.
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 25 | [80 EUR](https://www.karamitsos.com/product/lot-06458-47/) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | PCGS 30 | [100 EUR](https://www.karamitsos.com/el/product/lot-06462/) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 53 | [200 EUR](https://www.karamitsos.com/el/product/lot-06463/) |
+| Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 35 EPQ | [150 EUR](https://www.karamitsos.com/product/lot-06507-8/) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | raw F | [19 EUR](https://www.karamitsos.com/product/lot-06553-40/) |
+| Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 30 | [90 EUR](https://www.karamitsos.com/product/lot-06566-7/) |
+| Crete | 1915 | 25 drachmai | S153 / CB.1b | PCGS 25 | [70 EUR](https://www.karamitsos.com/product/lot-06645-37/) |
+| Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 20 Stamp Cancelled | [150 EUR](https://www.karamitsos.com/product/lot-06646-38/) |
 | Crete | 1915 | 25 drachmai | S153 / — | raw VF | [100 GBP](https://spink.com/lot/17013002631) |
 | Crete | 1915 | 25 drachmai | S153 / — | raw VF | [110 GBP](https://spink.com/lot/17013002632) |
 | Crete | 1915 | 100 drachmai | S154b / — | raw gVF | [190 GBP](https://spink.com/lot/17013002635) |
