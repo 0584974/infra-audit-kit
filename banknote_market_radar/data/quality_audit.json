@@ -1,16 +1,16 @@
 {
   "as_of": "2026-12-13",
-  "observations": 90,
+  "observations": 93,
   "errors": [],
   "flag_counts": {
     "issuer_not_recorded": 23,
-    "fee_basis_unverified": 82,
+    "fee_basis_unverified": 85,
     "lot_quantity_not_recorded": 35,
     "serial_not_recorded": 45,
     "catalogue_id_missing": 3,
     "grade_incomplete": 3,
-    "sale_period_unknown_or_unparsed": 35,
-    "auction_id_unresolved": 9,
+    "sale_period_unknown_or_unparsed": 38,
+    "auction_id_unresolved": 12,
     "separate_object_class": 16,
     "multi_item_lot_not_unit_price": 8
   },
@@ -992,6 +992,39 @@
       "url": "https://www.karamitsos.com/product/lot-06357-3/",
       "flags": [
         "fee_basis_unverified"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "product-449933",
+      "lot_id": "06208",
+      "url": "https://www.karamitsos.com/product/lot-06208-39/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "auction_id_unresolved"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "product-487419",
+      "lot_id": "06276",
+      "url": "https://www.karamitsos.com/product/lot-06276-21/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "auction_id_unresolved"
+      ]
+    },
+    {
+      "auction_house": "Karamitsos",
+      "sale_id": "product-481760",
+      "lot_id": "08234",
+      "url": "https://www.karamitsos.com/product/lot-08234-21/",
+      "flags": [
+        "sale_period_unknown_or_unparsed",
+        "fee_basis_unverified",
+        "auction_id_unresolved"
       ]
     }
   ],

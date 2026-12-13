@@ -2,7 +2,7 @@
 
 Curated sample, not market coverage. Missing grade, quality or variety is unknown, not equivalent. Reported realized prices may include fees; no currency conversion. No automation retrieves data from NumisBids.
 
-Vaatlusi: 90; müüdud: 86; müümata: 4.
+Vaatlusi: 93; müüdud: 89; müümata: 4.
 
 | Piirkond | Aasta | Nimiväärtus | Pick / Hellas | Säilivus | Tulemus |
 |---|---:|---|---|---|---|
@@ -54,6 +54,9 @@ Vaatlusi: 90; müüdud: 86; müümata: 4.
 | Epirus and Thessaly | 1882 | 10 drachmai | S101 / — | raw VG | [2500 GBP](https://spink.com/lot/17013002601) |
 | Epirus and Thessaly | 1885 | 1 drachmai | S104sp / — | PMG 55 | [180 USD](https://currency.ha.com/itm/world-currency/greece-privileged-bank-of-epirus-and-thessaly-1-drachma-21121885-pick-s104sp-specimen-proof/a/4006-29166.s) |
 | Epirus and Thessaly | 1885 | 2 drachmai | S105 / — | PMG 20 | [312 USD](https://currency.ha.com/itm/world-currency/greece-privileged-bank-of-epirus-and-thessaly-2-drachmai-1885-pick-s105-pmg-very-fine-20/a/282424-87061.s) |
+| Greece | 1928 | 1000 drachmai | 100c / — | raw F | [450 EUR](https://www.karamitsos.com/product/lot-06208-39/) |
+| Greece | 1928 | 1000 drachmai | 100b / — | PMG 63 | [60 EUR](https://www.karamitsos.com/product/lot-06276-21/) |
+| Greece | 1928 | 100 drachmai | 98a / — | PMG 35 | [22 EUR](https://www.karamitsos.com/product/lot-08234-21/) |
 | Greece | 1939 | 1000 drachmai | 110a / — | PMG 58 | [38 EUR](https://www.numisbids.com/sale/10585/lot/2267) |
 | Greece | 1939 | 1000 drachmai | 110a / — | raw UNC | [17 EUR](https://www.numisbids.com/sale/8576/lot/227) |
 | Greece | 1939 | 1000 drachmai | 110a / — | PMG 65 EPQ | [28 EUR](https://www.numisbids.com/sale/6970/lot/462) |
