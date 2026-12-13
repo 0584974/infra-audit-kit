@@ -2,13 +2,13 @@
 
 Registered source ≠ active coverage. Search radar coverage is not measured by this HTTP workflow. Parsed listing does not prove stock or completeness.
 
-Allikaid: 85.
+Allikaid: 100.
 
 | Staatus | Arv |
 |---|---:|
-| not_checked_this_run | 1 |
+| failed_or_unverified | 1 |
 | partial_success | 1 |
-| search_coverage_unmeasured | 82 |
+| search_coverage_unmeasured | 97 |
 | separate_workflow | 1 |
 
 | Allikas | Režiim | Staatus | Viimane edukas kontroll | Kirjeid | Vead |
@@ -27,11 +27,11 @@ Allikaid: 85.
 | [zvab](https://www.zvab.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [abebooks](https://www.abebooks.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [vialibri](https://www.vialibri.net/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-13T11:01:48.112728+00:00 | 16 | request_error: 1 |
+| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-13T11:02:34.020003+00:00 | 16 | request_error: 1 |
 | [ilab](https://ilab.org/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [antiquariat](https://www.antiquariat.de/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [buchfreund](https://www.buchfreund.de/) | search_radar_only | search_coverage_unmeasured | — | 1 | — |
-| [antiquechapters](https://antiquechapters.com/) | known_items | not_checked_this_run | — | 1 | — |
+| [antiquechapters](https://antiquechapters.com/) | known_items | failed_or_unverified | — | 1 | http_502: 1 |
 | [rarebookhub](https://www.rarebookhub.com/) | separate_history_workflow | separate_workflow | — | 0 | — |
 | [Alessandro Borgato](http://www.alessandroborgato.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Antiquariaat Forum](http://www.forumrarebooks.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
@@ -98,3 +98,18 @@ Allikaid: 85.
 | [Erik Tonen](https://erik-tonen-books.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Graham York](http://www.gyork.co.uk) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [ILAB book search](https://ilab.org/page/book-search) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Zwiggelaar Auctions](https://www.zwiggelaarauctions.nl/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Burgersdijk & Niermans](https://www.burgersdijk-niermans.nl/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Arenberg Auctions](https://arenbergauctions.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Bubb Kuyper](https://www.bubbkuyper.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Sotheby's Books & Manuscripts](https://www.sothebys.com/en/departments/books-manuscripts) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Christie's Books & Manuscripts](https://www.christies.com/en/departments/books-and-manuscripts) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Fonsie Mealy](https://www.fonsiemealy.ie/rare-books-and-collectibles/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Dominic Winter](https://www.dominicwinter.co.uk/books/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Forum Auctions](https://www.forumauctions.co.uk/departments/books-and-manuscripts) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Il Ponte](https://www.ponteonline.com/en/departments/books-and-manuscripts) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Frederik Muller Rare Books](http://www.frederikmuller-rarebooks.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Gilhofer & Ranschburg](http://gilburg.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Sokol Books](http://www.sokol.co.uk) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Stephen Butler Rare Books](https://butlerrarebooks.co.uk) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
+| [Zaal Books](http://www.zaalbooks.nl) | search_radar_only | search_coverage_unmeasured | — | 0 | — |

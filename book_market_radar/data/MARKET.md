@@ -11,18 +11,18 @@ Hinnaliik eristab müüja pakkumisi, oksjoni hetkepakkumisi ja kinnitatud lõpph
 | [Lettres sur l’Ordre de la Trappe écrites en 1802](https://www.livre-rare-book.com/book/30345129/R117693) | 1805 | 150.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:01:48.130985+00:00 |
 | [Relic authentication document — Giuseppe Maria Castellani](https://www.catawiki.com/en/l/109084257-bishop-giuseppe-maria-castellani-1798-1854-papal-sacristan-under-popes-gregory-xvi-and-pius-ix-papal-relic-authentication-document-roma-sealed-and-signed-1841) | 1841 | 18.00 EUR | current_bid | auction_open_at_observation | 2026-12-13 |
 | [De la Sainteté et des devoirs de la vie monastique](https://www.livre-rare-book.com/book/5472502/20069) | 1846 | 150.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:01:45.659883+00:00 |
-| [‎1884-1909 Vijf en twintigjarig bestaan van het klooster O. L. Vrouw Onbevlekt Ontvangen der Orde der Hervormde Cisterciënzers (Trappisten) te Tegelen (Nederland-Limburg)‎](https://www.livre-rare-book.com/book/30345129/R119242) | — | 50.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:01:32.958419+00:00 |
-| [‎Annales de l'abbaye d'Aiguebelle de l'ordre de Citeaux (Congrégation de N.-D.de la Trappe) depuis sa fondation jusqu'à nos jours (1045-1863) [2 tomes]‎](https://www.livre-rare-book.com/book/30345129/R47829) | — | 180.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:01:02.342180+00:00 |
-| [‎Citeaux, La Trappe et Bellefontaine au diocèse d'Angers‎](https://www.livre-rare-book.com/book/30345129/R117644) | — | 70.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:01:35.471416+00:00 |
+| [‎1884-1909 Vijf en twintigjarig bestaan van het klooster O. L. Vrouw Onbevlekt Ontvangen der Orde der Hervormde Cisterciënzers (Trappisten) te Tegelen (Nederland-Limburg)‎](https://www.livre-rare-book.com/book/30345129/R119242) | — | 50.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:02:31.439358+00:00 |
+| [‎Annales de l'abbaye d'Aiguebelle de l'ordre de Citeaux (Congrégation de N.-D.de la Trappe) depuis sa fondation jusqu'à nos jours (1045-1863) [2 tomes]‎](https://www.livre-rare-book.com/book/30345129/R47829) | — | 180.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:02:16.497396+00:00 |
+| [‎Citeaux, La Trappe et Bellefontaine au diocèse d'Angers‎](https://www.livre-rare-book.com/book/30345129/R117644) | — | 70.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:02:34.036672+00:00 |
 | [‎Histoire de la Stricte Observance de l'Ordre Cistercien depuis ses débuts jusqu'au généralat du cardinal de Richelieu (1606-1635)‎](https://www.livre-rare-book.com/book/30345129/R118163) | — | 100.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:01:40.499746+00:00 |
-| [‎Introduction à la vie de La Trappe (Communication privée)‎](https://www.livre-rare-book.com/book/30345129/R117570) | — | 50.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:01:30.553321+00:00 |
-| [‎L'abbé de Rancé - Rancé à la Trappe - Mort de Rancé. 3 eaux-fortes, dessinées et gravées par Mauduison père, par Staal et Geoffroy.‎](https://www.livre-rare-book.com/book/26443896/53924) | — | 27.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:01:28.117572+00:00 |
-| [‎La Trappe Mieux Connue Ou Apperçu Descriptif et raisonné Sur Le Monastère De La maison-Dieu , Notre Dame De La Trappe‎](https://www.livre-rare-book.com/book/5472588/21391) | — | 28.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:01:25.695723+00:00 |
-| [‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎](https://www.livre-rare-book.com/book/30345129/R119471) | — | 600.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:01:20.773005+00:00 |
-| [‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎](https://www.livre-rare-book.com/book/30345129/R119472) | — | 800.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:01:23.236815+00:00 |
-| [‎Vers le Cloître Cistercien ou la Vie Contemplative à l'Ecole de Saint Benoit dans l'Ordre de Citeaux‎](https://www.livre-rare-book.com/book/30345129/R117134) | — | 45.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:00:57.335211+00:00 |
-| [‎Vers le Cloître Cistercien ou la Vie Contemplative à l'Ecole de Saint Benoit dans l'Ordre de Citeaux‎](https://www.livre-rare-book.com/book/30345129/R117549) | — | 50.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:00:59.822344+00:00 |
-| [‎Vie de P. Marie-Ephrem religieux de l'abbaye d'Aiguebelle, Histoire d'un moine du XIXe siècle, suivie d'une notice sur sa soeur Marie-Ephrem religieuse trappiste et de la vie du r.p. dom Etienne restaurateur et abbé de la Trappe d'Aiguebelle‎](https://www.livre-rare-book.com/book/30345129/R44441) | — | 50.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:00:54.852279+00:00 |
+| [‎Introduction à la vie de La Trappe (Communication privée)‎](https://www.livre-rare-book.com/book/30345129/R117570) | — | 50.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:02:28.976223+00:00 |
+| [‎L'abbé de Rancé - Rancé à la Trappe - Mort de Rancé. 3 eaux-fortes, dessinées et gravées par Mauduison père, par Staal et Geoffroy.‎](https://www.livre-rare-book.com/book/26443896/53924) | — | 27.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:02:26.428573+00:00 |
+| [‎La Trappe Mieux Connue Ou Apperçu Descriptif et raisonné Sur Le Monastère De La maison-Dieu , Notre Dame De La Trappe‎](https://www.livre-rare-book.com/book/5472588/21391) | — | 28.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:02:23.890642+00:00 |
+| [‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎](https://www.livre-rare-book.com/book/30345129/R119471) | — | 600.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:02:18.978463+00:00 |
+| [‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎](https://www.livre-rare-book.com/book/30345129/R119472) | — | 800.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:02:21.452058+00:00 |
+| [‎Vers le Cloître Cistercien ou la Vie Contemplative à l'Ecole de Saint Benoit dans l'Ordre de Citeaux‎](https://www.livre-rare-book.com/book/30345129/R117134) | — | 45.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:02:11.604665+00:00 |
+| [‎Vers le Cloître Cistercien ou la Vie Contemplative à l'Ecole de Saint Benoit dans l'Ordre de Citeaux‎](https://www.livre-rare-book.com/book/30345129/R117549) | — | 50.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:02:14.074562+00:00 |
+| [‎Vie de P. Marie-Ephrem religieux de l'abbaye d'Aiguebelle, Histoire d'un moine du XIXe siècle, suivie d'une notice sur sa soeur Marie-Ephrem religieuse trappiste et de la vie du r.p. dom Etienne restaurateur et abbé de la Trappe d'Aiguebelle‎](https://www.livre-rare-book.com/book/30345129/R44441) | — | 50.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:02:09.155700+00:00 |
 | [‎Vie de dom Marie-Augustin (Marquis de Ladouze) premier abbé de la Trappe de N.-D. des Dombes‎](https://www.livre-rare-book.com/book/30345129/R47994) | — | 40.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:01:37.948031+00:00 |
 
 ## Allikad
@@ -114,10 +114,30 @@ Hinnaliik eristab müüja pakkumisi, oksjoni hetkepakkumisi ja kinnitatud lõpph
 | [dealer-erik-tonen](https://erik-tonen-books.com) | search_radar_only |
 | [dealer-graham-york](http://www.gyork.co.uk) | search_radar_only |
 | [ilab-book-search](https://ilab.org/page/book-search) | search_radar_only |
+| [zwiggelaar](https://www.zwiggelaarauctions.nl/) | search_radar_only |
+| [burgersdijk-niermans](https://www.burgersdijk-niermans.nl/) | search_radar_only |
+| [arenberg](https://arenbergauctions.com/) | search_radar_only |
+| [bubb-kuyper](https://www.bubbkuyper.com/) | search_radar_only |
+| [sothebys](https://www.sothebys.com/en/departments/books-manuscripts) | search_radar_only |
+| [christies](https://www.christies.com/en/departments/books-and-manuscripts) | search_radar_only |
+| [fonsie-mealy](https://www.fonsiemealy.ie/rare-books-and-collectibles/) | search_radar_only |
+| [dominic-winter](https://www.dominicwinter.co.uk/books/) | search_radar_only |
+| [forum-auctions](https://www.forumauctions.co.uk/departments/books-and-manuscripts) | search_radar_only |
+| [il-ponte](https://www.ponteonline.com/en/departments/books-and-manuscripts) | search_radar_only |
+| [frederik-muller](http://www.frederikmuller-rarebooks.com) | search_radar_only |
+| [gilhofer-ranschburg](http://gilburg.com) | search_radar_only |
+| [sokol](http://www.sokol.co.uk) | search_radar_only |
+| [stephen-butler](https://butlerrarebooks.co.uk) | search_radar_only |
+| [zaal-books](http://www.zaalbooks.nl) | search_radar_only |
 
 ## Viimase käivituse kontrollid
 
 - [request_error](https://www.livre-rare-book.com/t/main/101129974-trappists/books/AUTHOR_AZ/75)
+- [http_502](https://antiquechapters.com/books/orden-cisterciense-processionarius-totius-anni-secundum-ordinem-cisterciensem-15)
+- [parsed](https://www.livre-rare-book.com/book/30345129/R44441)
+- [parsed](https://www.livre-rare-book.com/book/30345129/R117134)
+- [parsed](https://www.livre-rare-book.com/book/30345129/R117549)
+- [parsed](https://www.livre-rare-book.com/book/30345129/R47829)
 - [parsed](https://www.livre-rare-book.com/book/30345129/R119471)
 - [parsed](https://www.livre-rare-book.com/book/30345129/R119472)
 - [parsed](https://www.livre-rare-book.com/book/5472588/21391)
@@ -125,8 +145,3 @@ Hinnaliik eristab müüja pakkumisi, oksjoni hetkepakkumisi ja kinnitatud lõpph
 - [parsed](https://www.livre-rare-book.com/book/30345129/R117570)
 - [parsed](https://www.livre-rare-book.com/book/30345129/R119242)
 - [parsed](https://www.livre-rare-book.com/book/30345129/R117644)
-- [parsed](https://www.livre-rare-book.com/book/30345129/R47994)
-- [parsed](https://www.livre-rare-book.com/book/30345129/R118163)
-- [parsed](https://www.livre-rare-book.com/book/30345129/R119509)
-- [parsed](https://www.livre-rare-book.com/book/5472502/20069)
-- [parsed](https://www.livre-rare-book.com/book/30345129/R117693)
