@@ -332,5 +332,29 @@
       1739,
       1773
     ]
+  },
+  {
+    "id": "carthusian-manuale",
+    "label": "Kartuuslaste manuale",
+    "priority": 1,
+    "pattern": "manuale.*(?:carthus|cartus)|(?:carthus|cartus).*manuale"
+  },
+  {
+    "id": "mercedarian-missal",
+    "label": "Mertsedaaride missaal",
+    "priority": 1,
+    "pattern": "missal.*(?:merced|mercede)|(?:merced|mercede).*missal"
+  },
+  {
+    "id": "vallombrosan-missal",
+    "label": "Vallombrosa missaal",
+    "priority": 1,
+    "pattern": "missal.*(?:vallis umbros|vallombros)|(?:vallis umbros|vallombros).*missal"
+  },
+  {
+    "id": "dominican-diurnal",
+    "label": "Dominiiklaste diurnaal",
+    "priority": 1,
+    "pattern": "diurn(?:um|ale).*?(?:dominici|dominican|praedicator|predicator)"
   }
 ]
