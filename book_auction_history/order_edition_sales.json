@@ -241,6 +241,40 @@
       "evidence": "auction_house_lot",
       "url": "https://www.kettererkunst.com/result.php?limit_von_details=34582&objsei=1&shw=1",
       "note": "Monastic antiphonal; buyer surcharge included; 16 leaves of manuscript additions."
+    },
+    {
+      "house": "Artcurial",
+      "sale": "2285",
+      "lot": "109",
+      "date": "2013-05-27",
+      "edition_id": "ocist-missal-1516",
+      "year": 1516,
+      "price": "1643",
+      "currency": "EUR",
+      "price_basis": "reported_result_fee_basis_unknown",
+      "status": "sold",
+      "scope": "one_volume_reported",
+      "match_level": "imprint_and_year_reported",
+      "evidence": "auction_house_lot",
+      "url": "https://www.artcurial.com/en/sales/2285/lots/109-a",
+      "note": "Paris, Jean Adam and Jean Kerbriant for Jean Petit; title repaired; auction dated 27 May 2013."
+    },
+    {
+      "house": "Christie's",
+      "sale": "9122",
+      "lot": "114",
+      "date": null,
+      "edition_id": "op-breviary-1516",
+      "year": 1516,
+      "price": "5640",
+      "currency": "GBP",
+      "price_basis": "reported_result_fee_basis_unknown",
+      "status": "sold",
+      "scope": "one_volume_reported",
+      "match_level": "imprint_and_year_reported",
+      "evidence": "auction_house_index_and_lot",
+      "url": "https://www.christies.com/en/lot/lot-2071877",
+      "note": "Indexed auction page states price realised GBP 5640; accessible detail confirms edition, contemporary coloring and missing final blank. Exact sale date not recovered."
     }
   ]
 }

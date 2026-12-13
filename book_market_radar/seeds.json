@@ -429,5 +429,24 @@
     "observed_date": "2026-12-13",
     "metadata_evidence": "seller_listing_viewed",
     "metadata_url": "https://antiquechapters.com/books/theologie-xviie-constantin-de-barbancon-secrets-sentiers-de-l-amour-divin-1634"
+  },
+  {
+    "source": "dealer-antiquariaat-forum",
+    "url": "https://www.forumrarebooks.com/item/puerstinger_berthold__theologia_germanica_in_qua_continentur_articuli_de_fide_evangelio_.html?c=0953FE2C125A",
+    "title": "Berthold Pürstinger, Theologia Germanica",
+    "author": "Berthold Pürstinger",
+    "year": 1531,
+    "place": "Augsburg",
+    "printer": "Alexander Weissenhorn for Martin Silbereysen",
+    "seller": "Antiquariaat Forum",
+    "price": "1250",
+    "currency": "EUR",
+    "price_type": "asking",
+    "status": "indexed_unverified",
+    "evidence": "cached_listing",
+    "observed_date": "2026-12-13",
+    "metadata_evidence": "cached_seller_description",
+    "metadata_url": "https://www.forumrarebooks.com/item/puerstinger_berthold__theologia_germanica_in_qua_continentur_articuli_de_fide_evangelio_.html?c=0953FE2C125A",
+    "notes": "Seller describes first Latin edition, USTC 696755, VD16 P2924. Cached detail price; current stock unverified."
   }
 ]

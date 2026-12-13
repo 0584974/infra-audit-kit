@@ -2118,6 +2118,36 @@
       ],
       "notes": "Edition listed on BnF work index; individual detail not retrieved",
       "verification": "reference_metadata_only"
+    },
+    {
+      "id": "op-breviary-1516",
+      "order": "Dominiiklased",
+      "work": "dominican-breviary",
+      "title": "Breviarium praedicatorum",
+      "years": [
+        1516
+      ],
+      "place": "Venice",
+      "printer": "Lucantonio Giunta",
+      "source_urls": [
+        "https://www.christies.com/en/lot/lot-2071877"
+      ],
+      "catalogue_refs": [
+        {
+          "scheme": "Bohatta",
+          "id": "1668"
+        },
+        {
+          "scheme": "Essling",
+          "id": "980"
+        },
+        {
+          "scheme": "Sander",
+          "id": "1329"
+        }
+      ],
+      "notes": "28 June 1516; imprint and bibliography from auction-house lot.",
+      "verification": "reference_metadata_only"
     }
   ],
   "source_attributions": [
