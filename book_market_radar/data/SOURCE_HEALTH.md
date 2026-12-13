@@ -6,9 +6,8 @@ Allikaid: 100.
 
 | Staatus | Arv |
 |---|---:|
-| failed_or_unverified | 1 |
 | not_checked_this_run | 1 |
-| partial_success | 1 |
+| partial_success | 2 |
 | search_coverage_unmeasured | 96 |
 | separate_workflow | 1 |
 
@@ -28,14 +27,14 @@ Allikaid: 100.
 | [zvab](https://www.zvab.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [abebooks](https://www.abebooks.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [vialibri](https://www.vialibri.net/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-13T12:02:06.051329+00:00 | 100 | request_error: 5 |
+| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-13T12:05:27.714542+00:00 | 126 | request_error: 3, host_error_cooldown: 2 |
 | [ilab](https://ilab.org/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [antiquariat](https://www.antiquariat.de/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [buchfreund](https://www.buchfreund.de/) | search_radar_only | search_coverage_unmeasured | — | 1 | — |
 | [antiquechapters](https://antiquechapters.com/) | known_items | not_checked_this_run | — | 1 | — |
 | [rarebookhub](https://www.rarebookhub.com/) | separate_history_workflow | separate_workflow | — | 0 | — |
 | [Alessandro Borgato](http://www.alessandroborgato.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [Antiquariaat Forum](https://www.forumrarebooks.com/) | pilot_direct_category_and_items | failed_or_unverified | — | 0 | parse_unverified: 2 |
+| [Antiquariaat Forum](https://www.forumrarebooks.com/) | pilot_direct_category_and_items | partial_success | 2026-12-13T12:04:43.728820+00:00 | 12 | parse_unverified: 2 |
 | [Wim de Goeij](http://www.degoeijbooks.be) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Aix-la-Chapelle](http://www.aix-rarebooks.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Franz Siegle](http://www.antiquariat-siegle.de) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
