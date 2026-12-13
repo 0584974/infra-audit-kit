@@ -190,6 +190,23 @@
       "evidence": "auction_house_related_results",
       "url": "https://www.kettererkunst.com/details-e.php?anummer=379&detail=1&obnr=411003282",
       "note": "Related-results list identifies auction and lot; full lot page inaccessible, exact imprint, sale date, fee basis and collation not verified."
+    },
+    {
+      "house": "Yann Le Mouel",
+      "sale": "LIVRES-2012-04-03",
+      "lot": "100",
+      "date": "2012-04-03",
+      "edition_id": "op-processional-1707",
+      "year": 1707,
+      "price": "120",
+      "currency": "EUR",
+      "price_basis": "archive_reported_fee_basis_unknown",
+      "status": "sold",
+      "scope": "two_works_bound_together",
+      "match_level": "imprint_and_year_reported",
+      "evidence": "secondary_archive",
+      "url": "https://www.lotsearch.net/lot/processionale-sacri-ordonis-ff-praedicatorum-jussur-p-f-antonini-29568148",
+      "note": "Processional Paris 1707 bound with Holy Week office Paris 1711; title-page and upper-margin defects reported. Price is for both."
     }
   ]
 }
