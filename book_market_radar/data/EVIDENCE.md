@@ -12,7 +12,7 @@ Kirjeid: 149; struktuurivigu: 0.
 | candidate_year_unverified | 87 |
 | stock_reference_missing | 23 |
 | author_missing | 19 |
-| availability_unverified | 6 |
+| availability_unverified | 5 |
 | cached_metadata_review | 2 |
 | metadata_from_other_listing | 1 |
 
@@ -132,7 +132,7 @@ Kirjeid: 149; struktuurivigu: 0.
 | [A Humanist Christmas: Rodolphus Agricola's oration on the nativity](https://www.forumrarebooks.com/item/agricola_rodolphus_and_caspar_volland_editor__longe_elegantissima_oratio_de_nativitate_christi_heydelbergae.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Collected Humanist and other scholarly disputations, a sammelband of Agricola and Fugmann](https://www.forumrarebooks.com/item/agricola_rodolphus__de_inventione_dialectica_libri_omnes_et_integri_amp_recogniti_.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Parables, patristics, and humanist scholarship](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris_.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
-| [A landmark of 16th-century Northern Renaissance scholarship by one of the first and most important Dutch humanists](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [A landmark of 16th-century Northern Renaissance scholarship by one of the first and most important Dutch humanists](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Two major Catholic polemics addressing Eucharistic and Christological controversies](https://www.forumrarebooks.com/item/algerus_and_desiderius_erasmus_editor__de_veritate_corporis_amp_sanguinis_d_ominici_in_eucharistia_.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Very rare and exceptionally fine engraved print-series depicting the "Life of Jesus"](https://www.forumrarebooks.com/item/allard_abraham__de_groote_herschepper_der_waereld_ofte_de_monarch_des_levens_.html?c=0953FE2C125A) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [‎Der Stuttgarter Bilderpsalter. Bibl. Fol. 23. - Württembergische Landesbibliothek Stuttgart. Facsimile Lichtdruck. Gestaltung Karl Keidel. 2 Bde.‎](https://www.livre-rare-book.com/book/5472273/138386aaf) | publication_year_missing, seller_missing, listing_heading_not_verified_author |
