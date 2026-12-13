@@ -291,5 +291,23 @@
     "label": "Hieronymiitide missaal",
     "pattern": "missal.*(?:hieronymit|jeronim|hieronim)",
     "priority": 1
+  },
+  {
+    "id": "cistercian-breviary",
+    "label": "Tsistertslaste breviaar",
+    "pattern": "breviari.*cisterci|breviaire.*cisterci",
+    "priority": 1
+  },
+  {
+    "id": "trinitarian-missal",
+    "label": "Trinitaaride missaal",
+    "pattern": "missal.*(?:trinitari|trinitatis.*redemptione)",
+    "priority": 1
+  },
+  {
+    "id": "benedictine-missal",
+    "label": "Benediktiinide missaal",
+    "pattern": "missal.*(?:benedictin|ordinis.*benedicti)",
+    "priority": 1
   }
 ]
