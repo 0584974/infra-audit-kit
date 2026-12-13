@@ -2,7 +2,7 @@
 
 Curated sample, not market coverage. Missing grade, quality or variety is unknown, not equivalent. Reported realized prices may include fees; no currency conversion. No automation retrieves data from NumisBids.
 
-Vaatlusi: 39; müüdud: 36; müümata: 3.
+Vaatlusi: 48; müüdud: 45; müümata: 3.
 
 | Piirkond | Aasta | Nimiväärtus | Pick / Hellas | Säilivus | Tulemus |
 |---|---:|---|---|---|---|
@@ -12,13 +12,22 @@ Vaatlusi: 39; müüdud: 36; müümata: 3.
 | Crete | 1901 | 25 drachmai | S153 / CB.1b | PMG 30 | [440 EUR](https://www.karamitsos.com/product/lot-06617-12/) |
 | Crete | 1910 | 25 drachmai | S153 / CB.1b | raw F | [70 EUR](https://www.karamitsos.com/el/product/lot-6496/) |
 | Crete | 1910 | 25 drachmai | S153 / CB.1b | raw VG | [70 EUR](https://www.numisbids.com/sale/10623/lot/6643) |
+| Crete | 1912 | 25 drachmai | S153 / CB.1b | PMG 64 | [900 EUR](https://www.karamitsos.com/el/product/lot-6422/) |
+| Crete | 1912 | 25 drachmai | S153 / CB.1b | raw VF+ | [85 EUR](https://www.karamitsos.com/el/product/lot-6497/) |
 | Crete | 1914 | 100 drachmai | S154b / CB.2b | PCGS 30 | [213 EUR](https://www.karamitsos.com/el/product/lot-06464/) |
+| Crete | 1914 | 25 drachmai | S153 / CB.1b | raw F | [35 EUR](https://www.karamitsos.com/el/product/lot-6498-2/) |
+| Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 55 | [260 EUR](https://www.karamitsos.com/el/product/lot-6423-2/) |
+| Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 30 | [85 EUR](https://www.karamitsos.com/el/product/lot-06424-6/) |
 | Crete | 1915 | 100 drachmai | S154b / CB.2b | raw VF | [260 EUR](https://www.karamitsos.com/el/product/lot-6425-2/) |
+| Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 35 | [120 EUR](https://www.karamitsos.com/el/product/lot-06425-6/) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 63 | [1300 EUR](https://www.karamitsos.com/product/lot-06457-47/) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 25 | [80 EUR](https://www.karamitsos.com/product/lot-06458-47/) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | PCGS 30 | [100 EUR](https://www.karamitsos.com/el/product/lot-06462/) |
+| Crete | 1915 | 25 drachmai | S153 / CB.1b | PMG 53 | [200 EUR](https://www.karamitsos.com/el/product/lot-06463/) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | raw F | [19 EUR](https://www.karamitsos.com/product/lot-06553-40/) |
 | Crete | 1915 | 25 drachmai | S153 / CB.1b | raw VF | [75 EUR](https://www.numisbids.com/sale/10623/lot/6644) |
+| Crete | 1915 | 25 drachmai | S153 / — | raw F-VF | [111.63 USD](https://currency.ha.com/itm/world-currency/greece-bank-of-crete-25-drachmai-1915-pick-s153/a/141444-81083.s) |
+| Crete | 1915 | 25 drachmai | S153 / — | raw F | [66 USD](https://currency.ha.com/itm/world-currency/greece-bank-of-crete-25-drachmai-1915-pick-s153/a/141444-81084.s) |
 | Crete | 1916 | 100 drachmai | S154b / CB.2b | PMG 35 | [250 EUR](https://www.karamitsos.com/product/lot-06459-49/) |
 | Crete | 1917 | 100 drachmai | S154b / CB.2b | raw XF | [360 EUR](https://www.karamitsos.com/el/product/lot-6426-2/) |
 | Crete | — | 100 drachmai | S154cts1 / CB.2cts | PMG 63 | [3500 EUR](https://www.karamitsos.com/product/lot-06359-3/) |

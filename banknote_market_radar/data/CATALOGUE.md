@@ -19,21 +19,30 @@ Tüüpe: 58; vaatlusega tüüpe: 9; müügiga tüüpe: 9.
 
 | Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
 |---|---|---|---|---:|---:|
-| [S153](https://en.numista.com/catalogue/greece-1.html) | Crete | 25 drachmai | 1901–1917 | 9 | 9 |
+| [S153](https://en.numista.com/catalogue/greece-1.html) | Crete | 25 drachmai | 1901–1917 | 18 | 18 |
 | | cancelled_note | raw VG | 2026-05-16/17 | [70 EUR](https://www.numisbids.com/sale/10623/lot/6643) | |
 | | cancelled_note | raw VF | 2026-05-16/17 | [75 EUR](https://www.numisbids.com/sale/10623/lot/6644) | |
 | | issued_note | PMG 15 | — | [1100 EUR](https://www.karamitsos.com/product/lot-06456-47/) | |
 | | issued_note | PMG 30 | — | [440 EUR](https://www.karamitsos.com/product/lot-06617-12/) | |
-| | issued_note | raw F | — | [70 EUR](https://www.karamitsos.com/el/product/lot-6496/) | |
+| | issued_note | raw F | 2024-06-08/09 | [70 EUR](https://www.karamitsos.com/el/product/lot-6496/) | |
 | | issued_note | PCGS 30 | — | [100 EUR](https://www.karamitsos.com/el/product/lot-06462/) | |
 | | cancelled_note | raw F | — | [19 EUR](https://www.karamitsos.com/product/lot-06553-40/) | |
 | | issued_note | PMG 25 | — | [80 EUR](https://www.karamitsos.com/product/lot-06458-47/) | |
 | | issued_note | PMG 63 | — | [1300 EUR](https://www.karamitsos.com/product/lot-06457-47/) | |
+| | issued_note | PMG 64 | 2023-12-09 | [900 EUR](https://www.karamitsos.com/el/product/lot-6422/) | |
+| | issued_note | PMG 55 | 2023-12-09 | [260 EUR](https://www.karamitsos.com/el/product/lot-6423-2/) | |
+| | issued_note | PMG 30 | — | [85 EUR](https://www.karamitsos.com/el/product/lot-06424-6/) | |
+| | issued_note | PMG 35 | — | [120 EUR](https://www.karamitsos.com/el/product/lot-06425-6/) | |
+| | issued_note | PMG 53 | — | [200 EUR](https://www.karamitsos.com/el/product/lot-06463/) | |
+| | cancelled_note | raw VF+ | 2024-06-08/09 | [85 EUR](https://www.karamitsos.com/el/product/lot-6497/) | |
+| | issued_note | raw F | 2024-06-08/09 | [35 EUR](https://www.karamitsos.com/el/product/lot-6498-2/) | |
+| | issued_note | raw F-VF | 2014-11-04 | [111.63 USD](https://currency.ha.com/itm/world-currency/greece-bank-of-crete-25-drachmai-1915-pick-s153/a/141444-81083.s) | |
+| | issued_note | raw F | 2014-11-04 | [66 USD](https://currency.ha.com/itm/world-currency/greece-bank-of-crete-25-drachmai-1915-pick-s153/a/141444-81084.s) | |
 | [S154](https://en.numista.com/catalogue/greece-1.html) | Crete | 100 drachmai | 1901–1917 | 4 | 4 |
 | | issued_note | PCGS 30 | — | [213 EUR](https://www.karamitsos.com/el/product/lot-06464/) | |
-| | issued_note | raw VF | — | [260 EUR](https://www.karamitsos.com/el/product/lot-6425-2/) | |
+| | issued_note | raw VF | 2023-12-09 | [260 EUR](https://www.karamitsos.com/el/product/lot-6425-2/) | |
 | | issued_note | PMG 35 | — | [250 EUR](https://www.karamitsos.com/product/lot-06459-49/) | |
-| | issued_note | raw XF | — | [360 EUR](https://www.karamitsos.com/el/product/lot-6426-2/) | |
+| | issued_note | raw XF | 2023-12-09 | [360 EUR](https://www.karamitsos.com/el/product/lot-6426-2/) | |
 
 ## epirus_thessaly
 
