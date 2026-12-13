@@ -2,7 +2,7 @@
 
 Kandidaadid, mitte kinnitatud müügid. Ühtegi kirjet ei impordita automaatselt ajaloolisse hinnaregistrisse.
 
-Kandidaate: 93; robotipoliitika loetav: True.
+Kandidaate: 109; robotipoliitika loetav: True.
 
 | Lot | Pick | Hind EUR | Staatus |
 |---|---|---:|---|
@@ -99,9 +99,25 @@ Kandidaate: 93; robotipoliitika loetav: True.
 | [03255](https://www.karamitsos.com/product/lot-03255-24/) | — | — | discovered_unverified; — |
 | [03256](https://www.karamitsos.com/product/lot-03256-24/) | — | 15.00 | discovered_unverified; positive_realized_price_candidate |
 | [03257](https://www.karamitsos.com/product/lot-03257-25/) | — | — | discovered_unverified; — |
+| [03321](https://www.karamitsos.com/product/lot-03321-7/) | — | 1500.00 | discovered_unverified; positive_realized_price_candidate |
+| [03322](https://www.karamitsos.com/product/lot-03322-7/) | — | 60.00 | discovered_unverified; positive_realized_price_candidate |
+| [03323](https://www.karamitsos.com/product/lot-03323-7/) | — | 450.00 | discovered_unverified; positive_realized_price_candidate |
+| [03324](https://www.karamitsos.com/product/lot-03324-7/) | — | 500.00 | discovered_unverified; positive_realized_price_candidate |
+| [03325](https://www.karamitsos.com/product/lot-03325-7/) | — | 75.00 | discovered_unverified; positive_realized_price_candidate |
+| [03326](https://www.karamitsos.com/product/lot-03326-7/) | — | 3000.00 | discovered_unverified; positive_realized_price_candidate |
+| [03327](https://www.karamitsos.com/product/lot-03327-7/) | — | — | discovered_unverified; — |
+| [03328](https://www.karamitsos.com/product/lot-03328-7/) | — | — | discovered_unverified; — |
+| [03329](https://www.karamitsos.com/product/lot-03329-7/) | — | 32.00 | discovered_unverified; positive_realized_price_candidate |
+| [03330](https://www.karamitsos.com/product/lot-03330-7/) | — | 140.00 | discovered_unverified; positive_realized_price_candidate |
+| [03331](https://www.karamitsos.com/product/lot-03331-7/) | — | 70.00 | discovered_unverified; positive_realized_price_candidate |
+| [03332](https://www.karamitsos.com/product/lot-03332-7/) | — | — | discovered_unverified; — |
+| [03333](https://www.karamitsos.com/product/lot-03333-7/) | — | 40.00 | discovered_unverified; positive_realized_price_candidate |
+| [03334](https://www.karamitsos.com/product/lot-03334-7/) | — | 20.00 | discovered_unverified; positive_realized_price_candidate |
+| [03335](https://www.karamitsos.com/product/lot-03335-7/) | — | 140.00 | discovered_unverified; positive_realized_price_candidate |
+| [03336](https://www.karamitsos.com/product/lot-03336-7/) | — | — | discovered_unverified; — |
 
 ## Viimased päringud
 
 - [http_200](https://www.karamitsos.com/robots.txt)
-- [http_200](https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/)
-- [request_error](https://www.karamitsos.com/product/lot-03242-23/)
+- [http_200](https://www.karamitsos.com/auction/postal-live-internet-auction-631/page/21/)
+- [request_error](https://www.karamitsos.com/product/lot-03243-24/)
