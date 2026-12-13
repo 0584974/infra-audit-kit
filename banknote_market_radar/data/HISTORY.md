@@ -2,16 +2,19 @@
 
 Curated sample, not market coverage. Missing grade, quality or variety is unknown, not equivalent. Reported realized prices may include fees; no currency conversion. No automation retrieves data from NumisBids.
 
-Vaatlusi: 122; müüdud: 118; müümata: 4.
+Vaatlusi: 134; müüdud: 130; müümata: 4.
 
 | Piirkond | Aasta | Nimiväärtus | Pick / Hellas | Säilivus | Tulemus |
 |---|---:|---|---|---|---|
 | Agrinio | 1944 | 300000000 drachmai | 147 / 276c | PMG 25 NET; repaired; tears | [750 EUR](https://www.karamitsos.com/product/lot-6680/) |
+| Central Greece | 1944 | 100 okas | S163b / 280e | PCGS 60 Apparent / minor edge damage | [221 EUR](https://www.karamitsos.com/product/lot-06838-4/) |
 | Cephalonia-Ithaka | 1944 | 100000000 drachmai | 152 / 270a | PMG 63 EPQ | [170 EUR](https://www.karamitsos.com/product/lot-06547-40/) |
 | Corfu | 1868 | 5 kolonata | S125r / — | PMG 62 Printer annotations | [10500 GBP](https://spink.com/lot/25009000038) |
 | Corfu | 1869 | 2 kolonata | S124r / — | PMG 53 Minor edge damage | [7500 GBP](https://spink.com/lot/25009000037) |
 | Corfu | 1944 | 100000000 drachmai | 156 / 271c2 | PMG 55 | [42 EUR](https://www.karamitsos.com/product/lot-06548-40/) |
 | Corfu | 1944 | 100000000 drachmai | 156 / 271c3 | PMG 64 | [110 EUR](https://www.karamitsos.com/product/lot-06549-40/) |
+| Corfu | 1944 | 100000000 drachmai | 156 / 271b2 | PMG 58 EPQ | [70 EUR](https://www.karamitsos.com/product/lot-06835-4/) |
+| Corfu | 1944 | 100000000 drachmai | 156 / 271b3 | PMG 50 NET / toned | [40 EUR](https://www.karamitsos.com/product/lot-06836-4/) |
 | Corfu | 1944 | 100000000 drachmai | 156 / 271a2 | PMG 64 | [110 EUR](https://www.numisbids.com/sale/10623/lot/6792) |
 | Corfu | 1944 | 100000000 drachmai | — / — | — | [müümata](https://www.numisbids.com/sale/10623/lot/6793) |
 | Crete | 1901 | 25 drachmai | S153 / CB.1a | PMG 15 | [1100 EUR](https://www.karamitsos.com/product/lot-06456-47/) |
@@ -53,6 +56,7 @@ Vaatlusi: 122; müüdud: 118; müümata: 4.
 | Crete | 1917 | 100 drachmai | S154b / CB.2b | raw XF | [360 EUR](https://www.karamitsos.com/el/product/lot-6426-2/) |
 | Crete | 1917 | 100 drachmai | S154b / CB.2b | PCGS 30 | [220 EUR](https://www.karamitsos.com/product/lot-06567-7/) |
 | Crete | — | 100 drachmai | S154cts1 / CB.2cts | PMG 63 | [3500 EUR](https://www.karamitsos.com/product/lot-06359-3/) |
+| Epirus | 1944 | 5 okas | S161a / 278c | PMG 63 | [140 EUR](https://www.karamitsos.com/product/lot-06837-4/) |
 | Epirus | 1944 | 5 okas | S161a / — | PMG 58 | [120 EUR](https://www.karamitsos.com/el/product/lot-08592-15/) |
 | Epirus and Thessaly | 1882 | 10 drachmai | S101 / — | raw VG | [2500 GBP](https://spink.com/lot/17013002601) |
 | Epirus and Thessaly | 1885 | 1 drachmai | S104sp / — | PMG 55 | [180 USD](https://currency.ha.com/itm/world-currency/greece-privileged-bank-of-epirus-and-thessaly-1-drachma-21121885-pick-s104sp-specimen-proof/a/4006-29166.s) |
@@ -87,10 +91,13 @@ Vaatlusi: 122; müüdud: 118; müümata: 4.
 | Greece | 1940 | 10 drachmai | 314 / 230 | PMG 67 EPQ | [60 EUR](https://www.karamitsos.com/product/lot-06531-43/) |
 | Greece | 1941 | 1 drachmai | 317 / 233 | PMG 65 EPQ | [30 EUR](https://www.karamitsos.com/product/lot-06532-42/) |
 | Greece | 1941 | 2 drachmai | 318 / 234 | PMG 67 EPQ | [110 EUR](https://www.karamitsos.com/product/lot-06533-42/) |
+| Greece | 1941 | 5 drachmai | M1 / I.1 | PCGS 65 PPQ | [140 EUR](https://www.karamitsos.com/product/lot-06844-4/) |
+| Greece | 1941 | 1000 drachmai | M6 / I.6 | PCGS 40 | [60 EUR](https://www.karamitsos.com/product/lot-06845-4/) |
 | Greece | 1942 | 10 drachmai | M13a / I.12 | PMG 66 EPQ | [231 EUR](https://www.karamitsos.com/product/lot-06563-39/) |
 | Greece | 1942 | 100 drachmai | M15 / I.14 | PMG 64 | [55 EUR](https://www.karamitsos.com/product/lot-06564-39/) |
 | Greece | 1942 | 1000 drachmai | M17a / I.16a | PCGS 64 | [95 EUR](https://www.karamitsos.com/product/lot-06565-38/) |
 | Greece | 1942 | 5000 drachmai | M18a / I.17a | PMG 65 EPQ | [550 EUR](https://www.karamitsos.com/product/lot-06566-38/) |
+| Greece | 1942 | 1 drachmai | M11 / I.10 | PCGS 64 PPQ | [30 EUR](https://www.karamitsos.com/product/lot-06846-4/) |
 | Greece | 1944 | 25 okas | — / — | — | [müümata](https://www.numisbids.com/sale/10623/lot/6794) |
 | Ionian Islands | 1877 | 25 drachmai | S141p / — | PMG 65 EPQ / 64 | [1057.5 USD](https://currency.ha.com/itm/world-currency/greece-ionian-bank-without-branch-name-25-new-drachmai-1877-pick-s141p-face-and-back-proofs-total-2-notes-/a/3519-15560.s) |
 | Ionian Islands | 1885 | 2 drachmai | S148 / — | raw VF / F | [250 GBP](https://spink.com/lot/17013002623) |
@@ -113,6 +120,8 @@ Vaatlusi: 122; müüdud: 118; müümata: 4.
 | Nafplio | 1944 | 100000000 drachmai | 162 / 259a1 | PMG 40 EPQ | [180 EUR](https://www.numisbids.com/sale/10623/lot/6789) |
 | Nafplio | 1944 | 100000000 drachmai | 162 / 259b4 | PMG 64 EPQ | [600 EUR](https://www.numisbids.com/sale/10623/lot/6790) |
 | Patras | 1927 | 100 drachmai | 113 / — | raw G | [40 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-617/page/19/) |
+| Patras | 1944 | 100000000 drachmai | 164 / 266a | PCGS 55 | [60 EUR](https://www.karamitsos.com/product/lot-06833-4/) |
+| Patras | 1944 | 500000000 drachmai | 165 / 267c | 45 Stains | [40 EUR](https://www.karamitsos.com/product/lot-06834-4/) |
 | Patras | 1944 | 100000000 drachmai | — / — | — | [müümata](https://www.numisbids.com/sale/10623/lot/6791) |
 | Thessaloniki | 1926 | 1000 drachmai | 115 / — | raw G | [4 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-450/page/20/) |
 | Thessaloniki | 1932 | 5000 drachmai | 115A / 140 | raw POOR | [120 EUR](https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/page/794/) |
@@ -120,6 +129,9 @@ Vaatlusi: 122; müüdud: 118; müümata: 4.
 | Thessaloniki | 1944 | 5 reichpfennig | M20 / G.8b2 | PMG 55 EPQ | [65 EUR](https://www.karamitsos.com/el/product/lot-6602-2/) |
 | Thessaloniki | 1944 | 5 reichpfennig | M20 / G.8a2 | PMG 55 | [35 EUR](https://www.karamitsos.com/el/product/lot-06617/) |
 | Thessaloniki | 1944 | 5 reichpfennig | M20 / G.8b2 | PMG 53 | [44 EUR](https://www.karamitsos.com/el/product/lot-6782-5/) |
+| Thessaloniki | 1944 | 5 reichpfennig | M20 / G.8a2 | PMG 50 | [30 EUR](https://www.karamitsos.com/product/lot-06841-4/) |
+| Thessaloniki | 1944 | 5 reichpfennig | M20 / G.8b2 | PMG 55 Minor stains | [40 EUR](https://www.karamitsos.com/product/lot-06842-4/) |
+| Thessaloniki | 1944 | 10 reichpfennig | M21 / G.9c2 | PMG 53 Small tear, annotation | [36 EUR](https://www.karamitsos.com/product/lot-06843-4/) |
 | Trikala | 1944 | 200000000 drachmai | 167 / — | PMG 25 NET; tears; pinholes | [1100 EUR](https://www.karamitsos.com/product/lot-03428-3/) |
 | Xanthi | 1926 | 1000 drachmai | 115 / 138a | raw VG | [8 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-665/page/26/) |
 | Zagora | 1945 | 50000 drachmai | — / 298b | PMG 63 EPQ | [100 EUR](https://www.karamitsos.com/el/product/lot-6765-3/) |

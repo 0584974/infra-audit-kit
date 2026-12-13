@@ -1,12 +1,12 @@
 {
   "as_of": "2026-12-13",
   "window_start": "2021-12-13",
-  "input_rows": 122,
+  "input_rows": 134,
   "city_targets": 20,
   "observed_cities": 10,
-  "city_observations": 25,
+  "city_observations": 32,
   "window_counts": {
-    "within": 7,
+    "within": 14,
     "date_unknown": 12,
     "outside": 6
   },
@@ -14,11 +14,12 @@
     {
       "city": "Thessaloniki",
       "label": "Thessaloníki",
-      "observed": 6,
-      "sold": 6,
+      "observed": 9,
+      "sold": 9,
       "window_counts": {
         "date_unknown": 5,
-        "outside": 1
+        "outside": 1,
+        "within": 3
       },
       "types": [
         {
@@ -77,9 +78,9 @@
         },
         {
           "type": "occupation_handstamped_note",
-          "observed": 3,
+          "observed": 6,
           "statuses": {
-            "sold": 3
+            "sold": 6
           },
           "variant_candidates": [
             {
@@ -111,6 +112,51 @@
               "lot_refs": [
                 "product-564530/06782",
                 "product-533049/06602"
+              ]
+            },
+            {
+              "pick": "M20",
+              "hellas": "G.8a2",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 5,
+              "currency": "reichpfennig",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "live-3-part-a-2023/06841"
+              ]
+            },
+            {
+              "pick": "M20",
+              "hellas": "G.8b2",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 5,
+              "currency": "reichpfennig",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "live-3-part-a-2023/06842"
+              ]
+            },
+            {
+              "pick": "M21",
+              "hellas": "G.9c2",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 10,
+              "currency": "reichpfennig",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "live-3-part-a-2023/06843"
               ]
             }
           ]
@@ -290,6 +336,87 @@
           "checked_date": "2026-12-13",
           "notes": "German violet cachet II; Greek cachet II",
           "source_type": "auction_house_direct"
+        },
+        {
+          "sale_id": "live-3-part-a-2023",
+          "lot_id": "06841",
+          "auction_house": "Karamitsos",
+          "sale_period": "2023-03-18",
+          "territory": "Thessaloniki",
+          "year": 1944,
+          "denomination": 5,
+          "currency": "reichpfennig",
+          "issuer": "German military; Thessaloniki cachets",
+          "pick": "M20",
+          "hellas": "G.8a2",
+          "grading_company": "PMG",
+          "grade": "50",
+          "quality": null,
+          "status": "sold",
+          "price": 30,
+          "starting_price": 30,
+          "serial": null,
+          "object_type": "occupation_handstamped_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06841-4/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/live-internet-auction-3-part/page/53/"
+        },
+        {
+          "sale_id": "live-3-part-a-2023",
+          "lot_id": "06842",
+          "auction_house": "Karamitsos",
+          "sale_period": "2023-03-18",
+          "territory": "Thessaloniki",
+          "year": 1944,
+          "denomination": 5,
+          "currency": "reichpfennig",
+          "issuer": "German military; Thessaloniki cachets",
+          "pick": "M20",
+          "hellas": "G.8b2",
+          "grading_company": "PMG",
+          "grade": "55",
+          "quality": "Minor stains",
+          "status": "sold",
+          "price": 40,
+          "starting_price": 40,
+          "serial": null,
+          "object_type": "occupation_handstamped_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06842-4/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/live-internet-auction-3-part/page/53/"
+        },
+        {
+          "sale_id": "live-3-part-a-2023",
+          "lot_id": "06843",
+          "auction_house": "Karamitsos",
+          "sale_period": "2023-03-18",
+          "territory": "Thessaloniki",
+          "year": 1944,
+          "denomination": 10,
+          "currency": "reichpfennig",
+          "issuer": "German military; Thessaloniki cachets",
+          "pick": "M21",
+          "hellas": "G.9c2",
+          "grading_company": "PMG",
+          "grade": "53",
+          "quality": "Small tear, annotation",
+          "status": "sold",
+          "price": 36,
+          "starting_price": 20,
+          "serial": null,
+          "object_type": "occupation_handstamped_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06843-4/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/live-internet-auction-3-part/page/53/"
         }
       ]
     },
@@ -428,10 +555,10 @@
     {
       "city": "Patras",
       "label": "Patras",
-      "observed": 2,
-      "sold": 1,
+      "observed": 4,
+      "sold": 3,
       "window_counts": {
-        "within": 1,
+        "within": 3,
         "outside": 1
       },
       "types": [
@@ -461,9 +588,10 @@
         },
         {
           "type": "treasury_note",
-          "observed": 1,
+          "observed": 3,
           "statuses": {
-            "unsold": 1
+            "unsold": 1,
+            "sold": 2
           },
           "variant_candidates": [
             {
@@ -479,6 +607,36 @@
               "observed": 1,
               "lot_refs": [
                 "10623/6791"
+              ]
+            },
+            {
+              "pick": "164",
+              "hellas": "266a",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "live-3-part-a-2023/06833"
+              ]
+            },
+            {
+              "pick": "165",
+              "hellas": "267c",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 500000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "live-3-part-a-2023/06834"
               ]
             }
           ]
@@ -537,6 +695,60 @@
           "checked_date": "2026-12-13",
           "notes": "Black branch cachet; six holes",
           "source_type": "auction_house_direct"
+        },
+        {
+          "sale_id": "live-3-part-a-2023",
+          "lot_id": "06833",
+          "auction_house": "Karamitsos",
+          "sale_period": "2023-03-18",
+          "territory": "Patras",
+          "year": 1944,
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "issuer": "Bank of Greece, Patras branch",
+          "pick": "164",
+          "hellas": "266a",
+          "grading_company": "PCGS",
+          "grade": "55",
+          "quality": null,
+          "status": "sold",
+          "price": 60,
+          "starting_price": 20,
+          "serial": "186057",
+          "object_type": "treasury_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06833-4/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/live-internet-auction-3-part/page/53/"
+        },
+        {
+          "sale_id": "live-3-part-a-2023",
+          "lot_id": "06834",
+          "auction_house": "Karamitsos",
+          "sale_period": "2023-03-18",
+          "territory": "Patras",
+          "year": 1944,
+          "denomination": 500000000,
+          "currency": "drachmai",
+          "issuer": "Bank of Greece, Patras branch",
+          "pick": "165",
+          "hellas": "267c",
+          "grading_company": null,
+          "grade": "45",
+          "quality": "Stains",
+          "status": "sold",
+          "price": 40,
+          "starting_price": 30,
+          "serial": "Δ 033001",
+          "object_type": "treasury_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06834-4/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/live-internet-auction-3-part/page/53/"
         }
       ]
     },
@@ -643,17 +855,17 @@
     {
       "city": "Corfu",
       "label": "Korfu",
-      "observed": 4,
-      "sold": 3,
+      "observed": 6,
+      "sold": 5,
       "window_counts": {
-        "within": 4
+        "within": 6
       },
       "types": [
         {
           "type": "treasury_note",
-          "observed": 4,
+          "observed": 6,
           "statuses": {
-            "sold": 3,
+            "sold": 5,
             "unsold": 1
           },
           "variant_candidates": [
@@ -715,6 +927,36 @@
               "observed": 1,
               "lot_refs": [
                 "750/06549"
+              ]
+            },
+            {
+              "pick": "156",
+              "hellas": "271b2",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "live-3-part-a-2023/06835"
+              ]
+            },
+            {
+              "pick": "156",
+              "hellas": "271b3",
+              "grabowski": null,
+              "issue_date": null,
+              "year": 1944,
+              "reissue_year": null,
+              "denomination": 100000000,
+              "currency": "drachmai",
+              "stamp_variant": null,
+              "observed": 1,
+              "lot_refs": [
+                "live-3-part-a-2023/06836"
               ]
             }
           ]
@@ -824,6 +1066,60 @@
           "checked_date": "2026-12-13",
           "catalogue_source": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/35/",
           "note": "Individual lot page and dated auction catalogue agree. Serial not recorded in text."
+        },
+        {
+          "sale_id": "live-3-part-a-2023",
+          "lot_id": "06835",
+          "auction_house": "Karamitsos",
+          "sale_period": "2023-03-18",
+          "territory": "Corfu",
+          "year": 1944,
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "issuer": "Bank of Greece, Corfu branch",
+          "pick": "156",
+          "hellas": "271b2",
+          "grading_company": "PMG",
+          "grade": "58",
+          "quality": "EPQ",
+          "status": "sold",
+          "price": 70,
+          "starting_price": 35,
+          "serial": "066781",
+          "object_type": "treasury_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06835-4/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/live-internet-auction-3-part/page/53/"
+        },
+        {
+          "sale_id": "live-3-part-a-2023",
+          "lot_id": "06836",
+          "auction_house": "Karamitsos",
+          "sale_period": "2023-03-18",
+          "territory": "Corfu",
+          "year": 1944,
+          "denomination": 100000000,
+          "currency": "drachmai",
+          "issuer": "Bank of Greece, Corfu branch",
+          "pick": "156",
+          "hellas": "271b3",
+          "grading_company": "PMG",
+          "grade": "50",
+          "quality": "NET / toned",
+          "status": "sold",
+          "price": 40,
+          "starting_price": 15,
+          "serial": "066702",
+          "object_type": "treasury_note",
+          "lot_quantity": 1,
+          "price_currency": "EUR",
+          "price_basis": "reported_realized_fee_basis_unverified",
+          "url": "https://www.karamitsos.com/product/lot-06836-4/",
+          "checked_date": "2026-12-13",
+          "catalogue_source": "https://www.karamitsos.com/auction/live-internet-auction-3-part/page/53/"
         }
       ]
     },

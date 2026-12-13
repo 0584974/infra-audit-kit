@@ -2,17 +2,17 @@
 
 City links and sale outcomes are sourced observations, not an exhaustive catalogue. Zero means no entry, not absence from market. Unknown sale dates excluded from five-year counts. Variant signatures are provisional, not authenticated varieties or unique physical copies. No pooled price medians across grades or different issues.
 
-Sihtlinnu: 20; linnu vaatlustega: 10; linnavaatlusi: 25.
+Sihtlinnu: 20; linnu vaatlustega: 10; linnavaatlusi: 32.
 Viie aasta aken: 2021-12-13 — 2026-12-13.
 
 | Linn | Vaatlusi | Müüdud | Viie aasta sees | Vanemad | Kuupäev teadmata |
 |---|---:|---:|---:|---:|---:|
-| Thessaloníki | 6 | 6 | 0 | 1 | 5 |
-| Korfu | 4 | 3 | 4 | 0 | 0 |
+| Thessaloníki | 9 | 9 | 3 | 1 | 5 |
+| Korfu | 6 | 5 | 6 | 0 | 0 |
+| Patras | 4 | 3 | 3 | 1 | 0 |
 | Zagora | 4 | 4 | 0 | 2 | 2 |
 | Kalamata | 3 | 3 | 0 | 0 | 3 |
 | Nafplio | 2 | 2 | 2 | 0 | 0 |
-| Patras | 2 | 1 | 1 | 1 | 0 |
 | Agrinio | 1 | 1 | 0 | 0 | 1 |
 | Kavala | 1 | 1 | 0 | 1 | 0 |
 | Trikala | 1 | 1 | 0 | 0 | 1 |
@@ -38,6 +38,9 @@ Viie aasta aken: 2021-12-13 — 2026-12-13.
 | occupation_handstamped_note | 1944, 5 reichpfennig | M20 / G.8a2 / — | PMG 55 | [35 EUR](https://www.karamitsos.com/el/product/lot-06617/) | — |
 | occupation_handstamped_note | 1944, 5 reichpfennig | M20 / G.8b2 / — | PMG 53 | [44 EUR](https://www.karamitsos.com/el/product/lot-6782-5/) | — |
 | occupation_handstamped_note | 1944, 5 reichpfennig | M20 / G.8b2 / — | PMG 55 EPQ | [65 EUR](https://www.karamitsos.com/el/product/lot-6602-2/) | — |
+| occupation_handstamped_note | 1944, 5 reichpfennig | M20 / G.8a2 / — | PMG 50 | [30 EUR](https://www.karamitsos.com/product/lot-06841-4/) | 2023-03-18 |
+| occupation_handstamped_note | 1944, 5 reichpfennig | M20 / G.8b2 / — | PMG 55 Minor stains | [40 EUR](https://www.karamitsos.com/product/lot-06842-4/) | 2023-03-18 |
+| occupation_handstamped_note | 1944, 10 reichpfennig | M21 / G.9c2 / — | PMG 53 Small tear, annotation | [36 EUR](https://www.karamitsos.com/product/lot-06843-4/) | 2023-03-18 |
 
 ## Xanthi
 
@@ -57,6 +60,8 @@ Viie aasta aken: 2021-12-13 — 2026-12-13.
 |---|---|---|---|---|---|
 | treasury_note | 1944, 100000000 drachmai | — / — / — | — | [müümata](https://www.numisbids.com/sale/10623/lot/6791) | 2026-05-16/17 |
 | cancelled_emergency_reissue | 1927-06-14, 100 drachmai | 113 / — / 5c | raw G | [40 EUR](https://www.karamitsos.com/auction/postal-live-internet-auction-617/page/19/) | 2018-06-02 |
+| treasury_note | 1944, 100000000 drachmai | 164 / 266a / — | PCGS 55 | [60 EUR](https://www.karamitsos.com/product/lot-06833-4/) | 2023-03-18 |
+| treasury_note | 1944, 500000000 drachmai | 165 / 267c / — | 45 Stains | [40 EUR](https://www.karamitsos.com/product/lot-06834-4/) | 2023-03-18 |
 
 ## Nafplio
 
@@ -73,6 +78,8 @@ Viie aasta aken: 2021-12-13 — 2026-12-13.
 | treasury_note | 1944, 100000000 drachmai | — / — / — | — | [müümata](https://www.numisbids.com/sale/10623/lot/6793) | 2026-05-16/17 |
 | treasury_note | 1944, 100000000 drachmai | 156 / 271c2 / — | PMG 55 | [42 EUR](https://www.karamitsos.com/product/lot-06548-40/) | 2025-12-13 |
 | treasury_note | 1944, 100000000 drachmai | 156 / 271c3 / — | PMG 64 | [110 EUR](https://www.karamitsos.com/product/lot-06549-40/) | 2025-12-13 |
+| treasury_note | 1944, 100000000 drachmai | 156 / 271b2 / — | PMG 58 EPQ | [70 EUR](https://www.karamitsos.com/product/lot-06835-4/) | 2023-03-18 |
+| treasury_note | 1944, 100000000 drachmai | 156 / 271b3 / — | PMG 50 NET / toned | [40 EUR](https://www.karamitsos.com/product/lot-06836-4/) | 2023-03-18 |
 
 ## Kalamata
 

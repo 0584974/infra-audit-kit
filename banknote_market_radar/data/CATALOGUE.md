@@ -2,7 +2,7 @@
 
 Reference types only. Matches require catalogue number, denomination, currency, locality and allowed object class. Type-level evidence is not an authenticated variety. Cancelled notes, specimens and issued notes are distinct. Zero observations does not prove rarity. No ownership or availability inferred. No pooled prices across variants.
 
-Tüüpe: 62; vaatlusega tüüpe: 19; müügiga tüüpe: 18.
+Tüüpe: 62; vaatlusega tüüpe: 22; müügiga tüüpe: 21.
 
 | Rühm | Tüüpe | Vaatlusega | Müügiga |
 |---|---:|---:|---:|
@@ -10,8 +10,8 @@ Tüüpe: 62; vaatlusega tüüpe: 19; müügiga tüüpe: 18.
 | epirus_thessaly | 9 | 2 | 2 |
 | ionian_bank | 17 | 4 | 3 |
 | emergency_1941 | 5 | 3 | 3 |
-| local_1944 | 19 | 7 | 7 |
-| german_occupation | 4 | 1 | 1 |
+| local_1944 | 19 | 9 | 9 |
+| german_occupation | 4 | 2 | 2 |
 | partisan_1944 | 4 | 0 | 0 |
 | aegean_occupation | 2 | 0 | 0 |
 
@@ -132,10 +132,12 @@ Tüüpe: 62; vaatlusega tüüpe: 19; müügiga tüüpe: 18.
 | [149](https://en.numista.com/catalogue/greece-8.html) | Agrinio | 1000000000 drachmai | 1944 | 0 | 0 |
 | [151](https://en.numista.com/catalogue/greece-8.html) | Cephalonia and Ithaca | 50000000 drachmai | 1944 | 0 | 0 |
 | [152](https://en.numista.com/catalogue/greece-8.html) | Cephalonia and Ithaca | 100000000 drachmai | 1944 | 0 | 0 |
-| [156](https://en.numista.com/catalogue/greece-8.html) | Corfu | 100000000 drachmai | 1944 | 3 | 3 |
+| [156](https://en.numista.com/catalogue/greece-8.html) | Corfu | 100000000 drachmai | 1944 | 5 | 5 |
 | | treasury_note | PMG 64 | 2026-05-16/17 | [110 EUR](https://www.numisbids.com/sale/10623/lot/6792) | |
 | | treasury_note | PMG 55 | 2025-12-13 | [42 EUR](https://www.karamitsos.com/product/lot-06548-40/) | |
 | | treasury_note | PMG 64 | 2025-12-13 | [110 EUR](https://www.karamitsos.com/product/lot-06549-40/) | |
+| | treasury_note | PMG 58 EPQ | 2023-03-18 | [70 EUR](https://www.karamitsos.com/product/lot-06835-4/) | |
+| | treasury_note | PMG 50 NET / toned | 2023-03-18 | [40 EUR](https://www.karamitsos.com/product/lot-06836-4/) | |
 | [157](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 25000000 drachmai | 1944 | 1 | 1 |
 | | treasury_note | PMG 63 EPQ | — | [190 EUR](https://www.karamitsos.com/product/lot-03419-4/) | |
 | [158](https://en.numista.com/catalogue/greece-8.html) | Kalamata | 50000000 drachmai | 1944 | 0 | 0 |
@@ -148,8 +150,10 @@ Tüüpe: 62; vaatlusega tüüpe: 19; müügiga tüüpe: 18.
 | | treasury_note | PMG 64 EPQ | 2026-05-16/17 | [600 EUR](https://www.numisbids.com/sale/10623/lot/6790) | |
 | | treasury_note | PMG 40 EPQ | 2026-05-16/17 | [180 EUR](https://www.numisbids.com/sale/10623/lot/6789) | |
 | [163](https://en.numista.com/catalogue/greece-8.html) | Nafplio | 500000000 drachmai | 1944 | 0 | 0 |
-| [164](https://en.numista.com/catalogue/greece-8.html) | Patras | 100000000 drachmai | 1944 | 0 | 0 |
-| [165](https://en.numista.com/catalogue/greece-8.html) | Patras | 500000000 drachmai | 1944 | 0 | 0 |
+| [164](https://en.numista.com/catalogue/greece-8.html) | Patras | 100000000 drachmai | 1944 | 1 | 1 |
+| | treasury_note | PCGS 55 | 2023-03-18 | [60 EUR](https://www.karamitsos.com/product/lot-06833-4/) | |
+| [165](https://en.numista.com/catalogue/greece-8.html) | Patras | 500000000 drachmai | 1944 | 1 | 1 |
+| | treasury_note | 45 Stains | 2023-03-18 | [40 EUR](https://www.karamitsos.com/product/lot-06834-4/) | |
 | [166](https://en.numista.com/catalogue/greece-8.html) | Trikala | 10000000 drachmai | 1944 | 0 | 0 |
 | [167](https://en.numista.com/catalogue/greece-8.html) | Trikala | 200000000 drachmai | 1944 | 1 | 1 |
 | | treasury_note | PMG 25 NET; tears; pinholes | — | [1100 EUR](https://www.karamitsos.com/product/lot-03428-3/) | |
@@ -159,11 +163,14 @@ Tüüpe: 62; vaatlusega tüüpe: 19; müügiga tüüpe: 18.
 | Pick | Piirkond | Nimiväärtus | Periood | Vaatlusi | Müüdud |
 |---|---|---|---|---:|---:|
 | [M19](https://en.numista.com/catalogue/greece-1.html) | kohalik tempel eraldi | 1 reichpfennig | 1941–1944 | 0 | 0 |
-| [M20](https://en.numista.com/catalogue/greece-1.html) | kohalik tempel eraldi | 5 reichpfennig | 1941–1944 | 3 | 3 |
+| [M20](https://en.numista.com/catalogue/greece-1.html) | kohalik tempel eraldi | 5 reichpfennig | 1941–1944 | 5 | 5 |
 | | occupation_handstamped_note | PMG 55 | — | [35 EUR](https://www.karamitsos.com/el/product/lot-06617/) | |
 | | occupation_handstamped_note | PMG 53 | — | [44 EUR](https://www.karamitsos.com/el/product/lot-6782-5/) | |
 | | occupation_handstamped_note | PMG 55 EPQ | — | [65 EUR](https://www.karamitsos.com/el/product/lot-6602-2/) | |
-| [M21](https://en.numista.com/catalogue/greece-1.html) | kohalik tempel eraldi | 10 reichpfennig | 1941–1944 | 0 | 0 |
+| | occupation_handstamped_note | PMG 50 | 2023-03-18 | [30 EUR](https://www.karamitsos.com/product/lot-06841-4/) | |
+| | occupation_handstamped_note | PMG 55 Minor stains | 2023-03-18 | [40 EUR](https://www.karamitsos.com/product/lot-06842-4/) | |
+| [M21](https://en.numista.com/catalogue/greece-1.html) | kohalik tempel eraldi | 10 reichpfennig | 1941–1944 | 1 | 1 |
+| | occupation_handstamped_note | PMG 53 Small tear, annotation | 2023-03-18 | [36 EUR](https://www.karamitsos.com/product/lot-06843-4/) | |
 | [M22](https://en.numista.com/catalogue/greece-1.html) | kohalik tempel eraldi | 50 reichpfennig | 1941–1944 | 0 | 0 |
 
 ## partisan_1944

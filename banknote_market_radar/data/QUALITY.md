@@ -2,12 +2,12 @@
 
 Flags are evidence gaps, not proof of inaccurate records. Shared archive pages may contain multiple distinct lots. Repeated serials may indicate repeat sales, transcription errors or separate issues; do not merge automatically. A date absent from the source is unknown, not invented.
 
-Kirjeid: 122; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
+Kirjeid: 134; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| fee_basis_unverified | 114 |
-| serial_not_recorded | 57 |
+| fee_basis_unverified | 126 |
+| serial_not_recorded | 60 |
 | sale_period_unknown_or_unparsed | 49 |
 | lot_quantity_not_recorded | 35 |
 | issuer_not_recorded | 26 |
@@ -15,7 +15,7 @@ Kirjeid: 122; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
 | auction_id_unresolved | 12 |
 | catalogue_id_missing | 8 |
 | multi_item_lot_not_unit_price | 8 |
-| grade_incomplete | 3 |
+| grade_incomplete | 4 |
 
 ## Kontrollijärjekord
 
@@ -143,6 +143,18 @@ Kirjeid: 122; struktuurivigu: 0; korduva seerianumbri kandidaatrühmi: 0.
 | [Karamitsos 750/06547](https://www.karamitsos.com/product/lot-06547-40/) | fee_basis_unverified, serial_not_recorded |
 | [Karamitsos 750/06548](https://www.karamitsos.com/product/lot-06548-40/) | fee_basis_unverified, serial_not_recorded |
 | [Karamitsos 750/06549](https://www.karamitsos.com/product/lot-06549-40/) | fee_basis_unverified, serial_not_recorded |
+| [Karamitsos live-3-part-a-2023/06833](https://www.karamitsos.com/product/lot-06833-4/) | fee_basis_unverified |
+| [Karamitsos live-3-part-a-2023/06834](https://www.karamitsos.com/product/lot-06834-4/) | grade_incomplete, fee_basis_unverified |
+| [Karamitsos live-3-part-a-2023/06835](https://www.karamitsos.com/product/lot-06835-4/) | fee_basis_unverified |
+| [Karamitsos live-3-part-a-2023/06836](https://www.karamitsos.com/product/lot-06836-4/) | fee_basis_unverified |
+| [Karamitsos live-3-part-a-2023/06837](https://www.karamitsos.com/product/lot-06837-4/) | fee_basis_unverified |
+| [Karamitsos live-3-part-a-2023/06838](https://www.karamitsos.com/product/lot-06838-4/) | fee_basis_unverified |
+| [Karamitsos live-3-part-a-2023/06841](https://www.karamitsos.com/product/lot-06841-4/) | fee_basis_unverified, serial_not_recorded |
+| [Karamitsos live-3-part-a-2023/06842](https://www.karamitsos.com/product/lot-06842-4/) | fee_basis_unverified, serial_not_recorded |
+| [Karamitsos live-3-part-a-2023/06843](https://www.karamitsos.com/product/lot-06843-4/) | fee_basis_unverified, serial_not_recorded |
+| [Karamitsos live-3-part-a-2023/06844](https://www.karamitsos.com/product/lot-06844-4/) | fee_basis_unverified |
+| [Karamitsos live-3-part-a-2023/06845](https://www.karamitsos.com/product/lot-06845-4/) | fee_basis_unverified |
+| [Karamitsos live-3-part-a-2023/06846](https://www.karamitsos.com/product/lot-06846-4/) | fee_basis_unverified |
 
 ## Võimalikud korduvad seerianumbrid
 
