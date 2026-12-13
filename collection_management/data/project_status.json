@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:28:45.665569+00:00",
+  "generated_at": "2026-12-13T14:29:33.749754+00:00",
   "metrics": [
     {
       "label": "Orduraamatute müügitulemused",
@@ -8,7 +8,7 @@
     },
     {
       "label": "Raamatute väljaandesihtmärgid",
-      "value": 88,
+      "value": 100,
       "target": 100
     },
     {
@@ -61,7 +61,7 @@
   "changes": {
     "baseline_exists": true,
     "baseline_created_this_run": false,
-    "new_events": 43,
+    "new_events": 0,
     "total_events": 110,
     "possible_book_duplicate_groups": 0
   },
