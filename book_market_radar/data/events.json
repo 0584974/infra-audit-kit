@@ -428,5 +428,383 @@
       "currency": "EUR",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472601/GITj407",
+    "at": "2026-12-13T11:15:54.628193+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472275/23067",
+    "at": "2026-12-13T11:15:54.628208+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/30345129/R51823",
+    "at": "2026-12-13T11:15:57.518073+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/30345129/R118149",
+    "at": "2026-12-13T11:15:57.518089+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/30345129/R117892",
+    "at": "2026-12-13T11:15:57.518093+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/30345129/R117500",
+    "at": "2026-12-13T11:15:57.518101+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/30345129/R119402",
+    "at": "2026-12-13T11:15:57.518104+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/30345129/R119588",
+    "at": "2026-12-13T11:15:57.518107+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472562/108205",
+    "at": "2026-12-13T11:16:03.320816+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472320/14175",
+    "at": "2026-12-13T11:16:03.320833+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472524/18174",
+    "at": "2026-12-13T11:16:06.306924+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472459/37615",
+    "at": "2026-12-13T11:16:12.193412+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472459/42530",
+    "at": "2026-12-13T11:16:12.193425+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472459/53747",
+    "at": "2026-12-13T11:16:12.193429+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472524/96553",
+    "at": "2026-12-13T11:16:12.193432+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472524/96554",
+    "at": "2026-12-13T11:16:12.193435+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472391/43294",
+    "at": "2026-12-13T11:16:15.167839+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5473185/92375-C1965",
+    "at": "2026-12-13T11:16:15.167856+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472601/GITj407",
+    "at": "2026-12-13T11:16:17.829919+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "80.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472275/23067",
+    "at": "2026-12-13T11:16:20.484326+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "180.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/30345129/R51823",
+    "at": "2026-12-13T11:16:23.023020+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "14.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/30345129/R118149",
+    "at": "2026-12-13T11:16:25.661132+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "130.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/30345129/R117892",
+    "at": "2026-12-13T11:16:28.194194+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "35.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/30345129/R117500",
+    "at": "2026-12-13T11:16:30.767142+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "75.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/30345129/R119402",
+    "at": "2026-12-13T11:16:33.316622+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "300.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/30345129/R119588",
+    "at": "2026-12-13T11:16:35.873048+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "90.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472562/108205",
+    "at": "2026-12-13T11:16:38.488819+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "209.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472320/14175",
+    "at": "2026-12-13T11:16:41.171574+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "120.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472524/18174",
+    "at": "2026-12-13T11:16:43.799743+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "10.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472459/37615",
+    "at": "2026-12-13T11:16:46.422525+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "280.00",
+      "currency": "EUR",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

@@ -6,7 +6,7 @@ Allikaid: 100.
 
 | Staatus | Arv |
 |---|---:|
-| failed_or_unverified | 1 |
+| not_checked_this_run | 1 |
 | partial_success | 1 |
 | search_coverage_unmeasured | 97 |
 | separate_workflow | 1 |
@@ -27,11 +27,11 @@ Allikaid: 100.
 | [zvab](https://www.zvab.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [abebooks](https://www.abebooks.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [vialibri](https://www.vialibri.net/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-13T11:02:34.020003+00:00 | 16 | request_error: 1 |
+| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-13T11:16:46.406671+00:00 | 34 | parse_unverified: 3 |
 | [ilab](https://ilab.org/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [antiquariat](https://www.antiquariat.de/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [buchfreund](https://www.buchfreund.de/) | search_radar_only | search_coverage_unmeasured | — | 1 | — |
-| [antiquechapters](https://antiquechapters.com/) | known_items | failed_or_unverified | — | 1 | http_502: 1 |
+| [antiquechapters](https://antiquechapters.com/) | known_items | not_checked_this_run | — | 1 | — |
 | [rarebookhub](https://www.rarebookhub.com/) | separate_history_workflow | separate_workflow | — | 0 | — |
 | [Alessandro Borgato](http://www.alessandroborgato.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Antiquariaat Forum](http://www.forumrarebooks.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |

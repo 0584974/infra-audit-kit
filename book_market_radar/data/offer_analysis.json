@@ -1,6 +1,6 @@
 {
   "budget_example_eur": 6000,
-  "observations": 20,
+  "observations": 38,
   "matched": 7,
   "possible_copy_duplicates": [],
   "items": [
@@ -530,6 +530,342 @@
       },
       "matches": [],
       "budget_share_pct_excluding_costs": "1.7",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472601/GITj407",
+        "title": "‎MISSEL DES SAINTES FEMMES DE FRANCE.‎",
+        "year": null,
+        "price": "80.00",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "first_seen": "2026-12-13T11:15:54.628193+00:00",
+        "last_observed": "2026-12-13T11:16:17.829919+00:00",
+        "last_attempt": "2026-12-13T11:16:17.792296+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": "1.3",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472275/23067",
+        "title": "‎Offices propres de S. Louis, roi de France, fondateur de l'église des Quinze-Vingts et de S. Rémi, patron de ladite eglise. Latin et françois.‎",
+        "year": null,
+        "price": "180.00",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "first_seen": "2026-12-13T11:15:54.628208+00:00",
+        "last_observed": "2026-12-13T11:16:20.484326+00:00",
+        "last_attempt": "2026-12-13T11:16:20.471557+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": "3.0",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/30345129/R51823",
+        "title": "‎Actes de la commission de liturgie de l'ordre des Cisterciens réformés (Sessions intercapitulaires 1947-1948)‎",
+        "year": null,
+        "price": "14.00",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "first_seen": "2026-12-13T11:15:57.518073+00:00",
+        "last_observed": "2026-12-13T11:16:23.023020+00:00",
+        "last_attempt": "2026-12-13T11:16:23.009332+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": "0.2",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/30345129/R118149",
+        "title": "‎Cistercienser Lectionarium‎",
+        "year": null,
+        "price": "130.00",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "first_seen": "2026-12-13T11:15:57.518089+00:00",
+        "last_observed": "2026-12-13T11:16:25.661132+00:00",
+        "last_attempt": "2026-12-13T11:16:25.648102+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": "2.2",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/30345129/R117892",
+        "title": "‎Cisterciënser Supplement, bevattende die veranderlijke gedeelten van het Cisterciënser Missaal, welke van het Romeinsche verschillen‎",
+        "year": null,
+        "price": "35.00",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "first_seen": "2026-12-13T11:15:57.518093+00:00",
+        "last_observed": "2026-12-13T11:16:28.194194+00:00",
+        "last_attempt": "2026-12-13T11:16:28.180059+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": "0.6",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/30345129/R117500",
+        "title": "‎De cura infirmorum et mortuorum secundum Ritum Cisterciensem‎",
+        "year": null,
+        "price": "75.00",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "first_seen": "2026-12-13T11:15:57.518101+00:00",
+        "last_observed": "2026-12-13T11:16:30.767142+00:00",
+        "last_attempt": "2026-12-13T11:16:30.753505+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": "1.2",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/30345129/R119402",
+        "title": "‎Diurnale Cisterciense, auctoritate rr. Domini Sebastiani abbatis generalis Cisterciensium Reformatorum B.M.V. de Trappa editum‎",
+        "year": null,
+        "price": "300.00",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "first_seen": "2026-12-13T11:15:57.518104+00:00",
+        "last_observed": "2026-12-13T11:16:33.316622+00:00",
+        "last_attempt": "2026-12-13T11:16:33.302096+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": "5.0",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/30345129/R119588",
+        "title": "‎Epistolae totius anni e praescripto Missalis Cisterciensis, auctoritate Capituli Generalis Ordinis Cisterciensium Strictioris Observantiae editae‎",
+        "year": null,
+        "price": "90.00",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "first_seen": "2026-12-13T11:15:57.518107+00:00",
+        "last_observed": "2026-12-13T11:16:35.873048+00:00",
+        "last_attempt": "2026-12-13T11:16:35.859231+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": "1.5",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472562/108205",
+        "title": "‎Les Sacramentaires et les Missels Manuscrits. des bibliothèques publiques de France. Tome III‎",
+        "year": null,
+        "price": "209.00",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "first_seen": "2026-12-13T11:16:03.320816+00:00",
+        "last_observed": "2026-12-13T11:16:38.488819+00:00",
+        "last_attempt": "2026-12-13T11:16:38.473344+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": "3.5",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472320/14175",
+        "title": "‎Missel de la France Chrétienne.‎",
+        "year": null,
+        "price": "120.00",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "first_seen": "2026-12-13T11:16:03.320833+00:00",
+        "last_observed": "2026-12-13T11:16:41.171574+00:00",
+        "last_attempt": "2026-12-13T11:16:41.156248+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": "2.0",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472524/18174",
+        "title": "‎Bulletin de la Bibliothèque nationale de France - N° 1 de 1981 Une affiche de Steinlen entre à la Bibliothèque Nationale - La restauration à la BN - La réforme bénédictine au XVIIème siècle en Franche-Comté - Flaubert et le monde des images - Bernard Villemot, peintre-affichiste - Henri Matisse, gravures et monotypes ( donation de Madame Jean Matisse ) - Nicolas Evreïnoff ( Moscou, 1879 - Paris, 1953 )‎",
+        "year": null,
+        "price": "10.00",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "first_seen": "2026-12-13T11:16:06.306924+00:00",
+        "last_observed": "2026-12-13T11:16:43.799743+00:00",
+        "last_attempt": "2026-12-13T11:16:43.785226+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": "0.2",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472459/37615",
+        "title": "‎ORDONNANCE DE LOUIS XV, Roi de France et de Navarre, POUR FIXER LA JURISPRUDENCE sur la nature, la forme, les charges & les conditions des Donations, donnée à Versailles au mois de Février 1731, avec des OBSERVATIONS, autorisées par les Ordonnances, le Droit Romain, & les Arrêts des Parlemens, suivi des QUESTIONS REMARQUABLES SUR LA MATIÈRE DES DONATIONS AVEC PLUSIEURS ARRÊTS DU PARLEMENT DE TOULOUSE, pour servir de Supplément aux Observations su l’Ordonnance du mois de février 1731, 2nde éd. revue, corrigée, & considérablement augmentée‎",
+        "year": null,
+        "price": "280.00",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "first_seen": "2026-12-13T11:16:12.193412+00:00",
+        "last_observed": "2026-12-13T11:16:46.422525+00:00",
+        "last_attempt": "2026-12-13T11:16:46.406656+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": "4.7",
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472459/42530",
+        "title": "‎ORDONNANCE DE LOUIS XV, Roi de France et de Navarre, POUR FIXER LA JURISPRUDENCE SUR LA NATURE, LA FORME, LES CHARGES & LES CONDITIONS DES DONATIONS, Donnée à Versailles au mois de Février 1731 ; Avec des observations, Autorisées par les Ordonnances, le Droit Romain, & les Arrêts des Parlemens, Seconde éd., revue, corrigée, & considérablement augmentée‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "first_seen": "2026-12-13T11:16:12.193425+00:00",
+        "last_observed": "2026-12-13T11:16:12.193425+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472459/53747",
+        "title": "‎CONFÉRENCE DE L’ORDONNANCE DE LOUIS XIV DU MOIS D’AOUT 1669, SUR LE FAIT DES EAUX ET FORESTS, Avec les Édits, Déclarations, Coutumes, Arrêts, Réglemens, & autres Jugemens, rendus avant & en intérprétation de ladite Ordonnance, depuis l’an 1115 jusqu’à présent. CONTENANT LES LOIS FORESTIÈRES DE FRANCE, Nouvelle éd., augmentée des Observations de M. Simon, Avocat général, & M. Ségauld, Procureur Général à la Table de Marbre de Dijon.‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "first_seen": "2026-12-13T11:16:12.193429+00:00",
+        "last_observed": "2026-12-13T11:16:12.193429+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472524/96553",
+        "title": "‎Stile Universel de toutes les cours et jurisdictions du Royaume, pour l'instruction des matières civiles suivant l'Ordonance de Louis XIV Roi de France et de Navarre du mois d'Avril 1667. Tome II seul‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "first_seen": "2026-12-13T11:16:12.193432+00:00",
+        "last_observed": "2026-12-13T11:16:12.193432+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472524/96554",
+        "title": "‎Stile Universel de toutes les cours et jurisdictions du Royaume, pour l'instruction des matières civiles suivant l'Ordonance de Louis XIV Roi de France et de Navarre du mois d'Avril 1667. Tome III seul‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "first_seen": "2026-12-13T11:16:12.193435+00:00",
+        "last_observed": "2026-12-13T11:16:12.193435+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5472391/43294",
+        "title": "‎[Bretagne. Quimper. Loctudy. Moëlo (abbé)]. La Bonne Nouvelle, c'est-à-dire la Nouvelle de la Délivrance prochaine de l'Église par la Fin du Monde.‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "first_seen": "2026-12-13T11:16:15.167839+00:00",
+        "last_observed": "2026-12-13T11:16:15.167839+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
+      "assessment": "unclassified"
+    },
+    {
+      "offer": {
+        "source": "livre-rare-book",
+        "url": "https://www.livre-rare-book.com/book/5473185/92375-C1965",
+        "title": "‎Causeries du Dimanche. Les contemporains. Echos de Notre-Dame de France.‎",
+        "year": null,
+        "price": null,
+        "currency": null,
+        "price_type": "asking",
+        "status": "discovered_unverified",
+        "evidence": "category_link",
+        "first_seen": "2026-12-13T11:16:15.167856+00:00",
+        "last_observed": "2026-12-13T11:16:15.167856+00:00"
+      },
+      "matches": [],
+      "budget_share_pct_excluding_costs": null,
       "assessment": "unclassified"
     }
   ],
