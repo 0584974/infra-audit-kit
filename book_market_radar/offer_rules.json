@@ -115,8 +115,8 @@
     "id": "birgitta-revelationes",
     "label": "Birgitta – Revelationes",
     "priority": 1,
-    "pattern": "revelationes|reuelaciones|revelaciones|revelations",
-    "author_pattern": "birgitt|brigit|bridget"
+    "pattern": "revelationes|reuelationes|reuelaciones|revelaciones|revelations",
+    "author_pattern": "birgitt|brigit|bridget|brigitt"
   },
   {
     "id": "dominican-missal",
@@ -153,5 +153,47 @@
     "label": "Premonstratenside breviaar",
     "priority": 1,
     "pattern": "breviari.*(?:praemonstrat|premonstrat|candidi ordinis)|breviaire.*premontre"
+  },
+  {
+    "id": "carthusian-statutes",
+    "label": "Kartuuslaste statuudid",
+    "pattern": "statut(?:a|orum).*?(?:cartus|carthus)|(?:cartus|carthus).*statut",
+    "priority": 1
+  },
+  {
+    "id": "augustinian-constitutions",
+    "label": "Augustiinlaste eremiitide konstitutsioonid",
+    "pattern": "constitution(?:es|um).*?(?:heremitar|eremitar).*augustin",
+    "priority": 1
+  },
+  {
+    "id": "carmelite-missal",
+    "label": "Karmeliitide missaal",
+    "pattern": "missal.*carmelit|carmelit.*missal",
+    "priority": 1
+  },
+  {
+    "id": "carmelite-breviary",
+    "label": "Karmeliitide breviaar",
+    "pattern": "breviari.*carmelit|carmelit.*breviari",
+    "priority": 1
+  },
+  {
+    "id": "birgitta-onus",
+    "label": "Birgitta – Onus mundi",
+    "pattern": "onus mundi",
+    "priority": 1
+  },
+  {
+    "id": "birgitta-officium",
+    "label": "Birgitta – Officium",
+    "pattern": "offici(?:um|a).*?(?:birgitt|brigitt|brigit)",
+    "priority": 1
+  },
+  {
+    "id": "birgitta-vita",
+    "label": "Birgitta – Vita abbreviata",
+    "pattern": "vita abbreviata.*?(?:birgitt|brigitt|brigit)",
+    "priority": 1
   }
 ]
