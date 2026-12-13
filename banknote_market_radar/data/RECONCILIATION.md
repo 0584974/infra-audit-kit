@@ -6,15 +6,14 @@ Kirjeid: 48.
 
 | Staatus | Arv |
 |---|---:|
-| already_registered | 23 |
-| needs_individual_lot_validation | 1 |
+| already_registered | 24 |
 | no_positive_catalogue_evidence | 22 |
 | possible_cross_archive_duplicate | 2 |
 
 | Lot | Hind EUR | Kontroll |
 |---|---:|---|
 | [631/3456](https://www.karamitsos.com/product/lot-03456-4/) | — | no_positive_catalogue_evidence |
-| [739/6357](https://www.karamitsos.com/product/lot-06357-3/) | 70.00 | needs_individual_lot_validation |
+| [739/6357](https://www.karamitsos.com/product/lot-06357-3/) | 70.00 | already_registered |
 | [739/6358](https://www.karamitsos.com/product/lot-06358-3/) | — | no_positive_catalogue_evidence |
 | [739/6359](https://www.karamitsos.com/product/lot-06359-3/) | 3500.00 | already_registered |
 | [—/—](https://www.karamitsos.com/product/lot-06362-57/) | — | no_positive_catalogue_evidence |

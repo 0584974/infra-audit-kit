@@ -2,8 +2,7 @@
   "observations": 48,
   "counts": {
     "no_positive_catalogue_evidence": 22,
-    "needs_individual_lot_validation": 1,
-    "already_registered": 23,
+    "already_registered": 24,
     "possible_cross_archive_duplicate": 2
   },
   "rows": [
@@ -20,8 +19,14 @@
       "sale_id": "739",
       "lot_id": "6357",
       "catalogue_price": "70.00",
-      "status": "needs_individual_lot_validation",
-      "history_refs": []
+      "status": "already_registered",
+      "history_refs": [
+        {
+          "sale_id": "739",
+          "lot_id": "06357",
+          "url": "https://www.karamitsos.com/product/lot-06357-3/"
+        }
+      ]
     },
     {
       "url": "https://www.karamitsos.com/product/lot-06358-3/",
