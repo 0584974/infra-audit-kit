@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Public catalogue monitoring. A missing page never proves a sale."""
-import argparse,datetime,json,re,time
+import argparse,datetime,json,re,time,unicodedata
 from pathlib import Path
 from urllib.parse import urlparse,urljoin
 from urllib.robotparser import RobotFileParser
@@ -19,9 +19,17 @@ def parse_lrb(html,url):
     t=soup.get_text(" ",strip=True)
     # Price must occur in the listing before the seller contact section.
     main=t.split("Bookseller's contact details")[0].split("Contact bookseller")[0]
-    prices=set(re.findall(r"€\s*(\d+(?:[.,]\d{2})?)\b",main))
-    if len(prices)!=1 or not re.search(r"Add to cart|Ajouter au panier",main,re.I):return None
-    return {"price":str(Decimal(next(iter(prices)).replace(",","."))),"currency":"EUR","price_type":"asking","status":"listed_subject_to_prior_sale","evidence":"direct_http_listing"}
+    # Prefer the explicitly labelled native price, not a parenthesized FX estimate.
+    native=set(re.findall(r"\b(EUR|CHF|GBP|USD)\s*([0-9][0-9,]*\.\d{2})\b",main))
+    euros=set(re.findall(r"€\s*(\d+(?:[.,]\d{2})?)\b",main))
+    if not re.search(r"Add to cart|Ajouter au panier",main,re.I):return None
+    if len(native)==1:
+        currency,amount=next(iter(native));price=Decimal(amount.replace(",",""))
+    elif not native and len(euros)==1:
+        currency="EUR";price=Decimal(next(iter(euros)).replace(",","."))
+    else:return None
+    if not price.is_finite() or price<=0:return None
+    return {"price":str(price),"currency":currency,"price_type":"asking","status":"listed_subject_to_prior_sale","evidence":"direct_http_listing"}
 def parse_dealer(html,url):
     s=BeautifulSoup(html,"html.parser")
     h=s.find("h1")
@@ -49,15 +57,16 @@ def parse_dealer(html,url):
             status={"InStock":"listed_subject_to_prior_sale","OutOfStock":"not_listed_as_in_stock","SoldOut":"not_listed_as_in_stock"}.get(availability,"availability_unknown")
             return {"price":str(p),"currency":currency,"price_type":"asking","status":status,"evidence":"direct_http_structured_listing"}
     return None
-def category_links(html,url):
+def category_links(html,url,topic=None):
     soup=BeautifulSoup(html,"html.parser")
     found={}
     for a in soup.select("h4 a[href]"):
         target=urljoin(url,a["href"])
         title=a.get_text(" ",strip=True)
         if urlparse(target).netloc!=urlparse(url).netloc or not re.fullmatch(r"/book/[^/]+/[^/]+",urlparse(target).path):continue
-        if not re.search(r"trappe|ranc[ée]|cisterci|monastique",title,re.I):continue
-        found[target]={"source":"livre-rare-book","url":target,"title":title,"year":None,"price":None,"currency":None,"price_type":"asking","status":"discovered_unverified","evidence":"category_link"}
+        normalized=unicodedata.normalize("NFKD",title).encode("ascii","ignore").decode().lower()
+        if not re.search(r"trappe|rance|cisterci|citeaux|monast|benedict|benoit|francis|fratrum minorum|dominic|praedicator|carthus|chartreu|birgitt|ursulin|missal|missel|breviari|breviaire|procession|psalter|antiphon|graduale|rituale|rituel|caeremon|caerimon|ceremonial|constitution|regula|regle|concion|sermon|aquinat|aquin|cassian|kempis|bonaventur|durand",normalized):continue
+        found[target]={"source":"livre-rare-book","url":target,"title":title,"year":None,"price":None,"currency":None,"price_type":"asking","status":"discovered_unverified","evidence":"category_link","discovery_topic":topic,"discovery_page":url}
     return list(found.values())
 def change(old,new):
     return any(old.get(k)!=new.get(k) for k in ("price","currency","price_type","status"))
@@ -92,6 +101,8 @@ def main():
         assert change({"price":"100","currency":"EUR"},{"price":"100","currency":"USD"})
         assert not change({"price":"100"},{"price":"100","last_checked":"new"})
         assert len(category_links('<h4><a href="/book/1/2">La Trappe</a></h4>',"https://www.livre-rare-book.com/t"))==1
+        assert parse_lrb("<h1>Book</h1><p>CHF1,500.00 (€1618.82)</p><p>Add to cart</p>","")["currency"]=="CHF"
+        assert len(category_links('<h4><a href="/book/1/2">Caeremoniale Fratrum Minorum</a></h4>',"https://www.livre-rare-book.com/t","liturgia"))==1
         print("Market radar self-test passed");return
     config=load(ROOT/"sources.json",{});seeds=load(ROOT/"seeds.json",[])
     out=ROOT/"data";out.mkdir(exist_ok=True)
@@ -109,23 +120,29 @@ def main():
             observe(row,row["observed_date"])
     session=requests.Session();session.headers.update({"User-Agent":UA,"Accept-Language":"en"})
     robots={};blocked=set()
+    page_attempts=load(out/"category_attempts.json",{})
     if not a.offline:
-        for page in config["category_pages"]:
+        fixed=[p for p in config["category_pages"] if p.get("always_check")]
+        rotating=sorted([p for p in config["category_pages"] if not p.get("always_check")],key=lambda p:(page_attempts.get(p["url"],""),p["url"]))
+        selected=fixed+rotating[:config.get("max_rotating_category_pages",4)]
+        for page in selected:
+            page_attempts[page["url"]]=utc()
             html,status=request(session,page["url"],robots,blocked);checks[page["url"]]={"status":status,"at":utc()}
             if html:
-                found=category_links(html,page["url"]);checks[page["url"]]["candidate_links"]=len(found)
+                found=category_links(html,page["url"],page.get("topic"));checks[page["url"]]["candidate_links"]=len(found)
                 if not found:checks[page["url"]]["status"]="parse_unverified"
                 for row in found:
                     if row["url"] not in state:observe(row,utc())
         candidates=[r for r in state.values() if r["source"] in ("livre-rare-book","antiquechapters")]
         candidates.sort(key=lambda r:r.get("last_attempt",""))
-        for row in candidates[:12]:
+        for row in candidates[:config.get("max_item_checks",20)]:
             url=row["url"];html,status=request(session,url,robots,blocked)
             state[url]["last_attempt"]=utc();checks[url]={"status":status,"at":utc()}
             if html:
                 parsed=(parse_lrb if row["source"]=="livre-rare-book" else parse_dealer)(html,url)
                 if parsed:observe(dict(url=url,**parsed),utc());checks[url]["status"]="parsed"
                 else:checks[url]["status"]="parse_unverified"
+    save(out/"category_attempts.json",page_attempts)
     save(out/"state.json",state);save(out/"events.json",events);save(out/"checks.json",checks)
     md=["# Vanaraamatute turuseire","","Hinnaliik eristab müüja pakkumisi, oksjoni hetkepakkumisi ja kinnitatud lõpphindu. Viimane vaadeldud hind võib olla aegunud. HTTP viga ei tähenda müüki. Kategooria leide ei ole bibliograafiliselt kinnitatud.","","| Teos | Aasta | Viimane hind | Hinnaliik | Staatus | Viimati vaadeldud |","|---|---:|---|---|---|---|"]
     for row in sorted(state.values(),key=lambda r:(r.get("year") or 9999,r["title"])):
