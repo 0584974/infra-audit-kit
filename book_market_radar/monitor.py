@@ -68,6 +68,35 @@ def category_links(html,url,topic=None):
         if not re.search(r"trappe|rance|cisterci|citeaux|monast|benedict|benoit|francis|fratrum minorum|dominic|praedicator|carthus|chartreu|birgitt|ursulin|missal|missel|breviari|breviaire|procession|psalter|antiphon|graduale|rituale|rituel|caeremon|caerimon|ceremonial|constitution|regula|regle|concion|sermon|aquinat|aquin|cassian|kempis|bonaventur|durand",normalized):continue
         found[target]={"source":"livre-rare-book","url":target,"title":title,"year":None,"price":None,"currency":None,"price_type":"asking","status":"discovered_unverified","evidence":"category_link","discovery_topic":topic,"discovery_page":url}
     return list(found.values())
+def forum_links(html,url,topic=None):
+    soup=BeautifulSoup(html,"html.parser")
+    found={}
+    for a in soup.select("h2 a[href], h3 a[href], a[href]"):
+        target=urljoin(url,a["href"])
+        u=urlparse(target)
+        if u.scheme!="https" or u.netloc!=urlparse(url).netloc or not re.fullmatch(r"/item/[a-zA-Z0-9_-]+\.html",u.path):continue
+        title=a.get_text(" ",strip=True)
+        if not title or title.lower() in ("full description","image","order","inquire"):continue
+        # Canonical item URL, independent of catalogue tracking query.
+        target=u._replace(query="",fragment="").geturl()
+        found[target]={"source":"dealer-antiquariaat-forum","url":target,"title":title,"year":None,"price":None,"currency":None,"price_type":"asking","status":"discovered_unverified","evidence":"category_link","discovery_topic":topic,"discovery_page":url}
+    return list(found.values())[:30]
+def parse_forum(html,url):
+    soup=BeautifulSoup(html,"html.parser")
+    t=soup.get_text(" ",strip=True)
+    if re.search(r"item has been removed|item is no longer available",t,re.I):return {"status":"availability_unknown","evidence":"direct_http_removed_notice"}
+    if not re.search(r"\bOrder\b",t,re.I) or not re.search(r"\bInquire\b",t,re.I):return None
+    # Ignore cart zero and refuse ambiguous multiple positive prices.
+    prices=set()
+    for raw in re.findall(r"€\s*([0-9][0-9,]*(?:\.\d{2})?)",t):
+        try:p=Decimal(raw.replace(",",""))
+        except Exception:continue
+        if p.is_finite() and p>0:prices.add(p)
+    if len(prices)!=1:return None
+    h=soup.find("h2") or soup.find("h1")
+    return {"price":str(prices.pop()),"currency":"EUR","price_type":"asking","status":"listed_subject_to_prior_sale","evidence":"direct_http_listing",**({"listing_heading":h.get_text(" ",strip=True)} if h else {})}
+def pick_items(rows,limit):
+    return sorted(rows,key=lambda r:(r.get("last_attempt",""),r["url"]))[:limit]
 def change(old,new):
     return any(old.get(k)!=new.get(k) for k in ("price","currency","price_type","status"))
 def request(session,url,robots,blocked):
@@ -103,6 +132,10 @@ def main():
         assert len(category_links('<h4><a href="/book/1/2">La Trappe</a></h4>',"https://www.livre-rare-book.com/t"))==1
         assert parse_lrb("<h1>Book</h1><p>CHF1,500.00 (€1618.82)</p><p>Add to cart</p>","")["currency"]=="CHF"
         assert len(category_links('<h4><a href="/book/1/2">Caeremoniale Fratrum Minorum</a></h4>',"https://www.livre-rare-book.com/t","liturgia"))==1
+        assert parse_forum("<h2>Rare book</h2><p>€ 0</p><p>€ 1,450</p><button>Order</button><button>Inquire</button>","")["price"]=="1450"
+        assert parse_forum("<p>€ 12 € 15 Order Inquire</p>","") is None
+        assert parse_forum("<h2>This item has been removed from our website</h2>","")["status"]=="availability_unknown"
+        assert len(forum_links('<h2><a href="/item/book_1.html?c=abc">Rare work</a></h2><a href="/item/book_1.html">Full description</a><a href="https://elsewhere.test/item/a.html">Other</a>',"https://www.forumrarebooks.com/category/religion_devotion.html"))==1
         print("Market radar self-test passed");return
     config=load(ROOT/"sources.json",{});seeds=load(ROOT/"seeds.json",[])
     out=ROOT/"data";out.mkdir(exist_ok=True)
@@ -122,25 +155,37 @@ def main():
     robots={};blocked=set()
     page_attempts=load(out/"category_attempts.json",{})
     if not a.offline:
-        fixed=[p for p in config["category_pages"] if p.get("always_check")]
-        rotating=sorted([p for p in config["category_pages"] if not p.get("always_check")],key=lambda p:(page_attempts.get(p["url"],""),p["url"]))
-        selected=fixed+rotating[:config.get("max_rotating_category_pages",4)]
+        deadline=time.monotonic()+config.get("max_request_budget_seconds",720)
+        errors={}
+        def guarded(url):
+            host=urlparse(url).netloc
+            if time.monotonic()>deadline:return None,"run_time_budget_exhausted"
+            if errors.get(host,0)>=config.get("max_consecutive_request_errors",3):return None,"host_error_cooldown"
+            html,status=request(session,url,robots,blocked)
+            if status=="request_error" or status in ("http_502","http_503","http_504"):errors[host]=errors.get(host,0)+1
+            elif status=="http_200":errors[host]=0
+            return html,status
+        fixed=[p for p in config["category_pages"] if p.get("always_check") and not p.get("pilot")]
+        rotating=sorted([p for p in config["category_pages"] if not p.get("always_check") and not p.get("pilot")],key=lambda p:(page_attempts.get(p["url"],""),p["url"]))
+        pilots=sorted([p for p in config["category_pages"] if p.get("pilot")],key=lambda p:(page_attempts.get(p["url"],""),p["url"]))
+        selected=pilots[:config.get("max_pilot_category_pages",1)]+fixed+rotating[:config.get("max_rotating_category_pages",4)]
         for page in selected:
             page_attempts[page["url"]]=utc()
-            html,status=request(session,page["url"],robots,blocked);checks[page["url"]]={"status":status,"at":utc()}
+            html,status=guarded(page["url"]);checks[page["url"]]={"status":status,"at":utc()}
             if html:
-                found=category_links(html,page["url"],page.get("topic"));checks[page["url"]]["candidate_links"]=len(found)
+                found=(forum_links if page.get("adapter")=="forum" else category_links)(html,page["url"],page.get("topic"));checks[page["url"]]["candidate_links"]=len(found)
                 if not found:checks[page["url"]]["status"]="parse_unverified"
                 for row in found:
                     if row["url"] not in state:observe(row,utc())
         candidates=[r for r in state.values() if r["source"] in ("livre-rare-book","antiquechapters")]
-        candidates.sort(key=lambda r:r.get("last_attempt",""))
-        for row in candidates[:config.get("max_item_checks",20)]:
-            url=row["url"];html,status=request(session,url,robots,blocked)
+        pilot_items=pick_items([r for r in state.values() if r["source"]=="dealer-antiquariaat-forum"],config.get("max_pilot_item_checks",3))
+        for row in pilot_items+pick_items(candidates,config.get("max_item_checks",20)):
+            url=row["url"];html,status=guarded(url)
             state[url]["last_attempt"]=utc();checks[url]={"status":status,"at":utc()}
             if html:
-                parsed=(parse_lrb if row["source"]=="livre-rare-book" else parse_dealer)(html,url)
-                if parsed:observe(dict(url=url,**parsed),utc());checks[url]["status"]="parsed"
+                parsed=(parse_lrb if row["source"]=="livre-rare-book" else parse_forum if row["source"]=="dealer-antiquariaat-forum" else parse_dealer)(html,url)
+                if parsed:
+                    observe(dict(url=url,**parsed),utc());checks[url]["status"]="parsed" if parsed.get("price") else "availability_unknown"
                 else:checks[url]["status"]="parse_unverified"
     save(out/"category_attempts.json",page_attempts)
     save(out/"state.json",state);save(out/"events.json",events);save(out/"checks.json",checks)
