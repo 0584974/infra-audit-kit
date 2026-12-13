@@ -1,0 +1,26 @@
+{
+  "https://www.livre-rare-book.com/book/30345129/R119471": {
+    "year": 1892,
+    "author": "Julien Paris; Hugo Séjalon (eds.)",
+    "seller": "Antiquariaat Pieter Judo",
+    "seller_ref": "R119471",
+    "place": "Solesmes",
+    "printer": "E Typographeo Sancti Petri",
+    "edition_note": "1892 revised edition, not 1664 or 1670; xlvii + 815 pp.; leather spine; fragile binding of some pages per seller",
+    "metadata_evidence": "cached_seller_description",
+    "metadata_checked": "2026-12-13",
+    "metadata_url": "https://www.livre-rare-book.com/book/30345129/R119471"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R119472": {
+    "year": 1892,
+    "author": "Julien Paris; Hugo Séjalon (eds.)",
+    "seller": "Antiquariaat Pieter Judo",
+    "seller_ref": "R119472",
+    "place": "Solesmes",
+    "printer": "E Typographeo Sancti Petri",
+    "edition_note": "1892 revised edition; black cloth with brass fittings and clasp; xlvii + 815 pp.; separate stock code; seller's related-listing description",
+    "metadata_evidence": "cached_related_seller_description",
+    "metadata_checked": "2026-12-13",
+    "metadata_url": "https://www.livre-rare-book.com/book/30345129/R119471"
+  }
+}
