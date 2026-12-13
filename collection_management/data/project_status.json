@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-13T13:51:00.343686+00:00",
+  "generated_at": "2026-12-13T14:09:59.359566+00:00",
   "metrics": [
     {
       "label": "Orduraamatute müügitulemused",
-      "value": 10,
+      "value": 11,
       "target": 100
     },
     {
       "label": "Raamatute väljaandesihtmärgid",
-      "value": 60,
+      "value": 76,
       "target": 100
     },
     {
@@ -18,7 +18,7 @@
     },
     {
       "label": "Paberrahade ajaloolised vaatlused",
-      "value": 80,
+      "value": 89,
       "target": 500
     },
     {
@@ -31,22 +31,29 @@
     "registered_sources": 100,
     "unmeasured_search_sources": 94,
     "publication_year_recorded": 15,
-    "year_candidates": 85,
+    "year_candidates": 87,
     "priority_report_rows": 149,
-    "edition_report_rows": 60,
+    "edition_report_rows": 76,
     "historical_detail_rows": 2025,
-    "evidence_audit_rows": null,
-    "evidence_audit_errors": null
+    "evidence_audit_rows": 149,
+    "evidence_audit_errors": 0
   },
   "banknotes": {
-    "history_report_rows": 80,
+    "history_report_rows": 89,
     "types": 62,
     "collector_candidates": 48,
     "catalogue_price_candidates": 26,
     "detail_price_candidates": 0,
+    "collector_reconciliation": null,
     "collector_last_check": "2026-12-13T13:48:57.096077+00:00",
-    "quality_audit_rows": 80,
+    "quality_audit_rows": 89,
     "quality_audit_errors": 0
+  },
+  "changes": {
+    "baseline_created": null,
+    "new_events": null,
+    "total_events": null,
+    "possible_book_duplicate_groups": null
   },
   "warning": "Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded."
 }
