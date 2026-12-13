@@ -24,7 +24,7 @@ Hinnaliik eristab müüja pakkumisi, oksjoni hetkepakkumisi ja kinnitatud lõpph
 | [One of the earliest printed editions of Augustine of Hippo's noteworthy exposition of the Psalms](https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine__explanatio_psalmorum_incipit_annotatio_principaliu_m_sententiariu_m_.html?c=0953FE2C125A&sc=6C53EF57B109) | — | — | asking | discovered_unverified | 2026-12-13T12:28:06.815659+00:00 |
 | [Parables, patristics, and humanist scholarship](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris_.html?c=0953FE2C125A) | — | 1500 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:36:11.233497+00:00 |
 | [Rare devotional work with a fixed price](https://www.forumrarebooks.com/item/_andries_josse__perpetua_crux_sive_passio_iesu_christi_a_puncto_incarnationis.html?c=0953FE2C125A&sc=6C53EF57B109) | — | 3750 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:28:14.761991+00:00 |
-| [Rare early picture Bible with 113 scenes, each with the Familist mystic Hiël’s commentary](https://www.forumrarebooks.com/item/barrefelt_hendrik_jansen_known_as_hiel_illustrations_by_pieter_van_der_borcht__figures_de_toutes_les_plus_remarquables_histoires_et_aultres.html?c=0953FE2C125A&sc=6C53EF57B109) | — | — | asking | discovered_unverified | 2026-12-13T12:28:06.815710+00:00 |
+| [Rare early picture Bible with 113 scenes, each with the Familist mystic Hiël’s commentary](https://www.forumrarebooks.com/item/barrefelt_hendrik_jansen_known_as_hiel_illustrations_by_pieter_van_der_borcht__figures_de_toutes_les_plus_remarquables_histoires_et_aultres.html?c=0953FE2C125A&sc=6C53EF57B109) | — | 12500 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:01:44.735676+00:00 |
 | [Richly illustrated manuscript teaching religion to deaf-mutes](https://www.forumrarebooks.com/item/_assarotti_ottavio_giovanno_battista__dottrina_christiana_manuscript_in_italian_genoa_ca_1815_20_.html?c=0953FE2C125A&sc=6C53EF57B109) | — | — | asking | discovered_unverified | 2026-12-13T12:28:06.815612+00:00 |
 | [The Hebrew Old Testament and the Greek New Testament based on the famous Antwerp Polyglot](https://www.forumrarebooks.com/item/arias_montanus_benito_editor__novum_testamentum_graecum_geneva_petrus_de_la_roui_egrave_re_.html?c=0953FE2C125A&sc=6C53EF57B109) | — | — | asking | discovered_unverified | 2026-12-13T12:28:06.815521+00:00 |
 | [The legendary book of Abraham the Jew that allegedly taught Nicolas Flamel the art of alchemy](https://www.forumrarebooks.com/item/abraham_eleazar_rabbi_julius_gervasius_von_schwarzburg_attributed__uraltes_chymisches_werk_including_idem_donum_dei_samuelis.html?c=0953FE2C125A) | — | — | asking | discovered_unverified | 2026-12-13T12:04:26.432344+00:00 |
@@ -33,7 +33,7 @@ Hinnaliik eristab müüja pakkumisi, oksjoni hetkepakkumisi ja kinnitatud lõpph
 | [Well-produced gospel harmony illustrated by Urs Graf](https://www.forumrarebooks.com/item/agricola_daniel_and_urs_graf_illustrator__passio_domini_nostri_jesu_christi_s_ecundu_m_serie_m_q_ua_ttuor.html?c=0953FE2C125A) | — | — | asking | discovered_unverified | 2026-12-13T12:04:26.432361+00:00 |
 | [‎ Livre d'église à l'usage des Laïques Contenant l'Office du matin et de l'après midi. Pour tous les dimanches et fêtes de l'année, selon le nouveau Bréviaire et Missel du Mans.‎](https://www.livre-rare-book.com/book/5472898/8320) | — | 80.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:42:48.121306+00:00 |
 | [‎1884-1909 Vijf en twintigjarig bestaan van het klooster O. L. Vrouw Onbevlekt Ontvangen der Orde der Hervormde Cisterciënzers (Trappisten) te Tegelen (Nederland-Limburg)‎](https://www.livre-rare-book.com/book/30345129/R119242) | — | 50.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:34:31.970927+00:00 |
-| [‎?Léglise bénédictine de la Charité sur Loire. Fille ainée de Cluny. Etude archéologique ornée d'un dessin de Camille Cipra, de nombreuses reproductions  photographiques et de deux plans de l'église et du prieuré.?‎](https://www.livre-rare-book.com/book/5472588/34636) | — | — | asking | discovered_unverified | 2026-12-13T11:17:16.619492+00:00 |
+| [‎?Léglise bénédictine de la Charité sur Loire. Fille ainée de Cluny. Etude archéologique ornée d'un dessin de Camille Cipra, de nombreuses reproductions  photographiques et de deux plans de l'église et du prieuré.?‎](https://www.livre-rare-book.com/book/5472588/34636) | — | 25.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:01:56.416352+00:00 |
 | [‎A Missal for the use of the laity; containing the mass with the introit, collect, epistle, gospel etc. ‎](https://www.livre-rare-book.com/book/21332054/LCI-6069) | — | 70.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:17:40.317530+00:00 |
 | [‎Actes de la commission de liturgie de l'ordre des Cisterciens réformés (Sessions intercapitulaires 1947-1948)‎](https://www.livre-rare-book.com/book/30345129/R51823) | — | 14.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:16:23.023020+00:00 |
 | [‎Annales de l'abbaye d'Aiguebelle de l'ordre de Citeaux (Congrégation de N.-D.de la Trappe) depuis sa fondation jusqu'à nos jours (1045-1863) [2 tomes]‎](https://www.livre-rare-book.com/book/30345129/R47829) | — | 180.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:34:16.857019+00:00 |
@@ -63,11 +63,11 @@ Hinnaliik eristab müüja pakkumisi, oksjoni hetkepakkumisi ja kinnitatud lõpph
 | [‎Diurnale Cisterciense, auctoritate rr. Domini Sebastiani abbatis generalis Cisterciensium Reformatorum B.M.V. de Trappa editum‎](https://www.livre-rare-book.com/book/30345129/R119402) | — | 300.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:36:20.102045+00:00 |
 | [‎Epistolae totius anni e praescripto Missalis Cisterciensis, auctoritate Capituli Generalis Ordinis Cisterciensium Strictioris Observantiae editae‎](https://www.livre-rare-book.com/book/30345129/R119588) | — | 90.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:36:22.445530+00:00 |
 | [‎Extrait du missel communautaire. Manuel des paroisses ‎](https://www.livre-rare-book.com/book/5472345/99941848) | — | 5.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:01:58.145718+00:00 |
-| [‎FORMULAIRE DE PRIERES à l'usage des pensionnaires des Religieuses Ursulines. Nouvelle édition d'après celle de Paris (...) latin-français.‎](https://www.livre-rare-book.com/book/5472601/GITg759) | — | — | asking | discovered_unverified | 2026-12-13T12:04:32.763820+00:00 |
+| [‎FORMULAIRE DE PRIERES à l'usage des pensionnaires des Religieuses Ursulines. Nouvelle édition d'après celle de Paris (...) latin-français.‎](https://www.livre-rare-book.com/book/5472601/GITg759) | — | 120.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:02:03.909825+00:00 |
 | [‎Formulaire des prières communes à l'usage des Carmélites déchaussées, extrait des constitutions du cérémonial et du bréviaire romain‎](https://www.livre-rare-book.com/book/30345129/R79946) | — | 30.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:05:19.833695+00:00 |
 | [‎Frowini abbatis Montis Angelorum Explanatio Dominicae Orationis, additus Tractatus de Veritate (in: Corpus Christianorum, Continuatio Mediaevalis, 134)‎](https://www.livre-rare-book.com/book/30345129/R118824) | — | 200.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:05:11.794335+00:00 |
-| [‎HEURES IMPERIALES ET ROYALES à l'usage de la Cour contenant l'Office des Dimanches et Fêtes de l'année, latin, françois, selon le nouveau Bréviaire de Paris et de Rome.‎](https://www.livre-rare-book.com/book/5472601/GITh161) | — | — | asking | discovered_unverified | 2026-12-13T12:04:32.763824+00:00 |
-| [‎HEURES ROYALES contenant l'Office de la Vierge, mes messes, proses, vêpres et hymnes qui se disent à l'église pendant l'année. A l'usage de Rome et de Paris suivant le nouveau Bréviaire.‎](https://www.livre-rare-book.com/book/5472601/GITa714) | — | — | asking | discovered_unverified | 2026-12-13T12:04:32.763826+00:00 |
+| [‎HEURES IMPERIALES ET ROYALES à l'usage de la Cour contenant l'Office des Dimanches et Fêtes de l'année, latin, françois, selon le nouveau Bréviaire de Paris et de Rome.‎](https://www.livre-rare-book.com/book/5472601/GITh161) | — | 40.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:02:06.454735+00:00 |
+| [‎HEURES ROYALES contenant l'Office de la Vierge, mes messes, proses, vêpres et hymnes qui se disent à l'église pendant l'année. A l'usage de Rome et de Paris suivant le nouveau Bréviaire.‎](https://www.livre-rare-book.com/book/5472601/GITa714) | — | 200.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:01:58.948188+00:00 |
 | [‎Histoire de la Stricte Observance de l'Ordre Cistercien depuis ses débuts jusqu'au généralat du cardinal de Richelieu (1606-1635)‎](https://www.livre-rare-book.com/book/30345129/R118163) | — | 100.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:01:40.499746+00:00 |
 | [‎Introduction à la vie de La Trappe (Communication privée)‎](https://www.livre-rare-book.com/book/30345129/R117570) | — | 50.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:34:29.505700+00:00 |
 | [‎KUNSTSCHATTEN UIT DE BENDIKTIJNERABDIJ VAN ADMONT / MERVEILLES DE L'ABBAYE BENEDICTINE D'ADMONT / KUNSTSCHATZE AUS DEM ADMONTER BENDIKTINERSTIFT,‎](https://www.livre-rare-book.com/book/29950017/16219) | — | 12.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:44:04.302250+00:00 |
@@ -80,31 +80,31 @@ Hinnaliik eristab müüja pakkumisi, oksjoni hetkepakkumisi ja kinnitatud lõpph
 | [‎La Bénédictine de l'ancienne abbaye de Fécamp. Rouen, Lecerf, 1905, in-folio, percaline. verte illustrée en couleurs, 48 pages.‎](https://www.livre-rare-book.com/book/5472962/1470) | — | 150.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:31:07.646166+00:00 |
 | [‎La Bénédictine face à ses contrefacteurs.‎](https://www.livre-rare-book.com/book/5472417/9339) | — | 180.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:59:59.069106+00:00 |
 | [‎La Trappe Mieux Connue Ou Apperçu Descriptif et raisonné Sur Le Monastère De La maison-Dieu , Notre Dame De La Trappe‎](https://www.livre-rare-book.com/book/5472588/21391) | — | 28.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:34:24.329056+00:00 |
-| [‎Le Cinquantenaire de la BENEDICTINE.  Fécamp. 1863-1913.‎](https://www.livre-rare-book.com/book/5472549/40135) | — | 180.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:28:53.161213+00:00 |
+| [‎Le Cinquantenaire de la BENEDICTINE.  Fécamp. 1863-1913.‎](https://www.livre-rare-book.com/book/5472549/40135) | — | 180.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:01:51.444260+00:00 |
 | [‎Le cinquantenaire de la Bénédictine Fécamp 1863-1913.‎](https://www.livre-rare-book.com/book/5472417/5890) | — | 120.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:59:56.541152+00:00 |
 | [‎Les Heures Bénédictines‎](https://www.livre-rare-book.com/book/31424634/4306) | — | 12.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:59:28.271606+00:00 |
 | [‎Les Sacramentaires et les Missels Manuscrits. des bibliothèques publiques de France. Tome III‎](https://www.livre-rare-book.com/book/5472562/108205) | — | 209.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:36:24.804131+00:00 |
 | [‎Les insinuations de la divine piété de sainte Gertrude, vierge, abbesse de l'ordre de S.Benoit. Avec l'abbregé de sa vie (traduction nouvelle)‎](https://www.livre-rare-book.com/book/30345129/H59598) | — | 350.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:44:09.208786+00:00 |
-| [‎Les origines bénédictines : Subiaco, Mont-Cassin, Monte-Olivetto / Gustave Clausse, architecte‎](https://www.livre-rare-book.com/book/5472562/106056) | — | 39.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:28:55.607586+00:00 |
+| [‎Les origines bénédictines : Subiaco, Mont-Cassin, Monte-Olivetto / Gustave Clausse, architecte‎](https://www.livre-rare-book.com/book/5472562/106056) | — | 39.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:01:53.897966+00:00 |
 | [‎Livre d’Eglise Latin-François, suivant le Bréviaire et le Nouveau Missel de Paris, contenant l’Office du Matin pour les Dimanches & les Fêtes de l’Année. Imprimé par ordre de Monseigneur l’Archevêque. ‎](https://www.livre-rare-book.com/book/25133082/P2-7B-7) | — | 400.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:17:48.201193+00:00 |
 | [‎L’Office de la Semaine Sainte, selon le Missel & Breviaire Romain : Avec la Concordance du Missel et Breviaire de Paris. Ensemble l’explication des sacrez Mysteres representez par les Ceremonies de cet Ordre. Par Fr. Daniel de Cigongne, de l’Ordre de Saint François.‎](https://www.livre-rare-book.com/book/5472266/R42) | — | 140.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:17:50.866435+00:00 |
 | [‎MISSALE ROMANUM EX DECRETO SACRO-SANCTI CONCILII TRIDENTINI RESTITUTUM. PII V. Pont. Max. Jussu editum, et Clementis VIII. Primum nunc denuo urbani papae VIII. Auctiritate recognitum. Una com omnibus alionum sanctorum missis ab Innocentio X. Caeterisque summis pontificibus concessis.‎](https://www.livre-rare-book.com/book/5472326/15862) | — | 150.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:42:23.683267+00:00 |
 | [‎MISSEL BIBLIQUE de TOUS les JOURS‎](https://www.livre-rare-book.com/book/5472668/LFA-126745061) | — | 8.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:43:49.403348+00:00 |
 | [‎MISSEL BIBLIQUE de TOUS les JOURS‎](https://www.livre-rare-book.com/book/5472668/LFA-126748442) | — | 8.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:43:51.937738+00:00 |
-| [‎MISSEL DE LA SAINTE COMMUNION contenant l'Office des Dimanches, les Epîtres, les Evangiles, les principales fêtes de l'année. Latin-français.‎](https://www.livre-rare-book.com/book/5472601/GITj421) | — | 30.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:30:52.787030+00:00 |
+| [‎MISSEL DE LA SAINTE COMMUNION contenant l'Office des Dimanches, les Epîtres, les Evangiles, les principales fêtes de l'année. Latin-français.‎](https://www.livre-rare-book.com/book/5472601/GITj421) | — | 30.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:02:21.873117+00:00 |
 | [‎MISSEL DE NOTRE-DAME DE LOURDES‎](https://www.livre-rare-book.com/book/5472566/73275) | — | 20.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:42:36.052428+00:00 |
 | [‎MISSEL DE SAINT JOSEPH‎](https://www.livre-rare-book.com/book/5472566/66046) | — | 30.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:42:40.896470+00:00 |
 | [‎MISSEL DES CATACOMBES.‎](https://www.livre-rare-book.com/book/5472601/GITj436) | — | 80.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:31:00.432849+00:00 |
 | [‎MISSEL DES CATACOMBES‎](https://www.livre-rare-book.com/book/5472549/50189) | — | 220.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:01:50.419653+00:00 |
 | [‎MISSEL DES PELERINAGES.‎](https://www.livre-rare-book.com/book/18940042/REL315M) | — | 200.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:42:45.757618+00:00 |
 | [‎MISSEL DES SAINTES FEMMES DE FRANCE.‎](https://www.livre-rare-book.com/book/5472601/GITj407) | — | 80.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T11:16:17.829919+00:00 |
-| [‎MISSEL ROMAIN dit de Jeanne d'Arc.‎](https://www.livre-rare-book.com/book/5472601/GITj420) | — | 35.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:30:50.217228+00:00 |
-| [‎MISSEL ROMAIN à l'usage des Fidèles approuvé par Monseigneur l'Archevêque de Tours.‎](https://www.livre-rare-book.com/book/5472601/GITj419) | — | 35.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:30:47.831399+00:00 |
-| [‎MISSEL ROMAIN à l'usage des Fidèles du Diocèse de Rouen.‎](https://www.livre-rare-book.com/book/5472601/GITj418) | — | 35.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:30:45.452151+00:00 |
-| [‎MISSEL ROMAIN à l'usage des Fidèles du Diocèse de Rouen.‎](https://www.livre-rare-book.com/book/5472601/GITj434) | — | 40.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:30:57.858487+00:00 |
-| [‎MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472601/GITj410) | — | 250.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:30:42.961066+00:00 |
-| [‎MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472601/GITj409) | — | 250.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:30:40.400266+00:00 |
-| [‎MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472601/GITj426) | — | 30.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:30:55.280708+00:00 |
+| [‎MISSEL ROMAIN dit de Jeanne d'Arc.‎](https://www.livre-rare-book.com/book/5472601/GITj420) | — | 35.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:02:19.325376+00:00 |
+| [‎MISSEL ROMAIN à l'usage des Fidèles approuvé par Monseigneur l'Archevêque de Tours.‎](https://www.livre-rare-book.com/book/5472601/GITj419) | — | 35.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:02:16.821515+00:00 |
+| [‎MISSEL ROMAIN à l'usage des Fidèles du Diocèse de Rouen.‎](https://www.livre-rare-book.com/book/5472601/GITj418) | — | 35.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:02:14.337169+00:00 |
+| [‎MISSEL ROMAIN à l'usage des Fidèles du Diocèse de Rouen.‎](https://www.livre-rare-book.com/book/5472601/GITj434) | — | 40.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:02:27.097442+00:00 |
+| [‎MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472601/GITj410) | — | 250.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:02:11.686757+00:00 |
+| [‎MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472601/GITj409) | — | 250.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:02:09.079946+00:00 |
+| [‎MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472601/GITj426) | — | 30.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:02:24.491972+00:00 |
 | [‎Missale Aurelianense.‎](https://www.livre-rare-book.com/book/29917375/WOC-2644) | — | 700.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:02:00.719530+00:00 |
 | [‎Missale Romanum - Ex Decreto Sacrosancti Concilii Tridentini  Restitutum S. Pii V. Pontificis Maximi Jussu Editum, Clementis VIII, Urbani VIII et Leonis XIII -  Auctoritate Recognitum, SUIVI de : Suppementum pro Diocesi Ambianensi A S. R. Congregatione Approbatum decreto  XIX Septembris M DCCC LI et de Mandato illustrissimi ac Reverendissimi DD. Joannis Baptiste Marlae Simonis JACQUENET episcopi Ambianensis  Editum‎](https://www.livre-rare-book.com/book/5472431/24499) | — | 120.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:42:21.306272+00:00 |
 | [‎Missale Romanum […] S. Pii V. Pontificis Maximi […]‎](https://www.livre-rare-book.com/book/5472562/144610) | — | 112.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:43:46.875752+00:00 |
@@ -126,7 +126,7 @@ Hinnaliik eristab müüja pakkumisi, oksjoni hetkepakkumisi ja kinnitatud lõpph
 | [‎Missel.‎](https://www.livre-rare-book.com/book/19891387/DEZ-875) | — | 180.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:42:28.567015+00:00 |
 | [‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎](https://www.livre-rare-book.com/book/30345129/R119471) | — | 600.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:34:19.367460+00:00 |
 | [‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎](https://www.livre-rare-book.com/book/30345129/R119472) | — | 800.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:34:21.832143+00:00 |
-| [‎OFFICE DE LA QUINZAINE DE PAQUES en latin et en françois, extrait du Bréviaire et du Missel de Paris.‎](https://www.livre-rare-book.com/book/5472601/GITg750) | — | — | asking | discovered_unverified | 2026-12-13T12:04:38.531323+00:00 |
+| [‎OFFICE DE LA QUINZAINE DE PAQUES en latin et en françois, extrait du Bréviaire et du Missel de Paris.‎](https://www.livre-rare-book.com/book/5472601/GITg750) | — | 100.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T13:02:01.403606+00:00 |
 | [‎ORDONNANCE DE LOUIS XV, Roi de France et de Navarre, POUR FIXER LA JURISPRUDENCE SUR LA NATURE, LA FORME, LES CHARGES & LES CONDITIONS DES DONATIONS, Donnée à Versailles au mois de Février 1731 ; Avec des observations, Autorisées par les Ordonnances, le Droit Romain, & les Arrêts des Parlemens, Seconde éd., revue, corrigée, & considérablement augmentée‎](https://www.livre-rare-book.com/book/5472459/42530) | — | 320.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:36:34.274673+00:00 |
 | [‎ORDONNANCE DE LOUIS XV, Roi de France et de Navarre, POUR FIXER LA JURISPRUDENCE sur la nature, la forme, les charges & les conditions des Donations, donnée à Versailles au mois de Février 1731, avec des OBSERVATIONS, autorisées par les Ordonnances, le Droit Romain, & les Arrêts des Parlemens, suivi des QUESTIONS REMARQUABLES SUR LA MATIÈRE DES DONATIONS AVEC PLUSIEURS ARRÊTS DU PARLEMENT DE TOULOUSE, pour servir de Supplément aux Observations su l’Ordonnance du mois de février 1731, 2nde éd. revue, corrigée, & considérablement augmentée‎](https://www.livre-rare-book.com/book/5472459/37615) | — | 280.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:36:31.915862+00:00 |
 | [‎Oeuvres spirituelles Tome I. Les exercices‎](https://www.livre-rare-book.com/book/30345129/R63475) | — | 30.00 EUR | asking | listed_subject_to_prior_sale | 2026-12-13T12:05:14.503515+00:00 |
@@ -261,32 +261,32 @@ Hinnaliik eristab müüja pakkumisi, oksjoni hetkepakkumisi ja kinnitatud lõpph
 
 ## Viimase käivituse kontrollid
 
-- [http_200](https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=1)
-- [request_error](https://www.livre-rare-book.com/t/main/101129974-trappists/books/AUTHOR_AZ/75)
-- [robots_unavailable_or_disallowed](https://www.livre-rare-book.com/search/results?ageFilter=ALL&author=&century=EITHEENTH&currentFairFilter=false&description=&resultsPerPage=25&sorting=AUTHOR_AZ&title=&topic=101129957)
-- [robots_unavailable_or_disallowed](https://www.livre-rare-book.com/search/results?ageFilter=ALL&author=&century=SEVENTEENTH&currentFairFilter=false&description=&resultsPerPage=25&sorting=AUTHOR_AZ&title=&topic=101127386)
-- [robots_unavailable_or_disallowed](https://www.livre-rare-book.com/search/results?ageFilter=ALL&author=&century=SEVENTEENTH&currentFairFilter=false&description=&resultsPerPage=25&sorting=AUTHOR_AZ&title=&topic=101129957)
-- [http_200](https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/150)
-- [parsed](https://www.forumrarebooks.com/item/arnobius_and_desiderius_erasmus_editor__arnobii_aphri_vetusti_pariter_ac_laudatissimi_scriptoris_in.html?c=0953FE2C125A&sc=6C53EF57B109)
-- [parse_unverified](https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine__explanatio_psalmorum_incipit_annotatio_principaliu_m_sententiariu_m_.html?c=0953FE2C125A&sc=6C53EF57B109)
-- [parse_unverified](https://www.forumrarebooks.com/item/agricola_daniel_and_urs_graf_illustrator__passio_domini_nostri_jesu_christi_s_ecundu_m_serie_m_q_ua_ttuor.html?c=0953FE2C125A)
-- [parsed](https://www.livre-rare-book.com/book/30607419/057552)
-- [parsed](https://www.livre-rare-book.com/book/31424634/4306)
-- [parsed](https://www.livre-rare-book.com/book/5472273/101952aaf)
-- [parsed](https://www.livre-rare-book.com/book/5472273/138386aaf)
-- [parsed](https://www.livre-rare-book.com/book/5472273/50803aaf)
-- [parsed](https://www.livre-rare-book.com/book/5472273/54775aaf)
-- [parsed](https://www.livre-rare-book.com/book/5472284/26773)
-- [parsed](https://www.livre-rare-book.com/book/5472284/26888)
-- [parsed](https://www.livre-rare-book.com/book/5472284/9164)
-- [parsed](https://www.livre-rare-book.com/book/5472297/582687)
-- [parsed](https://www.livre-rare-book.com/book/5472391/42295)
-- [parsed](https://www.livre-rare-book.com/book/5472391/43484)
-- [parsed](https://www.livre-rare-book.com/book/5472417/5890)
-- [parsed](https://www.livre-rare-book.com/book/5472417/9339)
-- [parsed](https://www.livre-rare-book.com/book/5472433/62402)
-- [request_error](https://www.livre-rare-book.com/book/5472459/52669)
-- [request_error](https://www.livre-rare-book.com/book/5472459/53219)
-- [request_error](https://www.livre-rare-book.com/book/5472496/RO80081043)
-- [host_error_cooldown](https://www.livre-rare-book.com/book/5472524/71819)
-- [host_error_cooldown](https://www.livre-rare-book.com/book/5472524/9136)
+- [http_200](https://www.forumrarebooks.com/category/religion_devotion.html)
+- [http_200](https://www.livre-rare-book.com/t/main/101129974-trappists/books/AUTHOR_AZ/75)
+- [http_200](https://www.livre-rare-book.com/t/main/101116932-orders/books/RELEVANCE/325)
+- [http_200](https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0)
+- [http_200](https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25)
+- [http_200](https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50)
+- [parsed](https://www.forumrarebooks.com/item/barrefelt_hendrik_jansen_known_as_hiel_illustrations_by_pieter_van_der_borcht__figures_de_toutes_les_plus_remarquables_histoires_et_aultres.html?c=0953FE2C125A&sc=6C53EF57B109)
+- [parse_unverified](https://www.forumrarebooks.com/item/herp_hendrik__den_spieghel_der_volmaecktheydt_seer_profijtelijck_allen_menschen_.html?c=0953FE2C125A)
+- [parse_unverified](https://www.forumrarebooks.com/item/rosemondt_godschalc__confessionale_sive_libellus_modum_confitendi_pulcherrime_co_m_plecte_n_s_.html?c=0953FE2C125A)
+- [parsed](https://www.livre-rare-book.com/book/5472549/40135)
+- [parsed](https://www.livre-rare-book.com/book/5472562/106056)
+- [parsed](https://www.livre-rare-book.com/book/5472588/34636)
+- [parsed](https://www.livre-rare-book.com/book/5472601/GITa714)
+- [parsed](https://www.livre-rare-book.com/book/5472601/GITg750)
+- [parsed](https://www.livre-rare-book.com/book/5472601/GITg759)
+- [parsed](https://www.livre-rare-book.com/book/5472601/GITh161)
+- [parsed](https://www.livre-rare-book.com/book/5472601/GITj409)
+- [parsed](https://www.livre-rare-book.com/book/5472601/GITj410)
+- [parsed](https://www.livre-rare-book.com/book/5472601/GITj418)
+- [parsed](https://www.livre-rare-book.com/book/5472601/GITj419)
+- [parsed](https://www.livre-rare-book.com/book/5472601/GITj420)
+- [parsed](https://www.livre-rare-book.com/book/5472601/GITj421)
+- [parsed](https://www.livre-rare-book.com/book/5472601/GITj426)
+- [parsed](https://www.livre-rare-book.com/book/5472601/GITj434)
+- [request_error](https://www.livre-rare-book.com/book/5472601/GITj436)
+- [request_error](https://www.livre-rare-book.com/book/5472926/CD2436)
+- [request_error](https://www.livre-rare-book.com/book/5472962/10763)
+- [host_error_cooldown](https://www.livre-rare-book.com/book/5472962/1470)
+- [host_error_cooldown](https://www.livre-rare-book.com/book/5473185/90356-C939)
