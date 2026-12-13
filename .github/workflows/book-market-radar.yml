@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - "book_market_radar/monitor.py"
+      - "book_market_radar/source_health.py"
       - "book_market_radar/offer_analysis.py"
       - "book_market_radar/offer_rules.json"
       - "book_market_radar/offer_metadata.json"
@@ -37,8 +38,10 @@ jobs:
       - run: python book_market_radar/monitor.py
       - run: python book_market_radar/offer_analysis.py --self-test
       - run: python book_market_radar/offer_analysis.py
+      - run: python book_market_radar/source_health.py --self-test
+      - run: python book_market_radar/source_health.py
       - name: Publish market summary
-        run: cat book_market_radar/data/MARKET.md book_market_radar/data/OFFER_ANALYSIS.md >> "$GITHUB_STEP_SUMMARY"
+        run: cat book_market_radar/data/MARKET.md book_market_radar/data/OFFER_ANALYSIS.md book_market_radar/data/SOURCE_HEALTH.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
