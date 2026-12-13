@@ -2,17 +2,49 @@
 
 Matching auction and lot or direct URL plus price can identify an existing registry entry. Cross-archive lot/price matches are only duplicate candidates. No automatic import, deletion or merging.
 
-Kirjeid: 77.
+Kirjeid: 109.
 
 | Staatus | Arv |
 |---|---:|
 | already_registered | 35 |
-| needs_individual_lot_validation | 17 |
-| no_positive_catalogue_evidence | 23 |
+| needs_individual_lot_validation | 39 |
+| no_positive_catalogue_evidence | 33 |
 | possible_cross_archive_duplicate | 2 |
 
 | Lot | Hind EUR | Kontroll |
 |---|---:|---|
+| [526/3242](https://www.karamitsos.com/product/lot-03242-23/) | 173.00 | needs_individual_lot_validation |
+| [526/3243](https://www.karamitsos.com/product/lot-03243-24/) | — | no_positive_catalogue_evidence |
+| [526/3244](https://www.karamitsos.com/product/lot-03244-25/) | 135.00 | needs_individual_lot_validation |
+| [526/3245](https://www.karamitsos.com/product/lot-03245-25/) | 27.00 | needs_individual_lot_validation |
+| [526/3246](https://www.karamitsos.com/product/lot-03246-25/) | 15.00 | needs_individual_lot_validation |
+| [526/3247](https://www.karamitsos.com/product/lot-03247-25/) | — | no_positive_catalogue_evidence |
+| [526/3248](https://www.karamitsos.com/product/lot-03248-22/) | 6.00 | needs_individual_lot_validation |
+| [526/3249](https://www.karamitsos.com/product/lot-03249-25/) | — | no_positive_catalogue_evidence |
+| [526/3250](https://www.karamitsos.com/product/lot-03250-25/) | 5.00 | needs_individual_lot_validation |
+| [526/3251](https://www.karamitsos.com/product/lot-03251-25/) | 7.00 | needs_individual_lot_validation |
+| [526/3252](https://www.karamitsos.com/product/lot-03252-24/) | 4.00 | needs_individual_lot_validation |
+| [526/3253](https://www.karamitsos.com/product/lot-03253-24/) | 8.00 | needs_individual_lot_validation |
+| [526/3254](https://www.karamitsos.com/product/lot-03254-25/) | — | no_positive_catalogue_evidence |
+| [526/3255](https://www.karamitsos.com/product/lot-03255-24/) | — | no_positive_catalogue_evidence |
+| [526/3256](https://www.karamitsos.com/product/lot-03256-24/) | 15.00 | needs_individual_lot_validation |
+| [526/3257](https://www.karamitsos.com/product/lot-03257-25/) | — | no_positive_catalogue_evidence |
+| [631/3321](https://www.karamitsos.com/product/lot-03321-7/) | 1500.00 | needs_individual_lot_validation |
+| [631/3322](https://www.karamitsos.com/product/lot-03322-7/) | 60.00 | needs_individual_lot_validation |
+| [631/3323](https://www.karamitsos.com/product/lot-03323-7/) | 450.00 | needs_individual_lot_validation |
+| [631/3324](https://www.karamitsos.com/product/lot-03324-7/) | 500.00 | needs_individual_lot_validation |
+| [631/3325](https://www.karamitsos.com/product/lot-03325-7/) | 75.00 | needs_individual_lot_validation |
+| [631/3326](https://www.karamitsos.com/product/lot-03326-7/) | 3000.00 | needs_individual_lot_validation |
+| [631/3327](https://www.karamitsos.com/product/lot-03327-7/) | — | no_positive_catalogue_evidence |
+| [631/3328](https://www.karamitsos.com/product/lot-03328-7/) | — | no_positive_catalogue_evidence |
+| [631/3329](https://www.karamitsos.com/product/lot-03329-7/) | 32.00 | needs_individual_lot_validation |
+| [631/3330](https://www.karamitsos.com/product/lot-03330-7/) | 140.00 | needs_individual_lot_validation |
+| [631/3331](https://www.karamitsos.com/product/lot-03331-7/) | 70.00 | needs_individual_lot_validation |
+| [631/3332](https://www.karamitsos.com/product/lot-03332-7/) | — | no_positive_catalogue_evidence |
+| [631/3333](https://www.karamitsos.com/product/lot-03333-7/) | 40.00 | needs_individual_lot_validation |
+| [631/3334](https://www.karamitsos.com/product/lot-03334-7/) | 20.00 | needs_individual_lot_validation |
+| [631/3335](https://www.karamitsos.com/product/lot-03335-7/) | 140.00 | needs_individual_lot_validation |
+| [631/3336](https://www.karamitsos.com/product/lot-03336-7/) | — | no_positive_catalogue_evidence |
 | [631/3456](https://www.karamitsos.com/product/lot-03456-4/) | — | no_positive_catalogue_evidence |
 | [443/3809](https://www.karamitsos.com/product/lot-03809-12/) | 8.00 | needs_individual_lot_validation |
 | [497/4194](https://www.karamitsos.com/product/lot-04194-9/) | — | no_positive_catalogue_evidence |
