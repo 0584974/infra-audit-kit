@@ -1,17 +1,17 @@
 {
-  "at": "2026-12-13T14:52:28.893120+00:00",
+  "at": "2026-12-14T23:25:17.188223+00:00",
   "checks": [
     {
       "url": "https://www.karamitsos.com/robots.txt",
       "status": "http_200"
     },
     {
-      "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/34/",
+      "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/35/",
       "status": "http_200",
       "discovered": 16
     },
     {
-      "url": "https://www.karamitsos.com/product/lot-03246-25/",
+      "url": "https://www.karamitsos.com/product/lot-03247-25/",
       "status": "request_error"
     }
   ],
