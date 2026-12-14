@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:00:09.109795+00:00",
+  "generated_at": "2026-12-14T08:39:04.555874+00:00",
   "metrics": [
     {
       "label": "Orduraamatute müügitulemused",
@@ -13,7 +13,7 @@
     },
     {
       "label": "Automaatsed raamatuallikad vähemalt ühe õnnestunud kontrolliga",
-      "value": 3,
+      "value": 4,
       "target": 10
     },
     {
@@ -23,27 +23,27 @@
     },
     {
       "label": "Raamatute tururegistri kirjed (sobivus veel kontrollimata)",
-      "value": 186,
+      "value": 238,
       "target": 500
     }
   ],
   "books": {
     "registered_sources": 100,
-    "sources_with_registry_records": 7,
-    "manual_or_cached_seed_sources": 7,
-    "raw_registry_rows": 186,
-    "unmeasured_search_sources": 94,
-    "publication_year_recorded": 30,
-    "year_candidates": 88,
-    "priority_report_rows": 186,
-    "edition_report_rows": 101,
+    "sources_with_registry_records": 8,
+    "manual_or_cached_seed_sources": 8,
+    "raw_registry_rows": 238,
+    "unmeasured_search_sources": 91,
+    "publication_year_recorded": 31,
+    "year_candidates": 92,
+    "priority_report_rows": 238,
+    "edition_report_rows": 102,
     "historical_detail_rows": 2025,
-    "evidence_audit_rows": 186,
+    "evidence_audit_rows": 238,
     "evidence_audit_errors": 0
   },
   "banknotes": {
-    "history_report_rows": 134,
-    "history_report_in_sync": false,
+    "history_report_rows": 143,
+    "history_report_in_sync": true,
     "types": 62,
     "collector_candidates": 141,
     "catalogue_price_candidates": 115,
@@ -55,14 +55,14 @@
       "possible_cross_archive_duplicate": 2
     },
     "collector_last_check": "2026-12-13T14:52:28.893120+00:00",
-    "quality_audit_rows": 134,
+    "quality_audit_rows": 143,
     "quality_audit_errors": 0
   },
   "changes": {
     "baseline_exists": true,
     "baseline_created_this_run": false,
-    "new_events": 0,
-    "total_events": 154,
+    "new_events": 52,
+    "total_events": 206,
     "possible_book_duplicate_groups": 0
   },
   "warning": "Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded."
