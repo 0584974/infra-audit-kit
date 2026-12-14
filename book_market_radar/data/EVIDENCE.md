@@ -2,17 +2,17 @@
 
 Flags are review signals, not proof of false data. Seller-reported year and availability do not authenticate an edition or physical copy.
 
-Kirjeid: 238; struktuurivigu: 0.
+Kirjeid: 239; struktuurivigu: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| publication_year_missing | 207 |
-| seller_missing | 203 |
+| publication_year_missing | 208 |
+| seller_missing | 204 |
 | listing_heading_not_verified_author | 128 |
-| stock_reference_missing | 95 |
+| stock_reference_missing | 96 |
 | candidate_year_unverified | 92 |
-| author_missing | 89 |
-| availability_unverified | 63 |
+| author_missing | 90 |
+| availability_unverified | 62 |
 | cached_metadata_review | 6 |
 | stock_claim_evidence_review | 4 |
 | metadata_from_other_listing | 2 |
@@ -218,7 +218,7 @@ Kirjeid: 238; struktuurivigu: 0.
 | [With the 6 large Daniel Stoopendaal maps](https://www.forumrarebooks.com/item/_bible_dutch_keur__biblia_dat_is_de_gantsche_h_schrifture_vervattende_alle_de_2.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Rare Catholic Arabic Bible, based on the very first printed Arabic translation of the Bible](https://www.forumrarebooks.com/item/_bible_arabic_old_and_new_testament__kitab_al_muqaddas_al_mushtamil_39_ala_kutub_al_39_ahd_al_39_atiq.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Royal folio Elzevier Bible with maps and a rare print series: its Rotterdam binder ranks with Magnus](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_heylige_schrifture_vervattende_alle_2.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
-| [The famous Elzevier Dutch States Bible in a magnificent contemporary binding, the elaborately decorated gilt edges showing the coat-of-arms of the De Bont family](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_heylige_schrifture_vervattende_alle.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [The famous Elzevier Dutch States Bible in a magnificent contemporary binding, the elaborately decorated gilt edges showing the coat-of-arms of the De Bont family](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_heylige_schrifture_vervattende_alle.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [The beautifully bound 17th-century States Bible of Catharina Maria Daey, presumably presented to her upon her marriage to Captain Peter Ebels](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_h_schrifture_vervattende_alle_de_4.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Extra illustrated "Staten Bijbel"](https://www.forumrarebooks.com/item/_bible_dutch__bybel_dat_is_de_gansche_h_schrift_vervattende_alle_de_kanonyke.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Very rare 18th-century Dutch pocket Bible, enlarged with rare series of 42 engraved plates](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_h_schrift_vervattende_alle_canonyke.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
@@ -258,3 +258,4 @@ Kirjeid: 238; struktuurivigu: 0.
 | [Two rare editions of sermons, printed and published at Cologne ca. 1502 and in 1505](https://www.forumrarebooks.com/item/augustinus_de_leonissa__sermones_pulcherrimi_sup_er_d_omi_nica_m_or_ati_o_n_em_pater.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Against Portugal's centralized power in Brazil](https://www.forumrarebooks.com/item/azeredo_coutinho_jose_joaquim_da_cunha_de__alegasa_otilde_juridica_na_qual_se_mostra_que_sa_otilde_do.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [De la Puente - Guida Spirituale - 1664](https://antiquechapters.com/books/de-la-puente-guida-spirituale-1664) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
+| [[Illustrations by Rudolph Stöcklin] - Missale Romanum - 1799](https://antiquechapters.com/books/illustrations-by-rudolph-stocklin-missale-romanum-1799) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |

@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-13",
-  "observations": 238,
+  "as_of": "2026-12-14",
+  "observations": 239,
   "errors": [],
   "flag_counts": {
     "listing_heading_not_verified_author": 128,
-    "stock_reference_missing": 95,
-    "author_missing": 89,
-    "availability_unverified": 63,
-    "seller_missing": 203,
-    "publication_year_missing": 207,
+    "stock_reference_missing": 96,
+    "author_missing": 90,
+    "availability_unverified": 62,
+    "seller_missing": 204,
+    "publication_year_missing": 208,
     "candidate_year_unverified": 92,
     "cached_metadata_review": 6,
     "metadata_from_other_listing": 2,
@@ -1914,8 +1914,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified"
+        "author_missing"
       ]
     },
     {
@@ -2319,6 +2318,16 @@
     {
       "url": "https://antiquechapters.com/books/de-la-puente-guida-spirituale-1664",
       "title": "De la Puente - Guida Spirituale - 1664",
+      "flags": [
+        "publication_year_missing",
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/illustrations-by-rudolph-stocklin-missale-romanum-1799",
+      "title": "[Illustrations by Rudolph Stöcklin] - Missale Romanum - 1799",
       "flags": [
         "publication_year_missing",
         "seller_missing",
