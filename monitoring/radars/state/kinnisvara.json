@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_utc": "2026-12-14T00:06:50+00:00",
+  "last_checked_utc": "2026-12-15T05:37:13+00:00",
   "overall_health": "verified",
   "source_health": {
     "eesti_ajaloolised_bing": "verified",
@@ -407,7 +407,7 @@
       "status": "verified",
       "records": 0,
       "result_count": 0,
-      "feed_items": 10,
+      "feed_items": 0,
       "evidence_status": "no_relevant_feed_results"
     },
     "athens_greece_bing": {
@@ -415,7 +415,7 @@
       "status": "verified",
       "records": 0,
       "result_count": 0,
-      "feed_items": 7,
+      "feed_items": 10,
       "evidence_status": "no_relevant_feed_results"
     },
     "us_river_condo_bing": {
