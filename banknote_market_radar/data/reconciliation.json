@@ -1,9 +1,9 @@
 {
-  "observations": 141,
+  "observations": 157,
   "counts": {
-    "needs_individual_lot_validation": 69,
-    "no_positive_catalogue_evidence": 26,
-    "already_registered": 44,
+    "needs_individual_lot_validation": 77,
+    "no_positive_catalogue_evidence": 31,
+    "already_registered": 47,
     "possible_cross_archive_duplicate": 2
   },
   "rows": [
@@ -876,6 +876,20 @@
       "history_refs": []
     },
     {
+      "url": "https://www.karamitsos.com/product/lot-06547-40/",
+      "sale_id": "750",
+      "lot_id": "6547",
+      "catalogue_price": "170.00",
+      "status": "already_registered",
+      "history_refs": [
+        {
+          "sale_id": "750",
+          "lot_id": "06547",
+          "url": "https://www.karamitsos.com/product/lot-06547-40/"
+        }
+      ]
+    },
+    {
       "url": "https://www.karamitsos.com/product/lot-06548-38/",
       "sale_id": "21",
       "lot_id": "6548",
@@ -884,11 +898,71 @@
       "history_refs": []
     },
     {
+      "url": "https://www.karamitsos.com/product/lot-06548-40/",
+      "sale_id": "750",
+      "lot_id": "6548",
+      "catalogue_price": "42.00",
+      "status": "already_registered",
+      "history_refs": [
+        {
+          "sale_id": "750",
+          "lot_id": "06548",
+          "url": "https://www.karamitsos.com/product/lot-06548-40/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06549-40/",
+      "sale_id": "750",
+      "lot_id": "6549",
+      "catalogue_price": "110.00",
+      "status": "already_registered",
+      "history_refs": [
+        {
+          "sale_id": "750",
+          "lot_id": "06549",
+          "url": "https://www.karamitsos.com/product/lot-06549-40/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06550-40/",
+      "sale_id": "750",
+      "lot_id": "6550",
+      "catalogue_price": null,
+      "status": "no_positive_catalogue_evidence",
+      "history_refs": []
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06551-39/",
+      "sale_id": "750",
+      "lot_id": "6551",
+      "catalogue_price": null,
+      "status": "no_positive_catalogue_evidence",
+      "history_refs": []
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06552-39/",
+      "sale_id": "750",
+      "lot_id": "6552",
+      "catalogue_price": null,
+      "status": "no_positive_catalogue_evidence",
+      "history_refs": []
+    },
+    {
       "url": "https://www.karamitsos.com/product/lot-06552-40/",
       "sale_id": "24",
       "lot_id": "6552",
       "catalogue_price": "52.00",
       "status": "needs_individual_lot_validation",
+      "history_refs": []
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06553-39/",
+      "sale_id": "750",
+      "lot_id": "6553",
+      "catalogue_price": null,
+      "status": "no_positive_catalogue_evidence",
       "history_refs": []
     },
     {
@@ -906,10 +980,82 @@
       ]
     },
     {
+      "url": "https://www.karamitsos.com/product/lot-06554-39/",
+      "sale_id": "750",
+      "lot_id": "6554",
+      "catalogue_price": "200.00",
+      "status": "needs_individual_lot_validation",
+      "history_refs": []
+    },
+    {
       "url": "https://www.karamitsos.com/product/lot-06554-40/",
       "sale_id": "24",
       "lot_id": "6554",
       "catalogue_price": "360.00",
+      "status": "needs_individual_lot_validation",
+      "history_refs": []
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06555-40/",
+      "sale_id": "750",
+      "lot_id": "6555",
+      "catalogue_price": null,
+      "status": "no_positive_catalogue_evidence",
+      "history_refs": []
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06556-40/",
+      "sale_id": "750",
+      "lot_id": "6556",
+      "catalogue_price": "360.00",
+      "status": "needs_individual_lot_validation",
+      "history_refs": []
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06557-39/",
+      "sale_id": "750",
+      "lot_id": "6557",
+      "catalogue_price": "60.00",
+      "status": "needs_individual_lot_validation",
+      "history_refs": []
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06558-40/",
+      "sale_id": "750",
+      "lot_id": "6558",
+      "catalogue_price": "70.00",
+      "status": "needs_individual_lot_validation",
+      "history_refs": []
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06559-39/",
+      "sale_id": "750",
+      "lot_id": "6559",
+      "catalogue_price": "65.00",
+      "status": "needs_individual_lot_validation",
+      "history_refs": []
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06560-40/",
+      "sale_id": "750",
+      "lot_id": "6560",
+      "catalogue_price": "80.00",
+      "status": "needs_individual_lot_validation",
+      "history_refs": []
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06561-38/",
+      "sale_id": "750",
+      "lot_id": "6561",
+      "catalogue_price": "1700.00",
+      "status": "needs_individual_lot_validation",
+      "history_refs": []
+    },
+    {
+      "url": "https://www.karamitsos.com/product/lot-06562-40/",
+      "sale_id": "750",
+      "lot_id": "6562",
+      "catalogue_price": "1500.00",
       "status": "needs_individual_lot_validation",
       "history_refs": []
     },

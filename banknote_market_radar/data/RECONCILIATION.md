@@ -2,13 +2,13 @@
 
 Matching auction and lot or direct URL plus price can identify an existing registry entry. Cross-archive lot/price matches are only duplicate candidates. No automatic import, deletion or merging.
 
-Kirjeid: 141.
+Kirjeid: 157.
 
 | Staatus | Arv |
 |---|---:|
-| already_registered | 44 |
-| needs_individual_lot_validation | 69 |
-| no_positive_catalogue_evidence | 26 |
+| already_registered | 47 |
+| needs_individual_lot_validation | 77 |
+| no_positive_catalogue_evidence | 31 |
 | possible_cross_archive_duplicate | 2 |
 
 | Lot | Hind EUR | Kontroll |
@@ -102,10 +102,26 @@ Kirjeid: 141.
 | [750/6544](https://www.karamitsos.com/product/lot-06544-42/) | 170.00 | needs_individual_lot_validation |
 | [750/6545](https://www.karamitsos.com/product/lot-06545-39/) | — | no_positive_catalogue_evidence |
 | [750/6546](https://www.karamitsos.com/product/lot-06546-41/) | — | no_positive_catalogue_evidence |
+| [750/6547](https://www.karamitsos.com/product/lot-06547-40/) | 170.00 | already_registered |
 | [21/6548](https://www.karamitsos.com/product/lot-06548-38/) | 55.00 | needs_individual_lot_validation |
+| [750/6548](https://www.karamitsos.com/product/lot-06548-40/) | 42.00 | already_registered |
+| [750/6549](https://www.karamitsos.com/product/lot-06549-40/) | 110.00 | already_registered |
+| [750/6550](https://www.karamitsos.com/product/lot-06550-40/) | — | no_positive_catalogue_evidence |
+| [750/6551](https://www.karamitsos.com/product/lot-06551-39/) | — | no_positive_catalogue_evidence |
+| [750/6552](https://www.karamitsos.com/product/lot-06552-39/) | — | no_positive_catalogue_evidence |
 | [24/6552](https://www.karamitsos.com/product/lot-06552-40/) | 52.00 | needs_individual_lot_validation |
+| [750/6553](https://www.karamitsos.com/product/lot-06553-39/) | — | no_positive_catalogue_evidence |
 | [24/6553](https://www.karamitsos.com/product/lot-06553-40/) | 19.00 | already_registered |
+| [750/6554](https://www.karamitsos.com/product/lot-06554-39/) | 200.00 | needs_individual_lot_validation |
 | [24/6554](https://www.karamitsos.com/product/lot-06554-40/) | 360.00 | needs_individual_lot_validation |
+| [750/6555](https://www.karamitsos.com/product/lot-06555-40/) | — | no_positive_catalogue_evidence |
+| [750/6556](https://www.karamitsos.com/product/lot-06556-40/) | 360.00 | needs_individual_lot_validation |
+| [750/6557](https://www.karamitsos.com/product/lot-06557-39/) | 60.00 | needs_individual_lot_validation |
+| [750/6558](https://www.karamitsos.com/product/lot-06558-40/) | 70.00 | needs_individual_lot_validation |
+| [750/6559](https://www.karamitsos.com/product/lot-06559-39/) | 65.00 | needs_individual_lot_validation |
+| [750/6560](https://www.karamitsos.com/product/lot-06560-40/) | 80.00 | needs_individual_lot_validation |
+| [750/6561](https://www.karamitsos.com/product/lot-06561-38/) | 1700.00 | needs_individual_lot_validation |
+| [750/6562](https://www.karamitsos.com/product/lot-06562-40/) | 1500.00 | needs_individual_lot_validation |
 | [8/6566](https://www.karamitsos.com/product/lot-06566-7/) | 90.00 | already_registered |
 | [8/6567](https://www.karamitsos.com/product/lot-06567-7/) | 220.00 | already_registered |
 | [18/6617](https://www.karamitsos.com/product/lot-06617-12/) | 440.00 | already_registered |

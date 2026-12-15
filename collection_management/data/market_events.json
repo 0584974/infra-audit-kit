@@ -4636,5 +4636,396 @@
       "source": "livre-rare-book"
     },
     "id": "4e0ff961d57fd86923ce8fc0"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06547-40",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06547-40/",
+      "title": "Karamitsos 750 / 06547",
+      "price": "170",
+      "currency": "EUR",
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "positive_realized_price_candidate",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "3c20029ba2cdec6fbdd7a7da"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06548-40",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06548-40/",
+      "title": "Karamitsos 750 / 06548",
+      "price": "42",
+      "currency": "EUR",
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "positive_realized_price_candidate",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "723f8432253b752c7c0b3632"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06549-40",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06549-40/",
+      "title": "Karamitsos 750 / 06549",
+      "price": "110",
+      "currency": "EUR",
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "positive_realized_price_candidate",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "738dd1c97bc7c959ff256770"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06550-40",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06550-40/",
+      "title": "Karamitsos 750 / 06550",
+      "price": null,
+      "currency": null,
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "discovered_unverified",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "5f5a9e8af1c67a935a021a5b"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06551-39",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06551-39/",
+      "title": "Karamitsos 750 / 06551",
+      "price": null,
+      "currency": null,
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "discovered_unverified",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "9fc99144ae62a9a599200176"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06552-39",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06552-39/",
+      "title": "Karamitsos 750 / 06552",
+      "price": null,
+      "currency": null,
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "discovered_unverified",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "1802d037342b00bd78d015b6"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06553-39",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06553-39/",
+      "title": "Karamitsos 750 / 06553",
+      "price": null,
+      "currency": null,
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "discovered_unverified",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "95a3bbed0c8262380296ba24"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06554-39",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06554-39/",
+      "title": "Karamitsos 750 / 06554",
+      "price": "200",
+      "currency": "EUR",
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "positive_realized_price_candidate",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "99707b82544584c94193d6c2"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06555-40",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06555-40/",
+      "title": "Karamitsos 750 / 06555",
+      "price": null,
+      "currency": null,
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "discovered_unverified",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "492433470bead254e21950ac"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06556-40",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06556-40/",
+      "title": "Karamitsos 750 / 06556",
+      "price": "360",
+      "currency": "EUR",
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "positive_realized_price_candidate",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "e8eccaaa4125b7c4d134ffeb"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06557-39",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06557-39/",
+      "title": "Karamitsos 750 / 06557",
+      "price": "60",
+      "currency": "EUR",
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "positive_realized_price_candidate",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "d3cf6bb4168a0486289e14c4"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06558-40",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06558-40/",
+      "title": "Karamitsos 750 / 06558",
+      "price": "70",
+      "currency": "EUR",
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "positive_realized_price_candidate",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "ff16da1fafcab3408d3525c5"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06559-39",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06559-39/",
+      "title": "Karamitsos 750 / 06559",
+      "price": "65",
+      "currency": "EUR",
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "positive_realized_price_candidate",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "cf61542c39c3f45a91bd184d"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06560-40",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06560-40/",
+      "title": "Karamitsos 750 / 06560",
+      "price": "80",
+      "currency": "EUR",
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "positive_realized_price_candidate",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "0ceda8a2c205fecfc9046f40"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06561-38",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06561-38/",
+      "title": "Karamitsos 750 / 06561",
+      "price": "1700",
+      "currency": "EUR",
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "positive_realized_price_candidate",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "4079752ee4519208ab3c2bf0"
+  },
+  {
+    "kind": "new_historical_banknote_candidate",
+    "key": "banknote:https://www.karamitsos.com/product/lot-06562-40",
+    "at": "2026-12-14T23:25:17.188223+00:00",
+    "before": null,
+    "after": {
+      "domain": "banknote",
+      "url": "https://www.karamitsos.com/product/lot-06562-40/",
+      "title": "Karamitsos 750 / 06562",
+      "price": "1500",
+      "currency": "EUR",
+      "price_type": "historical_catalogue_price_candidate",
+      "status": "positive_realized_price_candidate",
+      "evidence": "catalogue_candidate",
+      "observed": "2026-12-14T23:25:17.188223+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "karamitsos"
+    },
+    "id": "188f97bdcd3bdd2823df74bd"
+  },
+  {
+    "kind": "new_book_observation",
+    "key": "book:https://antiquechapters.com/books/illustrations-by-rudolph-stocklin-missale-romanum-1799",
+    "at": "2026-12-14T20:51:49.261701+00:00",
+    "before": null,
+    "after": {
+      "domain": "book",
+      "url": "https://antiquechapters.com/books/illustrations-by-rudolph-stocklin-missale-romanum-1799",
+      "title": "[Illustrations by Rudolph Stöcklin] - Missale Romanum - 1799",
+      "price": "1099",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale",
+      "evidence": "direct_http_structured_listing",
+      "observed": "2026-12-14T20:51:49.261701+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "antiquechapters"
+    },
+    "id": "ac9afdccfd4151f90a9fcc90"
+  },
+  {
+    "kind": "status_changed",
+    "key": "book:https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_heylige_schrifture_vervattende_alle.html",
+    "at": "2026-12-14T20:51:56.373418+00:00",
+    "before": {
+      "domain": "book",
+      "url": "https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_heylige_schrifture_vervattende_alle.html?c=0953FE2C125A&sc=6C53EF57B109",
+      "title": "The famous Elzevier Dutch States Bible in a magnificent contemporary binding, the elaborately decorated gilt edges showing the coat-of-arms of the De Bont family",
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified",
+      "evidence": "category_link",
+      "observed": "2026-12-13T14:59:53.253697+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "dealer-antiquariaat-forum"
+    },
+    "after": {
+      "domain": "book",
+      "url": "https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_heylige_schrifture_vervattende_alle.html?c=0953FE2C125A&sc=6C53EF57B109",
+      "title": "The famous Elzevier Dutch States Bible in a magnificent contemporary binding, the elaborately decorated gilt edges showing the coat-of-arms of the De Bont family",
+      "price": "45000",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale",
+      "evidence": "direct_http_listing",
+      "observed": "2026-12-14T20:51:56.373418+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "dealer-antiquariaat-forum"
+    },
+    "id": "3e32788d8acca0f91b7dd5f9"
   }
 ]

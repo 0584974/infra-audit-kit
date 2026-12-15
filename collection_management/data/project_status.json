@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:39:04.555874+00:00",
+  "generated_at": "2026-12-15T14:43:48.265369+00:00",
   "metrics": [
     {
       "label": "Orduraamatute müügitulemused",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Raamatute tururegistri kirjed (sobivus veel kontrollimata)",
-      "value": 238,
+      "value": 239,
       "target": 500
     }
   ],
@@ -31,38 +31,38 @@
     "registered_sources": 100,
     "sources_with_registry_records": 8,
     "manual_or_cached_seed_sources": 8,
-    "raw_registry_rows": 238,
+    "raw_registry_rows": 239,
     "unmeasured_search_sources": 91,
     "publication_year_recorded": 31,
     "year_candidates": 92,
-    "priority_report_rows": 238,
+    "priority_report_rows": 239,
     "edition_report_rows": 102,
     "historical_detail_rows": 2025,
-    "evidence_audit_rows": 238,
+    "evidence_audit_rows": 239,
     "evidence_audit_errors": 0
   },
   "banknotes": {
     "history_report_rows": 143,
     "history_report_in_sync": true,
     "types": 62,
-    "collector_candidates": 141,
-    "catalogue_price_candidates": 115,
+    "collector_candidates": 157,
+    "catalogue_price_candidates": 126,
     "detail_price_candidates": 0,
     "collector_reconciliation": {
-      "needs_individual_lot_validation": 69,
-      "no_positive_catalogue_evidence": 26,
-      "already_registered": 44,
+      "needs_individual_lot_validation": 77,
+      "no_positive_catalogue_evidence": 31,
+      "already_registered": 47,
       "possible_cross_archive_duplicate": 2
     },
-    "collector_last_check": "2026-12-13T14:52:28.893120+00:00",
+    "collector_last_check": "2026-12-14T23:25:17.188223+00:00",
     "quality_audit_rows": 143,
     "quality_audit_errors": 0
   },
   "changes": {
     "baseline_exists": true,
     "baseline_created_this_run": false,
-    "new_events": 52,
-    "total_events": 206,
+    "new_events": 18,
+    "total_events": 224,
     "possible_book_duplicate_groups": 0
   },
   "warning": "Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded."
