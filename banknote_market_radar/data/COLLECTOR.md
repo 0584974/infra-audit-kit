@@ -183,7 +183,7 @@ Kandidaate: 173; robotipoliitika loetav: True.
 ## Viimased päringud
 
 - [http_200](https://www.karamitsos.com/robots.txt)
-- [http_200](https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/)
-- [parse_unverified](https://www.karamitsos.com/product/lot-03248-22/)
-- [parse_unverified](https://www.karamitsos.com/product/lot-03249-25/)
-- [parse_unverified](https://www.karamitsos.com/product/lot-03250-25/)
+- [http_200](https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/2/)
+- [parse_unverified](https://www.karamitsos.com/product/lot-03251-25/)
+- [parse_unverified](https://www.karamitsos.com/product/lot-03252-24/)
+- [parse_unverified](https://www.karamitsos.com/product/lot-03253-24/)

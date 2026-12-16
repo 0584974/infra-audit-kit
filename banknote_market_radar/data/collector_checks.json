@@ -1,25 +1,25 @@
 {
-  "at": "2026-12-16T01:32:15.066349+00:00",
+  "at": "2026-12-16T16:18:45.372236+00:00",
   "checks": [
     {
       "url": "https://www.karamitsos.com/robots.txt",
       "status": "http_200"
     },
     {
-      "url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+      "url": "https://www.karamitsos.com/product-category/coins-2_0/paper-money-banknotes-541_2/greece-503_541/bank-of-crete-550_503/page/2/",
       "status": "http_200",
       "discovered": 16
     },
     {
-      "url": "https://www.karamitsos.com/product/lot-03248-22/",
+      "url": "https://www.karamitsos.com/product/lot-03251-25/",
       "status": "parse_unverified"
     },
     {
-      "url": "https://www.karamitsos.com/product/lot-03249-25/",
+      "url": "https://www.karamitsos.com/product/lot-03252-24/",
       "status": "parse_unverified"
     },
     {
-      "url": "https://www.karamitsos.com/product/lot-03250-25/",
+      "url": "https://www.karamitsos.com/product/lot-03253-24/",
       "status": "parse_unverified"
     }
   ],
