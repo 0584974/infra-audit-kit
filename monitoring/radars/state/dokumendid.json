@@ -1,9 +1,9 @@
 {
   "initialized": true,
-  "last_checked_utc": "2026-12-16T03:56:35+00:00",
-  "overall_health": "verified",
+  "last_checked_utc": "2026-12-16T19:08:06+00:00",
+  "overall_health": "partial_verified",
   "source_health": {
-    "maru_kirikud": "verified",
+    "maru_kirikud": "failed",
     "dokumendiregister_index": "verified",
     "muinsuskaitse_index": "verified"
   },
@@ -108,11 +108,8 @@
   "source_evidence": {
     "maru_kirikud": {
       "source": "maru_kirikud",
-      "status": "verified",
-      "records": 18,
-      "result_count": 18,
-      "queries": 4,
-      "evidence_status": "relevant_candidates"
+      "status": "failed",
+      "error": "RuntimeError: 500 Server Error: Internal Server Error for url: https://adr.envir.ee/api/v1/documents.json?orgId=71&title=Kanepi+vald%2C+Kiriku+tee+5&limit=50&offset=0"
     },
     "dokumendiregister_index": {
       "source": "dokumendiregister_index",
