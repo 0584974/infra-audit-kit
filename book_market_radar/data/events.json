@@ -5607,5 +5607,39 @@
       "price_type": "asking",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://inlibris.com/item/bn67628/",
+    "at": "2026-12-16T15:23:48.148938+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "18000.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_colenso_william___drop_title_he_inoinga_ma_te_tangate_e_wakaaro_atu_ana_ki_te.html?c=0953FE2C125A&sc=432EEB2B78CB",
+    "at": "2026-12-16T15:24:00.524221+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "450",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

@@ -12,7 +12,7 @@ Kirjeid: 245; struktuurivigu: 0.
 | stock_reference_missing | 100 |
 | author_missing | 94 |
 | candidate_year_unverified | 94 |
-| availability_unverified | 58 |
+| availability_unverified | 56 |
 | cached_metadata_review | 6 |
 | stock_claim_evidence_review | 4 |
 | metadata_from_other_listing | 2 |
@@ -238,7 +238,7 @@ Kirjeid: 245; struktuurivigu: 0.
 | [Astesanus de Ast, Canones poenitentiales](https://inlibris.com/item/bn17343/) | publication_year_missing, author_missing, availability_unverified |
 | [Antoninus Florentinus. Chronicon (Summa historialis). Partes I-III. Nuremberg, 31 Jul 1484.](https://inlibris.com/item/bn68857/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Arinze, Francis Kardinal, Erzbischof von Onitsha und Kurienkardinal (geb. 1932). Ms. Brief mit eigenh. U. Vatikan, Weihnachten 2010.](https://inlibris.com/item/bn56267/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
-| [[Arma Christi]. Exhortatio S. Augustini Psal. 36. Conc. 2. post init. Ad Patientia[m] Exemplo … Austria or Bohemia, ca. 1650-1720.](https://inlibris.com/item/bn67628/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [[Arma Christi]. Exhortatio S. Augustini Psal. 36. Conc. 2. post init. Ad Patientia[m] Exemplo … Austria or Bohemia, ca. 1650-1720.](https://inlibris.com/item/bn67628/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [[Ars moriendi]. Novum calendarium ad bene moriendum perquam utile a quodam sacerdote de … Steyr, 1753.](https://inlibris.com/item/bn22225/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [A rare survival of a printing device: a woodblock for the cross-cultural printing of a Hebrew publication of the Song of Solomon](https://www.forumrarebooks.com/item/_arabic_script_printer_s_woodblock__hand_cut_woodblock_bearing_the_text_safr_nishd_al_nishad_li_s_uuml_leyman.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | ["As famous for its unintelligibility, as it is sought after for its rarity"](https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
@@ -246,7 +246,7 @@ Kirjeid: 245; struktuurivigu: 0.
 | [1511 Paris book of hours printed on vellum, with 17 large & 27 small illustrations plus more in the borders: only known complete copy of this edition, possibly from the great Harleian Library](https://www.forumrarebooks.com/item/_book_of_hours__hore_horae_beate_marie_virginis_secundum_usum_romanum_ad.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Edition of the famous Plantin-Book of Hours with 16 engraved illustrations](https://www.forumrarebooks.com/item/_book_of_hours__officium_b_eatae_mariae_virg_inis_nuper_reformatum_et_pii.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Extremely rare breviary from the late Plantin press, with 17 plates](https://www.forumrarebooks.com/item/_breviary__breviarium_romanum_ex_decreto_sacrosancti_concilii_tridentini.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
-| [Prayer in Maori for adults seeking baptism](https://www.forumrarebooks.com/item/_colenso_william___drop_title_he_inoinga_ma_te_tangate_e_wakaaro_atu_ana_ki_te.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Prayer in Maori for adults seeking baptism](https://www.forumrarebooks.com/item/_colenso_william___drop_title_he_inoinga_ma_te_tangate_e_wakaaro_atu_ana_ki_te.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Chromolithographed Art Nouveau prayer book in a high relief hallmarked silver binding](https://www.forumrarebooks.com/item/condio_luigi__preghiere_miniature_di_vittorio_vulten_torino_carlo_de_martini.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Beautifully illustrated prayers for practically every day of the liturgical year](https://www.forumrarebooks.com/item/_devotional_prints___gebeden_en_evangelien_op_de_zondagen_antwerp_johannes_carolus.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Fables for Christians, by one of the founders of Rosicrucianism](https://www.forumrarebooks.com/item/_andreae_johann_valentin__mythologiae_christianae_sive_virtutum_amp_vitiorum_vitae_humanae.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
