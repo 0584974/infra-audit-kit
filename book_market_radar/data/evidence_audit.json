@@ -1,14 +1,14 @@
 {
   "as_of": "2026-12-16",
-  "observations": 244,
+  "observations": 245,
   "errors": [],
   "flag_counts": {
     "listing_heading_not_verified_author": 130,
-    "stock_reference_missing": 99,
-    "author_missing": 93,
-    "availability_unverified": 59,
-    "seller_missing": 209,
-    "publication_year_missing": 210,
+    "stock_reference_missing": 100,
+    "author_missing": 94,
+    "availability_unverified": 58,
+    "seller_missing": 210,
+    "publication_year_missing": 211,
     "candidate_year_unverified": 94,
     "cached_metadata_review": 6,
     "metadata_from_other_listing": 2,
@@ -2166,8 +2166,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified"
+        "author_missing"
       ]
     },
     {
@@ -2374,6 +2373,16 @@
       "url": "https://www.catawiki.com/en/l/108510129-aa-vv-pontificale-romanum-1572",
       "title": "Pontificale Romanum",
       "flags": [
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/francis-garnung-max-ernst-lars-bo-le-meneur-d-ombres-1-25-ex-n-tirage-de-tete-av",
+      "title": "Francis GARNUNG / Max ERNST / LARS BO - Le Meneur d'ombres [1/25 ex. n° TIRAGE de TÊTE avec SUITE & ESTAMPE ORIGINALE SIGNÉE] - 1961",
+      "flags": [
+        "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
         "author_missing"

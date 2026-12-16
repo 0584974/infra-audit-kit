@@ -2,17 +2,17 @@
 
 Flags are review signals, not proof of false data. Seller-reported year and availability do not authenticate an edition or physical copy.
 
-Kirjeid: 244; struktuurivigu: 0.
+Kirjeid: 245; struktuurivigu: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| publication_year_missing | 210 |
-| seller_missing | 209 |
+| publication_year_missing | 211 |
+| seller_missing | 210 |
 | listing_heading_not_verified_author | 130 |
-| stock_reference_missing | 99 |
+| stock_reference_missing | 100 |
+| author_missing | 94 |
 | candidate_year_unverified | 94 |
-| author_missing | 93 |
-| availability_unverified | 59 |
+| availability_unverified | 58 |
 | cached_metadata_review | 6 |
 | stock_claim_evidence_review | 4 |
 | metadata_from_other_listing | 2 |
@@ -243,7 +243,7 @@ Kirjeid: 244; struktuurivigu: 0.
 | [A rare survival of a printing device: a woodblock for the cross-cultural printing of a Hebrew publication of the Song of Solomon](https://www.forumrarebooks.com/item/_arabic_script_printer_s_woodblock__hand_cut_woodblock_bearing_the_text_safr_nishd_al_nishad_li_s_uuml_leyman.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | ["As famous for its unintelligibility, as it is sought after for its rarity"](https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Emblem book engraved by some of the best Antwerp artists of its time](https://www.forumrarebooks.com/item/biverus_pierre__sacrum_oratorium_piarum_imaginum_immaculatae_mariae_et_animae.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
-| [1511 Paris book of hours printed on vellum, with 17 large & 27 small illustrations plus more in the borders: only known complete copy of this edition, possibly from the great Harleian Library](https://www.forumrarebooks.com/item/_book_of_hours__hore_horae_beate_marie_virginis_secundum_usum_romanum_ad.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [1511 Paris book of hours printed on vellum, with 17 large & 27 small illustrations plus more in the borders: only known complete copy of this edition, possibly from the great Harleian Library](https://www.forumrarebooks.com/item/_book_of_hours__hore_horae_beate_marie_virginis_secundum_usum_romanum_ad.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Edition of the famous Plantin-Book of Hours with 16 engraved illustrations](https://www.forumrarebooks.com/item/_book_of_hours__officium_b_eatae_mariae_virg_inis_nuper_reformatum_et_pii.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Extremely rare breviary from the late Plantin press, with 17 plates](https://www.forumrarebooks.com/item/_breviary__breviarium_romanum_ex_decreto_sacrosancti_concilii_tridentini.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Prayer in Maori for adults seeking baptism](https://www.forumrarebooks.com/item/_colenso_william___drop_title_he_inoinga_ma_te_tangate_e_wakaaro_atu_ana_ki_te.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
@@ -264,3 +264,4 @@ Kirjeid: 244; struktuurivigu: 0.
 | [Thomas Aquinas – Summa Theologiae (Prima secundae)](https://www.catawiki.com/en/l/108295118-incunable-thomas-aquinas-summa-theologiae-1496) | seller_missing, stock_reference_missing, author_missing |
 | [Thomas Aquinatis – Summa contra Gentiles](https://www.catawiki.com/en/l/109273533-thomas-aquinatis-summa-contra-gentiles-1552) | seller_missing, stock_reference_missing, author_missing |
 | [Pontificale Romanum](https://www.catawiki.com/en/l/108510129-aa-vv-pontificale-romanum-1572) | seller_missing, stock_reference_missing, author_missing |
+| [Francis GARNUNG / Max ERNST / LARS BO - Le Meneur d'ombres [1/25 ex. n° TIRAGE de TÊTE avec SUITE & ESTAMPE ORIGINALE SIGNÉE] - 1961](https://antiquechapters.com/books/francis-garnung-max-ernst-lars-bo-le-meneur-d-ombres-1-25-ex-n-tirage-de-tete-av) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
