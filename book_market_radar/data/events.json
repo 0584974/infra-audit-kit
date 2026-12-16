@@ -5314,5 +5314,114 @@
       "price_type": "asking",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/29950017/64484",
+    "at": "2026-12-16T00:21:45.957743+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/29950017/64493",
+    "at": "2026-12-16T00:21:45.957759+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://antiquechapters.com/books/franciscus-gomarus-opera-theologica-omnia-1644",
+    "at": "2026-12-16T00:22:04.968853+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": "899.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    },
+    "after": {
+      "price": "899.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "not_listed_as_in_stock"
+    }
+  },
+  {
+    "url": "https://antiquechapters.com/books/de-la-puente-guida-spirituale-1664",
+    "at": "2026-12-16T00:22:09.783340+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": "799.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    },
+    "after": {
+      "price": "799.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "not_listed_as_in_stock"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_bible_dutch_keur__biblia_dat_is_de_gantsche_h_schrifture_vervattende_alle_de.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-16T00:22:11.918949+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "7500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/29950017/64484",
+    "at": "2026-12-16T00:22:20.966633+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "110.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/29950017/64493",
+    "at": "2026-12-16T00:22:23.473301+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "200.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

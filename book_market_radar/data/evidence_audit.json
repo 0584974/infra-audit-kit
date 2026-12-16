@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-14",
-  "observations": 239,
+  "as_of": "2026-12-16",
+  "observations": 241,
   "errors": [],
   "flag_counts": {
-    "listing_heading_not_verified_author": 128,
+    "listing_heading_not_verified_author": 130,
     "stock_reference_missing": 96,
     "author_missing": 90,
-    "availability_unverified": 62,
-    "seller_missing": 204,
-    "publication_year_missing": 208,
-    "candidate_year_unverified": 92,
+    "availability_unverified": 61,
+    "seller_missing": 206,
+    "publication_year_missing": 210,
+    "candidate_year_unverified": 94,
     "cached_metadata_review": 6,
     "metadata_from_other_listing": 2,
     "stock_claim_evidence_review": 4
@@ -1871,8 +1871,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified"
+        "author_missing"
       ]
     },
     {
@@ -2333,6 +2332,26 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing"
+      ]
+    },
+    {
+      "url": "https://www.livre-rare-book.com/book/29950017/64484",
+      "title": "‎Life and Death at a Nubian Monastery. The Collected Funerary Epigraphy from Ghazali‎",
+      "flags": [
+        "publication_year_missing",
+        "candidate_year_unverified",
+        "seller_missing",
+        "listing_heading_not_verified_author"
+      ]
+    },
+    {
+      "url": "https://www.livre-rare-book.com/book/29950017/64493",
+      "title": "‎Book Collections as Archaeological Sites. A Study of Interconnectedness and Meaning in the Historical Library of the Canonesses Regular of Soeterbeeck‎",
+      "flags": [
+        "publication_year_missing",
+        "candidate_year_unverified",
+        "seller_missing",
+        "listing_heading_not_verified_author"
       ]
     }
   ],
