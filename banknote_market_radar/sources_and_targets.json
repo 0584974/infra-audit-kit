@@ -100,6 +100,26 @@
         "promissory note"
       ],
       "notes": "Require actual link to locality; never count as banknote."
+    },
+    {
+      "id": "original_banknote_bundles",
+      "priority": 1,
+      "terms": [
+        "original bank bundle",
+        "original bank strap",
+        "bank-wrapped",
+        "sealed bundle",
+        "sealed brick",
+        "100 consecutive notes",
+        "100 banknotes UNC",
+        "δέσμη χαρτονομισμάτων",
+        "δεσμίδα χαρτονομισμάτων",
+        "ακυκλοφόρητα",
+        "fascio banconote",
+        "liasse de billets",
+        "Banknotenbündel"
+      ],
+      "notes": "All Greek issues regardless of year; prioritize original bank-strapped complete packs of 100 and sealed larger bricks. Distinguish original packaging from dealer-assembled lots; require evidence and mark unknowns. Search terms must be combined with Greek issuer or territory."
     }
   ],
   "sources": [
@@ -239,5 +259,18 @@
     "Keep current bids, dealer prices and sold prices distinct; no exchange conversion without dated rate.",
     "No inferred sale from disappeared listing. Separate specimen, proof, remainder, reproduction and circulated issues.",
     "No purchase or bidding authorization."
+  ],
+  "bundle_required_fields": [
+    "note_count",
+    "original_strap_status",
+    "seal_status",
+    "serial_start",
+    "serial_end",
+    "consecutive_serials",
+    "grade_raw",
+    "price_per_note",
+    "total_acquisition_cost",
+    "combined_shipping_status",
+    "packaging_evidence"
   ]
 }
