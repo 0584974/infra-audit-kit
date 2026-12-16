@@ -2,7 +2,7 @@
 
 Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded.
 
-Genereeritud: 2026-12-15T14:43:48.265369+00:00
+Genereeritud: 2026-12-16T08:57:10.075246+00:00
 
 | Näitaja | Praegu | Siht |
 |---|---:|---:|
@@ -10,7 +10,7 @@ Genereeritud: 2026-12-15T14:43:48.265369+00:00
 | Raamatute väljaandesihtmärgid | 102 | 100 |
 | Automaatsed raamatuallikad vähemalt ühe õnnestunud kontrolliga | 4 | 10 |
 | Paberrahade ajaloolised vaatlused | 143 | 500 |
-| Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 239 | 500 |
+| Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 241 | 500 |
 
 ## Raamatute andmekvaliteet
 
@@ -19,14 +19,14 @@ Genereeritud: 2026-12-15T14:43:48.265369+00:00
 | registered_sources | 100 |
 | sources_with_registry_records | 8 |
 | manual_or_cached_seed_sources | 8 |
-| raw_registry_rows | 239 |
+| raw_registry_rows | 241 |
 | unmeasured_search_sources | 91 |
 | publication_year_recorded | 31 |
-| year_candidates | 92 |
-| priority_report_rows | 239 |
+| year_candidates | 94 |
+| priority_report_rows | 241 |
 | edition_report_rows | 102 |
 | historical_detail_rows | 2025 |
-| evidence_audit_rows | 239 |
+| evidence_audit_rows | 241 |
 | evidence_audit_errors | 0 |
 
 ## Paberrahade andmekvaliteet
@@ -36,11 +36,11 @@ Genereeritud: 2026-12-15T14:43:48.265369+00:00
 | history_report_rows | 143 |
 | history_report_in_sync | True |
 | types | 62 |
-| collector_candidates | 157 |
-| catalogue_price_candidates | 126 |
+| collector_candidates | 173 |
+| catalogue_price_candidates | 142 |
 | detail_price_candidates | 0 |
-| collector_reconciliation | {'needs_individual_lot_validation': 77, 'no_positive_catalogue_evidence': 31, 'already_registered': 47, 'possible_cross_archive_duplicate': 2} |
-| collector_last_check | 2026-12-14T23:25:17.188223+00:00 |
+| collector_reconciliation | {'needs_individual_lot_validation': 89, 'no_positive_catalogue_evidence': 31, 'already_registered': 51, 'possible_cross_archive_duplicate': 2} |
+| collector_last_check | 2026-12-16T01:32:15.066349+00:00 |
 | quality_audit_rows | 143 |
 | quality_audit_errors | 0 |
 
@@ -50,8 +50,8 @@ Genereeritud: 2026-12-15T14:43:48.265369+00:00
 |---|---|
 | baseline_exists | True |
 | baseline_created_this_run | False |
-| new_events | 18 |
-| total_events | 224 |
+| new_events | 21 |
+| total_events | 245 |
 | possible_book_duplicate_groups | 0 |
 
 ## Kõikide radarite kvaliteet ja katvus
@@ -60,18 +60,18 @@ Olek pärineb salvestatud failidest. Edukas päring ei tõenda müügikuulutuse 
 
 | Radar | Viimane vaatlus UTC | Edukad päringud / kõik | Registrikirjed | Ilmsed kõrvalised viited | Karantiinis | Sisulise leiuga päringud |
 |---|---|---:|---:|---:|---:|---:|
-| dokumendid | 2026-12-15T05:39:59+00:00 | 3/3 | 18 | 0 | 0 | 1 |
-| kinnisvara | 2026-12-15T05:37:13+00:00 | 6/6 | 0 | 0 | 62 | 0 |
-| kirikud | 2026-12-15T04:00:17+00:00 | 4/4 | 0 | 0 | 0 | 0 |
-| kloostrid | 2026-12-15T05:12:59+00:00 | 6/6 | 4 | 0 | 49 | 3 |
-| raamatud | 2026-12-15T06:30:16+00:00 | 1/1 | 319 | 0 | 0 | 1 |
-| riigioksjonid | 2026-12-15T05:25:54+00:00 | 6/6 | 147 | 0 | 0 | 3 |
+| dokumendid | 2026-12-16T03:56:35+00:00 | 3/3 | 18 | 0 | 0 | 1 |
+| kinnisvara | 2026-12-16T03:55:09+00:00 | 6/6 | 0 | 0 | 62 | 0 |
+| kirikud | 2026-12-16T03:07:42+00:00 | 4/4 | 0 | 0 | 0 | 0 |
+| kloostrid | 2026-12-16T03:45:05+00:00 | 6/6 | 4 | 0 | 49 | 3 |
+| raamatud | 2026-12-16T04:15:33+00:00 | 1/1 | 321 | 0 | 0 | 1 |
+| riigioksjonid | 2026-12-16T03:49:59+00:00 | 6/6 | 168 | 0 | 0 | 3 |
 
-Maaritsa: partial_verified; {'kanepi': 'request_failed', 'maru': 'verified'}; 2026-12-15T03:31:58+00:00.
+Maaritsa: partial_verified; {'kanepi': 'request_failed', 'maru': 'verified'}; 2026-12-16T02:55:49+00:00.
 
 ### Raamatute kontrollijärjekord
 
-Trükiaasta kinnitamata: 213/239. Esimesed 25 kirjet all; aastaarvu ei tuletata automaatselt.
+Trükiaasta kinnitamata: 215/241. Esimesed 25 kirjet all; aastaarvu ei tuletata automaatselt.
 
 | Teos | Allikas |
 |---|---|
