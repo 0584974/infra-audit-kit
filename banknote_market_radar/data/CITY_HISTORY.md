@@ -3,7 +3,7 @@
 City links and sale outcomes are sourced observations, not an exhaustive catalogue. Zero means no entry, not absence from market. Unknown sale dates excluded from five-year counts. Variant signatures are provisional, not authenticated varieties or unique physical copies. No pooled price medians across grades or different issues.
 
 Sihtlinnu: 20; linnu vaatlustega: 10; linnavaatlusi: 38.
-Viie aasta aken: 2021-12-13 — 2026-12-13.
+Viie aasta aken: 2021-12-16 — 2026-12-16.
 
 | Linn | Vaatlusi | Müüdud | Viie aasta sees | Vanemad | Kuupäev teadmata |
 |---|---:|---:|---:|---:|---:|
