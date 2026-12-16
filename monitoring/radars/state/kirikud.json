@@ -1,12 +1,12 @@
 {
   "initialized": true,
-  "last_checked_utc": "2026-12-16T03:07:42+00:00",
-  "overall_health": "verified",
+  "last_checked_utc": "2026-12-16T18:20:01+00:00",
+  "overall_health": "partial_verified",
   "source_health": {
     "maru_juuru_kastolatsi": "verified",
     "kirikud_bing_juuru": "verified",
     "kirikud_bing_kastolatsi": "verified",
-    "kirikud_news": "verified"
+    "kirikud_news": "failed"
   },
   "baselined_sources": [
     "kirikud_bing_juuru",
@@ -43,11 +43,8 @@
     },
     "kirikud_news": {
       "source": "kirikud_news",
-      "status": "verified",
-      "records": 0,
-      "result_count": 0,
-      "feed_items": 0,
-      "evidence_status": "no_relevant_feed_results"
+      "status": "failed",
+      "error": "RuntimeError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Eesti+%C3%B5igeusu+kirik+m%C3%BC%C3%BCki+kirikuhoone+enampakkumine&hl=en-US&gl=US&ceid=US%3Aen"
     }
   }
 }
