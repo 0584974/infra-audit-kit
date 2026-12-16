@@ -1,3 +1,4 @@
+from auction_lifecycle import lifecycle, self_test as auction_self_test
 #!/usr/bin/env python3
 """Public catalogue monitoring. A missing page never proves a sale."""
 import argparse,datetime,json,re,time,unicodedata
@@ -222,6 +223,7 @@ def request(session,url,robots,blocked):
 def main():
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--offline",action="store_true");a=p.parse_args()
     if a.self_test:
+        auction_self_test()
         assert parse_lrb("<h1>Author</h1><p>€350.00</p><p>Add to cart</p>","")["price"]=="350.00"
         assert parse_lrb("<h1>Author</h1><p>€350.00 €450.00 Add to cart</p>","") is None
         assert change({"price":"100","currency":"EUR"},{"price":"100","currency":"USD"})
@@ -310,6 +312,13 @@ def main():
                 if parsed:
                     observe(dict(url=url,**parsed),utc());checks[url]["status"]="parsed" if parsed.get("price") else "availability_unknown"
                 else:checks[url]["status"]="parse_unverified"
+    now=datetime.datetime.now(datetime.timezone.utc)
+    auction_rows=[]
+    for row in state.values():
+        if row.get("price_type") not in ("current_bid","hammer") and not row.get("ends_at"):continue
+        row["auction_lifecycle"]=lifecycle(row,now)
+        auction_rows.append(row)
+    save(out/"auction_lifecycle.json",auction_rows)
     save(out/"category_attempts.json",page_attempts)
     save(out/"state.json",state);save(out/"events.json",events);save(out/"checks.json",checks)
     md=["# Vanaraamatute turuseire","","Hinnaliik eristab müüja pakkumisi, oksjoni hetkepakkumisi ja kinnitatud lõpphindu. Viimane vaadeldud hind võib olla aegunud. HTTP viga ei tähenda müüki. Kategooria leide ei ole bibliograafiliselt kinnitatud.","","| Teos | Aasta | Viimane hind | Hinnaliik | Staatus | Viimati vaadeldud |","|---|---:|---|---|---|---|"]
@@ -317,6 +326,9 @@ def main():
         title=row["title"].replace("|","/")
         price=f"{row['price']} {row['currency']}" if row.get("price") else "—"
         md.append(f"| [{title}]({row['url']}) | {row.get('year') or '—'} | {price} | {row['price_type']} | {row['status']} | {row['last_observed']} |")
+    md+=["","## Oksjonite elutsükkel (viimase vaatluse põhjal)","","| Teos | Lõpptähtaeg | Seis |","|---|---|---|"]
+    for row in sorted(auction_rows,key=lambda r:r.get("ends_at") or "~"):
+        md.append(f"| [{row['title'].replace(chr(124),chr(47))}]({row['url']}) | {row.get('ends_at') or '—'} | {row['auction_lifecycle']} |")
     md+=["","## Allikad","","| Allikas | Režiim |","|---|---|"]
     for s in config["sources"]:md.append(f"| [{s['id']}]({s['url']}) | {s['mode']} |")
     md+=["","## Viimase käivituse kontrollid",""]
