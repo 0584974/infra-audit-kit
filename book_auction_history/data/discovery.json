@@ -12,8 +12,8 @@
         52861
       ],
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-12-12",
-      "attempts": 13,
-      "attempted_at": "2026-12-16T01:27:49.537131+00:00"
+      "attempts": 14,
+      "attempted_at": "2026-12-16T16:15:20.383656+00:00"
     },
     "2026-12-05": {
       "status": "ok",
@@ -26,8 +26,8 @@
         52690
       ],
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2026-12-05",
-      "attempts": 13,
-      "attempted_at": "2026-12-16T01:28:07.407070+00:00"
+      "attempts": 14,
+      "attempted_at": "2026-12-16T16:15:43.974961+00:00"
     },
     "2026-11-28": {
       "status": "error",
@@ -2003,6 +2003,157 @@
       "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-12-16",
       "attempts": 1,
       "attempted_at": "2026-12-16T01:29:35.900751+00:00"
+    },
+    "2023-12-09": {
+      "status": "ok",
+      "matching_rows": 2,
+      "unresolved_rows": 0,
+      "ids": [
+        25706,
+        25725
+      ],
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-12-09",
+      "attempts": 1,
+      "attempted_at": "2026-12-16T16:15:59.729148+00:00"
+    },
+    "2023-12-02": {
+      "status": "ok",
+      "matching_rows": 6,
+      "unresolved_rows": 0,
+      "ids": [
+        25645,
+        25647,
+        25649,
+        25650,
+        25651,
+        25652
+      ],
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-12-02",
+      "attempts": 1,
+      "attempted_at": "2026-12-16T16:16:10.345049+00:00"
+    },
+    "2023-11-25": {
+      "status": "ok",
+      "matching_rows": 2,
+      "unresolved_rows": 0,
+      "ids": [
+        25602,
+        25603
+      ],
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-25",
+      "attempts": 1,
+      "attempted_at": "2026-12-16T16:16:22.263881+00:00"
+    },
+    "2023-11-18": {
+      "status": "ok",
+      "matching_rows": 5,
+      "unresolved_rows": 0,
+      "ids": [
+        25482,
+        25498,
+        25499,
+        25584,
+        25585
+      ],
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-18",
+      "attempts": 1,
+      "attempted_at": "2026-12-16T16:16:31.203971+00:00"
+    },
+    "2023-11-11": {
+      "status": "ok",
+      "matching_rows": 0,
+      "unresolved_rows": 0,
+      "ids": [],
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-11",
+      "attempts": 1,
+      "attempted_at": "2026-12-16T16:16:39.130620+00:00"
+    },
+    "2023-11-04": {
+      "status": "ok",
+      "matching_rows": 3,
+      "unresolved_rows": 0,
+      "ids": [
+        25478,
+        25480,
+        25481
+      ],
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-04",
+      "attempts": 1,
+      "attempted_at": "2026-12-16T16:16:44.107250+00:00"
+    },
+    "2023-10-28": {
+      "status": "ok",
+      "matching_rows": 1,
+      "unresolved_rows": 0,
+      "ids": [
+        25455
+      ],
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-28",
+      "attempts": 1,
+      "attempted_at": "2026-12-16T16:16:50.903581+00:00"
+    },
+    "2023-10-21": {
+      "status": "ok",
+      "matching_rows": 2,
+      "unresolved_rows": 0,
+      "ids": [
+        25380,
+        25381
+      ],
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-21",
+      "attempts": 1,
+      "attempted_at": "2026-12-16T16:16:56.686009+00:00"
+    },
+    "2023-10-14": {
+      "status": "ok",
+      "matching_rows": 1,
+      "unresolved_rows": 0,
+      "ids": [
+        25334
+      ],
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-14",
+      "attempts": 1,
+      "attempted_at": "2026-12-16T16:17:06.142966+00:00"
+    },
+    "2023-10-07": {
+      "status": "ok",
+      "matching_rows": 8,
+      "unresolved_rows": 0,
+      "ids": [
+        25253,
+        25255,
+        25256,
+        25257,
+        25313,
+        25315,
+        25316,
+        25332
+      ],
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-07",
+      "attempts": 1,
+      "attempted_at": "2026-12-16T16:17:12.004683+00:00"
+    },
+    "2023-09-30": {
+      "status": "ok",
+      "matching_rows": 0,
+      "unresolved_rows": 0,
+      "ids": [],
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-09-30",
+      "attempts": 1,
+      "attempted_at": "2026-12-16T16:17:23.301557+00:00"
+    },
+    "2023-09-23": {
+      "status": "ok",
+      "matching_rows": 3,
+      "unresolved_rows": 0,
+      "ids": [
+        25139,
+        25140,
+        25141
+      ],
+      "source": "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-09-23",
+      "attempts": 1,
+      "attempted_at": "2026-12-16T16:17:30.053349+00:00"
     }
   },
   "ids": {
@@ -3585,11 +3736,110 @@
     ],
     "25728": [
       "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-12-16"
+    ],
+    "25706": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-12-09"
+    ],
+    "25725": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-12-09"
+    ],
+    "25645": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-12-02"
+    ],
+    "25647": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-12-02"
+    ],
+    "25649": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-12-02"
+    ],
+    "25650": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-12-02"
+    ],
+    "25651": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-12-02"
+    ],
+    "25652": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-12-02"
+    ],
+    "25602": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-25"
+    ],
+    "25603": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-25"
+    ],
+    "25482": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-18"
+    ],
+    "25498": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-18"
+    ],
+    "25499": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-18"
+    ],
+    "25584": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-18"
+    ],
+    "25585": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-18"
+    ],
+    "25478": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-04"
+    ],
+    "25480": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-04"
+    ],
+    "25481": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-11-04"
+    ],
+    "25455": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-28"
+    ],
+    "25380": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-21"
+    ],
+    "25381": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-21"
+    ],
+    "25334": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-14"
+    ],
+    "25253": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-07"
+    ],
+    "25255": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-07"
+    ],
+    "25256": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-07"
+    ],
+    "25257": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-07"
+    ],
+    "25313": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-07"
+    ],
+    "25315": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-07"
+    ],
+    "25316": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-07"
+    ],
+    "25332": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-10-07"
+    ],
+    "25139": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-09-23"
+    ],
+    "25140": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-09-23"
+    ],
+    "25141": [
+      "https://www.rarebookhub.com/auctions/archived_auctions?date_range=7&end=2023-09-23"
     ]
   },
-  "last_run_utc": "2026-12-16T01:29:46.706750+00:00",
+  "last_run_utc": "2026-12-16T16:17:39.089946+00:00",
   "windows_total": 261,
-  "windows_ok": 135,
+  "windows_ok": 147,
   "last_errors": [],
   "blocked": false,
   "report_urls": {
@@ -4099,14 +4349,47 @@
     "25751": "https://www.rarebookhub.com/auctions/auction_detail?id=25751",
     "25752": "https://www.rarebookhub.com/auctions/auction_detail?id=25752",
     "25728": "https://www.rarebookhub.com/auctions/auction_detail?id=25728",
-    "25727": "https://www.rarebookhub.com/auctions/auction_detail?id=25727"
+    "25727": "https://www.rarebookhub.com/auctions/auction_detail?id=25727",
+    "25725": "https://www.rarebookhub.com/auctions/auction_detail?id=25725",
+    "25706": "https://www.rarebookhub.com/auctions/auction_detail?id=25706",
+    "25652": "https://www.rarebookhub.com/auctions/auction_detail?id=25652",
+    "25651": "https://www.rarebookhub.com/auctions/auction_detail?id=25651",
+    "25650": "https://www.rarebookhub.com/auctions/auction_detail?id=25650",
+    "25649": "https://www.rarebookhub.com/auctions/auction_detail?id=25649",
+    "25645": "https://www.rarebookhub.com/auctions/auction_detail?id=25645",
+    "25647": "https://www.rarebookhub.com/auctions/auction_detail?id=25647",
+    "25603": "https://www.rarebookhub.com/auctions/auction_detail?id=25603",
+    "25602": "https://www.rarebookhub.com/auctions/auction_detail?id=25602",
+    "25585": "https://www.rarebookhub.com/auctions/auction_detail?id=25585",
+    "25584": "https://www.rarebookhub.com/auctions/auction_detail?id=25584",
+    "25499": "https://www.rarebookhub.com/auctions/auction_detail?id=25499",
+    "25498": "https://www.rarebookhub.com/auctions/auction_detail?id=25498",
+    "25482": "https://www.rarebookhub.com/auctions/auction_detail?id=25482",
+    "25481": "https://www.rarebookhub.com/auctions/auction_detail?id=25481",
+    "25480": "https://www.rarebookhub.com/auctions/auction_detail?id=25480",
+    "25478": "https://www.rarebookhub.com/auctions/auction_detail?id=25478",
+    "25455": "https://www.rarebookhub.com/auctions/auction_detail?id=25455",
+    "25381": "https://www.rarebookhub.com/auctions/auction_detail?id=25381",
+    "25380": "https://www.rarebookhub.com/auctions/auction_detail?id=25380",
+    "25334": "https://www.rarebookhub.com/auctions/auction_detail?id=25334",
+    "25332": "https://www.rarebookhub.com/auctions/auction_detail?id=25332",
+    "25316": "https://www.rarebookhub.com/auctions/auction_detail?id=25316",
+    "25315": "https://www.rarebookhub.com/auctions/auction_detail?id=25315",
+    "25313": "https://www.rarebookhub.com/auctions/auction_detail?id=25313",
+    "25257": "https://www.rarebookhub.com/auctions/auction_detail?id=25257",
+    "25256": "https://www.rarebookhub.com/auctions/auction_detail?id=25256",
+    "25255": "https://www.rarebookhub.com/auctions/auction_detail?id=25255",
+    "25253": "https://www.rarebookhub.com/auctions/auction_detail?id=25253",
+    "25141": "https://www.rarebookhub.com/auctions/auction_detail?id=25141",
+    "25140": "https://www.rarebookhub.com/auctions/auction_detail?id=25140",
+    "25139": "https://www.rarebookhub.com/auctions/auction_detail?id=25139"
   },
-  "windows_attempted": 157,
+  "windows_attempted": 169,
   "windows_partial": 12,
   "queue": {
-    "eligible": 135,
+    "eligible": 127,
     "selected": 40,
-    "uncollected": 455,
-    "previous_attempts_recorded": 360
+    "uncollected": 487,
+    "previous_attempts_recorded": 400
   }
 }
