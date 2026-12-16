@@ -12,7 +12,7 @@ Kirjeid: 245; struktuurivigu: 0.
 | stock_reference_missing | 100 |
 | author_missing | 94 |
 | candidate_year_unverified | 94 |
-| availability_unverified | 56 |
+| availability_unverified | 54 |
 | cached_metadata_review | 6 |
 | stock_claim_evidence_review | 4 |
 | metadata_from_other_listing | 2 |
@@ -236,7 +236,7 @@ Kirjeid: 245; struktuurivigu: 0.
 | [Dominicus Capranica, Speculum artis bene moriendi](https://inlibris.com/item/bn53700/) | publication_year_missing, author_missing, availability_unverified |
 | [Andreas de Escobar, Modus confitendi](https://inlibris.com/item/bn50493/) | publication_year_missing, author_missing, availability_unverified |
 | [Astesanus de Ast, Canones poenitentiales](https://inlibris.com/item/bn17343/) | publication_year_missing, author_missing, availability_unverified |
-| [Antoninus Florentinus. Chronicon (Summa historialis). Partes I-III. Nuremberg, 31 Jul 1484.](https://inlibris.com/item/bn68857/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Antoninus Florentinus. Chronicon (Summa historialis). Partes I-III. Nuremberg, 31 Jul 1484.](https://inlibris.com/item/bn68857/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Arinze, Francis Kardinal, Erzbischof von Onitsha und Kurienkardinal (geb. 1932). Ms. Brief mit eigenh. U. Vatikan, Weihnachten 2010.](https://inlibris.com/item/bn56267/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [[Arma Christi]. Exhortatio S. Augustini Psal. 36. Conc. 2. post init. Ad Patientia[m] Exemplo … Austria or Bohemia, ca. 1650-1720.](https://inlibris.com/item/bn67628/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [[Ars moriendi]. Novum calendarium ad bene moriendum perquam utile a quodam sacerdote de … Steyr, 1753.](https://inlibris.com/item/bn22225/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
@@ -251,7 +251,7 @@ Kirjeid: 245; struktuurivigu: 0.
 | [Beautifully illustrated prayers for practically every day of the liturgical year](https://www.forumrarebooks.com/item/_devotional_prints___gebeden_en_evangelien_op_de_zondagen_antwerp_johannes_carolus.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Fables for Christians, by one of the founders of Rosicrucianism](https://www.forumrarebooks.com/item/_andreae_johann_valentin__mythologiae_christianae_sive_virtutum_amp_vitiorum_vitae_humanae.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Two 17th-century commentaries on the Ten Commandments and the Seven Sacraments by an Italian Jesuit](https://www.forumrarebooks.com/item/aranea_vincenzo__in_praecepta_decalogi_secundae_tabulae_dicta_tractatus_including_.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
-| [The hexameter acts of the apostles by Arator](https://www.forumrarebooks.com/item/arator__acta_apostolica_carmine_heroico_descripta_colophon_antwerp_.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [The hexameter acts of the apostles by Arator](https://www.forumrarebooks.com/item/arator__acta_apostolica_carmine_heroico_descripta_colophon_antwerp_.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Biography of a famous abbess and reformer of Port-Royal. With notes on the history of Port-Royal, Maubuisson and other monasteries](https://www.forumrarebooks.com/item/arnauld_d_andilly_angelique_de_saint_jean__relations_sur_la_vie_de_la_reverende_mere_angelique_de_sainte.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [First edition of the first Italian translation of Augustine's "De civitate Dei"](https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine__de_la_cita_d_39_dio_venice_antonio_di_bartolommeo_miscomini_.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [A complete set of the 1569 Froben edition of the complete works of Saint Augustine of Hippo edited by Erasmus and others, in uniform contemporary bindings](https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine_desiderius_erasmus_editor_and_others__primus_decimus_tomus_eximii_patris_inter_summa_latinae_ecclesiae.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
