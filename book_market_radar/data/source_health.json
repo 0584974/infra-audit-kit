@@ -3,8 +3,9 @@
   "statuses": {
     "search_coverage_unmeasured": 91,
     "manual_only_policy": 4,
-    "partial_success": 4,
-    "separate_workflow": 1
+    "partial_success": 3,
+    "separate_workflow": 1,
+    "parsed": 1
   },
   "results": [
     {
@@ -19,7 +20,7 @@
       "checks_this_run": 0,
       "successful_checks": 0,
       "failure_counts": {},
-      "registered_items": 2,
+      "registered_items": 5,
       "policy_url": null,
       "policy_note": null
     },
@@ -238,11 +239,12 @@
       "country": null,
       "mode": "direct_category_and_known_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-16T00:24:02.646531+00:00",
-      "last_success": "2026-12-16T00:22:56.553024+00:00",
+      "last_attempt": "2026-12-16T09:49:37.135626+00:00",
+      "last_success": "2026-12-16T09:48:31.044770+00:00",
       "checks_this_run": 30,
-      "successful_checks": 21,
+      "successful_checks": 20,
       "failure_counts": {
+        "robots_unavailable_or_disallowed": 1,
         "request_error": 3,
         "host_error_cooldown": 6
       },
@@ -305,13 +307,12 @@
       "country": null,
       "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-16T00:22:09.774131+00:00",
-      "last_success": "2026-12-16T00:22:09.774131+00:00",
+      "last_attempt": "2026-12-16T09:47:42.756824+00:00",
+      "last_success": "2026-12-16T09:47:42.756824+00:00",
       "checks_this_run": 4,
-      "successful_checks": 2,
+      "successful_checks": 3,
       "failure_counts": {
-        "parse_unverified": 1,
-        "http_308": 1
+        "parse_unverified": 1
       },
       "registered_items": 8,
       "policy_url": null,
@@ -356,8 +357,8 @@
       "country": "NL",
       "mode": "pilot_direct_category_and_items",
       "status": "partial_success",
-      "last_attempt": "2026-12-16T00:22:18.333353+00:00",
-      "last_success": "2026-12-16T00:22:11.897943+00:00",
+      "last_attempt": "2026-12-16T09:47:51.433819+00:00",
+      "last_success": "2026-12-16T09:47:44.907521+00:00",
       "checks_this_run": 6,
       "successful_checks": 3,
       "failure_counts": {
@@ -421,14 +422,12 @@
       "url": "https://inlibris.com/",
       "country": "AT",
       "mode": "pilot_direct_category_and_items",
-      "status": "partial_success",
-      "last_attempt": "2026-12-16T00:22:02.178084+00:00",
-      "last_success": "2026-12-16T00:22:02.178084+00:00",
+      "status": "parsed",
+      "last_attempt": "2026-12-16T09:47:35.081152+00:00",
+      "last_success": "2026-12-16T09:47:35.081152+00:00",
       "checks_this_run": 3,
-      "successful_checks": 2,
-      "failure_counts": {
-        "http_404": 1
-      },
+      "successful_checks": 3,
+      "failure_counts": {},
       "registered_items": 9,
       "policy_url": "https://inlibris.com/terms-of-business/",
       "policy_note": "Public business terms reviewed; no automated-extraction restriction identified there. Runtime robots check required; one category and at most two detail requests per run; only factual metadata, no copied catalogue prose."

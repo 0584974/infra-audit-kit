@@ -1,13 +1,13 @@
 {
   "as_of": "2026-12-16",
-  "observations": 241,
+  "observations": 244,
   "errors": [],
   "flag_counts": {
     "listing_heading_not_verified_author": 130,
-    "stock_reference_missing": 96,
-    "author_missing": 90,
-    "availability_unverified": 61,
-    "seller_missing": 206,
+    "stock_reference_missing": 99,
+    "author_missing": 93,
+    "availability_unverified": 59,
+    "seller_missing": 209,
     "publication_year_missing": 210,
     "candidate_year_unverified": 94,
     "cached_metadata_review": 6,
@@ -1978,8 +1978,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified"
+        "author_missing"
       ]
     },
     {
@@ -2103,8 +2102,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified"
+        "author_missing"
       ]
     },
     {
@@ -2352,6 +2350,33 @@
         "candidate_year_unverified",
         "seller_missing",
         "listing_heading_not_verified_author"
+      ]
+    },
+    {
+      "url": "https://www.catawiki.com/en/l/108295118-incunable-thomas-aquinas-summa-theologiae-1496",
+      "title": "Thomas Aquinas – Summa Theologiae (Prima secundae)",
+      "flags": [
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing"
+      ]
+    },
+    {
+      "url": "https://www.catawiki.com/en/l/109273533-thomas-aquinatis-summa-contra-gentiles-1552",
+      "title": "Thomas Aquinatis – Summa contra Gentiles",
+      "flags": [
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing"
+      ]
+    },
+    {
+      "url": "https://www.catawiki.com/en/l/108510129-aa-vv-pontificale-romanum-1572",
+      "title": "Pontificale Romanum",
+      "flags": [
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing"
       ]
     }
   ],

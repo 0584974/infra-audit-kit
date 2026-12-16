@@ -2,17 +2,17 @@
 
 Flags are review signals, not proof of false data. Seller-reported year and availability do not authenticate an edition or physical copy.
 
-Kirjeid: 241; struktuurivigu: 0.
+Kirjeid: 244; struktuurivigu: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
 | publication_year_missing | 210 |
-| seller_missing | 206 |
+| seller_missing | 209 |
 | listing_heading_not_verified_author | 130 |
-| stock_reference_missing | 96 |
+| stock_reference_missing | 99 |
 | candidate_year_unverified | 94 |
-| author_missing | 90 |
-| availability_unverified | 61 |
+| author_missing | 93 |
+| availability_unverified | 59 |
 | cached_metadata_review | 6 |
 | stock_claim_evidence_review | 4 |
 | metadata_from_other_listing | 2 |
@@ -224,7 +224,7 @@ Kirjeid: 241; struktuurivigu: 0.
 | [Very rare 18th-century Dutch pocket Bible, enlarged with rare series of 42 engraved plates](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_h_schrift_vervattende_alle_canonyke.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Bible bound in "sharkskin", including a psalmbook published by the Nederlandsche Bijbel-Compagnie](https://www.forumrarebooks.com/item/_bible_old_testament_dutch__biblia_dat_is_de_gantsche_heylige_schrifture_vervattende_alle.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [Lavishly and vividly hand-coloured copy of the famous Moerentorf Bible by Moretus & Keerberghen, the standard Dutch translation of the Vulgate for centuries, in contemporary, richly blind-tooled calf](https://www.forumrarebooks.com/item/_bible_dutch_vulgate__biblia_sacra_dat_is_de_geheele_heylighe_schrifture_bedeylt_int.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
-| [Estienne's monumental Bible](https://www.forumrarebooks.com/item/_bible_estienne_robert_editor__biblia_breves_in_eadem_annotationes_ex_doctis_including_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Estienne's monumental Bible](https://www.forumrarebooks.com/item/_bible_estienne_robert_editor__biblia_breves_in_eadem_annotationes_ex_doctis_including_.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [First Hawaiian language Bible published in a single volume](https://www.forumrarebooks.com/item/_bible_hawaiian__ka_palapala_hemolele_a_iehova_ko_kakou_akua_o_ke_kauoha_kahiko.html?c=0953FE2C125A&sc=6C53EF57B109) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [‎PETIT MISSEL illustré.‎](https://www.livre-rare-book.com/book/5472601/GITj413) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
 | [‎RECUEIL DE CANTIQUES spirituels à l'usage des Missions, seuls approuvés par Mgr Jérôme marie Champion de Cicé Archevêque d'Aix et d'Arles pour être seuls en usage dans toute l'étendue de son diocèse. RECUEIL DE CANTIQUES à l'usage des Missions de France. nouvelle édition corrigée soigneusement, augmentée d'un supplément et mise dans un meilleur ordre avec les airs notés.‎](https://www.livre-rare-book.com/book/5472601/GITg754) | publication_year_missing, seller_missing, listing_heading_not_verified_author |
@@ -237,7 +237,7 @@ Kirjeid: 241; struktuurivigu: 0.
 | [Andreas de Escobar, Modus confitendi](https://inlibris.com/item/bn50493/) | publication_year_missing, author_missing, availability_unverified |
 | [Astesanus de Ast, Canones poenitentiales](https://inlibris.com/item/bn17343/) | publication_year_missing, author_missing, availability_unverified |
 | [Antoninus Florentinus. Chronicon (Summa historialis). Partes I-III. Nuremberg, 31 Jul 1484.](https://inlibris.com/item/bn68857/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
-| [Arinze, Francis Kardinal, Erzbischof von Onitsha und Kurienkardinal (geb. 1932). Ms. Brief mit eigenh. U. Vatikan, Weihnachten 2010.](https://inlibris.com/item/bn56267/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Arinze, Francis Kardinal, Erzbischof von Onitsha und Kurienkardinal (geb. 1932). Ms. Brief mit eigenh. U. Vatikan, Weihnachten 2010.](https://inlibris.com/item/bn56267/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [[Arma Christi]. Exhortatio S. Augustini Psal. 36. Conc. 2. post init. Ad Patientia[m] Exemplo … Austria or Bohemia, ca. 1650-1720.](https://inlibris.com/item/bn67628/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
 | [[Ars moriendi]. Novum calendarium ad bene moriendum perquam utile a quodam sacerdote de … Steyr, 1753.](https://inlibris.com/item/bn22225/) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [A rare survival of a printing device: a woodblock for the cross-cultural printing of a Hebrew publication of the Song of Solomon](https://www.forumrarebooks.com/item/_arabic_script_printer_s_woodblock__hand_cut_woodblock_bearing_the_text_safr_nishd_al_nishad_li_s_uuml_leyman.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
@@ -261,3 +261,6 @@ Kirjeid: 241; struktuurivigu: 0.
 | [[Illustrations by Rudolph Stöcklin] - Missale Romanum - 1799](https://antiquechapters.com/books/illustrations-by-rudolph-stocklin-missale-romanum-1799) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [‎Life and Death at a Nubian Monastery. The Collected Funerary Epigraphy from Ghazali‎](https://www.livre-rare-book.com/book/29950017/64484) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
 | [‎Book Collections as Archaeological Sites. A Study of Interconnectedness and Meaning in the Historical Library of the Canonesses Regular of Soeterbeeck‎](https://www.livre-rare-book.com/book/29950017/64493) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
+| [Thomas Aquinas – Summa Theologiae (Prima secundae)](https://www.catawiki.com/en/l/108295118-incunable-thomas-aquinas-summa-theologiae-1496) | seller_missing, stock_reference_missing, author_missing |
+| [Thomas Aquinatis – Summa contra Gentiles](https://www.catawiki.com/en/l/109273533-thomas-aquinatis-summa-contra-gentiles-1552) | seller_missing, stock_reference_missing, author_missing |
+| [Pontificale Romanum](https://www.catawiki.com/en/l/108510129-aa-vv-pontificale-romanum-1572) | seller_missing, stock_reference_missing, author_missing |

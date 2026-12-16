@@ -5423,5 +5423,109 @@
       "price_type": "asking",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://www.catawiki.com/en/l/108295118-incunable-thomas-aquinas-summa-theologiae-1496",
+    "at": "2026-12-16",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "2500",
+      "currency": "EUR",
+      "price_type": "current_bid",
+      "status": "active_at_observation"
+    }
+  },
+  {
+    "url": "https://www.catawiki.com/en/l/109273533-thomas-aquinatis-summa-contra-gentiles-1552",
+    "at": "2026-12-16",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "70",
+      "currency": "EUR",
+      "price_type": "current_bid",
+      "status": "active_at_observation"
+    }
+  },
+  {
+    "url": "https://www.catawiki.com/en/l/108510129-aa-vv-pontificale-romanum-1572",
+    "at": "2026-12-16",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": "1100",
+      "currency": "EUR",
+      "price_type": "current_bid",
+      "status": "active_at_observation"
+    }
+  },
+  {
+    "url": "https://inlibris.com/item/bn56267/",
+    "at": "2026-12-16T09:47:32.897053+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "100.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://antiquechapters.com/books/funeral-oration-nicolaas-arnoldi-memoria-magni-theologi-admodum-reverendi-c-scho",
+    "at": "2026-12-16T09:47:37.562734+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": "399.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    },
+    "after": {
+      "price": "399.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "not_listed_as_in_stock"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/_bible_estienne_robert_editor__biblia_breves_in_eadem_annotationes_ex_doctis_including_.html?c=0953FE2C125A&sc=6C53EF57B109",
+    "at": "2026-12-16T09:47:44.925717+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "8500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472273/6636aaf",
+    "at": "2026-12-16T09:48:31.066770+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": "108.42",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    },
+    "after": {
+      "price": "107.56",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]
