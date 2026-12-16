@@ -2,7 +2,7 @@
 
 Kandidaadid, mitte kinnitatud müügid. Ühtegi kirjet ei impordita automaatselt ajaloolisse hinnaregistrisse.
 
-Kandidaate: 157; robotipoliitika loetav: True.
+Kandidaate: 173; robotipoliitika loetav: True.
 
 | Lot | Pick | Hind EUR | Staatus |
 |---|---|---:|---|
@@ -163,9 +163,27 @@ Kandidaate: 157; robotipoliitika loetav: True.
 | [06560](https://www.karamitsos.com/product/lot-06560-40/) | — | 80.00 | discovered_unverified; positive_realized_price_candidate |
 | [06561](https://www.karamitsos.com/product/lot-06561-38/) | — | 1700.00 | discovered_unverified; positive_realized_price_candidate |
 | [06562](https://www.karamitsos.com/product/lot-06562-40/) | — | 1500.00 | discovered_unverified; positive_realized_price_candidate |
+| [06563](https://www.karamitsos.com/product/lot-06563-39/) | — | 231.00 | discovered_unverified; positive_realized_price_candidate |
+| [06564](https://www.karamitsos.com/product/lot-06564-39/) | — | 55.00 | discovered_unverified; positive_realized_price_candidate |
+| [06565](https://www.karamitsos.com/product/lot-06565-38/) | — | 95.00 | discovered_unverified; positive_realized_price_candidate |
+| [06566](https://www.karamitsos.com/product/lot-06566-38/) | — | 550.00 | discovered_unverified; positive_realized_price_candidate |
+| [06567](https://www.karamitsos.com/product/lot-06567-38/) | — | 4000.00 | discovered_unverified; positive_realized_price_candidate |
+| [06568](https://www.karamitsos.com/product/lot-06568-39/) | — | 80.00 | discovered_unverified; positive_realized_price_candidate |
+| [06569](https://www.karamitsos.com/product/lot-06569-38/) | — | 190.00 | discovered_unverified; positive_realized_price_candidate |
+| [06570](https://www.karamitsos.com/product/lot-06570-40/) | — | 85.00 | discovered_unverified; positive_realized_price_candidate |
+| [06571](https://www.karamitsos.com/product/lot-06571-38/) | — | 600.00 | discovered_unverified; positive_realized_price_candidate |
+| [06572](https://www.karamitsos.com/product/lot-06572-39/) | — | 400.00 | discovered_unverified; positive_realized_price_candidate |
+| [06573](https://www.karamitsos.com/product/lot-06573-40/) | — | 85.00 | discovered_unverified; positive_realized_price_candidate |
+| [06574](https://www.karamitsos.com/product/lot-06574-39/) | — | 380.00 | discovered_unverified; positive_realized_price_candidate |
+| [06575](https://www.karamitsos.com/product/lot-06575-36/) | — | 100.00 | discovered_unverified; positive_realized_price_candidate |
+| [06576](https://www.karamitsos.com/product/lot-06576-37/) | — | 80.00 | discovered_unverified; positive_realized_price_candidate |
+| [06577](https://www.karamitsos.com/product/lot-06577-38/) | — | 440.00 | discovered_unverified; positive_realized_price_candidate |
+| [06578](https://www.karamitsos.com/product/lot-06578-36/) | — | 80.00 | discovered_unverified; positive_realized_price_candidate |
 
 ## Viimased päringud
 
 - [http_200](https://www.karamitsos.com/robots.txt)
-- [http_200](https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/35/)
-- [request_error](https://www.karamitsos.com/product/lot-03247-25/)
+- [http_200](https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/)
+- [parse_unverified](https://www.karamitsos.com/product/lot-03248-22/)
+- [parse_unverified](https://www.karamitsos.com/product/lot-03249-25/)
+- [parse_unverified](https://www.karamitsos.com/product/lot-03250-25/)

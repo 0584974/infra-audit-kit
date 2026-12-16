@@ -980,7 +980,8 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T14:23:51.792211+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00",
+    "last_attempt": "2026-12-16T01:32:23.767970+00:00"
   },
   "https://www.karamitsos.com/product/lot-03249-25/": {
     "url": "https://www.karamitsos.com/product/lot-03249-25/",
@@ -989,7 +990,8 @@
     "sale_id": "526",
     "first_seen": "2026-12-13T14:23:51.792211+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00",
+    "last_attempt": "2026-12-16T01:32:27.574209+00:00"
   },
   "https://www.karamitsos.com/product/lot-03250-25/": {
     "url": "https://www.karamitsos.com/product/lot-03250-25/",
@@ -1001,7 +1003,8 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T14:23:51.792211+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00",
+    "last_attempt": "2026-12-16T01:32:31.383497+00:00"
   },
   "https://www.karamitsos.com/product/lot-03251-25/": {
     "url": "https://www.karamitsos.com/product/lot-03251-25/",
@@ -1800,5 +1803,197 @@
     "first_seen": "2026-12-14T23:25:17.188223+00:00",
     "status": "discovered_unverified",
     "last_catalogue_observed": "2026-12-14T23:25:17.188223+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06563-39/": {
+    "url": "https://www.karamitsos.com/product/lot-06563-39/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06563",
+    "sale_id": "750",
+    "catalogue_price": "231.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06564-39/": {
+    "url": "https://www.karamitsos.com/product/lot-06564-39/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06564",
+    "sale_id": "750",
+    "catalogue_price": "55.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06565-38/": {
+    "url": "https://www.karamitsos.com/product/lot-06565-38/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06565",
+    "sale_id": "750",
+    "catalogue_price": "95.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06566-38/": {
+    "url": "https://www.karamitsos.com/product/lot-06566-38/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06566",
+    "sale_id": "750",
+    "catalogue_price": "550.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06567-38/": {
+    "url": "https://www.karamitsos.com/product/lot-06567-38/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06567",
+    "sale_id": "750",
+    "catalogue_price": "4000.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06568-39/": {
+    "url": "https://www.karamitsos.com/product/lot-06568-39/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06568",
+    "sale_id": "750",
+    "catalogue_price": "80.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06569-38/": {
+    "url": "https://www.karamitsos.com/product/lot-06569-38/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06569",
+    "sale_id": "750",
+    "catalogue_price": "190.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06570-40/": {
+    "url": "https://www.karamitsos.com/product/lot-06570-40/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06570",
+    "sale_id": "750",
+    "catalogue_price": "85.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06571-38/": {
+    "url": "https://www.karamitsos.com/product/lot-06571-38/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06571",
+    "sale_id": "750",
+    "catalogue_price": "600.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06572-39/": {
+    "url": "https://www.karamitsos.com/product/lot-06572-39/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06572",
+    "sale_id": "750",
+    "catalogue_price": "400.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06573-40/": {
+    "url": "https://www.karamitsos.com/product/lot-06573-40/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06573",
+    "sale_id": "750",
+    "catalogue_price": "85.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06574-39/": {
+    "url": "https://www.karamitsos.com/product/lot-06574-39/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06574",
+    "sale_id": "750",
+    "catalogue_price": "380.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06575-36/": {
+    "url": "https://www.karamitsos.com/product/lot-06575-36/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06575",
+    "sale_id": "750",
+    "catalogue_price": "100.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06576-37/": {
+    "url": "https://www.karamitsos.com/product/lot-06576-37/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06576",
+    "sale_id": "750",
+    "catalogue_price": "80.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06577-38/": {
+    "url": "https://www.karamitsos.com/product/lot-06577-38/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06577",
+    "sale_id": "750",
+    "catalogue_price": "440.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
+  },
+  "https://www.karamitsos.com/product/lot-06578-36/": {
+    "url": "https://www.karamitsos.com/product/lot-06578-36/",
+    "category_url": "https://www.karamitsos.com/auction/postal-live-internet-auction-750-part-a/page/36/",
+    "lot_id": "06578",
+    "sale_id": "750",
+    "catalogue_price": "80.00",
+    "catalogue_price_currency": "EUR",
+    "catalogue_evidence": "positive_realized_price_candidate",
+    "first_seen": "2026-12-16T01:32:15.066349+00:00",
+    "status": "discovered_unverified",
+    "last_catalogue_observed": "2026-12-16T01:32:15.066349+00:00"
   }
 }
