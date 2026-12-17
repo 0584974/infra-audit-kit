@@ -375,7 +375,7 @@
     "sale_id": "739",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00",
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00",
     "last_attempt": "2026-12-13T14:18:23.233391+00:00"
   },
   "https://www.karamitsos.com/product/lot-06359-3/": {
@@ -388,7 +388,7 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-6422/": {
     "url": "https://www.karamitsos.com/product/lot-6422/",
@@ -400,7 +400,7 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-6423-2/": {
     "url": "https://www.karamitsos.com/product/lot-6423-2/",
@@ -412,7 +412,7 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-6424-2/": {
     "url": "https://www.karamitsos.com/product/lot-6424-2/",
@@ -421,7 +421,7 @@
     "sale_id": "724",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-06424-6/": {
     "url": "https://www.karamitsos.com/product/lot-06424-6/",
@@ -433,7 +433,7 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-6425-2/": {
     "url": "https://www.karamitsos.com/product/lot-6425-2/",
@@ -445,7 +445,7 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-06425-6/": {
     "url": "https://www.karamitsos.com/product/lot-06425-6/",
@@ -457,7 +457,7 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-6426-2/": {
     "url": "https://www.karamitsos.com/product/lot-6426-2/",
@@ -469,7 +469,7 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-06462/": {
     "url": "https://www.karamitsos.com/product/lot-06462/",
@@ -481,7 +481,7 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-06463/": {
     "url": "https://www.karamitsos.com/product/lot-06463/",
@@ -493,7 +493,7 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-06464/": {
     "url": "https://www.karamitsos.com/product/lot-06464/",
@@ -505,7 +505,7 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-06465/": {
     "url": "https://www.karamitsos.com/product/lot-06465/",
@@ -514,7 +514,7 @@
     "sale_id": "720",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-6496/": {
     "url": "https://www.karamitsos.com/product/lot-6496/",
@@ -526,7 +526,7 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-6497/": {
     "url": "https://www.karamitsos.com/product/lot-6497/",
@@ -538,7 +538,7 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-6498-2/": {
     "url": "https://www.karamitsos.com/product/lot-6498-2/",
@@ -550,7 +550,7 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T13:48:57.096077+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T13:48:57.096077+00:00"
+    "last_catalogue_observed": "2026-12-17T11:54:39.878812+00:00"
   },
   "https://www.karamitsos.com/product/lot-6499/": {
     "url": "https://www.karamitsos.com/product/lot-6499/",
@@ -1052,7 +1052,8 @@
     "sale_id": "526",
     "first_seen": "2026-12-13T14:23:51.792211+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00",
+    "last_attempt": "2026-12-17T11:54:48.597559+00:00"
   },
   "https://www.karamitsos.com/product/lot-03255-24/": {
     "url": "https://www.karamitsos.com/product/lot-03255-24/",
@@ -1061,7 +1062,8 @@
     "sale_id": "526",
     "first_seen": "2026-12-13T14:23:51.792211+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00",
+    "last_attempt": "2026-12-17T11:54:52.497290+00:00"
   },
   "https://www.karamitsos.com/product/lot-03256-24/": {
     "url": "https://www.karamitsos.com/product/lot-03256-24/",
@@ -1073,7 +1075,8 @@
     "catalogue_evidence": "positive_realized_price_candidate",
     "first_seen": "2026-12-13T14:23:51.792211+00:00",
     "status": "discovered_unverified",
-    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00"
+    "last_catalogue_observed": "2026-12-13T14:23:51.792211+00:00",
+    "last_attempt": "2026-12-17T11:54:56.332836+00:00"
   },
   "https://www.karamitsos.com/product/lot-03257-25/": {
     "url": "https://www.karamitsos.com/product/lot-03257-25/",
