@@ -5478,5 +5478,525 @@
       "tables": 0,
       "expired_access_notice": true
     }
+  },
+  "25313": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:53:45.917226+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25313",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 92423c",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25315": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:53:48.131626+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25315",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 92623",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25332": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:53:50.361932+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25332",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 92923",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25334": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:53:52.592344+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25334",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 93023b",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25380": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:53:54.799414+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25380",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 100923",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25381": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:53:57.017791+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25381",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 101123",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25455": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:53:59.223050+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25455",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 101623",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25478": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:01.444933+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25478",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 102123",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25480": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:03.649740+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25480",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 102323",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25481": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:05.851321+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25481",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 102523",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25482": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:08.088024+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25482",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 102923",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25498": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:10.291249+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25498",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 103023",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25499": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:12.506860+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25499",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 103123",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25584": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:14.725899+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25584",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 110623",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25585": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:16.930892+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25585",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 110823",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25602": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:19.159752+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25602",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 111223b",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25603": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:21.364751+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25603",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 111323",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25645": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:23.570490+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25645",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 111923a",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25647": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:25.779448+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25647",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 111923c",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25649": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:28.028462+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25649",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 111923e",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25650": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:30.289400+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25650",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 112023",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25651": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:32.509337+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25651",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 112123",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25652": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:34.723296+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25652",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 112223",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25706": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:36.930881+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25706",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 112723",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25725": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:39.140818+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25725",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 112823",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25727": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:41.381951+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25727",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 120423",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25728": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:43.600519+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25728",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 120623",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25751": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:45.810862+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25751",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 121023b",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25752": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:48.017757+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25752",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 121023c",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25753": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:50.224497+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25753",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 121123",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25755": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:52.449938+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25755",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 121223b",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25776": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:54.652949+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25776",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 121623",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25780": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:56.860574+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25780",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 121823b",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "25919": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:54:59.074117+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=25919",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 122523",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "26038": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:55:01.297140+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=26038",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 122724",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "26040": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:55:03.563144+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=26040",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 10124",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "26041": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:55:05.785269+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=26041",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 10324",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "26051": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:55:08.008996+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=26051",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 10824",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "26166": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:55:10.231735+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=26166",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 11524",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
+  },
+  "26168": {
+    "attempts": 1,
+    "last_attempt_utc": "2026-12-17T11:55:12.455987+00:00",
+    "status": "access_restricted",
+    "source": "https://www.rarebookhub.com/auctions/auction_detail?id=26168",
+    "error": "missing field Auction Date",
+    "diagnostics": {
+      "title": "Catawiki B. V. Auction 11724",
+      "table_headers": [],
+      "tables": 0,
+      "expired_access_notice": true
+    }
   }
 }
