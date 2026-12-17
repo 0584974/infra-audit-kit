@@ -2,7 +2,7 @@
 
 Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded.
 
-Genereeritud: 2026-12-16T08:57:10.075246+00:00
+Genereeritud: 2026-12-17T00:58:03.238060+00:00
 
 | Näitaja | Praegu | Siht |
 |---|---:|---:|
@@ -10,7 +10,7 @@ Genereeritud: 2026-12-16T08:57:10.075246+00:00
 | Raamatute väljaandesihtmärgid | 102 | 100 |
 | Automaatsed raamatuallikad vähemalt ühe õnnestunud kontrolliga | 4 | 10 |
 | Paberrahade ajaloolised vaatlused | 143 | 500 |
-| Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 241 | 500 |
+| Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 245 | 500 |
 
 ## Raamatute andmekvaliteet
 
@@ -19,14 +19,14 @@ Genereeritud: 2026-12-16T08:57:10.075246+00:00
 | registered_sources | 100 |
 | sources_with_registry_records | 8 |
 | manual_or_cached_seed_sources | 8 |
-| raw_registry_rows | 241 |
+| raw_registry_rows | 245 |
 | unmeasured_search_sources | 91 |
-| publication_year_recorded | 31 |
+| publication_year_recorded | 34 |
 | year_candidates | 94 |
-| priority_report_rows | 241 |
+| priority_report_rows | 245 |
 | edition_report_rows | 102 |
 | historical_detail_rows | 2025 |
-| evidence_audit_rows | 241 |
+| evidence_audit_rows | 245 |
 | evidence_audit_errors | 0 |
 
 ## Paberrahade andmekvaliteet
@@ -40,7 +40,7 @@ Genereeritud: 2026-12-16T08:57:10.075246+00:00
 | catalogue_price_candidates | 142 |
 | detail_price_candidates | 0 |
 | collector_reconciliation | {'needs_individual_lot_validation': 89, 'no_positive_catalogue_evidence': 31, 'already_registered': 51, 'possible_cross_archive_duplicate': 2} |
-| collector_last_check | 2026-12-16T01:32:15.066349+00:00 |
+| collector_last_check | 2026-12-16T16:18:45.372236+00:00 |
 | quality_audit_rows | 143 |
 | quality_audit_errors | 0 |
 
@@ -50,8 +50,8 @@ Genereeritud: 2026-12-16T08:57:10.075246+00:00
 |---|---|
 | baseline_exists | True |
 | baseline_created_this_run | False |
-| new_events | 21 |
-| total_events | 245 |
+| new_events | 20 |
+| total_events | 265 |
 | possible_book_duplicate_groups | 0 |
 
 ## Kõikide radarite kvaliteet ja katvus
@@ -60,25 +60,28 @@ Olek pärineb salvestatud failidest. Edukas päring ei tõenda müügikuulutuse 
 
 | Radar | Viimane vaatlus UTC | Edukad päringud / kõik | Registrikirjed | Ilmsed kõrvalised viited | Karantiinis | Sisulise leiuga päringud |
 |---|---|---:|---:|---:|---:|---:|
-| dokumendid | 2026-12-16T03:56:35+00:00 | 3/3 | 18 | 0 | 0 | 1 |
-| kinnisvara | 2026-12-16T03:55:09+00:00 | 6/6 | 0 | 0 | 62 | 0 |
-| kirikud | 2026-12-16T03:07:42+00:00 | 4/4 | 0 | 0 | 0 | 0 |
-| kloostrid | 2026-12-16T03:45:05+00:00 | 6/6 | 4 | 0 | 49 | 3 |
-| raamatud | 2026-12-16T04:15:33+00:00 | 1/1 | 321 | 0 | 0 | 1 |
-| riigioksjonid | 2026-12-16T03:49:59+00:00 | 6/6 | 168 | 0 | 0 | 3 |
+| dokumendid | 2026-12-16T19:08:06+00:00 | 2/3 | 18 | 0 | 0 | 0 |
+| kinnisvara | 2026-12-16T19:06:34+00:00 | 6/6 | 0 | 0 | 62 | 0 |
+| kirikud | 2026-12-16T18:20:01+00:00 | 3/4 | 0 | 0 | 0 | 0 |
+| kloostrid | 2026-12-16T18:57:37+00:00 | 6/6 | 4 | 0 | 49 | 3 |
+| raamatud | 2026-12-16T19:24:04+00:00 | 1/1 | 322 | 0 | 0 | 1 |
+| riigioksjonid | 2026-12-16T19:02:04+00:00 | 6/6 | 174 | 0 | 0 | 3 |
 
-Maaritsa: partial_verified; {'kanepi': 'request_failed', 'maru': 'verified'}; 2026-12-16T02:55:49+00:00.
+Maaritsa: partial_verified; {'kanepi': 'blocked_antibot', 'maru': 'verified'}; 2026-12-16T17:54:42+00:00.
 
 ### Raamatute kontrollijärjekord
 
-Trükiaasta kinnitamata: 215/241. Esimesed 25 kirjet all; aastaarvu ei tuletata automaatselt.
+Trükiaasta kinnitamata: 216/245. Esimesed 25 kirjet all; aastaarvu ei tuletata automaatselt.
 
 | Teos | Allikas |
 |---|---|
 | [1486 edition of the most influential work about Mediaeval liturgy in contemporary blind-tooled pigskin for Georg Waser, a patron of the Scheyern Abbey](https://www.forumrarebooks.com/item/durand_guillaume_guillelmus_durandus_or_duranti__rationale_divinorum_officiorum_strasbourg_johann_pr_uuml_ss_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | dealer-antiquariaat-forum |
+| [1511 Paris book of hours printed on vellum, with 17 large & 27 small illustrations plus more in the borders: only known complete copy of this edition, possibly from the great Harleian Library](https://www.forumrarebooks.com/item/_book_of_hours__hore_horae_beate_marie_virginis_secundum_usum_romanum_ad.html?c=0953FE2C125A&sc=432EEB2B78CB) | dealer-antiquariaat-forum |
 | [A Humanist Christmas: Rodolphus Agricola's oration on the nativity](https://www.forumrarebooks.com/item/agricola_rodolphus_and_caspar_volland_editor__longe_elegantissima_oratio_de_nativitate_christi_heydelbergae.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [A landmark of 16th-century Northern Renaissance scholarship by one of the first and most important Dutch humanists](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [Andreas de Escobar, Modus confitendi](https://inlibris.com/item/bn50493/) | dealer-inlibris |
+| [Antoninus Florentinus. Chronicon (Summa historialis). Partes I-III. Nuremberg, 31 Jul 1484.](https://inlibris.com/item/bn68857/) | dealer-inlibris |
+| [Arinze, Francis Kardinal, Erzbischof von Onitsha und Kurienkardinal (geb. 1932). Ms. Brief mit eigenh. U. Vatikan, Weihnachten 2010.](https://inlibris.com/item/bn56267/) | dealer-inlibris |
 | [Astesanus de Ast, Canones poenitentiales](https://inlibris.com/item/bn17343/) | dealer-inlibris |
 | [Benedictus, Den regel van den Heyligen Vader Benedictus](https://www.livre-rare-book.com/book/31522965/120535) | livre-rare-book |
 | [Biblia latina Incunable Venice Italy - 1482](https://antiquechapters.com/books/biblia-latina-incunable-venice-italy-1482) | antiquechapters |
@@ -87,7 +90,9 @@ Trükiaasta kinnitamata: 215/241. Esimesed 25 kirjet all; aastaarvu ei tuletata 
 | [De la Puente - Guida Spirituale - 1664](https://antiquechapters.com/books/de-la-puente-guida-spirituale-1664) | antiquechapters |
 | [Dominicus Capranica, Speculum artis bene moriendi](https://inlibris.com/item/bn53700/) | dealer-inlibris |
 | [Early Erasmus edition of Arnobius, bound in a contemporary Cologne armorial binding](https://www.forumrarebooks.com/item/arnobius_and_desiderius_erasmus_editor__arnobii_aphri_vetusti_pariter_ac_laudatissimi_scriptoris_in.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
+| [Estienne's monumental Bible](https://www.forumrarebooks.com/item/_bible_estienne_robert_editor__biblia_breves_in_eadem_annotationes_ex_doctis_including_.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
 | [Fables for Christians, by one of the founders of Rosicrucianism](https://www.forumrarebooks.com/item/_andreae_johann_valentin__mythologiae_christianae_sive_virtutum_amp_vitiorum_vitae_humanae.html?c=0953FE2C125A&sc=G21IZ5T53226) | dealer-antiquariaat-forum |
+| [Francis GARNUNG / Max ERNST / LARS BO - Le Meneur d'ombres [1/25 ex. n° TIRAGE de TÊTE avec SUITE & ESTAMPE ORIGINALE SIGNÉE] - 1961](https://antiquechapters.com/books/francis-garnung-max-ernst-lars-bo-le-meneur-d-ombres-1-25-ex-n-tirage-de-tete-av) | antiquechapters |
 | [Franciscus GOMARUS - OPERA THEOLOGICA OMNIA - 1644](https://antiquechapters.com/books/franciscus-gomarus-opera-theologica-omnia-1644) | antiquechapters |
 | [Johannes Nider, Praeceptorium divinae legis](https://www.forumrarebooks.com/item/nider_johannes__preceptorium_divine_legis_preceded_by_prologus_in_expositionem.html?c=KCRG291IIT91&sc=KCRG36P9OEHF) | dealer-antiquariaat-forum |
 | [Large folio Bible with 6 maps and 96 illustrations, in contemporary colouring with extensive gold](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_h_schrifture_vervattende_alle_de_2.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
@@ -95,11 +100,6 @@ Trükiaasta kinnitamata: 215/241. Esimesed 25 kirjet all; aastaarvu ei tuletata 
 | [One of the last Carolingian codices before 850 in private hands](https://www.forumrarebooks.com/item/jerome_hieronymus_saint__explanationum_in_esaiam_prophetam_libri_ix_xvi_southwestern_germany_.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
 | [One of the most beautifully illustrated editions of the Leuven Vulgate](https://www.forumrarebooks.com/item/_henten_johannes_editor_and_jost_amman_illustrator__sacra_biblia_ad_vetustissima_exemplaria_castigata_frankfurt_am.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
 | [Parables, patristics, and humanist scholarship](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris_.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
-| [Promissory note for Venetian customs taxes in Damascus in 1488](https://www.forumrarebooks.com/item/_damascus_venetian_taxes___promissory_note_for_venetian_customs_taxes_on_goods_from_damascus_venice_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | dealer-antiquariaat-forum |
-| [Rare Catholic Arabic Bible, based on the very first printed Arabic translation of the Bible](https://www.forumrarebooks.com/item/_bible_arabic_old_and_new_testament__kitab_al_muqaddas_al_mushtamil_39_ala_kutub_al_39_ahd_al_39_atiq.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
-| [Rare devotional work with a fixed price](https://www.forumrarebooks.com/item/_andries_josse__perpetua_crux_sive_passio_iesu_christi_a_puncto_incarnationis.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
-| [Rare early picture Bible with 113 scenes, each with the Familist mystic Hiël’s commentary](https://www.forumrarebooks.com/item/barrefelt_hendrik_jansen_known_as_hiel_illustrations_by_pieter_van_der_borcht__figures_de_toutes_les_plus_remarquables_histoires_et_aultres.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
-| [Richly illustrated manuscript teaching religion to deaf-mutes](https://www.forumrarebooks.com/item/_assarotti_ottavio_giovanno_battista__dottrina_christiana_manuscript_in_italian_genoa_ca_1815_20_.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
 
 ### Järgmised allikaadapterid ja otsingud
 
