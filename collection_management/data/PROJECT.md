@@ -2,7 +2,7 @@
 
 Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded.
 
-Genereeritud: 2026-12-17T00:58:03.238060+00:00
+Genereeritud: 2026-12-17T14:28:23.143423+00:00
 
 | Näitaja | Praegu | Siht |
 |---|---:|---:|
@@ -10,7 +10,7 @@ Genereeritud: 2026-12-17T00:58:03.238060+00:00
 | Raamatute väljaandesihtmärgid | 102 | 100 |
 | Automaatsed raamatuallikad vähemalt ühe õnnestunud kontrolliga | 4 | 10 |
 | Paberrahade ajaloolised vaatlused | 143 | 500 |
-| Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 245 | 500 |
+| Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 246 | 500 |
 
 ## Raamatute andmekvaliteet
 
@@ -19,14 +19,14 @@ Genereeritud: 2026-12-17T00:58:03.238060+00:00
 | registered_sources | 100 |
 | sources_with_registry_records | 8 |
 | manual_or_cached_seed_sources | 8 |
-| raw_registry_rows | 245 |
+| raw_registry_rows | 246 |
 | unmeasured_search_sources | 91 |
 | publication_year_recorded | 34 |
 | year_candidates | 94 |
-| priority_report_rows | 245 |
+| priority_report_rows | 246 |
 | edition_report_rows | 102 |
 | historical_detail_rows | 2025 |
-| evidence_audit_rows | 245 |
+| evidence_audit_rows | 246 |
 | evidence_audit_errors | 0 |
 
 ## Paberrahade andmekvaliteet
@@ -40,7 +40,7 @@ Genereeritud: 2026-12-17T00:58:03.238060+00:00
 | catalogue_price_candidates | 142 |
 | detail_price_candidates | 0 |
 | collector_reconciliation | {'needs_individual_lot_validation': 89, 'no_positive_catalogue_evidence': 31, 'already_registered': 51, 'possible_cross_archive_duplicate': 2} |
-| collector_last_check | 2026-12-16T16:18:45.372236+00:00 |
+| collector_last_check | 2026-12-17T11:54:39.878812+00:00 |
 | quality_audit_rows | 143 |
 | quality_audit_errors | 0 |
 
@@ -50,8 +50,8 @@ Genereeritud: 2026-12-17T00:58:03.238060+00:00
 |---|---|
 | baseline_exists | True |
 | baseline_created_this_run | False |
-| new_events | 20 |
-| total_events | 265 |
+| new_events | 2 |
+| total_events | 267 |
 | possible_book_duplicate_groups | 0 |
 
 ## Kõikide radarite kvaliteet ja katvus
@@ -67,17 +67,18 @@ Olek pärineb salvestatud failidest. Edukas päring ei tõenda müügikuulutuse 
 | raamatud | 2026-12-16T19:24:04+00:00 | 1/1 | 322 | 0 | 0 | 1 |
 | riigioksjonid | 2026-12-16T19:02:04+00:00 | 6/6 | 174 | 0 | 0 | 3 |
 
-Maaritsa: partial_verified; {'kanepi': 'blocked_antibot', 'maru': 'verified'}; 2026-12-16T17:54:42+00:00.
+Maaritsa: partial_verified; {'kanepi': 'blocked_antibot', 'maru': 'verified'}; 2026-12-17T14:14:10+00:00.
 
 ### Raamatute kontrollijärjekord
 
-Trükiaasta kinnitamata: 216/245. Esimesed 25 kirjet all; aastaarvu ei tuletata automaatselt.
+Trükiaasta kinnitamata: 217/246. Esimesed 25 kirjet all; aastaarvu ei tuletata automaatselt.
 
 | Teos | Allikas |
 |---|---|
 | [1486 edition of the most influential work about Mediaeval liturgy in contemporary blind-tooled pigskin for Georg Waser, a patron of the Scheyern Abbey](https://www.forumrarebooks.com/item/durand_guillaume_guillelmus_durandus_or_duranti__rationale_divinorum_officiorum_strasbourg_johann_pr_uuml_ss_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | dealer-antiquariaat-forum |
 | [1511 Paris book of hours printed on vellum, with 17 large & 27 small illustrations plus more in the borders: only known complete copy of this edition, possibly from the great Harleian Library](https://www.forumrarebooks.com/item/_book_of_hours__hore_horae_beate_marie_virginis_secundum_usum_romanum_ad.html?c=0953FE2C125A&sc=432EEB2B78CB) | dealer-antiquariaat-forum |
 | [A Humanist Christmas: Rodolphus Agricola's oration on the nativity](https://www.forumrarebooks.com/item/agricola_rodolphus_and_caspar_volland_editor__longe_elegantissima_oratio_de_nativitate_christi_heydelbergae.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
+| [A complete set of the 1569 Froben edition of the complete works of Saint Augustine of Hippo edited by Erasmus and others, in uniform contemporary bindings](https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine_desiderius_erasmus_editor_and_others__primus_decimus_tomus_eximii_patris_inter_summa_latinae_ecclesiae.html?c=0953FE2C125A&sc=G21IZ5T53226) | dealer-antiquariaat-forum |
 | [A landmark of 16th-century Northern Renaissance scholarship by one of the first and most important Dutch humanists](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris__2.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [Andreas de Escobar, Modus confitendi](https://inlibris.com/item/bn50493/) | dealer-inlibris |
 | [Antoninus Florentinus. Chronicon (Summa historialis). Partes I-III. Nuremberg, 31 Jul 1484.](https://inlibris.com/item/bn68857/) | dealer-inlibris |
@@ -99,7 +100,6 @@ Trükiaasta kinnitamata: 216/245. Esimesed 25 kirjet all; aastaarvu ei tuletata 
 | [Nice set of 3 well-preserved altarcards, calligraphed in red and black and profusely illustrated from around 1850](https://www.forumrarebooks.com/item/_19th_century_altar_cards___3_altar_cards_ca_1850_central_altar_card_47_x_69_5_cm_with.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [One of the last Carolingian codices before 850 in private hands](https://www.forumrarebooks.com/item/jerome_hieronymus_saint__explanationum_in_esaiam_prophetam_libri_ix_xvi_southwestern_germany_.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
 | [One of the most beautifully illustrated editions of the Leuven Vulgate](https://www.forumrarebooks.com/item/_henten_johannes_editor_and_jost_amman_illustrator__sacra_biblia_ad_vetustissima_exemplaria_castigata_frankfurt_am.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
-| [Parables, patristics, and humanist scholarship](https://www.forumrarebooks.com/item/alardus_amstelredamus__selectae_similitudines_sive_collationes_tum_ex_bibliis_sacris_.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 
 ### Järgmised allikaadapterid ja otsingud
 

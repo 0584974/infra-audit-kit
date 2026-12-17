@@ -6135,5 +6135,60 @@
       "source": "livre-rare-book"
     },
     "id": "2d2cf81fdd64b23a2594e9bc"
+  },
+  {
+    "kind": "new_book_observation",
+    "key": "book:https://antiquechapters.com/books/russell-francis-albert-rollo-psalms-of-the-west-presentation-copy-to-his-wife-18",
+    "at": "2026-12-17T10:58:12.834308+00:00",
+    "before": null,
+    "after": {
+      "domain": "book",
+      "url": "https://antiquechapters.com/books/russell-francis-albert-rollo-psalms-of-the-west-presentation-copy-to-his-wife-18",
+      "title": "Russell, Francis Albert Rollo. Psalms of the West, presentation copy to his wife, 1889",
+      "price": "739",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale",
+      "evidence": "direct_http_structured_listing",
+      "observed": "2026-12-17T10:58:12.834308+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "antiquechapters"
+    },
+    "id": "189b553c4905542193435f6a"
+  },
+  {
+    "kind": "status_changed",
+    "key": "book:https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine_desiderius_erasmus_editor_and_others__primus_decimus_tomus_eximii_patris_inter_summa_latinae_ecclesiae.html",
+    "at": "2026-12-17T10:58:19.618542+00:00",
+    "before": {
+      "domain": "book",
+      "url": "https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine_desiderius_erasmus_editor_and_others__primus_decimus_tomus_eximii_patris_inter_summa_latinae_ecclesiae.html?c=0953FE2C125A&sc=G21IZ5T53226",
+      "title": "A complete set of the 1569 Froben edition of the complete works of Saint Augustine of Hippo edited by Erasmus and others, in uniform contemporary bindings",
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified",
+      "evidence": "category_link",
+      "observed": "2026-12-13T15:02:55.484929+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "dealer-antiquariaat-forum"
+    },
+    "after": {
+      "domain": "book",
+      "url": "https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine_desiderius_erasmus_editor_and_others__primus_decimus_tomus_eximii_patris_inter_summa_latinae_ecclesiae.html?c=0953FE2C125A&sc=G21IZ5T53226",
+      "title": "A complete set of the 1569 Froben edition of the complete works of Saint Augustine of Hippo edited by Erasmus and others, in uniform contemporary bindings",
+      "price": "14500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale",
+      "evidence": "direct_http_listing",
+      "observed": "2026-12-17T10:58:19.618542+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "dealer-antiquariaat-forum"
+    },
+    "id": "d67c1bc9e8ccfdeffbe3ab28"
   }
 ]

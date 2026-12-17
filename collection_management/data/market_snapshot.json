@@ -1114,7 +1114,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:50:29.478531+00:00",
+    "observed": "2026-12-17T10:59:00.659831+00:00",
     "seller": null,
     "seller_ref": "1470",
     "source": "livre-rare-book"
@@ -1128,7 +1128,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:50:26.866077+00:00",
+    "observed": "2026-12-17T10:58:58.230013+00:00",
     "seller": null,
     "seller_ref": "10763",
     "source": "livre-rare-book"
@@ -1184,7 +1184,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:50:24.008037+00:00",
+    "observed": "2026-12-17T10:58:55.695381+00:00",
     "seller": null,
     "seller_ref": "CD2436",
     "source": "livre-rare-book"
@@ -1646,7 +1646,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-14T20:52:31.995800+00:00",
+    "observed": "2026-12-17T10:58:28.339835+00:00",
     "seller": null,
     "seller_ref": "GITg759",
     "source": "livre-rare-book"
@@ -1660,7 +1660,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-14T20:52:34.640586+00:00",
+    "observed": "2026-12-17T10:58:30.693583+00:00",
     "seller": null,
     "seller_ref": "GITh161",
     "source": "livre-rare-book"
@@ -1786,7 +1786,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:50:13.515221+00:00",
+    "observed": "2026-12-17T10:58:45.628393+00:00",
     "seller": null,
     "seller_ref": "GITj421",
     "source": "livre-rare-book"
@@ -1800,7 +1800,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:50:21.445922+00:00",
+    "observed": "2026-12-17T10:58:53.291609+00:00",
     "seller": null,
     "seller_ref": "GITj436",
     "source": "livre-rare-book"
@@ -1828,7 +1828,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-14T20:52:40.152910+00:00",
+    "observed": "2026-12-17T10:58:35.759194+00:00",
     "seller": null,
     "seller_ref": "GITj410",
     "source": "livre-rare-book"
@@ -1842,7 +1842,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-14T20:52:37.502812+00:00",
+    "observed": "2026-12-17T10:58:33.254948+00:00",
     "seller": null,
     "seller_ref": "GITj409",
     "source": "livre-rare-book"
@@ -1856,7 +1856,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:50:16.144078+00:00",
+    "observed": "2026-12-17T10:58:48.164567+00:00",
     "seller": null,
     "seller_ref": "GITj426",
     "source": "livre-rare-book"
@@ -1870,7 +1870,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:50:10.863056+00:00",
+    "observed": "2026-12-17T10:58:43.214339+00:00",
     "seller": null,
     "seller_ref": "GITj420",
     "source": "livre-rare-book"
@@ -1884,7 +1884,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:50:08.199403+00:00",
+    "observed": "2026-12-17T10:58:40.709115+00:00",
     "seller": null,
     "seller_ref": "GITj419",
     "source": "livre-rare-book"
@@ -1898,7 +1898,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-14T20:52:42.807739+00:00",
+    "observed": "2026-12-17T10:58:38.291090+00:00",
     "seller": null,
     "seller_ref": "GITj418",
     "source": "livre-rare-book"
@@ -1912,7 +1912,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:50:18.762070+00:00",
+    "observed": "2026-12-17T10:58:50.747388+00:00",
     "seller": null,
     "seller_ref": "GITj434",
     "source": "livre-rare-book"
@@ -2542,7 +2542,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "discovered_unverified",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2556,7 +2556,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2570,7 +2570,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2584,7 +2584,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2598,7 +2598,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "discovered_unverified",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2612,7 +2612,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2626,7 +2626,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2640,7 +2640,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2654,7 +2654,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2668,7 +2668,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2682,7 +2682,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2696,7 +2696,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2710,7 +2710,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "discovered_unverified",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2724,7 +2724,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2738,7 +2738,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2752,7 +2752,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T13:48:57.096077+00:00",
+    "observed": "2026-12-17T11:54:39.878812+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -4012,7 +4012,7 @@
     "price_type": "asking",
     "status": "not_listed_as_in_stock",
     "evidence": "direct_http_structured_listing",
-    "observed": "2026-12-16T09:50:29.991409+00:00",
+    "observed": "2026-12-17T10:58:17.485268+00:00",
     "seller": "Antique Chapters",
     "seller_ref": null,
     "source": "antiquechapters"
@@ -5020,7 +5020,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T09:47:32.897053+00:00",
+    "observed": "2026-12-17T10:58:10.551591+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "dealer-inlibris"
@@ -5048,7 +5048,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T00:22:02.206603+00:00",
+    "observed": "2026-12-17T10:58:07.842096+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "dealer-inlibris"
@@ -5253,12 +5253,12 @@
     "domain": "book",
     "url": "https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine_desiderius_erasmus_editor_and_others__primus_decimus_tomus_eximii_patris_inter_summa_latinae_ecclesiae.html?c=0953FE2C125A&sc=G21IZ5T53226",
     "title": "A complete set of the 1569 Froben edition of the complete works of Saint Augustine of Hippo edited by Erasmus and others, in uniform contemporary bindings",
-    "price": null,
-    "currency": null,
+    "price": "14500",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
-    "observed": "2026-12-13T15:02:55.484929+00:00",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
+    "observed": "2026-12-17T10:58:19.618542+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "dealer-antiquariaat-forum"
@@ -5552,7 +5552,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T00:22:20.966633+00:00",
+    "observed": "2026-12-17T10:59:03.102778+00:00",
     "seller": null,
     "seller_ref": "64484",
     "source": "livre-rare-book"
@@ -5846,7 +5846,21 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_structured_listing",
-    "observed": "2026-12-16T09:50:27.454801+00:00",
+    "observed": "2026-12-17T10:58:15.182828+00:00",
+    "seller": null,
+    "seller_ref": null,
+    "source": "antiquechapters"
+  },
+  "book:https://antiquechapters.com/books/russell-francis-albert-rollo-psalms-of-the-west-presentation-copy-to-his-wife-18": {
+    "domain": "book",
+    "url": "https://antiquechapters.com/books/russell-francis-albert-rollo-psalms-of-the-west-presentation-copy-to-his-wife-18",
+    "title": "Russell, Francis Albert Rollo. Psalms of the West, presentation copy to his wife, 1889",
+    "price": "739",
+    "currency": "EUR",
+    "price_type": "asking",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_structured_listing",
+    "observed": "2026-12-17T10:58:12.834308+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "antiquechapters"
