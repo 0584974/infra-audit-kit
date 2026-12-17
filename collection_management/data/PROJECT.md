@@ -2,7 +2,7 @@
 
 Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded.
 
-Genereeritud: 2026-12-17T14:28:23.143423+00:00
+Genereeritud: 2026-12-17T22:54:01.496576+00:00
 
 | Näitaja | Praegu | Siht |
 |---|---:|---:|
@@ -50,8 +50,8 @@ Genereeritud: 2026-12-17T14:28:23.143423+00:00
 |---|---|
 | baseline_exists | True |
 | baseline_created_this_run | False |
-| new_events | 2 |
-| total_events | 267 |
+| new_events | 1 |
+| total_events | 268 |
 | possible_book_duplicate_groups | 0 |
 
 ## Kõikide radarite kvaliteet ja katvus
@@ -60,12 +60,12 @@ Olek pärineb salvestatud failidest. Edukas päring ei tõenda müügikuulutuse 
 
 | Radar | Viimane vaatlus UTC | Edukad päringud / kõik | Registrikirjed | Ilmsed kõrvalised viited | Karantiinis | Sisulise leiuga päringud |
 |---|---|---:|---:|---:|---:|---:|
-| dokumendid | 2026-12-16T19:08:06+00:00 | 2/3 | 18 | 0 | 0 | 0 |
-| kinnisvara | 2026-12-16T19:06:34+00:00 | 6/6 | 0 | 0 | 62 | 0 |
-| kirikud | 2026-12-16T18:20:01+00:00 | 3/4 | 0 | 0 | 0 | 0 |
-| kloostrid | 2026-12-16T18:57:37+00:00 | 6/6 | 4 | 0 | 49 | 3 |
-| raamatud | 2026-12-16T19:24:04+00:00 | 1/1 | 322 | 0 | 0 | 1 |
-| riigioksjonid | 2026-12-16T19:02:04+00:00 | 6/6 | 174 | 0 | 0 | 3 |
+| dokumendid | 2026-12-17T15:22:23+00:00 | 3/3 | 18 | 0 | 0 | 1 |
+| kinnisvara | 2026-12-17T15:20:48+00:00 | 6/6 | 0 | 0 | 62 | 0 |
+| kirikud | 2026-12-17T14:35:27+00:00 | 4/4 | 0 | 0 | 0 | 0 |
+| kloostrid | 2026-12-17T15:06:50+00:00 | 6/6 | 4 | 0 | 49 | 3 |
+| raamatud | 2026-12-17T15:44:09+00:00 | 1/1 | 323 | 0 | 0 | 1 |
+| riigioksjonid | 2026-12-17T15:14:52+00:00 | 6/6 | 179 | 0 | 0 | 3 |
 
 Maaritsa: partial_verified; {'kanepi': 'blocked_antibot', 'maru': 'verified'}; 2026-12-17T14:14:10+00:00.
 
@@ -75,6 +75,7 @@ Trükiaasta kinnitamata: 217/246. Esimesed 25 kirjet all; aastaarvu ei tuletata 
 
 | Teos | Allikas |
 |---|---|
+| ["As famous for its unintelligibility, as it is sought after for its rarity"](https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html?c=0953FE2C125A&sc=432EEB2B78CB) | dealer-antiquariaat-forum |
 | [1486 edition of the most influential work about Mediaeval liturgy in contemporary blind-tooled pigskin for Georg Waser, a patron of the Scheyern Abbey](https://www.forumrarebooks.com/item/durand_guillaume_guillelmus_durandus_or_duranti__rationale_divinorum_officiorum_strasbourg_johann_pr_uuml_ss_.html?c=KCRG291IIT91&sc=KCRG29QJ1311) | dealer-antiquariaat-forum |
 | [1511 Paris book of hours printed on vellum, with 17 large & 27 small illustrations plus more in the borders: only known complete copy of this edition, possibly from the great Harleian Library](https://www.forumrarebooks.com/item/_book_of_hours__hore_horae_beate_marie_virginis_secundum_usum_romanum_ad.html?c=0953FE2C125A&sc=432EEB2B78CB) | dealer-antiquariaat-forum |
 | [A Humanist Christmas: Rodolphus Agricola's oration on the nativity](https://www.forumrarebooks.com/item/agricola_rodolphus_and_caspar_volland_editor__longe_elegantissima_oratio_de_nativitate_christi_heydelbergae.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
@@ -99,7 +100,6 @@ Trükiaasta kinnitamata: 217/246. Esimesed 25 kirjet all; aastaarvu ei tuletata 
 | [Large folio Bible with 6 maps and 96 illustrations, in contemporary colouring with extensive gold](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_h_schrifture_vervattende_alle_de_2.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
 | [Nice set of 3 well-preserved altarcards, calligraphed in red and black and profusely illustrated from around 1850](https://www.forumrarebooks.com/item/_19th_century_altar_cards___3_altar_cards_ca_1850_central_altar_card_47_x_69_5_cm_with.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [One of the last Carolingian codices before 850 in private hands](https://www.forumrarebooks.com/item/jerome_hieronymus_saint__explanationum_in_esaiam_prophetam_libri_ix_xvi_southwestern_germany_.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
-| [One of the most beautifully illustrated editions of the Leuven Vulgate](https://www.forumrarebooks.com/item/_henten_johannes_editor_and_jost_amman_illustrator__sacra_biblia_ad_vetustissima_exemplaria_castigata_frankfurt_am.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
 
 ### Järgmised allikaadapterid ja otsingud
 

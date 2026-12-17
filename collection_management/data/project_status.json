@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:28:23.143423+00:00",
+  "generated_at": "2026-12-17T22:54:01.496576+00:00",
   "metrics": [
     {
       "label": "Orduraamatute müügitulemused",
@@ -61,8 +61,8 @@
   "changes": {
     "baseline_exists": true,
     "baseline_created_this_run": false,
-    "new_events": 2,
-    "total_events": 267,
+    "new_events": 1,
+    "total_events": 268,
     "possible_book_duplicate_groups": 0
   },
   "warning": "Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded."

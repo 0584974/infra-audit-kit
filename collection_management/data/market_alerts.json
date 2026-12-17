@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:28:23.008570+00:00",
+  "generated_at": "2026-12-17T22:54:01.348623+00:00",
   "baseline_created": false,
   "baseline_exists": true,
   "baseline_created_this_run": false,
@@ -7,66 +7,44 @@
   "banknote_historical_candidates": 173,
   "new_events": [
     {
-      "kind": "new_book_observation",
-      "key": "book:https://antiquechapters.com/books/russell-francis-albert-rollo-psalms-of-the-west-presentation-copy-to-his-wife-18",
-      "at": "2026-12-17T10:58:12.834308+00:00",
-      "before": null,
-      "after": {
-        "domain": "book",
-        "url": "https://antiquechapters.com/books/russell-francis-albert-rollo-psalms-of-the-west-presentation-copy-to-his-wife-18",
-        "title": "Russell, Francis Albert Rollo. Psalms of the West, presentation copy to his wife, 1889",
-        "price": "739",
-        "currency": "EUR",
-        "price_type": "asking",
-        "status": "listed_subject_to_prior_sale",
-        "evidence": "direct_http_structured_listing",
-        "observed": "2026-12-17T10:58:12.834308+00:00",
-        "seller": null,
-        "seller_ref": null,
-        "source": "antiquechapters"
-      },
-      "id": "189b553c4905542193435f6a"
-    },
-    {
       "kind": "status_changed",
-      "key": "book:https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine_desiderius_erasmus_editor_and_others__primus_decimus_tomus_eximii_patris_inter_summa_latinae_ecclesiae.html",
-      "at": "2026-12-17T10:58:19.618542+00:00",
+      "key": "book:https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html",
+      "at": "2026-12-17T20:35:03.092616+00:00",
       "before": {
         "domain": "book",
-        "url": "https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine_desiderius_erasmus_editor_and_others__primus_decimus_tomus_eximii_patris_inter_summa_latinae_ecclesiae.html?c=0953FE2C125A&sc=G21IZ5T53226",
-        "title": "A complete set of the 1569 Froben edition of the complete works of Saint Augustine of Hippo edited by Erasmus and others, in uniform contemporary bindings",
+        "url": "https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html?c=0953FE2C125A&sc=432EEB2B78CB",
+        "title": "\"As famous for its unintelligibility, as it is sought after for its rarity\"",
         "price": null,
         "currency": null,
         "price_type": "asking",
         "status": "discovered_unverified",
         "evidence": "category_link",
-        "observed": "2026-12-13T15:02:55.484929+00:00",
+        "observed": "2026-12-13T15:02:50.997266+00:00",
         "seller": null,
         "seller_ref": null,
         "source": "dealer-antiquariaat-forum"
       },
       "after": {
         "domain": "book",
-        "url": "https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine_desiderius_erasmus_editor_and_others__primus_decimus_tomus_eximii_patris_inter_summa_latinae_ecclesiae.html?c=0953FE2C125A&sc=G21IZ5T53226",
-        "title": "A complete set of the 1569 Froben edition of the complete works of Saint Augustine of Hippo edited by Erasmus and others, in uniform contemporary bindings",
-        "price": "14500",
+        "url": "https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html?c=0953FE2C125A&sc=432EEB2B78CB",
+        "title": "\"As famous for its unintelligibility, as it is sought after for its rarity\"",
+        "price": "2500",
         "currency": "EUR",
         "price_type": "asking",
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
-        "observed": "2026-12-17T10:58:19.618542+00:00",
+        "observed": "2026-12-17T20:35:03.092616+00:00",
         "seller": null,
         "seller_ref": null,
         "source": "dealer-antiquariaat-forum"
       },
-      "id": "d67c1bc9e8ccfdeffbe3ab28"
+      "id": "551215e786e72d72ff32dbd4"
     }
   ],
   "event_counts": {
-    "new_book_observation": 1,
     "status_changed": 1
   },
-  "total_events": 267,
+  "total_events": 268,
   "possible_book_duplicates": [],
   "warning": "Baseline is not a new offer notification. Historical banknote candidates are not active offers. Source absence or failed requests never imply sale or removal. No price comparison across currencies or price types."
 }

@@ -106,7 +106,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T00:22:54.082273+00:00",
+    "observed": "2026-12-17T20:35:20.194224+00:00",
     "seller": null,
     "seller_ref": "R44441",
     "source": "livre-rare-book"
@@ -120,7 +120,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T00:22:56.578739+00:00",
+    "observed": "2026-12-17T20:35:22.882253+00:00",
     "seller": null,
     "seller_ref": "R117134",
     "source": "livre-rare-book"
@@ -134,7 +134,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:52:58.695540+00:00",
+    "observed": "2026-12-17T20:35:25.569401+00:00",
     "seller": null,
     "seller_ref": "R117549",
     "source": "livre-rare-book"
@@ -148,7 +148,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:53:01.217033+00:00",
+    "observed": "2026-12-17T20:35:28.180675+00:00",
     "seller": null,
     "seller_ref": "R47829",
     "source": "livre-rare-book"
@@ -162,7 +162,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:53:04.013383+00:00",
+    "observed": "2026-12-17T20:35:30.875559+00:00",
     "seller": null,
     "seller_ref": "R119471",
     "source": "livre-rare-book"
@@ -176,7 +176,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:53:06.687491+00:00",
+    "observed": "2026-12-17T20:35:33.528686+00:00",
     "seller": null,
     "seller_ref": "R119472",
     "source": "livre-rare-book"
@@ -190,7 +190,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:53:09.203867+00:00",
+    "observed": "2026-12-17T20:35:36.180933+00:00",
     "seller": null,
     "seller_ref": "21391",
     "source": "livre-rare-book"
@@ -204,7 +204,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:53:11.806461+00:00",
+    "observed": "2026-12-17T20:35:38.867403+00:00",
     "seller": null,
     "seller_ref": "53924",
     "source": "livre-rare-book"
@@ -218,7 +218,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:53:14.347777+00:00",
+    "observed": "2026-12-17T20:35:41.564961+00:00",
     "seller": null,
     "seller_ref": "R117570",
     "source": "livre-rare-book"
@@ -232,7 +232,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:53:16.990358+00:00",
+    "observed": "2026-12-17T20:35:44.291772+00:00",
     "seller": null,
     "seller_ref": "R119242",
     "source": "livre-rare-book"
@@ -246,7 +246,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T14:53:19.795880+00:00",
+    "observed": "2026-12-17T20:35:47.178123+00:00",
     "seller": null,
     "seller_ref": "R117644",
     "source": "livre-rare-book"
@@ -288,7 +288,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T09:47:54.152195+00:00",
+    "observed": "2026-12-17T20:35:49.836065+00:00",
     "seller": null,
     "seller_ref": "GITj407",
     "source": "livre-rare-book"
@@ -1086,7 +1086,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T00:22:51.572820+00:00",
+    "observed": "2026-12-17T20:35:17.581342+00:00",
     "seller": null,
     "seller_ref": "SPN-12",
     "source": "livre-rare-book"
@@ -1758,7 +1758,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T00:22:48.921577+00:00",
+    "observed": "2026-12-17T20:35:14.927430+00:00",
     "seller": null,
     "seller_ref": "99626-",
     "source": "livre-rare-book"
@@ -1814,7 +1814,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T00:22:46.450077+00:00",
+    "observed": "2026-12-17T20:35:12.348349+00:00",
     "seller": null,
     "seller_ref": "93995-C2852",
     "source": "livre-rare-book"
@@ -4334,7 +4334,7 @@
     "price_type": "asking",
     "status": "not_listed_as_in_stock",
     "evidence": "direct_http_structured_listing",
-    "observed": "2026-12-16T15:23:53.412404+00:00",
+    "observed": "2026-12-17T20:34:58.615907+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "antiquechapters"
@@ -4348,7 +4348,7 @@
     "price_type": "asking",
     "status": "not_listed_as_in_stock",
     "evidence": "direct_http_structured_listing",
-    "observed": "2026-12-16T09:50:32.257361+00:00",
+    "observed": "2026-12-17T20:34:56.187248+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "antiquechapters"
@@ -4936,7 +4936,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T09:47:35.121660+00:00",
+    "observed": "2026-12-17T20:34:50.886205+00:00",
     "seller": "INLIBRIS",
     "seller_ref": "bn57158",
     "source": "dealer-inlibris"
@@ -5071,12 +5071,12 @@
     "domain": "book",
     "url": "https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html?c=0953FE2C125A&sc=432EEB2B78CB",
     "title": "\"As famous for its unintelligibility, as it is sought after for its rarity\"",
-    "price": null,
-    "currency": null,
+    "price": "2500",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
-    "observed": "2026-12-13T15:02:50.997266+00:00",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
+    "observed": "2026-12-17T20:35:03.092616+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "dealer-antiquariaat-forum"

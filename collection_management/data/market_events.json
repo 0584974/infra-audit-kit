@@ -6190,5 +6190,39 @@
       "source": "dealer-antiquariaat-forum"
     },
     "id": "d67c1bc9e8ccfdeffbe3ab28"
+  },
+  {
+    "kind": "status_changed",
+    "key": "book:https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html",
+    "at": "2026-12-17T20:35:03.092616+00:00",
+    "before": {
+      "domain": "book",
+      "url": "https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html?c=0953FE2C125A&sc=432EEB2B78CB",
+      "title": "\"As famous for its unintelligibility, as it is sought after for its rarity\"",
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified",
+      "evidence": "category_link",
+      "observed": "2026-12-13T15:02:50.997266+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "dealer-antiquariaat-forum"
+    },
+    "after": {
+      "domain": "book",
+      "url": "https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html?c=0953FE2C125A&sc=432EEB2B78CB",
+      "title": "\"As famous for its unintelligibility, as it is sought after for its rarity\"",
+      "price": "2500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale",
+      "evidence": "direct_http_listing",
+      "observed": "2026-12-17T20:35:03.092616+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "dealer-antiquariaat-forum"
+    },
+    "id": "551215e786e72d72ff32dbd4"
   }
 ]
