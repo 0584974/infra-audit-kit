@@ -5806,5 +5806,22 @@
       "price_type": "asking",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html?c=0953FE2C125A&sc=432EEB2B78CB",
+    "at": "2026-12-17T20:35:03.092616+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "2500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

@@ -6,8 +6,8 @@
     "listing_heading_not_verified_author": 130,
     "stock_reference_missing": 101,
     "author_missing": 95,
-    "availability_unverified": 53,
-    "observation_age_review": 125,
+    "availability_unverified": 52,
+    "observation_age_review": 115,
     "seller_missing": 211,
     "publication_year_missing": 212,
     "candidate_year_unverified": 94,
@@ -102,8 +102,7 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -113,16 +112,14 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
       "url": "https://www.livre-rare-book.com/book/30345129/R119471",
       "title": "‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎",
       "flags": [
-        "cached_metadata_review",
-        "observation_age_review"
+        "cached_metadata_review"
       ]
     },
     {
@@ -130,8 +127,7 @@
       "title": "‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎",
       "flags": [
         "cached_metadata_review",
-        "metadata_from_other_listing",
-        "observation_age_review"
+        "metadata_from_other_listing"
       ]
     },
     {
@@ -141,8 +137,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -151,8 +146,7 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -162,8 +156,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -173,8 +166,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -184,8 +176,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -2256,9 +2247,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified",
-        "observation_age_review"
+        "author_missing"
       ]
     },
     {
