@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_utc": "2026-12-16T19:06:34+00:00",
+  "last_checked_utc": "2026-12-17T15:20:48+00:00",
   "overall_health": "verified",
   "source_health": {
     "eesti_ajaloolised_bing": "verified",
@@ -399,7 +399,7 @@
       "status": "verified",
       "records": 0,
       "result_count": 0,
-      "feed_items": 0,
+      "feed_items": 10,
       "evidence_status": "no_relevant_feed_results"
     },
     "katerini_greece_bing": {
