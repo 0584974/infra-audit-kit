@@ -1,14 +1,15 @@
 {
-  "as_of": "2026-12-16",
-  "observations": 245,
+  "as_of": "2026-12-17",
+  "observations": 246,
   "errors": [],
   "flag_counts": {
     "listing_heading_not_verified_author": 130,
-    "stock_reference_missing": 100,
-    "author_missing": 94,
-    "availability_unverified": 54,
-    "seller_missing": 210,
-    "publication_year_missing": 211,
+    "stock_reference_missing": 101,
+    "author_missing": 95,
+    "availability_unverified": 53,
+    "observation_age_review": 125,
+    "seller_missing": 211,
+    "publication_year_missing": 212,
     "candidate_year_unverified": 94,
     "cached_metadata_review": 6,
     "metadata_from_other_listing": 2,
@@ -42,7 +43,8 @@
       "flags": [
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -52,7 +54,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -60,7 +63,8 @@
       "title": "Description de l’abbaye de la Trappe",
       "flags": [
         "seller_missing",
-        "stock_reference_missing"
+        "stock_reference_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -68,7 +72,8 @@
       "title": "Relic authentication document — Giuseppe Maria Castellani",
       "flags": [
         "seller_missing",
-        "stock_reference_missing"
+        "stock_reference_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -97,7 +102,8 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -107,14 +113,16 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
       "url": "https://www.livre-rare-book.com/book/30345129/R119471",
       "title": "‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎",
       "flags": [
-        "cached_metadata_review"
+        "cached_metadata_review",
+        "observation_age_review"
       ]
     },
     {
@@ -122,7 +130,8 @@
       "title": "‎Nomasticon Cisterciense seu Antiquiores Ordinis Cisterciensis Constitutiones, a r.p. D. Juliano Paris Fulcardimonte abbate collectae ac notis et observationibus adornatae‎",
       "flags": [
         "cached_metadata_review",
-        "metadata_from_other_listing"
+        "metadata_from_other_listing",
+        "observation_age_review"
       ]
     },
     {
@@ -132,7 +141,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -141,7 +151,8 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -151,7 +162,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -161,7 +173,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -171,7 +184,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -341,7 +355,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -351,7 +366,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -361,7 +377,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -370,14 +387,16 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
       "url": "https://www.livre-rare-book.com/book/30345129/R101068",
       "title": "Caeremoniale juxta Ritum Romanum ad usum Fratrum Minorum de Observantia Recollectorum provinciae Belgii Sancti Joseph",
       "flags": [
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -518,7 +537,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -527,7 +547,8 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -537,7 +558,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -547,7 +569,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -557,7 +580,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -567,7 +591,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -577,7 +602,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -587,7 +613,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -597,7 +624,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -827,7 +855,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -845,7 +874,8 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -885,7 +915,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -894,7 +925,8 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -904,7 +936,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -934,7 +967,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -1000,14 +1034,16 @@
       "url": "https://www.forumrarebooks.com/item/rosemondt_godschalc__confessionale_sive_libellus_modum_confitendi_pulcherrime_co_m_plecte_n_s_.html?c=0953FE2C125A",
       "title": "Confessionale sive libellus modum confitendi",
       "flags": [
-        "stock_reference_missing"
+        "stock_reference_missing",
+        "observation_age_review"
       ]
     },
     {
       "url": "https://www.forumrarebooks.com/item/herp_hendrik__den_spieghel_der_volmaecktheydt_seer_profijtelijck_allen_menschen_.html?c=0953FE2C125A",
       "title": "Den spieghel der volmaecktheydt",
       "flags": [
-        "stock_reference_missing"
+        "stock_reference_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1017,7 +1053,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1027,7 +1064,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1037,7 +1075,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1047,7 +1086,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1057,7 +1097,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1067,7 +1108,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1077,7 +1119,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1087,7 +1130,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1097,7 +1141,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1107,7 +1152,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1166,7 +1212,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -1175,7 +1222,8 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -1184,7 +1232,8 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -1368,7 +1417,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1377,7 +1427,8 @@
       "flags": [
         "metadata_from_other_listing",
         "stock_reference_missing",
-        "stock_claim_evidence_review"
+        "stock_claim_evidence_review",
+        "observation_age_review"
       ]
     },
     {
@@ -1388,7 +1439,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1398,7 +1450,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1408,7 +1461,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1419,7 +1473,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1429,7 +1484,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1437,14 +1493,16 @@
       "title": "Benedictus, Den regel van den Heyligen Vader Benedictus",
       "flags": [
         "publication_year_missing",
-        "candidate_year_unverified"
+        "candidate_year_unverified",
+        "observation_age_review"
       ]
     },
     {
       "url": "https://www.forumrarebooks.com/item/voragine_jacobus_de__legenda_sanctorum_al_ia_s_lombardica_historia_legenda_aurea.html?c=KCRG291IIT91",
       "title": "Jacobus de Voragine, Legenda aurea",
       "flags": [
-        "stock_reference_missing"
+        "stock_reference_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1454,7 +1512,8 @@
         "publication_year_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1462,14 +1521,16 @@
       "title": "Dionysius Carthusiensis, Vita sacerdotum",
       "flags": [
         "stock_reference_missing",
-        "stock_claim_evidence_review"
+        "stock_claim_evidence_review",
+        "observation_age_review"
       ]
     },
     {
       "url": "https://www.forumrarebooks.com/item/gregory_saint_of_nazianzus_and_petrus_mosellanus_translator__de_theologia_libri_quinque_nuper_egrave_graeco_sermone_in.html?c=0953FE2C125A",
       "title": "Gregory of Nazianzus, De theologia libri quinque",
       "flags": [
-        "stock_reference_missing"
+        "stock_reference_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1477,7 +1538,8 @@
       "title": "Basil of Caesarea (attributed), De spiritu sancto ad Amphilochium",
       "flags": [
         "stock_reference_missing",
-        "stock_claim_evidence_review"
+        "stock_claim_evidence_review",
+        "observation_age_review"
       ]
     },
     {
@@ -1486,14 +1548,16 @@
       "flags": [
         "publication_year_missing",
         "stock_reference_missing",
-        "stock_claim_evidence_review"
+        "stock_claim_evidence_review",
+        "observation_age_review"
       ]
     },
     {
       "url": "https://www.forumrarebooks.com/item/braun_konrad_and_johannes_cochlaeus_editor__de_seditionibus_libri_sex_rationibus_et_exemplis_ex_omni_doctrinarum.html?c=0953FE2C125A&sc=G21IZ5T53226",
       "title": "Konrad Braun, De seditionibus libri sex",
       "flags": [
-        "stock_reference_missing"
+        "stock_reference_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1504,7 +1568,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1515,7 +1580,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1525,7 +1591,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1536,7 +1603,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1546,7 +1614,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1557,7 +1626,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1568,7 +1638,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1579,7 +1650,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1590,7 +1662,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1601,7 +1674,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1611,7 +1685,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1622,7 +1697,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1633,7 +1709,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1643,7 +1720,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1654,7 +1732,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1664,7 +1743,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1674,7 +1754,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1683,7 +1764,8 @@
       "flags": [
         "cached_metadata_review",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1692,7 +1774,8 @@
       "flags": [
         "cached_metadata_review",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1700,7 +1783,8 @@
       "title": "Repertorium statutorum ordinis cartusiensis; Statuta antiqua, nova, Tertia compilatio, Statuta a domno Guigone, Repertorium privilegiorum",
       "flags": [
         "cached_metadata_review",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1723,7 +1807,8 @@
       "title": "Berthold Pürstinger, Theologia Germanica",
       "flags": [
         "cached_metadata_review",
-        "stock_reference_missing"
+        "stock_reference_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1740,21 +1825,24 @@
       "url": "https://www.quaritch.com/books/acquaviva-claudio/meditationes-in-psalmum-xliv-cxviii/C3815/",
       "title": "Meditationes in Psalmum XLIV, & CXVIII",
       "flags": [
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
       "url": "https://www.quaritch.com/books/augustine-pseudo-et-al/opusculum-multarum-bonaru-m-rerum-refertum-ut-sunt-diui-augustini-meditationes-et-eiusde-m-soliloquia-et-manuale/G2292/",
       "title": "Opusculum multarum bonarum rerum refertum",
       "flags": [
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
       "url": "https://www.quaritch.com/books/augustinus-triumphus-i-i-e-i-augustinus-de-ancona/summa-de-potestate-ecclesiastica/G973/",
       "title": "Summa de potestate ecclesiastica",
       "flags": [
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1785,7 +1873,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1796,7 +1885,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1807,7 +1897,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1818,7 +1909,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1829,7 +1921,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1840,7 +1933,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1850,7 +1944,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1861,7 +1956,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1882,7 +1978,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1892,7 +1989,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -1903,7 +2001,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1924,7 +2023,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1935,7 +2035,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1946,7 +2047,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1957,7 +2059,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1968,7 +2071,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1989,7 +2093,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -1999,7 +2104,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -2008,7 +2114,8 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -2028,7 +2135,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -2038,7 +2146,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -2054,7 +2163,8 @@
       "flags": [
         "publication_year_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2063,7 +2173,8 @@
       "flags": [
         "publication_year_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2072,7 +2183,8 @@
       "flags": [
         "publication_year_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2081,7 +2193,8 @@
       "flags": [
         "publication_year_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2132,7 +2245,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2143,7 +2257,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2154,7 +2269,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2175,7 +2291,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2186,7 +2303,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2207,7 +2325,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2218,7 +2337,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2228,7 +2348,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -2239,7 +2360,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2260,7 +2382,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2271,7 +2394,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2281,8 +2405,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified"
+        "author_missing"
       ]
     },
     {
@@ -2293,7 +2416,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2304,7 +2428,8 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing",
-        "availability_unverified"
+        "availability_unverified",
+        "observation_age_review"
       ]
     },
     {
@@ -2377,6 +2502,16 @@
     {
       "url": "https://antiquechapters.com/books/francis-garnung-max-ernst-lars-bo-le-meneur-d-ombres-1-25-ex-n-tirage-de-tete-av",
       "title": "Francis GARNUNG / Max ERNST / LARS BO - Le Meneur d'ombres [1/25 ex. n° TIRAGE de TÊTE avec SUITE & ESTAMPE ORIGINALE SIGNÉE] - 1961",
+      "flags": [
+        "publication_year_missing",
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/russell-francis-albert-rollo-psalms-of-the-west-presentation-copy-to-his-wife-18",
+      "title": "Russell, Francis Albert Rollo. Psalms of the West, presentation copy to his wife, 1889",
       "flags": [
         "publication_year_missing",
         "seller_missing",

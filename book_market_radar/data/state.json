@@ -15,7 +15,7 @@
     "observed_date": "2026-12-13",
     "first_seen": "2026-12-13",
     "last_observed": "2026-12-16T00:22:35.949952+00:00",
-    "last_attempt": "2026-12-16T00:22:35.926331+00:00",
+    "last_attempt": "2026-12-17T11:00:09.152240+00:00",
     "listing_author": "NN [LE BOUTHILLIER DE RANCE Armand Jean]‎ ‎Relation de la vie et de la mort de quelques religieux de l'abbaye de La Trappe [4 volumes] Nouvelle édition, augmentée de plusieurs Vies qui n'avoient pas encore paru, avec une Description abrégé de cette Abbaye",
     "year_candidate": 1758,
     "year_candidate_basis": "opening_imprint_text_unverified"
@@ -35,7 +35,7 @@
     "observed_date": "2026-12-13",
     "first_seen": "2026-12-13",
     "last_observed": "2026-12-16T00:22:38.643334+00:00",
-    "last_attempt": "2026-12-16T00:22:38.614117+00:00",
+    "last_attempt": "2026-12-17T11:00:09.152254+00:00",
     "listing_author": "Rancé (Armand-Jean Le Bouthillier de) :‎ ‎De la Sainteté et des devoirs de la vie monastique.",
     "year_candidate": 1846,
     "year_candidate_basis": "opening_imprint_text_unverified"
@@ -55,7 +55,7 @@
     "observed_date": "2026-12-13",
     "first_seen": "2026-12-13",
     "last_observed": "2026-12-16T00:22:41.233474+00:00",
-    "last_attempt": "2026-12-16T00:22:41.210012+00:00",
+    "last_attempt": "2026-12-17T11:00:09.152268+00:00",
     "listing_author": "NN [= DE CURTI Leopold]‎ ‎Lettres sur l'Ordre de la Trappe écrites en 1802",
     "year_candidate": 1805,
     "year_candidate_basis": "opening_imprint_text_unverified"
@@ -343,7 +343,7 @@
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723591+00:00",
     "last_observed": "2026-12-16T00:22:30.949491+00:00",
-    "last_attempt": "2026-12-16T00:22:30.926526+00:00",
+    "last_attempt": "2026-12-17T11:00:09.152205+00:00",
     "seller_ref": "R47994",
     "listing_author": "VILLEFRANCHE J.-M.‎ ‎Vie de dom Marie-Augustin (Marquis de Ladouze) premier abbé de la Trappe de N.-D. des Dombes",
     "year_candidate": 1886,
@@ -361,7 +361,7 @@
     "evidence": "direct_http_listing",
     "first_seen": "2026-12-12T23:37:52.723593+00:00",
     "last_observed": "2026-12-16T00:22:33.455846+00:00",
-    "last_attempt": "2026-12-16T00:22:33.432286+00:00",
+    "last_attempt": "2026-12-17T11:00:09.152224+00:00",
     "seller_ref": "R118163",
     "listing_author": "ZAKAR Polycarpe (& TAPIE Victor-L., pref.)‎ ‎Histoire de la Stricte Observance de l'Ordre Cistercien depuis ses débuts jusqu'au généralat du cardinal de Richelieu (1606-1635)",
     "year_candidate": 1966,
@@ -1504,8 +1504,8 @@
     "discovery_topic": "benediktiinid",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T11:17:16.619501+00:00",
-    "last_observed": "2026-12-13T14:50:29.478531+00:00",
-    "last_attempt": "2026-12-14T20:52:49.303692+00:00",
+    "last_observed": "2026-12-17T10:59:00.659831+00:00",
+    "last_attempt": "2026-12-17T10:59:00.633583+00:00",
     "seller_ref": "1470",
     "listing_author": "BENEDICTINE (LA). LE ROUX (H. et A.).  ‎ ‎La Bénédictine de l'ancienne abbaye de Fécamp. Rouen, Lecerf, 1905, in-folio, percaline. verte illustrée en couleurs, 48 pages."
   },
@@ -1522,8 +1522,8 @@
     "discovery_topic": "benediktiinid",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T11:17:16.619503+00:00",
-    "last_observed": "2026-12-13T14:50:26.866077+00:00",
-    "last_attempt": "2026-12-14T20:52:49.303684+00:00",
+    "last_observed": "2026-12-17T10:58:58.230013+00:00",
+    "last_attempt": "2026-12-17T10:58:58.195670+00:00",
     "seller_ref": "10763",
     "listing_author": "BENEDICTINE.  SEM.‎ ‎Célébrités contemporaines et la Bénédictine.",
     "year_candidate": 1910,
@@ -1600,8 +1600,8 @@
     "discovery_topic": "benediktiinid",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T11:17:16.619516+00:00",
-    "last_observed": "2026-12-13T14:50:24.008037+00:00",
-    "last_attempt": "2026-12-14T20:52:49.303675+00:00",
+    "last_observed": "2026-12-17T10:58:55.695381+00:00",
+    "last_attempt": "2026-12-17T10:58:55.671117+00:00",
     "seller_ref": "CD2436",
     "listing_author": "Choeur des moines et moniales de l'Abbaye bénédictine du Bec Hellouin‎ ‎Pax Et Caritas, L'année Liturgique - Choeur Benédictin & Schola Du Saint-Esprit"
   },
@@ -1933,7 +1933,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
     "first_seen": "2026-12-13T12:01:27.314442+00:00",
     "last_observed": "2026-12-16T00:22:25.972902+00:00",
-    "last_attempt": "2026-12-16T00:22:25.944059+00:00",
+    "last_attempt": "2026-12-17T10:59:47.129620+00:00",
     "seller_ref": "90356-C939",
     "listing_author": " ‎Breviarium romanum ex decreto sacrosancti concilii tridentini restitutum...Pars hiemalis."
   },
@@ -1971,7 +1971,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50",
     "first_seen": "2026-12-13T12:01:27.314450+00:00",
     "last_observed": "2026-12-16T00:22:28.471988+00:00",
-    "last_attempt": "2026-12-16T00:22:28.450697+00:00",
+    "last_attempt": "2026-12-17T11:00:09.152146+00:00",
     "seller_ref": "91534-C1703",
     "listing_author": " ‎Cause de Béatification et Canonisation de la Servante de Dieu Elisabeth de la Trinité Carmélite Déchaussée du Monastère de Dijon. Articles pour le Procès Apostolique sur les vertus et les miracles en particulier.",
     "year_candidate": 1962,
@@ -2220,8 +2220,8 @@
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T12:04:32.763820+00:00",
-    "last_observed": "2026-12-14T20:52:31.995800+00:00",
-    "last_attempt": "2026-12-14T20:52:31.962508+00:00",
+    "last_observed": "2026-12-17T10:58:28.339835+00:00",
+    "last_attempt": "2026-12-17T10:58:28.316640+00:00",
     "seller_ref": "GITg759",
     "listing_author": " ‎FORMULAIRE DE PRIERES à l'usage des pensionnaires des Religieuses Ursulines. Nouvelle édition d'après celle de Paris (...) latin-français.",
     "year_candidate": 1810,
@@ -2240,8 +2240,8 @@
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/0",
     "first_seen": "2026-12-13T12:04:32.763824+00:00",
-    "last_observed": "2026-12-14T20:52:34.640586+00:00",
-    "last_attempt": "2026-12-14T20:52:34.626454+00:00",
+    "last_observed": "2026-12-17T10:58:30.693583+00:00",
+    "last_attempt": "2026-12-17T10:58:30.671706+00:00",
     "seller_ref": "GITh161",
     "listing_author": "[couché] - ‎\n\t\t\t‎‎ ‎HEURES IMPERIALES ET ROYALES à l'usage de la Cour contenant l'Office des Dimanches et Fêtes de l'année, latin, françois, selon le nouveau Bréviaire de Paris et de Rome.",
     "year_candidate": 1809,
@@ -2397,7 +2397,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
     "first_seen": "2026-12-13T12:04:38.531296+00:00",
     "last_observed": "2026-12-16T00:22:43.880294+00:00",
-    "last_attempt": "2026-12-16T00:22:43.847572+00:00",
+    "last_attempt": "2026-12-17T11:00:09.152281+00:00",
     "seller_ref": "93745-C2771",
     "listing_author": " ‎Missel de Jeanne d'Arc contenant les Offices des Dimanches et des Fêtes de l'année en latin et en français. ",
     "year_candidate": 1912,
@@ -2416,8 +2416,8 @@
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
     "first_seen": "2026-12-13T12:04:38.531299+00:00",
-    "last_observed": "2026-12-13T14:50:13.515221+00:00",
-    "last_attempt": "2026-12-14T20:52:49.303590+00:00",
+    "last_observed": "2026-12-17T10:58:45.628393+00:00",
+    "last_attempt": "2026-12-17T10:58:45.602147+00:00",
     "seller_ref": "GITj421",
     "listing_author": " ‎MISSEL DE LA SAINTE COMMUNION contenant l'Office des Dimanches, les Epîtres, les Evangiles, les principales fêtes de l'année. Latin-français."
   },
@@ -2434,8 +2434,8 @@
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
     "first_seen": "2026-12-13T12:04:38.531302+00:00",
-    "last_observed": "2026-12-13T14:50:21.445922+00:00",
-    "last_attempt": "2026-12-14T20:52:49.303668+00:00",
+    "last_observed": "2026-12-17T10:58:53.291609+00:00",
+    "last_attempt": "2026-12-17T10:58:53.257476+00:00",
     "seller_ref": "GITj436",
     "listing_author": "[ciappori merson] - ‎\n\t\t\t‎‎ ‎MISSEL DES CATACOMBES.",
     "year_candidate": 1894,
@@ -2474,8 +2474,8 @@
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
     "first_seen": "2026-12-13T12:04:38.531306+00:00",
-    "last_observed": "2026-12-14T20:52:40.152910+00:00",
-    "last_attempt": "2026-12-14T20:52:40.133021+00:00",
+    "last_observed": "2026-12-17T10:58:35.759194+00:00",
+    "last_attempt": "2026-12-17T10:58:35.728367+00:00",
     "seller_ref": "GITj410",
     "listing_author": " ‎MISSEL ROMAIN.",
     "year_candidate": 1900,
@@ -2494,8 +2494,8 @@
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
     "first_seen": "2026-12-13T12:04:38.531309+00:00",
-    "last_observed": "2026-12-14T20:52:37.502812+00:00",
-    "last_attempt": "2026-12-14T20:52:37.484066+00:00",
+    "last_observed": "2026-12-17T10:58:33.254948+00:00",
+    "last_attempt": "2026-12-17T10:58:33.223683+00:00",
     "seller_ref": "GITj409",
     "listing_author": " ‎MISSEL ROMAIN.",
     "year_candidate": 1900,
@@ -2514,8 +2514,8 @@
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
     "first_seen": "2026-12-13T12:04:38.531311+00:00",
-    "last_observed": "2026-12-13T14:50:16.144078+00:00",
-    "last_attempt": "2026-12-14T20:52:49.303647+00:00",
+    "last_observed": "2026-12-17T10:58:48.164567+00:00",
+    "last_attempt": "2026-12-17T10:58:48.130492+00:00",
     "seller_ref": "GITj426",
     "listing_author": " ‎MISSEL ROMAIN."
   },
@@ -2532,8 +2532,8 @@
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
     "first_seen": "2026-12-13T12:04:38.531313+00:00",
-    "last_observed": "2026-12-13T14:50:10.863056+00:00",
-    "last_attempt": "2026-12-14T20:52:47.138629+00:00",
+    "last_observed": "2026-12-17T10:58:43.214339+00:00",
+    "last_attempt": "2026-12-17T10:58:43.181718+00:00",
     "seller_ref": "GITj420",
     "listing_author": "[giraldon merson] - ‎\n\t\t\t‎‎ ‎MISSEL ROMAIN dit de Jeanne d'Arc."
   },
@@ -2550,8 +2550,8 @@
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
     "first_seen": "2026-12-13T12:04:38.531315+00:00",
-    "last_observed": "2026-12-13T14:50:08.199403+00:00",
-    "last_attempt": "2026-12-14T20:52:44.973696+00:00",
+    "last_observed": "2026-12-17T10:58:40.709115+00:00",
+    "last_attempt": "2026-12-17T10:58:40.684559+00:00",
     "seller_ref": "GITj419",
     "listing_author": " ‎MISSEL ROMAIN à l'usage des Fidèles approuvé par Monseigneur l'Archevêque de Tours."
   },
@@ -2568,8 +2568,8 @@
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
     "first_seen": "2026-12-13T12:04:38.531317+00:00",
-    "last_observed": "2026-12-14T20:52:42.807739+00:00",
-    "last_attempt": "2026-12-14T20:52:42.788277+00:00",
+    "last_observed": "2026-12-17T10:58:38.291090+00:00",
+    "last_attempt": "2026-12-17T10:58:38.259391+00:00",
     "seller_ref": "GITj418",
     "listing_author": " ‎MISSEL ROMAIN à l'usage des Fidèles du Diocèse de Rouen."
   },
@@ -2586,8 +2586,8 @@
     "discovery_topic": "liturgia",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50",
     "first_seen": "2026-12-13T12:04:38.531319+00:00",
-    "last_observed": "2026-12-13T14:50:18.762070+00:00",
-    "last_attempt": "2026-12-14T20:52:49.303659+00:00",
+    "last_observed": "2026-12-17T10:58:50.747388+00:00",
+    "last_attempt": "2026-12-17T10:58:50.713099+00:00",
     "seller_ref": "GITj434",
     "listing_author": " ‎MISSEL ROMAIN à l'usage des Fidèles du Diocèse de Rouen."
   },
@@ -2880,7 +2880,7 @@
     "metadata_url": "https://www.forumrarebooks.com/item/jerome_hieronymus_saint_pseudo_eucherius_of_lyon_attributed__de_essentia_divinatis_including_aquinas_thomas_de_articulis.html?c=KCRG291IIT91",
     "first_seen": "2026-12-13",
     "last_observed": "2026-12-13",
-    "last_attempt": "2026-12-13T14:20:44.390352+00:00"
+    "last_attempt": "2026-12-17T10:58:25.937246+00:00"
   },
   "https://www.forumrarebooks.com/item/dionysius_carthusiensis_denys_van_rijkel__vita_sacerdotum_colophon_antwerp_willem_vorsterman_may_1532_.html?c=KCRG291IIT91&sc=KCRG36P9OEHF": {
     "source": "dealer-antiquariaat-forum",
@@ -3362,8 +3362,8 @@
     "metadata_evidence": "seller_listing_viewed",
     "metadata_url": "https://antiquechapters.com/books/eglise-catholique-pape-pie-v-et-clement-viii-urbain-viii-missale-romanum-ex-typo",
     "first_seen": "2026-12-13",
-    "last_observed": "2026-12-16T09:50:29.991409+00:00",
-    "last_attempt": "2026-12-16T09:50:29.986641+00:00"
+    "last_observed": "2026-12-17T10:58:17.485268+00:00",
+    "last_attempt": "2026-12-17T10:58:17.475867+00:00"
   },
   "https://antiquechapters.com/books/theologie-xviie-constantin-de-barbancon-secrets-sentiers-de-l-amour-divin-1634": {
     "source": "antiquechapters",
@@ -4070,8 +4070,8 @@
     "discovery_topic": "teoloogia",
     "discovery_page": "https://inlibris.com/shop/?_product_tags=theology&post_type=product",
     "first_seen": "2026-12-13T15:02:39.534537+00:00",
-    "last_observed": "2026-12-16T09:47:32.897053+00:00",
-    "last_attempt": "2026-12-16T09:47:32.874668+00:00"
+    "last_observed": "2026-12-17T10:58:10.551591+00:00",
+    "last_attempt": "2026-12-17T10:58:10.522439+00:00"
   },
   "https://inlibris.com/item/bn67628/": {
     "source": "dealer-inlibris",
@@ -4102,8 +4102,8 @@
     "discovery_topic": "teoloogia",
     "discovery_page": "https://inlibris.com/shop/?_product_tags=theology&post_type=product",
     "first_seen": "2026-12-13T15:02:39.534544+00:00",
-    "last_observed": "2026-12-16T00:22:02.206603+00:00",
-    "last_attempt": "2026-12-16T00:22:02.178067+00:00"
+    "last_observed": "2026-12-17T10:58:07.842096+00:00",
+    "last_attempt": "2026-12-17T10:58:07.812617+00:00"
   },
   "https://www.forumrarebooks.com/item/_arabic_script_printer_s_woodblock__hand_cut_woodblock_bearing_the_text_safr_nishd_al_nishad_li_s_uuml_leyman.html?c=0953FE2C125A&sc=432EEB2B78CB": {
     "source": "dealer-antiquariaat-forum",
@@ -4335,15 +4335,17 @@
     "url": "https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine_desiderius_erasmus_editor_and_others__primus_decimus_tomus_eximii_patris_inter_summa_latinae_ecclesiae.html?c=0953FE2C125A&sc=G21IZ5T53226",
     "title": "A complete set of the 1569 Froben edition of the complete works of Saint Augustine of Hippo edited by Erasmus and others, in uniform contemporary bindings",
     "year": null,
-    "price": null,
-    "currency": null,
+    "price": "14500",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
     "discovery_topic": "kirikuajalugu",
     "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/church_history_missions.html",
     "first_seen": "2026-12-13T15:02:55.484929+00:00",
-    "last_observed": "2026-12-13T15:02:55.484929+00:00"
+    "last_observed": "2026-12-17T10:58:19.618542+00:00",
+    "last_attempt": "2026-12-17T10:58:19.569652+00:00",
+    "listing_heading": "A complete set of the 1569 Froben edition of the complete works of Saint Augustine of Hippo edited by Erasmus and others, in uniform contemporary bindings"
   },
   "https://www.forumrarebooks.com/item/augustinus_de_leonissa__sermones_pulcherrimi_sup_er_d_omi_nica_m_or_ati_o_n_em_pater.html?c=0953FE2C125A&sc=G21IZ5T53226": {
     "source": "dealer-antiquariaat-forum",
@@ -4358,7 +4360,8 @@
     "discovery_topic": "kirikuajalugu",
     "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/church_history_missions.html",
     "first_seen": "2026-12-13T15:02:55.485074+00:00",
-    "last_observed": "2026-12-13T15:02:55.485074+00:00"
+    "last_observed": "2026-12-13T15:02:55.485074+00:00",
+    "last_attempt": "2026-12-17T10:58:21.706356+00:00"
   },
   "https://www.forumrarebooks.com/item/azeredo_coutinho_jose_joaquim_da_cunha_de__alegasa_otilde_juridica_na_qual_se_mostra_que_sa_otilde_do.html?c=0953FE2C125A&sc=G21IZ5T53226": {
     "source": "dealer-antiquariaat-forum",
@@ -4373,7 +4376,8 @@
     "discovery_topic": "kirikuajalugu",
     "discovery_page": "https://www.forumrarebooks.com/category/religion_devotion/church_history_missions.html",
     "first_seen": "2026-12-13T15:02:55.485220+00:00",
-    "last_observed": "2026-12-13T15:02:55.485220+00:00"
+    "last_observed": "2026-12-13T15:02:55.485220+00:00",
+    "last_attempt": "2026-12-17T10:58:23.822505+00:00"
   },
   "https://antiquechapters.com/books/de-la-puente-guida-spirituale-1664": {
     "source": "antiquechapters",
@@ -4420,8 +4424,8 @@
     "discovery_topic": "ordud",
     "discovery_page": "https://www.livre-rare-book.com/t/main/101116932-orders/books/RELEVANCE/325",
     "first_seen": "2026-12-16T00:21:45.957743+00:00",
-    "last_observed": "2026-12-16T00:22:20.966633+00:00",
-    "last_attempt": "2026-12-16T00:22:20.944821+00:00",
+    "last_observed": "2026-12-17T10:59:03.102778+00:00",
+    "last_attempt": "2026-12-17T10:59:03.052258+00:00",
     "seller_ref": "64484",
     "listing_author": "Grzegorz Ocha?a‎ ‎Life and Death at a Nubian Monastery. The Collected Funerary Epigraphy from Ghazali",
     "year_candidate": 2023,
@@ -4441,7 +4445,7 @@
     "discovery_page": "https://www.livre-rare-book.com/t/main/101116932-orders/books/RELEVANCE/325",
     "first_seen": "2026-12-16T00:21:45.957759+00:00",
     "last_observed": "2026-12-16T00:22:23.473301+00:00",
-    "last_attempt": "2026-12-16T00:22:23.450021+00:00",
+    "last_attempt": "2026-12-17T10:59:25.107290+00:00",
     "seller_ref": "64493",
     "listing_author": "Hans Kienhorst, Ad Poirters‎ ‎Book Collections as Archaeological Sites. A Study of Interconnectedness and Meaning in the Historical Library of the Canonesses Regular of Soeterbeeck",
     "year_candidate": 2023,
@@ -4532,7 +4536,23 @@
     "discovery_topic": "varased teoloogilised ja liturgilised trükised",
     "discovery_page": "https://antiquechapters.com/books",
     "first_seen": "2026-12-16T09:50:00.470673+00:00",
-    "last_observed": "2026-12-16T09:50:27.454801+00:00",
-    "last_attempt": "2026-12-16T09:50:27.450567+00:00"
+    "last_observed": "2026-12-17T10:58:15.182828+00:00",
+    "last_attempt": "2026-12-17T10:58:15.175054+00:00"
+  },
+  "https://antiquechapters.com/books/russell-francis-albert-rollo-psalms-of-the-west-presentation-copy-to-his-wife-18": {
+    "source": "antiquechapters",
+    "url": "https://antiquechapters.com/books/russell-francis-albert-rollo-psalms-of-the-west-presentation-copy-to-his-wife-18",
+    "title": "Russell, Francis Albert Rollo. Psalms of the West, presentation copy to his wife, 1889",
+    "year": null,
+    "price": "739.00",
+    "currency": "EUR",
+    "price_type": "asking",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_structured_listing",
+    "discovery_topic": "varased teoloogilised ja liturgilised trükised",
+    "discovery_page": "https://antiquechapters.com/books",
+    "first_seen": "2026-12-17T10:57:39.701038+00:00",
+    "last_observed": "2026-12-17T10:58:12.834308+00:00",
+    "last_attempt": "2026-12-17T10:58:12.827206+00:00"
   }
 }
