@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "observations": 246,
   "errors": [],
   "flag_counts": {
     "listing_heading_not_verified_author": 130,
     "stock_reference_missing": 101,
     "author_missing": 95,
-    "availability_unverified": 52,
+    "availability_unverified": 51,
     "observation_age_review": 115,
     "seller_missing": 211,
     "publication_year_missing": 212,
@@ -346,8 +346,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -357,8 +356,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -368,8 +366,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -378,16 +375,14 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
       "url": "https://www.livre-rare-book.com/book/30345129/R101068",
       "title": "Caeremoniale juxta Ritum Romanum ad usum Fratrum Minorum de Observantia Recollectorum provinciae Belgii Sancti Joseph",
       "flags": [
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -722,7 +717,8 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -731,7 +727,8 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -750,7 +747,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -769,7 +767,8 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -797,7 +796,8 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -807,7 +807,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -836,7 +837,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -1183,7 +1185,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -1368,7 +1371,8 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author"
+        "listing_heading_not_verified_author",
+        "observation_age_review"
       ]
     },
     {
@@ -1887,9 +1891,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified",
-        "observation_age_review"
+        "author_missing"
       ]
     },
     {
@@ -2003,7 +2005,8 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing"
+        "author_missing",
+        "observation_age_review"
       ]
     },
     {
@@ -2095,8 +2098,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -2105,8 +2107,7 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -2126,8 +2127,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -2137,8 +2137,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
