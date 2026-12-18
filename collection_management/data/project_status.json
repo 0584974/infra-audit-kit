@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:01:31.146884+00:00",
+  "generated_at": "2026-12-18T22:53:05.560787+00:00",
   "metrics": [
     {
       "label": "Orduraamatute müügitulemused",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Raamatute tururegistri kirjed (sobivus veel kontrollimata)",
-      "value": 246,
+      "value": 251,
       "target": 500
     }
   ],
@@ -31,14 +31,14 @@
     "registered_sources": 100,
     "sources_with_registry_records": 8,
     "manual_or_cached_seed_sources": 8,
-    "raw_registry_rows": 246,
+    "raw_registry_rows": 251,
     "unmeasured_search_sources": 91,
     "publication_year_recorded": 34,
     "year_candidates": 94,
-    "priority_report_rows": 246,
+    "priority_report_rows": 251,
     "edition_report_rows": 102,
     "historical_detail_rows": 2025,
-    "evidence_audit_rows": 246,
+    "evidence_audit_rows": 251,
     "evidence_audit_errors": 0
   },
   "banknotes": {
@@ -61,8 +61,8 @@
   "changes": {
     "baseline_exists": true,
     "baseline_created_this_run": false,
-    "new_events": 3,
-    "total_events": 271,
+    "new_events": 7,
+    "total_events": 278,
     "possible_book_duplicate_groups": 0
   },
   "warning": "Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded."

@@ -6326,5 +6326,178 @@
       "source": "livre-rare-book"
     },
     "id": "17b92efdf29dc5f9eb38c0fc"
+  },
+  {
+    "kind": "new_book_observation",
+    "key": "book:https://antiquechapters.com/books/bacon-francis-historia-regni-henrici-septimi-angliae-regis-de-sapientia-veterum",
+    "at": "2026-12-18T20:32:10.398230+00:00",
+    "before": null,
+    "after": {
+      "domain": "book",
+      "url": "https://antiquechapters.com/books/bacon-francis-historia-regni-henrici-septimi-angliae-regis-de-sapientia-veterum",
+      "title": "Bacon (Francis). - Historia regni Henrici Septimi Angliæ regis / De sapientia veterum - 1695-1696",
+      "price": "599",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale",
+      "evidence": "direct_http_structured_listing",
+      "observed": "2026-12-18T20:32:10.398230+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "antiquechapters"
+    },
+    "id": "646f61f3e9842414695782ee"
+  },
+  {
+    "kind": "new_book_observation",
+    "key": "book:https://antiquechapters.com/books/gustave-dore-nicolaas-beets-bijbel-bevattende-al-de-canonieke-boeken-1870",
+    "at": "2026-12-18T20:32:12.697181+00:00",
+    "before": null,
+    "after": {
+      "domain": "book",
+      "url": "https://antiquechapters.com/books/gustave-dore-nicolaas-beets-bijbel-bevattende-al-de-canonieke-boeken-1870",
+      "title": "Gustave Doré, Nicolaas Beets - Bijbel bevattende al de canonieke boeken [...] - 1870",
+      "price": "999",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale",
+      "evidence": "direct_http_structured_listing",
+      "observed": "2026-12-18T20:32:12.697181+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "antiquechapters"
+    },
+    "id": "288bc3f5fbe30d27babed714"
+  },
+  {
+    "kind": "new_book_observation",
+    "key": "book:https://antiquechapters.com/books/n-n-binding-biblia-dat-is-de-gantsche-h-schrifture-en-psalmen-en-evangelische-ge",
+    "at": "2026-12-18T20:31:36.599783+00:00",
+    "before": null,
+    "after": {
+      "domain": "book",
+      "url": "https://antiquechapters.com/books/n-n-binding-biblia-dat-is-de-gantsche-h-schrifture-en-psalmen-en-evangelische-ge",
+      "title": "N.N. - [BINDING] Biblia, Dat is de Gantsche H. Schrifture [EN] Psalmen [EN] Evangelische Gezangen [EN] - 1785",
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified",
+      "evidence": "category_link",
+      "observed": "2026-12-18T20:31:36.599783+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "antiquechapters"
+    },
+    "id": "fbbcd6d7ac95db9cd639f63c"
+  },
+  {
+    "kind": "new_book_observation",
+    "key": "book:https://antiquechapters.com/books/n-n-rare-statenbible-print-bible-biblia-dat-is-de-gantsche-h-schrifture-vervatte",
+    "at": "2026-12-18T20:31:36.599794+00:00",
+    "before": null,
+    "after": {
+      "domain": "book",
+      "url": "https://antiquechapters.com/books/n-n-rare-statenbible-print-bible-biblia-dat-is-de-gantsche-h-schrifture-vervatte",
+      "title": "N.N. - {RARE STATENBIBLE/ PRINT-BIBLE] - Biblia dat is De Gantsche H. Schrifture, vervattende alle de - 1868",
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified",
+      "evidence": "category_link",
+      "observed": "2026-12-18T20:31:36.599794+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "antiquechapters"
+    },
+    "id": "bbc775e41ad9a320f5c6e155"
+  },
+  {
+    "kind": "new_book_observation",
+    "key": "book:https://antiquechapters.com/books/statenbijbel-with-6-maps-biblia-dat-is-de-gantsche-h-schrifture-incl-werelt-caer-agsfh",
+    "at": "2026-12-18T20:31:36.599761+00:00",
+    "before": null,
+    "after": {
+      "domain": "book",
+      "url": "https://antiquechapters.com/books/statenbijbel-with-6-maps-biblia-dat-is-de-gantsche-h-schrifture-incl-werelt-caer-agsfh",
+      "title": "[STATENBIJBEL WITH 6 MAPS] Biblia, Dat is De gantsche H. Schrifture - incl. Werelt-Caert - 1719",
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified",
+      "evidence": "category_link",
+      "observed": "2026-12-18T20:31:36.599761+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "antiquechapters"
+    },
+    "id": "7bbc2210ea30ddb5e072c875"
+  },
+  {
+    "kind": "status_changed",
+    "key": "book:https://www.forumrarebooks.com/item/condio_luigi__preghiere_miniature_di_vittorio_vulten_torino_carlo_de_martini.html",
+    "at": "2026-12-18T20:32:17.143109+00:00",
+    "before": {
+      "domain": "book",
+      "url": "https://www.forumrarebooks.com/item/condio_luigi__preghiere_miniature_di_vittorio_vulten_torino_carlo_de_martini.html?c=0953FE2C125A&sc=432EEB2B78CB",
+      "title": "Chromolithographed Art Nouveau prayer book in a high relief hallmarked silver binding",
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified",
+      "evidence": "category_link",
+      "observed": "2026-12-13T15:02:50.998024+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "dealer-antiquariaat-forum"
+    },
+    "after": {
+      "domain": "book",
+      "url": "https://www.forumrarebooks.com/item/condio_luigi__preghiere_miniature_di_vittorio_vulten_torino_carlo_de_martini.html?c=0953FE2C125A&sc=432EEB2B78CB",
+      "title": "Chromolithographed Art Nouveau prayer book in a high relief hallmarked silver binding",
+      "price": "8500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale",
+      "evidence": "direct_http_listing",
+      "observed": "2026-12-18T20:32:17.143109+00:00",
+      "seller": null,
+      "seller_ref": null,
+      "source": "dealer-antiquariaat-forum"
+    },
+    "id": "ee4a356a4c4337e905d157ad"
+  },
+  {
+    "kind": "price_changed",
+    "key": "book:https://www.livre-rare-book.com/book/5472273/127366aaf",
+    "at": "2026-12-18T20:32:38.819760+00:00",
+    "before": {
+      "domain": "book",
+      "url": "https://www.livre-rare-book.com/book/5472273/127366aaf",
+      "title": "‎Missel des Catacombes. (Approuvé par: MEIGNAN, Archevèque de Tours). Toute la Gravure de l'oeuvre est due à M. Méaulle.  ‎",
+      "price": "162.64",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale",
+      "evidence": "direct_http_listing",
+      "observed": "2026-12-13T15:03:43.633815+00:00",
+      "seller": null,
+      "seller_ref": "127366aaf",
+      "source": "livre-rare-book"
+    },
+    "after": {
+      "domain": "book",
+      "url": "https://www.livre-rare-book.com/book/5472273/127366aaf",
+      "title": "‎Missel des Catacombes. (Approuvé par: MEIGNAN, Archevèque de Tours). Toute la Gravure de l'oeuvre est due à M. Méaulle.  ‎",
+      "price": "161.34",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale",
+      "evidence": "direct_http_listing",
+      "observed": "2026-12-18T20:32:38.819760+00:00",
+      "seller": null,
+      "seller_ref": "127366aaf",
+      "source": "livre-rare-book"
+    },
+    "id": "dc5634c8ae246e8e536f5439"
   }
 ]

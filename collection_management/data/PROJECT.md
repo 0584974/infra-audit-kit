@@ -2,7 +2,7 @@
 
 Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded.
 
-Genereeritud: 2026-12-18T14:01:31.146884+00:00
+Genereeritud: 2026-12-18T22:53:05.560787+00:00
 
 | Näitaja | Praegu | Siht |
 |---|---:|---:|
@@ -10,7 +10,7 @@ Genereeritud: 2026-12-18T14:01:31.146884+00:00
 | Raamatute väljaandesihtmärgid | 102 | 100 |
 | Automaatsed raamatuallikad vähemalt ühe õnnestunud kontrolliga | 4 | 10 |
 | Paberrahade ajaloolised vaatlused | 143 | 500 |
-| Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 246 | 500 |
+| Raamatute tururegistri kirjed (sobivus veel kontrollimata) | 251 | 500 |
 
 ## Raamatute andmekvaliteet
 
@@ -19,14 +19,14 @@ Genereeritud: 2026-12-18T14:01:31.146884+00:00
 | registered_sources | 100 |
 | sources_with_registry_records | 8 |
 | manual_or_cached_seed_sources | 8 |
-| raw_registry_rows | 246 |
+| raw_registry_rows | 251 |
 | unmeasured_search_sources | 91 |
 | publication_year_recorded | 34 |
 | year_candidates | 94 |
-| priority_report_rows | 246 |
+| priority_report_rows | 251 |
 | edition_report_rows | 102 |
 | historical_detail_rows | 2025 |
-| evidence_audit_rows | 246 |
+| evidence_audit_rows | 251 |
 | evidence_audit_errors | 0 |
 
 ## Paberrahade andmekvaliteet
@@ -50,8 +50,8 @@ Genereeritud: 2026-12-18T14:01:31.146884+00:00
 |---|---|
 | baseline_exists | True |
 | baseline_created_this_run | False |
-| new_events | 3 |
-| total_events | 271 |
+| new_events | 7 |
+| total_events | 278 |
 | possible_book_duplicate_groups | 0 |
 
 ## Kõikide radarite kvaliteet ja katvus
@@ -60,18 +60,18 @@ Olek pärineb salvestatud failidest. Edukas päring ei tõenda müügikuulutuse 
 
 | Radar | Viimane vaatlus UTC | Edukad päringud / kõik | Registrikirjed | Ilmsed kõrvalised viited | Karantiinis | Sisulise leiuga päringud |
 |---|---|---:|---:|---:|---:|---:|
-| dokumendid | 2026-12-17T15:22:23+00:00 | 3/3 | 18 | 0 | 0 | 1 |
-| kinnisvara | 2026-12-17T15:20:48+00:00 | 6/6 | 0 | 0 | 62 | 0 |
-| kirikud | 2026-12-17T14:35:27+00:00 | 4/4 | 0 | 0 | 0 | 0 |
-| kloostrid | 2026-12-17T15:06:50+00:00 | 6/6 | 4 | 0 | 49 | 3 |
-| raamatud | 2026-12-17T15:44:09+00:00 | 1/1 | 323 | 0 | 0 | 1 |
-| riigioksjonid | 2026-12-17T15:14:52+00:00 | 6/6 | 179 | 0 | 0 | 3 |
+| dokumendid | 2026-12-18T15:19:56+00:00 | 3/3 | 18 | 0 | 0 | 1 |
+| kinnisvara | 2026-12-18T15:17:57+00:00 | 6/6 | 0 | 0 | 62 | 0 |
+| kirikud | 2026-12-18T14:20:27+00:00 | 4/4 | 0 | 0 | 0 | 0 |
+| kloostrid | 2026-12-18T15:02:10+00:00 | 6/6 | 4 | 0 | 49 | 3 |
+| raamatud | 2026-12-18T15:41:39+00:00 | 1/1 | 323 | 0 | 0 | 1 |
+| riigioksjonid | 2026-12-18T15:10:01+00:00 | 6/6 | 190 | 0 | 0 | 3 |
 
 Maaritsa: partial_verified; {'kanepi': 'blocked_antibot', 'maru': 'verified'}; 2026-12-18T13:46:14+00:00.
 
 ### Raamatute kontrollijärjekord
 
-Trükiaasta kinnitamata: 217/246. Esimesed 25 kirjet all; aastaarvu ei tuletata automaatselt.
+Trükiaasta kinnitamata: 222/251. Esimesed 25 kirjet all; aastaarvu ei tuletata automaatselt.
 
 | Teos | Allikas |
 |---|---|
@@ -85,9 +85,11 @@ Trükiaasta kinnitamata: 217/246. Esimesed 25 kirjet all; aastaarvu ei tuletata 
 | [Antoninus Florentinus. Chronicon (Summa historialis). Partes I-III. Nuremberg, 31 Jul 1484.](https://inlibris.com/item/bn68857/) | dealer-inlibris |
 | [Arinze, Francis Kardinal, Erzbischof von Onitsha und Kurienkardinal (geb. 1932). Ms. Brief mit eigenh. U. Vatikan, Weihnachten 2010.](https://inlibris.com/item/bn56267/) | dealer-inlibris |
 | [Astesanus de Ast, Canones poenitentiales](https://inlibris.com/item/bn17343/) | dealer-inlibris |
+| [Bacon (Francis). - Historia regni Henrici Septimi Angliæ regis / De sapientia veterum - 1695-1696](https://antiquechapters.com/books/bacon-francis-historia-regni-henrici-septimi-angliae-regis-de-sapientia-veterum) | antiquechapters |
 | [Benedictus, Den regel van den Heyligen Vader Benedictus](https://www.livre-rare-book.com/book/31522965/120535) | livre-rare-book |
 | [Biblia latina Incunable Venice Italy - 1482](https://antiquechapters.com/books/biblia-latina-incunable-venice-italy-1482) | antiquechapters |
 | [Christianity and children's education intertwined: a very rare Italian ABC book](https://www.forumrarebooks.com/item/_abc_book__correttissima_santa_croce_per_facilissima_istruzzione_de_39_.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
+| [Chromolithographed Art Nouveau prayer book in a high relief hallmarked silver binding](https://www.forumrarebooks.com/item/condio_luigi__preghiere_miniature_di_vittorio_vulten_torino_carlo_de_martini.html?c=0953FE2C125A&sc=432EEB2B78CB) | dealer-antiquariaat-forum |
 | [Collected Humanist and other scholarly disputations, a sammelband of Agricola and Fugmann](https://www.forumrarebooks.com/item/agricola_rodolphus__de_inventione_dialectica_libri_omnes_et_integri_amp_recogniti_.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
 | [De la Puente - Guida Spirituale - 1664](https://antiquechapters.com/books/de-la-puente-guida-spirituale-1664) | antiquechapters |
 | [Dominicus Capranica, Speculum artis bene moriendi](https://inlibris.com/item/bn53700/) | dealer-inlibris |
@@ -96,10 +98,8 @@ Trükiaasta kinnitamata: 217/246. Esimesed 25 kirjet all; aastaarvu ei tuletata 
 | [Fables for Christians, by one of the founders of Rosicrucianism](https://www.forumrarebooks.com/item/_andreae_johann_valentin__mythologiae_christianae_sive_virtutum_amp_vitiorum_vitae_humanae.html?c=0953FE2C125A&sc=G21IZ5T53226) | dealer-antiquariaat-forum |
 | [Francis GARNUNG / Max ERNST / LARS BO - Le Meneur d'ombres [1/25 ex. n° TIRAGE de TÊTE avec SUITE & ESTAMPE ORIGINALE SIGNÉE] - 1961](https://antiquechapters.com/books/francis-garnung-max-ernst-lars-bo-le-meneur-d-ombres-1-25-ex-n-tirage-de-tete-av) | antiquechapters |
 | [Franciscus GOMARUS - OPERA THEOLOGICA OMNIA - 1644](https://antiquechapters.com/books/franciscus-gomarus-opera-theologica-omnia-1644) | antiquechapters |
+| [Gustave Doré, Nicolaas Beets - Bijbel bevattende al de canonieke boeken [...] - 1870](https://antiquechapters.com/books/gustave-dore-nicolaas-beets-bijbel-bevattende-al-de-canonieke-boeken-1870) | antiquechapters |
 | [Johannes Nider, Praeceptorium divinae legis](https://www.forumrarebooks.com/item/nider_johannes__preceptorium_divine_legis_preceded_by_prologus_in_expositionem.html?c=KCRG291IIT91&sc=KCRG36P9OEHF) | dealer-antiquariaat-forum |
-| [Large folio Bible with 6 maps and 96 illustrations, in contemporary colouring with extensive gold](https://www.forumrarebooks.com/item/_bible_dutch__biblia_dat_is_de_gantsche_h_schrifture_vervattende_alle_de_2.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
-| [Nice set of 3 well-preserved altarcards, calligraphed in red and black and profusely illustrated from around 1850](https://www.forumrarebooks.com/item/_19th_century_altar_cards___3_altar_cards_ca_1850_central_altar_card_47_x_69_5_cm_with.html?c=0953FE2C125A) | dealer-antiquariaat-forum |
-| [One of the last Carolingian codices before 850 in private hands](https://www.forumrarebooks.com/item/jerome_hieronymus_saint__explanationum_in_esaiam_prophetam_libri_ix_xvi_southwestern_germany_.html?c=0953FE2C125A&sc=6C53EF57B109) | dealer-antiquariaat-forum |
 
 ### Järgmised allikaadapterid ja otsingud
 
