@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_utc": "2026-12-17T15:14:52+00:00",
+  "last_checked_utc": "2026-12-18T15:10:01+00:00",
   "overall_health": "verified",
   "source_health": {
     "maru_official_active_sales": "verified",
@@ -592,127 +592,127 @@
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681422": {
       "title": "Harju maakond, Harku vald, Viti küla, Marja tee 31, (19801:001:3780)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681410": {
       "title": "Harju maakond, Jõelähtme vald, Ruu küla, Teeääre, (24504:008:0906)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681405": {
       "title": "Harju maakond, Kiili vald, Kiili alev, Lootuse tn 9, (30401:001:2374)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681408": {
       "title": "Harju maakond, Kose vald, Kiruvere küla, Otsa, (36302:002:0618)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681417": {
       "title": "Harju maakond, Lääne-Harju vald, Vasalemma alevik, Jaani tn 20a, (86801:001:0921)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681403": {
       "title": "Harju maakond, Maardu linn, Langu tn 2c, (44603:002:0191)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681423": {
       "title": "Harju maakond, Saku vald, Kiisa alevik, Toominga tn 5, (71801:001:1498)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681413": {
       "title": "Harju maakond, Saue vald, Turba alevik, Puiestee tn 12, (72601:001:1391)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681425": {
       "title": "Jõgeva maakond, Põltsamaa vald, Põltsamaa linn, Lossi tn 29, Lossi_29_31",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681404": {
       "title": "Jõgeva maakond, Põltsamaa vald, Põltsamaa linn, Põlluääre, (61801:001:0084)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681414": {
       "title": "Järva maakond, Järva vald, Imavere küla, Luuka, (23401:001:0366)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681412": {
       "title": "Lääne maakond, Haapsalu linn, Sinalepa küla, Salvei, (18401:001:0397)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681411": {
       "title": "Lääne-Viru maakond, Kadrina vald, Kadrina alevik, Õie tn 1, (27304:001:0031)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681424": {
       "title": "Lääne-Viru maakond, Rakvere vald, Sõmeru alevik, Pikk tn 10, (66101:001:0355)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681407": {
       "title": "Lääne-Viru maakond, Viru-Nigula vald, Kaliküla, Suur-Kaliküla ühistu 4, (90201:001:0281)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681401": {
       "title": "Pärnu maakond, Pärnu linn, Oja tn 55a, (62501:001:0016)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681406": {
       "title": "Pärnu maakond, Saarde vald, Kilingi-Nõmme linn, Vana tn 1, (71201:001:0167)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681402": {
       "title": "Rapla maakond, Rapla vald, Sulupere küla, Staadioni tn 3, (66904:003:0309)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681421": {
       "title": "Tartu maakond, Tartu linn, Kvartsi tn 1a, (79301:001:1271)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681418": {
       "title": "Viljandi maakond, Põhja-Sakala vald, Koksvere küla, Anni-Säde, (61501:001:0533)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681419": {
       "title": "Viljandi maakond, Põhja-Sakala vald, Ülde küla, Eke tn 3, (61501:001:0776)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681420": {
       "title": "Viljandi maakond, Põhja-Sakala vald, Ülde küla, Eke tn 1, (61501:001:0775)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681409": {
       "title": "Viljandi maakond, Viljandi linn, Reinu tee 37a, (89701:001:0722)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681415": {
       "title": "Võru maakond, Antsla vald, Antsla linn, Ülesõidu tn 5, (14201:001:0568)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "https://riigimaaoksjon.ee/public/auction/3681301/object/3681416": {
       "title": "Võru maakond, Võru vald, Kasaritsa küla, Viltumäe, (91701:001:1425)",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "maru_official_active_sales"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2688125": {
@@ -862,57 +862,112 @@
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2689507": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2689507",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2689448": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2689448",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2689266": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2689266",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2689231": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2689231",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2689119": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2689119",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2689104": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2689104",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2689938": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2689938",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2689913": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2689913",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2689870": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2689870",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_kohtutaituri_kinnis:2689767": {
       "title": "Taitemenetluses kinnisasja enampakkumine - teade 2689767",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
     },
     "ametlikud_teadaanded_pankroti_kinnis:2689527": {
       "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2689527",
-      "last_seen": "2026-12-17T15:14:52+00:00",
+      "last_seen": "2026-12-18T15:10:01+00:00",
+      "source": "ametlikud_teadaanded_pankroti_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2690455": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2690455",
+      "last_seen": "2026-12-18T15:10:01+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2690441": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2690441",
+      "last_seen": "2026-12-18T15:10:01+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2690429": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2690429",
+      "last_seen": "2026-12-18T15:10:01+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2690427": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2690427",
+      "last_seen": "2026-12-18T15:10:01+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2690416": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2690416",
+      "last_seen": "2026-12-18T15:10:01+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2690205": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2690205",
+      "last_seen": "2026-12-18T15:10:01+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2690184": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2690184",
+      "last_seen": "2026-12-18T15:10:01+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2690181": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2690181",
+      "last_seen": "2026-12-18T15:10:01+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2690172": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2690172",
+      "last_seen": "2026-12-18T15:10:01+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_kohtutaituri_kinnis:2690096": {
+      "title": "Taitemenetluses kinnisasja enampakkumine - teade 2690096",
+      "last_seen": "2026-12-18T15:10:01+00:00",
+      "source": "ametlikud_teadaanded_kohtutaituri_kinnis"
+    },
+    "ametlikud_teadaanded_pankroti_kinnis:2690295": {
+      "title": "Pankrotimenetluses kinnisasja enampakkumine - teade 2690295",
+      "last_seen": "2026-12-18T15:10:01+00:00",
       "source": "ametlikud_teadaanded_pankroti_kinnis"
     }
   },
@@ -937,8 +992,8 @@
     "ametlikud_teadaanded_kohtutaituri_kinnis": {
       "source": "ametlikud_teadaanded_kohtutaituri_kinnis",
       "status": "verified",
-      "records": 30,
-      "result_count": 30,
+      "records": 20,
+      "result_count": 20,
       "evidence_status": "relevant_candidates"
     },
     "ametlikud_teadaanded_pankroti_kinnis": {
