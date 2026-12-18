@@ -2,7 +2,7 @@
 
 Registry counts are not verified stock or full market coverage. Generated reports may lag raw data. Targets are planning milestones, not a weighted overall completion percentage. Private holdings and balances are excluded.
 
-Genereeritud: 2026-12-17T22:54:01.496576+00:00
+Genereeritud: 2026-12-18T14:01:31.146884+00:00
 
 | Näitaja | Praegu | Siht |
 |---|---:|---:|
@@ -40,7 +40,7 @@ Genereeritud: 2026-12-17T22:54:01.496576+00:00
 | catalogue_price_candidates | 142 |
 | detail_price_candidates | 0 |
 | collector_reconciliation | {'needs_individual_lot_validation': 89, 'no_positive_catalogue_evidence': 31, 'already_registered': 51, 'possible_cross_archive_duplicate': 2} |
-| collector_last_check | 2026-12-17T11:54:39.878812+00:00 |
+| collector_last_check | 2026-12-18T11:36:48.559740+00:00 |
 | quality_audit_rows | 143 |
 | quality_audit_errors | 0 |
 
@@ -50,8 +50,8 @@ Genereeritud: 2026-12-17T22:54:01.496576+00:00
 |---|---|
 | baseline_exists | True |
 | baseline_created_this_run | False |
-| new_events | 1 |
-| total_events | 268 |
+| new_events | 3 |
+| total_events | 271 |
 | possible_book_duplicate_groups | 0 |
 
 ## Kõikide radarite kvaliteet ja katvus
@@ -67,7 +67,7 @@ Olek pärineb salvestatud failidest. Edukas päring ei tõenda müügikuulutuse 
 | raamatud | 2026-12-17T15:44:09+00:00 | 1/1 | 323 | 0 | 0 | 1 |
 | riigioksjonid | 2026-12-17T15:14:52+00:00 | 6/6 | 179 | 0 | 0 | 3 |
 
-Maaritsa: partial_verified; {'kanepi': 'blocked_antibot', 'maru': 'verified'}; 2026-12-17T14:14:10+00:00.
+Maaritsa: partial_verified; {'kanepi': 'blocked_antibot', 'maru': 'verified'}; 2026-12-18T13:46:14+00:00.
 
 ### Raamatute kontrollijärjekord
 

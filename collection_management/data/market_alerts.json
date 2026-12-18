@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:54:01.348623+00:00",
+  "generated_at": "2026-12-18T14:01:31.001880+00:00",
   "baseline_created": false,
   "baseline_exists": true,
   "baseline_created_this_run": false,
@@ -8,43 +8,112 @@
   "new_events": [
     {
       "kind": "status_changed",
-      "key": "book:https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html",
-      "at": "2026-12-17T20:35:03.092616+00:00",
+      "key": "book:https://antiquechapters.com/books/theologie-xviie-constantin-de-barbancon-secrets-sentiers-de-l-amour-divin-1634",
+      "at": "2026-12-18T10:33:00.567379+00:00",
       "before": {
         "domain": "book",
-        "url": "https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html?c=0953FE2C125A&sc=432EEB2B78CB",
-        "title": "\"As famous for its unintelligibility, as it is sought after for its rarity\"",
+        "url": "https://antiquechapters.com/books/theologie-xviie-constantin-de-barbancon-secrets-sentiers-de-l-amour-divin-1634",
+        "title": "Secrets sentiers de l’amour divin",
+        "price": "499",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_structured_listing",
+        "observed": "2026-12-16T23:03:37.767833+00:00",
+        "seller": "Antique Chapters",
+        "seller_ref": null,
+        "source": "antiquechapters"
+      },
+      "after": {
+        "domain": "book",
+        "url": "https://antiquechapters.com/books/theologie-xviie-constantin-de-barbancon-secrets-sentiers-de-l-amour-divin-1634",
+        "title": "Secrets sentiers de l’amour divin",
+        "price": "499",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "not_listed_as_in_stock",
+        "evidence": "direct_http_structured_listing",
+        "observed": "2026-12-18T10:33:00.567379+00:00",
+        "seller": "Antique Chapters",
+        "seller_ref": null,
+        "source": "antiquechapters"
+      },
+      "id": "7838a748776bd03bc1d5c6e5"
+    },
+    {
+      "kind": "status_changed",
+      "key": "book:https://www.forumrarebooks.com/item/beauxamis_thomas__in_sacro_sancta_coenae_mysteria_passionem_et_resurrectionem.html",
+      "at": "2026-12-18T10:33:02.731940+00:00",
+      "before": {
+        "domain": "book",
+        "url": "https://www.forumrarebooks.com/item/beauxamis_thomas__in_sacro_sancta_coenae_mysteria_passionem_et_resurrectionem.html?c=0953FE2C125A&sc=6C53EF57B109",
+        "title": "Second known copy of the Mons issue of the first edition, the only known Claude Bronchin imprint",
         "price": null,
         "currency": null,
         "price_type": "asking",
         "status": "discovered_unverified",
         "evidence": "category_link",
-        "observed": "2026-12-13T15:02:50.997266+00:00",
+        "observed": "2026-12-13T14:59:48.765212+00:00",
         "seller": null,
         "seller_ref": null,
         "source": "dealer-antiquariaat-forum"
       },
       "after": {
         "domain": "book",
-        "url": "https://www.forumrarebooks.com/item/baltensz_frans__samaritane_ofte_spieghel_der_godtsvreesentheyt_en_eerbaerheydt_.html?c=0953FE2C125A&sc=432EEB2B78CB",
-        "title": "\"As famous for its unintelligibility, as it is sought after for its rarity\"",
-        "price": "2500",
+        "url": "https://www.forumrarebooks.com/item/beauxamis_thomas__in_sacro_sancta_coenae_mysteria_passionem_et_resurrectionem.html?c=0953FE2C125A&sc=6C53EF57B109",
+        "title": "Second known copy of the Mons issue of the first edition, the only known Claude Bronchin imprint",
+        "price": "3500",
         "currency": "EUR",
         "price_type": "asking",
         "status": "listed_subject_to_prior_sale",
         "evidence": "direct_http_listing",
-        "observed": "2026-12-17T20:35:03.092616+00:00",
+        "observed": "2026-12-18T10:33:02.731940+00:00",
         "seller": null,
         "seller_ref": null,
         "source": "dealer-antiquariaat-forum"
       },
-      "id": "551215e786e72d72ff32dbd4"
+      "id": "497a19bc33fdbd29fa533329"
+    },
+    {
+      "kind": "price_changed",
+      "key": "book:https://www.livre-rare-book.com/book/5472273/94354aaf",
+      "at": "2026-12-18T10:33:25.115493+00:00",
+      "before": {
+        "domain": "book",
+        "url": "https://www.livre-rare-book.com/book/5472273/94354aaf",
+        "title": "‎Rituale romano-curiense, editum et promulgatum jussu et authoritate Celsissimi, ac Reverendissimi Domini Domini Josephi Benedicti, Sacri Romani Imperii Principis et Episcopi Curiensis, Domini in Fürstenburg et Fürstenau etc. etc..... Appendix continens cantum choralum qui certis diebus in Ecclesis adhiberi solet (musique et paroles).‎",
+        "price": "162.64",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "observed": "2026-12-13T15:00:30.602842+00:00",
+        "seller": null,
+        "seller_ref": "94354aaf",
+        "source": "livre-rare-book"
+      },
+      "after": {
+        "domain": "book",
+        "url": "https://www.livre-rare-book.com/book/5472273/94354aaf",
+        "title": "‎Rituale romano-curiense, editum et promulgatum jussu et authoritate Celsissimi, ac Reverendissimi Domini Domini Josephi Benedicti, Sacri Romani Imperii Principis et Episcopi Curiensis, Domini in Fürstenburg et Fürstenau etc. etc..... Appendix continens cantum choralum qui certis diebus in Ecclesis adhiberi solet (musique et paroles).‎",
+        "price": "161.34",
+        "currency": "EUR",
+        "price_type": "asking",
+        "status": "listed_subject_to_prior_sale",
+        "evidence": "direct_http_listing",
+        "observed": "2026-12-18T10:33:25.115493+00:00",
+        "seller": null,
+        "seller_ref": "94354aaf",
+        "source": "livre-rare-book"
+      },
+      "id": "17b92efdf29dc5f9eb38c0fc"
     }
   ],
   "event_counts": {
-    "status_changed": 1
+    "status_changed": 2,
+    "price_changed": 1
   },
-  "total_events": 268,
+  "total_events": 271,
   "possible_book_duplicates": [],
   "warning": "Baseline is not a new offer notification. Historical banknote candidates are not active offers. Source absence or failed requests never imply sale or removal. No price comparison across currencies or price types."
 }

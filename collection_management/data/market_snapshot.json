@@ -428,7 +428,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T09:48:20.464587+00:00",
+    "observed": "2026-12-18T10:33:11.872863+00:00",
     "seller": null,
     "seller_ref": "18174",
     "source": "livre-rare-book"
@@ -442,7 +442,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T09:48:23.119676+00:00",
+    "observed": "2026-12-18T10:33:14.452520+00:00",
     "seller": null,
     "seller_ref": "37615",
     "source": "livre-rare-book"
@@ -456,7 +456,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T09:48:25.784060+00:00",
+    "observed": "2026-12-18T10:33:17.087768+00:00",
     "seller": null,
     "seller_ref": "42530",
     "source": "livre-rare-book"
@@ -470,7 +470,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T09:48:28.452336+00:00",
+    "observed": "2026-12-18T10:33:19.777300+00:00",
     "seller": null,
     "seller_ref": "53747",
     "source": "livre-rare-book"
@@ -484,7 +484,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T15:00:41.146672+00:00",
+    "observed": "2026-12-18T10:33:35.707438+00:00",
     "seller": null,
     "seller_ref": "96553",
     "source": "livre-rare-book"
@@ -498,7 +498,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T15:00:43.775570+00:00",
+    "observed": "2026-12-18T10:33:38.358944+00:00",
     "seller": null,
     "seller_ref": "96554",
     "source": "livre-rare-book"
@@ -512,7 +512,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T15:00:46.449477+00:00",
+    "observed": "2026-12-18T10:33:41.035356+00:00",
     "seller": null,
     "seller_ref": "43294",
     "source": "livre-rare-book"
@@ -526,7 +526,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T15:00:49.063162+00:00",
+    "observed": "2026-12-18T10:33:43.679981+00:00",
     "seller": null,
     "seller_ref": "92375-C1965",
     "source": "livre-rare-book"
@@ -540,7 +540,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T15:00:51.682440+00:00",
+    "observed": "2026-12-18T10:33:46.325900+00:00",
     "seller": "Antiquariaat Pieter Judo",
     "seller_ref": "R101068",
     "source": "livre-rare-book"
@@ -554,7 +554,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T09:50:43.120726+00:00",
+    "observed": "2026-12-18T10:33:49.302888+00:00",
     "seller": null,
     "seller_ref": "7709",
     "source": "livre-rare-book"
@@ -2808,7 +2808,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T14:18:15.200005+00:00",
+    "observed": "2026-12-18T11:36:48.559740+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2822,7 +2822,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T14:18:15.200005+00:00",
+    "observed": "2026-12-18T11:36:48.559740+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2836,7 +2836,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T14:18:15.200005+00:00",
+    "observed": "2026-12-18T11:36:48.559740+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2850,7 +2850,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T14:18:15.200005+00:00",
+    "observed": "2026-12-18T11:36:48.559740+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2864,7 +2864,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T14:18:15.200005+00:00",
+    "observed": "2026-12-18T11:36:48.559740+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2878,7 +2878,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T14:18:15.200005+00:00",
+    "observed": "2026-12-18T11:36:48.559740+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2892,7 +2892,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T14:18:15.200005+00:00",
+    "observed": "2026-12-18T11:36:48.559740+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2906,7 +2906,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T14:18:15.200005+00:00",
+    "observed": "2026-12-18T11:36:48.559740+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2920,7 +2920,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T14:18:15.200005+00:00",
+    "observed": "2026-12-18T11:36:48.559740+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2934,7 +2934,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T14:18:15.200005+00:00",
+    "observed": "2026-12-18T11:36:48.559740+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2948,7 +2948,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T14:18:15.200005+00:00",
+    "observed": "2026-12-18T11:36:48.559740+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2962,7 +2962,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T14:18:15.200005+00:00",
+    "observed": "2026-12-18T11:36:48.559740+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -2976,7 +2976,7 @@
     "price_type": "historical_catalogue_price_candidate",
     "status": "positive_realized_price_candidate",
     "evidence": "catalogue_candidate",
-    "observed": "2026-12-13T14:18:15.200005+00:00",
+    "observed": "2026-12-18T11:36:48.559740+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "karamitsos"
@@ -4024,9 +4024,9 @@
     "price": "499",
     "currency": "EUR",
     "price_type": "asking",
-    "status": "listed_subject_to_prior_sale",
+    "status": "not_listed_as_in_stock",
     "evidence": "direct_http_structured_listing",
-    "observed": "2026-12-16T23:03:37.767833+00:00",
+    "observed": "2026-12-18T10:33:00.567379+00:00",
     "seller": "Antique Chapters",
     "seller_ref": null,
     "source": "antiquechapters"
@@ -4278,7 +4278,7 @@
     "price_type": "asking",
     "status": "not_listed_as_in_stock",
     "evidence": "direct_http_structured_listing",
-    "observed": "2026-12-16T23:03:35.077021+00:00",
+    "observed": "2026-12-18T10:32:58.157802+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "antiquechapters"
@@ -4609,12 +4609,12 @@
     "domain": "book",
     "url": "https://www.forumrarebooks.com/item/beauxamis_thomas__in_sacro_sancta_coenae_mysteria_passionem_et_resurrectionem.html?c=0953FE2C125A&sc=6C53EF57B109",
     "title": "Second known copy of the Mons issue of the first edition, the only known Claude Bronchin imprint",
-    "price": null,
-    "currency": null,
+    "price": "3500",
+    "currency": "EUR",
     "price_type": "asking",
-    "status": "discovered_unverified",
-    "evidence": "category_link",
-    "observed": "2026-12-13T14:59:48.765212+00:00",
+    "status": "listed_subject_to_prior_sale",
+    "evidence": "direct_http_listing",
+    "observed": "2026-12-18T10:33:02.731940+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "dealer-antiquariaat-forum"
@@ -4866,7 +4866,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T15:00:35.865010+00:00",
+    "observed": "2026-12-18T10:33:30.424853+00:00",
     "seller": null,
     "seller_ref": "GITj413",
     "source": "livre-rare-book"
@@ -4880,7 +4880,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T15:00:33.248746+00:00",
+    "observed": "2026-12-18T10:33:27.772443+00:00",
     "seller": null,
     "seller_ref": "GITg754",
     "source": "livre-rare-book"
@@ -4894,7 +4894,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T09:48:31.066770+00:00",
+    "observed": "2026-12-18T10:33:22.424217+00:00",
     "seller": null,
     "seller_ref": "6636aaf",
     "source": "livre-rare-book"
@@ -4903,12 +4903,12 @@
     "domain": "book",
     "url": "https://www.livre-rare-book.com/book/5472273/94354aaf",
     "title": "‎Rituale romano-curiense, editum et promulgatum jussu et authoritate Celsissimi, ac Reverendissimi Domini Domini Josephi Benedicti, Sacri Romani Imperii Principis et Episcopi Curiensis, Domini in Fürstenburg et Fürstenau etc. etc..... Appendix continens cantum choralum qui certis diebus in Ecclesis adhiberi solet (musique et paroles).‎",
-    "price": "162.64",
+    "price": "161.34",
     "currency": "EUR",
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T15:00:30.602842+00:00",
+    "observed": "2026-12-18T10:33:25.115493+00:00",
     "seller": null,
     "seller_ref": "94354aaf",
     "source": "livre-rare-book"
@@ -4922,7 +4922,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-13T15:00:38.485316+00:00",
+    "observed": "2026-12-18T10:33:33.061828+00:00",
     "seller": null,
     "seller_ref": "90187-C3110",
     "source": "livre-rare-book"
@@ -5034,7 +5034,7 @@
     "price_type": "asking",
     "status": "listed_subject_to_prior_sale",
     "evidence": "direct_http_listing",
-    "observed": "2026-12-16T15:23:48.148938+00:00",
+    "observed": "2026-12-18T10:32:53.417187+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "dealer-inlibris"
@@ -5300,7 +5300,7 @@
     "price_type": "asking",
     "status": "not_listed_as_in_stock",
     "evidence": "direct_http_structured_listing",
-    "observed": "2026-12-16T15:23:58.360518+00:00",
+    "observed": "2026-12-18T10:32:55.789037+00:00",
     "seller": null,
     "seller_ref": null,
     "source": "antiquechapters"
