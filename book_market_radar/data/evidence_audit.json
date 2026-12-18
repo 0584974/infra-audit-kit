@@ -1,15 +1,15 @@
 {
   "as_of": "2026-12-18",
-  "observations": 246,
+  "observations": 251,
   "errors": [],
   "flag_counts": {
     "listing_heading_not_verified_author": 130,
-    "stock_reference_missing": 101,
-    "author_missing": 95,
-    "availability_unverified": 51,
-    "observation_age_review": 115,
-    "seller_missing": 211,
-    "publication_year_missing": 212,
+    "stock_reference_missing": 106,
+    "author_missing": 100,
+    "availability_unverified": 53,
+    "observation_age_review": 105,
+    "seller_missing": 216,
+    "publication_year_missing": 217,
     "candidate_year_unverified": 94,
     "cached_metadata_review": 6,
     "metadata_from_other_listing": 2,
@@ -523,8 +523,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -533,8 +532,7 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -544,8 +542,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -555,8 +552,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -566,8 +562,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -577,8 +572,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -588,8 +582,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -599,8 +592,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -610,8 +602,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -2312,9 +2303,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified",
-        "observation_age_review"
+        "author_missing"
       ]
     },
     {
@@ -2500,6 +2489,59 @@
     {
       "url": "https://antiquechapters.com/books/russell-francis-albert-rollo-psalms-of-the-west-presentation-copy-to-his-wife-18",
       "title": "Russell, Francis Albert Rollo. Psalms of the West, presentation copy to his wife, 1889",
+      "flags": [
+        "publication_year_missing",
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/statenbijbel-with-6-maps-biblia-dat-is-de-gantsche-h-schrifture-incl-werelt-caer-agsfh",
+      "title": "[STATENBIJBEL WITH 6 MAPS] Biblia, Dat is De gantsche H. Schrifture - incl. Werelt-Caert - 1719",
+      "flags": [
+        "publication_year_missing",
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing",
+        "availability_unverified"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/n-n-binding-biblia-dat-is-de-gantsche-h-schrifture-en-psalmen-en-evangelische-ge",
+      "title": "N.N. - [BINDING] Biblia, Dat is de Gantsche H. Schrifture [EN] Psalmen [EN] Evangelische Gezangen [EN] - 1785",
+      "flags": [
+        "publication_year_missing",
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing",
+        "availability_unverified"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/gustave-dore-nicolaas-beets-bijbel-bevattende-al-de-canonieke-boeken-1870",
+      "title": "Gustave Doré, Nicolaas Beets - Bijbel bevattende al de canonieke boeken [...] - 1870",
+      "flags": [
+        "publication_year_missing",
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/n-n-rare-statenbible-print-bible-biblia-dat-is-de-gantsche-h-schrifture-vervatte",
+      "title": "N.N. - {RARE STATENBIBLE/ PRINT-BIBLE] - Biblia dat is De Gantsche H. Schrifture, vervattende alle de - 1868",
+      "flags": [
+        "publication_year_missing",
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing",
+        "availability_unverified"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/bacon-francis-historia-regni-henrici-septimi-angliae-regis-de-sapientia-veterum",
+      "title": "Bacon (Francis). - Historia regni Henrici Septimi Angliæ regis / De sapientia veterum - 1695-1696",
       "flags": [
         "publication_year_missing",
         "seller_missing",

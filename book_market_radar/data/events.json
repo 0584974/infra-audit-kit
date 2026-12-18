@@ -5874,5 +5874,133 @@
       "price_type": "asking",
       "status": "listed_subject_to_prior_sale"
     }
+  },
+  {
+    "url": "https://antiquechapters.com/books/statenbijbel-with-6-maps-biblia-dat-is-de-gantsche-h-schrifture-incl-werelt-caer-agsfh",
+    "at": "2026-12-18T20:31:36.599761+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://antiquechapters.com/books/n-n-binding-biblia-dat-is-de-gantsche-h-schrifture-en-psalmen-en-evangelische-ge",
+    "at": "2026-12-18T20:31:36.599783+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://antiquechapters.com/books/gustave-dore-nicolaas-beets-bijbel-bevattende-al-de-canonieke-boeken-1870",
+    "at": "2026-12-18T20:31:36.599789+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://antiquechapters.com/books/n-n-rare-statenbible-print-bible-biblia-dat-is-de-gantsche-h-schrifture-vervatte",
+    "at": "2026-12-18T20:31:36.599794+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://antiquechapters.com/books/bacon-francis-historia-regni-henrici-septimi-angliae-regis-de-sapientia-veterum",
+    "at": "2026-12-18T20:31:36.599797+00:00",
+    "event": "first_seen",
+    "before": null,
+    "after": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    }
+  },
+  {
+    "url": "https://antiquechapters.com/books/bacon-francis-historia-regni-henrici-septimi-angliae-regis-de-sapientia-veterum",
+    "at": "2026-12-18T20:32:10.398230+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "599.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://antiquechapters.com/books/gustave-dore-nicolaas-beets-bijbel-bevattende-al-de-canonieke-boeken-1870",
+    "at": "2026-12-18T20:32:12.697181+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "999.00",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.forumrarebooks.com/item/condio_luigi__preghiere_miniature_di_vittorio_vulten_torino_carlo_de_martini.html?c=0953FE2C125A&sc=432EEB2B78CB",
+    "at": "2026-12-18T20:32:17.143109+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": null,
+      "currency": null,
+      "price_type": "asking",
+      "status": "discovered_unverified"
+    },
+    "after": {
+      "price": "8500",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
+  },
+  {
+    "url": "https://www.livre-rare-book.com/book/5472273/127366aaf",
+    "at": "2026-12-18T20:32:38.819760+00:00",
+    "event": "observed_change",
+    "before": {
+      "price": "162.64",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    },
+    "after": {
+      "price": "161.34",
+      "currency": "EUR",
+      "price_type": "asking",
+      "status": "listed_subject_to_prior_sale"
+    }
   }
 ]

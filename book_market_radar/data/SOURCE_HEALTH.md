@@ -7,7 +7,8 @@ Allikaid: 100.
 | Staatus | Arv |
 |---|---:|
 | manual_only_policy | 4 |
-| partial_success | 4 |
+| parsed | 1 |
+| partial_success | 3 |
 | search_coverage_unmeasured | 91 |
 | separate_workflow | 1 |
 
@@ -27,18 +28,18 @@ Allikaid: 100.
 | [zvab](https://www.zvab.com/) | manual_reference_only | manual_only_policy | — | 0 | — |
 | [abebooks](https://www.abebooks.com/) | manual_reference_only | manual_only_policy | — | 2 | — |
 | [vialibri](https://www.vialibri.net/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-18T10:33:49.287651+00:00 | 134 | robots_unavailable_or_disallowed: 3, request_error: 3, host_error_cooldown: 6 |
+| [livre-rare-book](https://www.livre-rare-book.com/) | direct_category_and_known_items | partial_success | 2026-12-18T20:33:01.897855+00:00 | 134 | request_error: 4, host_error_cooldown: 6 |
 | [ilab](https://ilab.org/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [antiquariat](https://www.antiquariat.de/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [buchfreund](https://www.buchfreund.de/) | search_radar_only | search_coverage_unmeasured | — | 2 | — |
-| [antiquechapters](https://antiquechapters.com/) | pilot_direct_category_and_items | partial_success | 2026-12-18T10:33:00.561899+00:00 | 10 | parse_unverified: 1 |
+| [antiquechapters](https://antiquechapters.com/) | pilot_direct_category_and_items | parsed | 2026-12-18T20:32:14.989844+00:00 | 15 | — |
 | [rarebookhub](https://www.rarebookhub.com/) | separate_history_workflow | separate_workflow | — | 0 | — |
 | [Alessandro Borgato](http://www.alessandroborgato.com/) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [Antiquariaat Forum](https://www.forumrarebooks.com/) | pilot_direct_category_and_items | partial_success | 2026-12-18T10:33:02.719293+00:00 | 81 | parse_unverified: 3 |
+| [Antiquariaat Forum](https://www.forumrarebooks.com/) | pilot_direct_category_and_items | partial_success | 2026-12-18T20:32:17.118973+00:00 | 81 | parse_unverified: 3 |
 | [Wim de Goeij](http://www.degoeijbooks.be) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Aix-la-Chapelle](http://www.aix-rarebooks.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Franz Siegle](http://www.antiquariat-siegle.de) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
-| [Inlibris](https://inlibris.com/) | pilot_direct_category_and_items | partial_success | 2026-12-18T10:32:53.398541+00:00 | 9 | http_301: 1 |
+| [Inlibris](https://inlibris.com/) | pilot_direct_category_and_items | partial_success | 2026-12-18T20:32:08.065176+00:00 | 9 | http_301: 1 |
 | [Antiquariat Schramm](http://www.antiquariat-schramm.de) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Steffen Völkel](http://steffenvoelkel.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |
 | [Winfried Kuhn](http://www.kuhn-rarebooks.com) | search_radar_only | search_coverage_unmeasured | — | 0 | — |

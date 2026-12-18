@@ -2,18 +2,18 @@
 
 Flags are review signals, not proof of false data. Seller-reported year and availability do not authenticate an edition or physical copy.
 
-Kirjeid: 246; struktuurivigu: 0.
+Kirjeid: 251; struktuurivigu: 0.
 
 | Kontroll | Kirjeid |
 |---|---:|
-| publication_year_missing | 212 |
-| seller_missing | 211 |
+| publication_year_missing | 217 |
+| seller_missing | 216 |
 | listing_heading_not_verified_author | 130 |
-| observation_age_review | 115 |
-| stock_reference_missing | 101 |
-| author_missing | 95 |
+| stock_reference_missing | 106 |
+| observation_age_review | 105 |
+| author_missing | 100 |
 | candidate_year_unverified | 94 |
-| availability_unverified | 51 |
+| availability_unverified | 53 |
 | cached_metadata_review | 6 |
 | stock_claim_evidence_review | 4 |
 | metadata_from_other_listing | 2 |
@@ -75,15 +75,15 @@ Kirjeid: 246; struktuurivigu: 0.
 | [‎MISSEL DE NOTRE-DAME DE LOURDES‎](https://www.livre-rare-book.com/book/5472566/73275) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
 | [‎Missel de Saint Antoine de Padoue contenant les dimanches et les fêtes‎](https://www.livre-rare-book.com/book/19759748/CZC-10803) | publication_year_missing, seller_missing, listing_heading_not_verified_author |
 | [‎MISSEL DE SAINT JOSEPH‎](https://www.livre-rare-book.com/book/5472566/66046) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
-| [‎Missel des Catacombes. (Approuvé par: MEIGNAN, Archevèque de Tours). Toute la Gravure de l'oeuvre est due à M. Méaulle.  ‎](https://www.livre-rare-book.com/book/5472273/127366aaf) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author, observation_age_review |
-| [‎MISSEL DES PELERINAGES.‎](https://www.livre-rare-book.com/book/18940042/REL315M) | publication_year_missing, seller_missing, listing_heading_not_verified_author, observation_age_review |
-| [‎ Livre d'église à l'usage des Laïques Contenant l'Office du matin et de l'après midi. Pour tous les dimanches et fêtes de l'année, selon le nouveau Bréviaire et Missel du Mans.‎](https://www.livre-rare-book.com/book/5472898/8320) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author, observation_age_review |
-| [‎aine Sainte, François et Latin, Selon Le Missel et Bréviaire Romain‎](https://www.livre-rare-book.com/book/5472837/058116) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author, observation_age_review |
-| [‎Bréviaire tiré du romain, accomodé à l'usage des religieuses Ursulines... rare livre illustré.‎](https://www.livre-rare-book.com/book/5472275/27660) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author, observation_age_review |
-| [‎COFFRET AVEC MISSEL XIXE.MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472549/51833) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author, observation_age_review |
-| [‎MISSEL DES CATACOMBES‎](https://www.livre-rare-book.com/book/5472549/50189) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author, observation_age_review |
-| [‎Missel avec Illustrations de Elisabeth Sonrel.‎](https://www.livre-rare-book.com/book/5472275/15494) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author, observation_age_review |
-| [‎Missel avec Illustrations d' Elisabeth Sonrel.‎](https://www.livre-rare-book.com/book/5472275/22848) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author, observation_age_review |
+| [‎Missel des Catacombes. (Approuvé par: MEIGNAN, Archevèque de Tours). Toute la Gravure de l'oeuvre est due à M. Méaulle.  ‎](https://www.livre-rare-book.com/book/5472273/127366aaf) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
+| [‎MISSEL DES PELERINAGES.‎](https://www.livre-rare-book.com/book/18940042/REL315M) | publication_year_missing, seller_missing, listing_heading_not_verified_author |
+| [‎ Livre d'église à l'usage des Laïques Contenant l'Office du matin et de l'après midi. Pour tous les dimanches et fêtes de l'année, selon le nouveau Bréviaire et Missel du Mans.‎](https://www.livre-rare-book.com/book/5472898/8320) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
+| [‎aine Sainte, François et Latin, Selon Le Missel et Bréviaire Romain‎](https://www.livre-rare-book.com/book/5472837/058116) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
+| [‎Bréviaire tiré du romain, accomodé à l'usage des religieuses Ursulines... rare livre illustré.‎](https://www.livre-rare-book.com/book/5472275/27660) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
+| [‎COFFRET AVEC MISSEL XIXE.MISSEL ROMAIN.‎](https://www.livre-rare-book.com/book/5472549/51833) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
+| [‎MISSEL DES CATACOMBES‎](https://www.livre-rare-book.com/book/5472549/50189) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
+| [‎Missel avec Illustrations de Elisabeth Sonrel.‎](https://www.livre-rare-book.com/book/5472275/15494) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
+| [‎Missel avec Illustrations d' Elisabeth Sonrel.‎](https://www.livre-rare-book.com/book/5472275/22848) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
 | [‎Extrait du missel communautaire. Manuel des paroisses ‎](https://www.livre-rare-book.com/book/5472345/99941848) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
 | [‎Missale Aurelianense.‎](https://www.livre-rare-book.com/book/29917375/WOC-2644) | publication_year_missing, seller_missing, listing_heading_not_verified_author |
 | [‎L'Office complet du paroissien. Suivant le Bréviaire de Paris et celui de Rome, contenant les Primes, Tierces, Messes, Sextes, Nones, Vêpres & Complies, les Antiennes & Répons de toute l’Année, avec les Matines & les Laudes de Noël & des Morts. Nouvelle édition‎](https://www.livre-rare-book.com/book/5472562/60335) | publication_year_missing, candidate_year_unverified, seller_missing, listing_heading_not_verified_author |
@@ -248,7 +248,7 @@ Kirjeid: 246; struktuurivigu: 0.
 | [Edition of the famous Plantin-Book of Hours with 16 engraved illustrations](https://www.forumrarebooks.com/item/_book_of_hours__officium_b_eatae_mariae_virg_inis_nuper_reformatum_et_pii.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified, observation_age_review |
 | [Extremely rare breviary from the late Plantin press, with 17 plates](https://www.forumrarebooks.com/item/_breviary__breviarium_romanum_ex_decreto_sacrosancti_concilii_tridentini.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified, observation_age_review |
 | [Prayer in Maori for adults seeking baptism](https://www.forumrarebooks.com/item/_colenso_william___drop_title_he_inoinga_ma_te_tangate_e_wakaaro_atu_ana_ki_te.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
-| [Chromolithographed Art Nouveau prayer book in a high relief hallmarked silver binding](https://www.forumrarebooks.com/item/condio_luigi__preghiere_miniature_di_vittorio_vulten_torino_carlo_de_martini.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified, observation_age_review |
+| [Chromolithographed Art Nouveau prayer book in a high relief hallmarked silver binding](https://www.forumrarebooks.com/item/condio_luigi__preghiere_miniature_di_vittorio_vulten_torino_carlo_de_martini.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Beautifully illustrated prayers for practically every day of the liturgical year](https://www.forumrarebooks.com/item/_devotional_prints___gebeden_en_evangelien_op_de_zondagen_antwerp_johannes_carolus.html?c=0953FE2C125A&sc=432EEB2B78CB) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified, observation_age_review |
 | [Fables for Christians, by one of the founders of Rosicrucianism](https://www.forumrarebooks.com/item/_andreae_johann_valentin__mythologiae_christianae_sive_virtutum_amp_vitiorum_vitae_humanae.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, observation_age_review |
 | [Two 17th-century commentaries on the Ten Commandments and the Seven Sacraments by an Italian Jesuit](https://www.forumrarebooks.com/item/aranea_vincenzo__in_praecepta_decalogi_secundae_tabulae_dicta_tractatus_including_.html?c=0953FE2C125A&sc=G21IZ5T53226) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified, observation_age_review |
@@ -267,3 +267,8 @@ Kirjeid: 246; struktuurivigu: 0.
 | [Pontificale Romanum](https://www.catawiki.com/en/l/108510129-aa-vv-pontificale-romanum-1572) | seller_missing, stock_reference_missing, author_missing |
 | [Francis GARNUNG / Max ERNST / LARS BO - Le Meneur d'ombres [1/25 ex. n° TIRAGE de TÊTE avec SUITE & ESTAMPE ORIGINALE SIGNÉE] - 1961](https://antiquechapters.com/books/francis-garnung-max-ernst-lars-bo-le-meneur-d-ombres-1-25-ex-n-tirage-de-tete-av) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
 | [Russell, Francis Albert Rollo. Psalms of the West, presentation copy to his wife, 1889](https://antiquechapters.com/books/russell-francis-albert-rollo-psalms-of-the-west-presentation-copy-to-his-wife-18) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
+| [[STATENBIJBEL WITH 6 MAPS] Biblia, Dat is De gantsche H. Schrifture - incl. Werelt-Caert - 1719](https://antiquechapters.com/books/statenbijbel-with-6-maps-biblia-dat-is-de-gantsche-h-schrifture-incl-werelt-caer-agsfh) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [N.N. - [BINDING] Biblia, Dat is de Gantsche H. Schrifture [EN] Psalmen [EN] Evangelische Gezangen [EN] - 1785](https://antiquechapters.com/books/n-n-binding-biblia-dat-is-de-gantsche-h-schrifture-en-psalmen-en-evangelische-ge) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Gustave Doré, Nicolaas Beets - Bijbel bevattende al de canonieke boeken [...] - 1870](https://antiquechapters.com/books/gustave-dore-nicolaas-beets-bijbel-bevattende-al-de-canonieke-boeken-1870) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
+| [N.N. - {RARE STATENBIBLE/ PRINT-BIBLE] - Biblia dat is De Gantsche H. Schrifture, vervattende alle de - 1868](https://antiquechapters.com/books/n-n-rare-statenbible-print-bible-biblia-dat-is-de-gantsche-h-schrifture-vervatte) | publication_year_missing, seller_missing, stock_reference_missing, author_missing, availability_unverified |
+| [Bacon (Francis). - Historia regni Henrici Septimi Angliæ regis / De sapientia veterum - 1695-1696](https://antiquechapters.com/books/bacon-francis-historia-regni-henrici-septimi-angliae-regis-de-sapientia-veterum) | publication_year_missing, seller_missing, stock_reference_missing, author_missing |
