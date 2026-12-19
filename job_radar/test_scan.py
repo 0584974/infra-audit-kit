@@ -19,6 +19,9 @@ class TestScan(unittest.TestCase):
         self.assertIsNone(row(title='Junior Data Engineer'))
         self.assertIsNone(row(location='New York'))
         self.assertIsNone(row(title='Senior Sales Engineer'))
+    def test_description_pay_not_benefit(self):
+        self.assertEqual(row(desc='Home office stipend of $500 per year.')['pay'],'')
+        self.assertEqual(row(desc='Salary range: €6000 per month.')['pay'],'€6000 per month')
     def test_geo(self):
         self.assertIn('CH',row(location='Zurich',workplace='Hybrid')['regions'])
         self.assertIn('CH-onsite-or-unknown',row(location='Zurich',workplace='OnSite')['regions'])

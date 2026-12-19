@@ -121,7 +121,7 @@ DEADLINE = re.compile(r'(?:(?:application|apply(?:ing)?|kandideerimise|bewerbung
 
 def qualify(row):
     title, loc, work, desc = (row[k] for k in ('title','location','workplace','description'))
-    if not ROLE.search(title) or JUNIOR.search(title): return None
+    if not ROLE.search(title) or JUNIOR.search(title) or re.search(r'\b(?:product (?:lead|manager)|sales|marketing|recruiter|business development)\b',title,re.I): return None
     geographic = []
     place = joined(loc,work)
     remote = bool(REMOTE.search(place))
@@ -157,7 +157,7 @@ def qualify(row):
     deadline=DEADLINE.search(desc)
     row['deadline_evidence']=deadline.group(0) if deadline else ''
     if not row['pay']:
-        match=PAY.search(desc)
+        match=next((m for m in PAY.finditer(desc) if re.search(r'\b(?:base salary|salary range|gross salary|annual salary|monthly salary|salary|brutopalk|gehalt|salär|remuneration|pay range)\b',desc[max(0,m.start()-70):m.start()],re.I) and re.search(r'\d\s*[kK]|\d[,. ]\d{3}|\d{4,}|per (?:month|year|annum|hour)|monthly|annually',m.group(0),re.I)),None)
         row['pay']=match.group(0).strip() if match else ''
         row['pay_kind']='description mention; currency/period/role applicability must be verified' if match else 'not published in board data'
     else:
