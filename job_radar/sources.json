@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {"name":"CyberCube","provider":"ashby","board":"cybcube"},
+    {"name":"Bondora","provider":"ashby","board":"bondora"},
+    {"name":"Moss","provider":"ashby","board":"moss"},
+    {"name":"Glia","provider":"ashby","board":"Glia"},
+    {"name":"Creditstar","provider":"workable","board":"creditstar"},
+    {"name":"CloudLinux","provider":"workable","board":"cloudlinux-1"},
+    {"name":"Sony Music","provider":"greenhouse","board":"sonymusicentertainment"},
+    {"name":"Wrike","provider":"greenhouse","board":"wrike"},
+    {"name":"Ashby","provider":"ashby","board":"ashby"},
+    {"name":"Supabase","provider":"ashby","board":"Supabase"},
+    {"name":"Ruby Labs","provider":"ashby","board":"ruby-labs"},
+    {"name":"Cello","provider":"ashby","board":"Cello"},
+    {"name":"NEAR AI","provider":"greenhouse","board":"nearai"},
+    {"name":"DeepJudge","provider":"ashby","board":"deepjudge"},
+    {"name":"Enact Intelligence","provider":"ashby","board":"enactintelligence"}
+  ],
+  "manual_discovery": [
+    {"name":"Exoscale","url":"https://www.exoscale.com/jobs/","region":"CH/EU"},
+    {"name":"Luminor","url":"https://luminorbank.teamtailor.com/jobs","region":"EE"},
+    {"name":"Swedbank","url":"https://jobs.swedbank.com/jobs?location=Tallinn","region":"EE"},
+    {"name":"Pipedrive","url":"https://www.pipedrive.com/en/jobs/open-positions?location=estonia","region":"EE"},
+    {"name":"Creditstar","url":"https://creditstar.com/careers/","region":"EE"},
+    {"name":"Swisscom","url":"https://swisscom.wd103.myworkdayjobs.com/en-US/swisscomexternalcareers","region":"CH"},
+    {"name":"CV Keskus","url":"https://www.cvkeskus.ee/","region":"EE"},
+    {"name":"CV.ee","url":"https://www.cv.ee/","region":"EE"},
+    {"name":"jobs.ch","url":"https://www.jobs.ch/en/","region":"CH"},
+    {"name":"JobScout24","url":"https://www.jobscout24.ch/en/","region":"CH"},
+    {"name":"SwissDevJobs","url":"https://swissdevjobs.ch/","region":"CH"}
+  ]
+}
