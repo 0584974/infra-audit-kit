@@ -1,4 +1,599 @@
 {
-  "checked_at": "2026-12-19T09:48:51.060296+00:00",
-  "events": []
+  "checked_at": "2026-12-19T09:49:57.687875+00:00",
+  "events": [
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Wrike",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-12-18T08:17:41-05:00",
+        "date_kind": "updated_not_publication",
+        "deadline_evidence": "",
+        "employment": "",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {
+          "language_english": "lding pipelines Upper Intermediate English skills Standout Qualities: Experience with w",
+          "on_call": "response and management, including on-call duties Developing and maintaining profession",
+          "sla_incident": "lutions to ensure a product uptime SLA of 99.9% Working with GCP, AWS and other clo"
+        },
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Cyprus - Remote",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "remote-location-unconfirmed"
+        ],
+        "remote_eligibility": "Not established",
+        "score": 11,
+        "source": "Wrike",
+        "status": "listed",
+        "title": "Senior CloudOps Engineer (Network Engineer)",
+        "url": "https://job-boards.greenhouse.io/wrike/jobs/4748781005",
+        "workplace": "Remote (location label)"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Wrike",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-12-18T08:17:41-05:00",
+        "date_kind": "updated_not_publication",
+        "deadline_evidence": "",
+        "employment": "",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {
+          "language_english": "lding pipelines Upper Intermediate English skills Standout Qualities: Experience with w",
+          "on_call": "response and management, including on-call duties Developing and maintaining profession",
+          "sla_incident": "lutions to ensure a product uptime SLA of 99.9% Working with GCP, AWS and other clo"
+        },
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Estonia - Remote",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "EE"
+        ],
+        "remote_eligibility": "Estonia listed; hiring arrangement unconfirmed",
+        "score": 19,
+        "source": "Wrike",
+        "status": "listed",
+        "title": "Senior CloudOps Engineer (Network Engineer)",
+        "url": "https://job-boards.greenhouse.io/wrike/jobs/4759123005",
+        "workplace": "Remote (location label)"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-07-31T18:56:39.246+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {},
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, Global",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "EU-remote-eligibility-unconfirmed"
+        ],
+        "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
+        "score": 13,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "AI Platform Engineer",
+        "url": "https://jobs.ashbyhq.com/supabase/3b5d54ca-741b-45ac-bd3f-31605a0d3541",
+        "workplace": "Remote (location label)"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-11-19T12:56:25.990+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {
+          "on_call": " Multicloud teams - Participate in on-call rotations, incident response, and post-incid",
+          "sla_incident": " Participate in on-call rotations, incident response, and post-incident reviews - Resolve escalat"
+        },
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, Global",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "EU-remote-eligibility-unconfirmed"
+        ],
+        "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
+        "score": 11,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "Storage Platform Engineer",
+        "url": "https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e",
+        "workplace": "Remote"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2025-12-17T21:42:14.767+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {},
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, AMER",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "remote-location-unconfirmed"
+        ],
+        "remote_eligibility": "Not established",
+        "score": 13,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "Database Support Engineer (AMER)",
+        "url": "https://jobs.ashbyhq.com/supabase/f18b1173-51c3-4ff6-bcda-89f8111931f4",
+        "workplace": "Remote"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2025-12-17T21:45:16.304+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {},
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, EMEA",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "EU-remote-eligibility-unconfirmed"
+        ],
+        "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
+        "score": 17,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "Database Support Engineer (EMEA)",
+        "url": "https://jobs.ashbyhq.com/supabase/3889002e-536e-4046-a330-70e942b0cc96",
+        "workplace": "Remote (location label)"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2025-12-17T21:46:32.608+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {},
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, APAC",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "remote-location-unconfirmed"
+        ],
+        "remote_eligibility": "Not established",
+        "score": 13,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "Database Support Engineer (APAC)",
+        "url": "https://jobs.ashbyhq.com/supabase/62945518-2468-4cf5-9f36-904b60f75183",
+        "workplace": "Remote (location label)"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-10-09T17:17:39.437+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {
+          "on_call": "e). - Comfortable participating in on-call rotations for large-scale production systems",
+          "sla_incident": "rvice SLIs/SLOs and collaborate on incident response and post-incident reviews. - Improve system "
+        },
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, AMER",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "remote-location-unconfirmed"
+        ],
+        "remote_eligibility": "Not established",
+        "score": 7,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "Platform Engineer, Managed Postgres",
+        "url": "https://jobs.ashbyhq.com/supabase/9073c0cd-2545-473a-b2ac-63e4615c69b5",
+        "workplace": "Remote"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-10-15T09:15:10.373+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {
+          "on_call": "it - Help teams design sustainable on-call practices: alert quality, escalation paths, ",
+          "sla_incident": "vability, release engineering, and incident management — and we're concentrating our reliability ef"
+        },
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, Global",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "EU-remote-eligibility-unconfirmed"
+        ],
+        "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
+        "score": 11,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "Site Reliability Engineer",
+        "url": "https://jobs.ashbyhq.com/supabase/ed6cedb1-b9bf-4609-ac5c-c75c33b31bf3",
+        "workplace": "Remote (location label)"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-10-09T08:36:35.363+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {
+          "on_call": "tion systems at scale, and carried on-call for them. - Have previously undertaken a sig"
+        },
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, Global",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "EU-remote-eligibility-unconfirmed"
+        ],
+        "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
+        "score": 11,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "Cloud Platform Engineer",
+        "url": "https://jobs.ashbyhq.com/supabase/5d09daeb-2d7e-42de-9151-81a1341195c4",
+        "workplace": "Remote"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-09-02T10:03:09.472+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {
+          "sla_incident": "age work - Participate in capacity incident response and post-incident follow-through YOU MIGHT B"
+        },
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, Global",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "EU-remote-eligibility-unconfirmed"
+        ],
+        "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
+        "score": 13,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "Platform Engineer - Compute Capacity",
+        "url": "https://jobs.ashbyhq.com/supabase/4eb14408-51e6-4c58-812a-3782d5c0b045",
+        "workplace": "Remote"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-09-14T13:27:23.742+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {
+          "on_call": "gement processes; - Participate in on-call rotations, incident response, and post-incid",
+          "sla_incident": " Participate in on-call rotations, incident response, and post-incident reviews for edge-related "
+        },
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, Global",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "EU-remote-eligibility-unconfirmed"
+        ],
+        "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
+        "score": 11,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "Platform Engineer, Edge & Networking",
+        "url": "https://jobs.ashbyhq.com/supabase/6c9de03c-e289-4612-9045-492985d0274b",
+        "workplace": "Remote (location label)"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-09-23T13:58:42.792+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {
+          "language_english": "ust be a fluent bilingual Japanese/English Speaker - Must have experience support compl"
+        },
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, APAC",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "remote-location-unconfirmed"
+        ],
+        "remote_eligibility": "Not established",
+        "score": 13,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "Database Support Engineer (Japanese Speaking)",
+        "url": "https://jobs.ashbyhq.com/supabase/ab8d1463-bc97-417f-97b1-bfc1fe619b3e",
+        "workplace": "Remote"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-10-14T16:54:28.658+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {},
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, Global",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "EU-remote-eligibility-unconfirmed"
+        ],
+        "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
+        "score": 17,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "FinOps Data Engineer",
+        "url": "https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f",
+        "workplace": "Remote (location label)"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-10-13T16:12:05.591+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {
+          "on_call": "latform offering; - Participate in on-call rotations, incident response, and post-incid",
+          "sla_incident": " Participate in on-call rotations, incident response, and post-incident reviews; - Resolve escala"
+        },
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, Global",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "EU-remote-eligibility-unconfirmed"
+        ],
+        "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
+        "score": 11,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "Platform Engineer - Compute",
+        "url": "https://jobs.ashbyhq.com/supabase/6b314e83-6617-49fc-8c73-021ebae9a757",
+        "workplace": "Remote (location label)"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-10-31T08:47:34.051+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {
+          "on_call": " in production and carries its own on-call. Traffic from AI clients and agents behaves "
+        },
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, Global",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "EU-remote-eligibility-unconfirmed"
+        ],
+        "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
+        "score": 11,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "Software Engineer - AI Tooling Infrastructure",
+        "url": "https://jobs.ashbyhq.com/supabase/fb0b563a-e541-43fd-8555-9eb6473aaa11",
+        "workplace": "Remote"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    },
+    {
+      "fields": [
+        "pay"
+      ],
+      "job": {
+        "active_evidence": "published employer board",
+        "company": "Supabase",
+        "compatibility": "Not established; check contractual hours, office presence, on-call, and local employment terms",
+        "date": "2026-11-26T11:36:59.919+00:00",
+        "date_kind": "published",
+        "deadline_evidence": "",
+        "employment": "FullTime",
+        "first_seen": "2026-12-19T09:48:51.060296+00:00",
+        "flags": {
+          "sla_incident": "en deployments, rollback plans). - Incident response, including driving RCA and followups. What w"
+        },
+        "last_seen": "2026-12-19T09:49:57.687875+00:00",
+        "location": "Remote, EMEA",
+        "missing_count": 0,
+        "pay": "",
+        "pay_kind": "not published in board data",
+        "regions": [
+          "EU-remote-eligibility-unconfirmed"
+        ],
+        "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
+        "score": 17,
+        "source": "Supabase",
+        "status": "listed",
+        "title": "Platform Engineer - Database",
+        "url": "https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9",
+        "workplace": "Remote (location label)"
+      },
+      "observed_at": "2026-12-19T09:49:57.687875+00:00",
+      "type": "changed"
+    }
+  ]
 }

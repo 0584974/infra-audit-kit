@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T09:48:51.060296+00:00",
+  "checked_at": "2026-12-19T09:49:57.687875+00:00",
   "jobs": {
     "https://job-boards.eu.greenhouse.io/nearai/jobs/5075555101": {
       "active_evidence": "published employer board",
@@ -13,7 +13,7 @@
       "flags": {
         "on_call": "andle incidents and European-hours on-call: Take primary production on-call during Euro"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Europe - Remote",
       "missing_count": 0,
       "pay": "",
@@ -42,7 +42,7 @@
         "office_presence": "rotection. A modern office with an on-site restaurant, baristas, and a range of activit",
         "sla_incident": "rformance. Take part in production incident response, helping teams triage issues, communicate wi"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Europe, Estonia, Tallinn; UK & Ireland, United Kingdom, London",
       "missing_count": 0,
       "pay": "",
@@ -72,16 +72,16 @@
         "on_call": "response and management, including on-call duties Developing and maintaining profession",
         "sla_incident": "lutions to ensure a product uptime SLA of 99.9% Working with GCP, AWS and other clo"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Cyprus - Remote",
       "missing_count": 0,
-      "pay": "€600/month",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "remote-location-unconfirmed"
       ],
       "remote_eligibility": "Not established",
-      "score": 12,
+      "score": 11,
       "source": "Wrike",
       "status": "listed",
       "title": "Senior CloudOps Engineer (Network Engineer)",
@@ -102,7 +102,7 @@
         "on_call": "response and management, including on-call duties Developing and maintaining profession",
         "sla_incident": "lutions to ensure a product uptime SLA of 99.9% Working with GCP, AWS and other clo"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Czech Republic - Remote",
       "missing_count": 0,
       "pay": "",
@@ -132,16 +132,16 @@
         "on_call": "response and management, including on-call duties Developing and maintaining profession",
         "sla_incident": "lutions to ensure a product uptime SLA of 99.9% Working with GCP, AWS and other clo"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Estonia - Remote",
       "missing_count": 0,
-      "pay": "30 EUR",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "EE"
       ],
       "remote_eligibility": "Estonia listed; hiring arrangement unconfirmed",
-      "score": 20,
+      "score": 19,
       "source": "Wrike",
       "status": "listed",
       "title": "Senior CloudOps Engineer (Network Engineer)",
@@ -162,7 +162,7 @@
         "on_call": "response and management, including on-call duties Developing and maintaining profession",
         "sla_incident": "lutions to ensure a product uptime SLA of 99.9% Working with GCP, AWS and other clo"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Lithuania - Remote",
       "missing_count": 0,
       "pay": "",
@@ -190,7 +190,7 @@
       "flags": {
         "on_call": "ility seriously: all engineers are on call in a follow-the-sun model, and everyone cont"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote - US; Austin; Los Angeles; Portland; Atlanta; Salt Lake City; Boston; Seattle; New York; San Francisco; Denver; Chicago",
       "missing_count": 0,
       "pay": "$232K – $323K • Offers Equity • Multiple Ranges",
@@ -218,7 +218,7 @@
       "flags": {
         "sla_incident": "g and improving our monitoring and incident management process. Again, we’re doing relatively well "
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote - US; Austin; United Kingdom; Los Angeles; Remote - Canada; Seattle; New York; San Francisco; Vancouver; Toronto; Chicago",
       "missing_count": 0,
       "pay": "$340K – $400K • Offers Equity • Multiple Ranges",
@@ -244,7 +244,7 @@
       "employment": "FullTime",
       "first_seen": "2026-12-19T09:48:51.060296+00:00",
       "flags": {},
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote - US; Remote - Canada",
       "missing_count": 0,
       "pay": "$178K – $250K • Offers Equity",
@@ -270,7 +270,7 @@
       "employment": "FullTime",
       "first_seen": "2026-12-19T09:48:51.060296+00:00",
       "flags": {},
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote - European Union; United Kingdom",
       "missing_count": 0,
       "pay": "€108K – €145K • Offers Equity • Multiple Ranges",
@@ -298,7 +298,7 @@
       "flags": {
         "on_call": "ility seriously: all engineers are on call in a follow-the-sun model, and everyone cont"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote - European Union; Spain; Italy; Germany; Switzerland; Denmark; Norway; Croatia; Ireland; Stockholm; Romania; Austria; Barcelona; Netherlands; Portugal; France; Berlin; Sweden; Hungary; Estonia",
       "missing_count": 0,
       "pay": "€154K – €250K • Offers Equity • Multiple Ranges",
@@ -328,7 +328,7 @@
       "flags": {
         "on_call": "gain, including taking part in the on-call rotation. - Take ownership of major platform"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Tallinn",
       "missing_count": 0,
       "pay": "",
@@ -354,7 +354,7 @@
       "employment": "FullTime",
       "first_seen": "2026-12-19T09:48:51.060296+00:00",
       "flags": {},
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Tallinn Office",
       "missing_count": 0,
       "pay": "€5.8K – €6.7K",
@@ -380,7 +380,7 @@
       "employment": "FullTime",
       "first_seen": "2026-12-19T09:48:51.060296+00:00",
       "flags": {},
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Zurich HQ",
       "missing_count": 0,
       "pay": "",
@@ -406,7 +406,7 @@
       "employment": "FullTime",
       "first_seen": "2026-12-19T09:48:51.060296+00:00",
       "flags": {},
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Zurich HQ",
       "missing_count": 0,
       "pay": "",
@@ -434,7 +434,7 @@
       "flags": {
         "language_english": " and monitoring tools. - Fluent in English (spoken and written), with strong interperso"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Zürich",
       "missing_count": 0,
       "pay": "",
@@ -460,16 +460,16 @@
       "employment": "FullTime",
       "first_seen": "2026-12-19T09:48:51.060296+00:00",
       "flags": {},
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, EMEA",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "EU-remote-eligibility-unconfirmed"
       ],
       "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
-      "score": 18,
+      "score": 17,
       "source": "Supabase",
       "status": "listed",
       "title": "Database Support Engineer (EMEA)",
@@ -486,16 +486,16 @@
       "employment": "FullTime",
       "first_seen": "2026-12-19T09:48:51.060296+00:00",
       "flags": {},
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, Global",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "EU-remote-eligibility-unconfirmed"
       ],
       "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
-      "score": 14,
+      "score": 13,
       "source": "Supabase",
       "status": "listed",
       "title": "AI Platform Engineer",
@@ -515,16 +515,16 @@
         "on_call": " Multicloud teams - Participate in on-call rotations, incident response, and post-incid",
         "sla_incident": " Participate in on-call rotations, incident response, and post-incident reviews - Resolve escalat"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, Global",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "EU-remote-eligibility-unconfirmed"
       ],
       "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
-      "score": 12,
+      "score": 11,
       "source": "Supabase",
       "status": "listed",
       "title": "Storage Platform Engineer",
@@ -543,7 +543,7 @@
       "flags": {},
       "last_seen": "2026-12-19T09:48:51.060296+00:00",
       "location": "Remote, Global",
-      "missing_count": 0,
+      "missing_count": 1,
       "pay": "$500",
       "pay_kind": "description mention; currency/period/role applicability must be verified",
       "regions": [
@@ -552,7 +552,7 @@
       "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
       "score": 18,
       "source": "Supabase",
-      "status": "listed",
+      "status": "not_seen_once",
       "title": "Product Lead - Infrastructure",
       "url": "https://jobs.ashbyhq.com/supabase/47bcfdb8-b954-423e-8a9e-85256434575c",
       "workplace": "Remote"
@@ -569,16 +569,16 @@
       "flags": {
         "sla_incident": "age work - Participate in capacity incident response and post-incident follow-through YOU MIGHT B"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, Global",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "EU-remote-eligibility-unconfirmed"
       ],
       "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
-      "score": 14,
+      "score": 13,
       "source": "Supabase",
       "status": "listed",
       "title": "Platform Engineer - Compute Capacity",
@@ -597,16 +597,16 @@
       "flags": {
         "on_call": "tion systems at scale, and carried on-call for them. - Have previously undertaken a sig"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, Global",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "EU-remote-eligibility-unconfirmed"
       ],
       "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
-      "score": 12,
+      "score": 11,
       "source": "Supabase",
       "status": "listed",
       "title": "Cloud Platform Engineer",
@@ -623,16 +623,16 @@
       "employment": "FullTime",
       "first_seen": "2026-12-19T09:48:51.060296+00:00",
       "flags": {},
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, APAC",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "remote-location-unconfirmed"
       ],
       "remote_eligibility": "Not established",
-      "score": 14,
+      "score": 13,
       "source": "Supabase",
       "status": "listed",
       "title": "Database Support Engineer (APAC)",
@@ -652,16 +652,16 @@
         "on_call": "latform offering; - Participate in on-call rotations, incident response, and post-incid",
         "sla_incident": " Participate in on-call rotations, incident response, and post-incident reviews; - Resolve escala"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, Global",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "EU-remote-eligibility-unconfirmed"
       ],
       "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
-      "score": 12,
+      "score": 11,
       "source": "Supabase",
       "status": "listed",
       "title": "Platform Engineer - Compute",
@@ -681,16 +681,16 @@
         "on_call": "gement processes; - Participate in on-call rotations, incident response, and post-incid",
         "sla_incident": " Participate in on-call rotations, incident response, and post-incident reviews for edge-related "
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, Global",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "EU-remote-eligibility-unconfirmed"
       ],
       "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
-      "score": 12,
+      "score": 11,
       "source": "Supabase",
       "status": "listed",
       "title": "Platform Engineer, Edge & Networking",
@@ -707,16 +707,16 @@
       "employment": "FullTime",
       "first_seen": "2026-12-19T09:48:51.060296+00:00",
       "flags": {},
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, Global",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "EU-remote-eligibility-unconfirmed"
       ],
       "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
-      "score": 18,
+      "score": 17,
       "source": "Supabase",
       "status": "listed",
       "title": "FinOps Data Engineer",
@@ -736,16 +736,16 @@
         "on_call": "e). - Comfortable participating in on-call rotations for large-scale production systems",
         "sla_incident": "rvice SLIs/SLOs and collaborate on incident response and post-incident reviews. - Improve system "
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, AMER",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "remote-location-unconfirmed"
       ],
       "remote_eligibility": "Not established",
-      "score": 8,
+      "score": 7,
       "source": "Supabase",
       "status": "listed",
       "title": "Platform Engineer, Managed Postgres",
@@ -764,16 +764,16 @@
       "flags": {
         "language_english": "ust be a fluent bilingual Japanese/English Speaker - Must have experience support compl"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, APAC",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "remote-location-unconfirmed"
       ],
       "remote_eligibility": "Not established",
-      "score": 14,
+      "score": 13,
       "source": "Supabase",
       "status": "listed",
       "title": "Database Support Engineer (Japanese Speaking)",
@@ -792,16 +792,16 @@
       "flags": {
         "sla_incident": "en deployments, rollback plans). - Incident response, including driving RCA and followups. What w"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, EMEA",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "EU-remote-eligibility-unconfirmed"
       ],
       "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
-      "score": 18,
+      "score": 17,
       "source": "Supabase",
       "status": "listed",
       "title": "Platform Engineer - Database",
@@ -821,16 +821,16 @@
         "on_call": "it - Help teams design sustainable on-call practices: alert quality, escalation paths, ",
         "sla_incident": "vability, release engineering, and incident management — and we're concentrating our reliability ef"
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, Global",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "EU-remote-eligibility-unconfirmed"
       ],
       "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
-      "score": 12,
+      "score": 11,
       "source": "Supabase",
       "status": "listed",
       "title": "Site Reliability Engineer",
@@ -847,16 +847,16 @@
       "employment": "FullTime",
       "first_seen": "2026-12-19T09:48:51.060296+00:00",
       "flags": {},
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, AMER",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "remote-location-unconfirmed"
       ],
       "remote_eligibility": "Not established",
-      "score": 14,
+      "score": 13,
       "source": "Supabase",
       "status": "listed",
       "title": "Database Support Engineer (AMER)",
@@ -875,16 +875,16 @@
       "flags": {
         "on_call": " in production and carries its own on-call. Traffic from AI clients and agents behaves "
       },
-      "last_seen": "2026-12-19T09:48:51.060296+00:00",
+      "last_seen": "2026-12-19T09:49:57.687875+00:00",
       "location": "Remote, Global",
       "missing_count": 0,
-      "pay": "$500",
-      "pay_kind": "description mention; currency/period/role applicability must be verified",
+      "pay": "",
+      "pay_kind": "not published in board data",
       "regions": [
         "EU-remote-eligibility-unconfirmed"
       ],
       "remote_eligibility": "EU/EMEA remote label; country eligibility unconfirmed",
-      "score": 12,
+      "score": 11,
       "source": "Supabase",
       "status": "listed",
       "title": "Software Engineer - AI Tooling Infrastructure",
@@ -896,7 +896,7 @@
     "Ashby": {
       "board_jobs": 60,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 5,
       "source": "Ashby",
       "status": "ok"
@@ -904,7 +904,7 @@
     "Bondora": {
       "board_jobs": 9,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 1,
       "source": "Bondora",
       "status": "ok"
@@ -912,7 +912,7 @@
     "Cello": {
       "board_jobs": 0,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 0,
       "source": "Cello",
       "status": "ok"
@@ -920,7 +920,7 @@
     "CloudLinux": {
       "board_jobs": 25,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 0,
       "source": "CloudLinux",
       "status": "ok"
@@ -928,7 +928,7 @@
     "Creditstar": {
       "board_jobs": 17,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 0,
       "source": "Creditstar",
       "status": "ok"
@@ -936,7 +936,7 @@
     "CyberCube": {
       "board_jobs": 6,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 1,
       "source": "CyberCube",
       "status": "ok"
@@ -944,7 +944,7 @@
     "DeepJudge": {
       "board_jobs": 22,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 2,
       "source": "DeepJudge",
       "status": "ok"
@@ -952,7 +952,7 @@
     "Enact Intelligence": {
       "board_jobs": 10,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 1,
       "source": "Enact Intelligence",
       "status": "ok"
@@ -960,7 +960,7 @@
     "Glia": {
       "board_jobs": 26,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 0,
       "source": "Glia",
       "status": "ok"
@@ -968,7 +968,7 @@
     "Moss": {
       "board_jobs": 30,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 0,
       "source": "Moss",
       "status": "ok"
@@ -976,7 +976,7 @@
     "NEAR AI": {
       "board_jobs": 1,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 1,
       "source": "NEAR AI",
       "status": "ok"
@@ -984,7 +984,7 @@
     "Ruby Labs": {
       "board_jobs": 29,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 0,
       "source": "Ruby Labs",
       "status": "ok"
@@ -992,7 +992,7 @@
     "Sony Music": {
       "board_jobs": 99,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 1,
       "source": "Sony Music",
       "status": "ok"
@@ -1000,15 +1000,15 @@
     "Supabase": {
       "board_jobs": 83,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
-      "qualified": 16,
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
+      "qualified": 15,
       "source": "Supabase",
       "status": "ok"
     },
     "Wrike": {
       "board_jobs": 57,
       "consecutive_failures": 0,
-      "last_success": "2026-12-19T09:48:51.060296+00:00",
+      "last_success": "2026-12-19T09:49:57.687875+00:00",
       "qualified": 4,
       "source": "Wrike",
       "status": "ok"
