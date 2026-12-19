@@ -1,183 +1,182 @@
 {
   "https://inlibris.com/shop/?_product_tags=theology&post_type=product": {
     "status": "http_200",
-    "at": "2026-12-18T20:31:33.211907+00:00",
+    "at": "2026-12-19T10:01:29.147748+00:00",
     "candidate_links": 3
   },
-  "https://antiquechapters.com/books": {
+  "https://antiquechapters.com/books?page=41": {
     "status": "http_200",
-    "at": "2026-12-18T20:31:36.569155+00:00",
-    "candidate_links": 5
+    "at": "2026-12-19T10:01:32.306636+00:00",
+    "candidate_links": 1
   },
-  "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=2": {
+  "https://www.forumrarebooks.com/category/religion_devotion/books_of_hours_missals_prayerbooks.html": {
     "status": "http_200",
-    "at": "2026-12-18T20:31:41.330897+00:00",
+    "at": "2026-12-19T10:01:37.006114+00:00",
     "candidate_links": 10
   },
-  "https://www.forumrarebooks.com/category/religion_devotion/bibles_liturgy_devotional_works.html?page=3": {
+  "https://www.forumrarebooks.com/category/religion_devotion/church_history_missions.html": {
     "status": "http_200",
-    "at": "2026-12-18T20:31:45.782681+00:00",
+    "at": "2026-12-19T10:01:41.363384+00:00",
     "candidate_links": 10
   },
   "https://www.livre-rare-book.com/t/main/101129974-trappists/books/AUTHOR_AZ/75": {
-    "status": "request_error",
-    "at": "2026-12-18T20:31:48.478885+00:00"
-  },
-  "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/0": {
     "status": "http_200",
-    "at": "2026-12-18T20:31:51.204058+00:00",
+    "at": "2026-12-19T10:01:44.678540+00:00",
     "candidate_links": 17
   },
-  "https://www.livre-rare-book.com/t/main/101127386-benedictine/books/AUTHOR_AZ/25": {
+  "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/75": {
     "status": "http_200",
-    "at": "2026-12-18T20:31:54.238325+00:00",
-    "candidate_links": 10
-  },
-  "https://www.livre-rare-book.com/t/main/101129820-catholicism/books/RELEVANCE/50": {
-    "status": "http_200",
-    "at": "2026-12-18T20:31:57.144509+00:00",
-    "candidate_links": 6
-  },
-  "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/0": {
-    "status": "http_200",
-    "at": "2026-12-18T20:31:59.951703+00:00",
+    "at": "2026-12-19T10:01:47.512051+00:00",
     "candidate_links": 5
   },
-  "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/1400": {
+  "https://www.livre-rare-book.com/t/main/101129957-liturgy/books/AUTHOR_AZ/50": {
     "status": "http_200",
-    "at": "2026-12-18T20:32:02.740904+00:00",
-    "candidate_links": 11
+    "at": "2026-12-19T10:01:50.400442+00:00",
+    "candidate_links": 21
   },
-  "https://inlibris.com/item/bn17343/": {
-    "status": "http_301",
-    "at": "2026-12-18T20:32:05.370219+00:00"
+  "https://www.livre-rare-book.com/t/main/101101333-churchBook/books/AUTHOR_AZ/0": {
+    "status": "http_200",
+    "at": "2026-12-19T10:01:53.205496+00:00",
+    "candidate_links": 16
   },
-  "https://inlibris.com/item/bn68857/": {
+  "https://www.livre-rare-book.com/search/results?ageFilter=ALL&author=&century=EITHEENTH&currentFairFilter=false&description=&resultsPerPage=25&sorting=AUTHOR_AZ&title=&topic=101129957": {
+    "status": "robots_unavailable_or_disallowed",
+    "at": "2026-12-19T10:01:53.244389+00:00"
+  },
+  "https://www.livre-rare-book.com/search/results?ageFilter=ALL&author=&century=SEVENTEENTH&currentFairFilter=false&description=&resultsPerPage=25&sorting=AUTHOR_AZ&title=&topic=101127386": {
+    "status": "robots_unavailable_or_disallowed",
+    "at": "2026-12-19T10:01:53.244414+00:00"
+  },
+  "https://inlibris.com/item/bn53700/": {
+    "status": "http_404",
+    "at": "2026-12-19T10:01:55.944668+00:00"
+  },
+  "https://inlibris.com/item/bn22225/": {
     "status": "parsed",
-    "at": "2026-12-18T20:32:08.065176+00:00"
+    "at": "2026-12-19T10:01:58.109626+00:00"
   },
-  "https://antiquechapters.com/books/bacon-francis-historia-regni-henrici-septimi-angliae-regis-de-sapientia-veterum": {
+  "https://antiquechapters.com/books/n-n-binding-biblia-dat-is-de-gantsche-h-schrifture-en-psalmen-en-evangelische-ge": {
     "status": "parsed",
-    "at": "2026-12-18T20:32:10.390397+00:00"
+    "at": "2026-12-19T10:02:00.374313+00:00"
   },
-  "https://antiquechapters.com/books/gustave-dore-nicolaas-beets-bijbel-bevattende-al-de-canonieke-boeken-1870": {
+  "https://antiquechapters.com/books/n-n-rare-statenbible-print-bible-biblia-dat-is-de-gantsche-h-schrifture-vervatte": {
     "status": "parsed",
-    "at": "2026-12-18T20:32:12.689288+00:00"
+    "at": "2026-12-19T10:02:02.626661+00:00"
   },
-  "https://antiquechapters.com/books/illustrations-by-rudolph-stocklin-missale-romanum-1799": {
+  "https://antiquechapters.com/books/russell-francis-albert-rollo-psalms-of-the-west-presentation-copy-to-his-wife-18": {
     "status": "parsed",
-    "at": "2026-12-18T20:32:14.989844+00:00"
+    "at": "2026-12-19T10:02:04.881487+00:00"
   },
-  "https://www.forumrarebooks.com/item/condio_luigi__preghiere_miniature_di_vittorio_vulten_torino_carlo_de_martini.html?c=0953FE2C125A&sc=432EEB2B78CB": {
+  "https://www.forumrarebooks.com/item/augustine_of_hippo_saint_augustine__explanatio_psalmorum_incipit_annotatio_principaliu_m_sententiariu_m_.html?c=0953FE2C125A&sc=6C53EF57B109": {
     "status": "parsed",
-    "at": "2026-12-18T20:32:17.118973+00:00"
+    "at": "2026-12-19T10:02:06.993442+00:00"
   },
-  "https://www.forumrarebooks.com/item/braun_konrad_and_johannes_cochlaeus_editor__de_seditionibus_libri_sex_rationibus_et_exemplis_ex_omni_doctrinarum.html?c=0953FE2C125A&sc=G21IZ5T53226": {
+  "https://www.forumrarebooks.com/item/gregory_saint_of_nazianzus_and_petrus_mosellanus_translator__de_theologia_libri_quinque_nuper_egrave_graeco_sermone_in.html?c=0953FE2C125A": {
     "status": "parse_unverified",
-    "at": "2026-12-18T20:32:19.268859+00:00"
+    "at": "2026-12-19T10:02:09.113266+00:00"
   },
-  "https://www.forumrarebooks.com/item/caesarea_basil_of_saint_basil_attributed_and_desiderius_erasmus_translator__opus_argutum_ac_pium_de_spiritu_sancto_ad_amphilochium_paris_.html?c=KCRG291IIT91&sc=KCRG36P9OEHF": {
+  "https://www.forumrarebooks.com/item/_bible_new_testament_syriac_gutbier_aegidius__novum_testamentum_syriac_egrave_hamburg_aegidius_gutbier_.html?c=0953FE2C125A&sc=6C53EF57B109": {
     "status": "parse_unverified",
-    "at": "2026-12-18T20:32:21.415417+00:00"
+    "at": "2026-12-19T10:02:11.241323+00:00"
   },
-  "https://www.forumrarebooks.com/item/dionysius_carthusiensis_denys_van_rijkel__vita_sacerdotum_colophon_antwerp_willem_vorsterman_may_1532_.html?c=KCRG291IIT91&sc=KCRG36P9OEHF": {
+  "https://www.forumrarebooks.com/item/_cessolis_jacobus_de_and_franco_translator___drop_title_a1v_boeck_dat_men_hiet_dat_scaecspel_incipit.html?c=KCRG291IIT91&sc=KCRG29QJ1311": {
     "status": "parse_unverified",
-    "at": "2026-12-18T20:32:23.573187+00:00"
+    "at": "2026-12-19T10:02:13.374613+00:00"
   },
-  "https://www.livre-rare-book.com/book/21332054/LCI-6669": {
+  "https://www.livre-rare-book.com/book/11993095/64774": {
     "status": "parsed",
-    "at": "2026-12-18T20:32:26.105260+00:00"
+    "at": "2026-12-19T10:02:15.859614+00:00"
   },
-  "https://www.livre-rare-book.com/book/19759748/CZC-11874": {
+  "https://www.livre-rare-book.com/book/29950017/16219": {
     "status": "parsed",
-    "at": "2026-12-18T20:32:28.665080+00:00"
+    "at": "2026-12-19T10:02:18.393900+00:00"
   },
-  "https://www.livre-rare-book.com/book/5472566/73275": {
-    "status": "parsed",
-    "at": "2026-12-18T20:32:31.222073+00:00"
+  "https://www.livre-rare-book.com/book/31522965/120535": {
+    "status": "http_404",
+    "at": "2026-12-19T10:02:20.855304+00:00"
   },
-  "https://www.livre-rare-book.com/book/19759748/CZC-10803": {
-    "status": "parsed",
-    "at": "2026-12-18T20:32:33.792704+00:00"
-  },
-  "https://www.livre-rare-book.com/book/5472566/66046": {
-    "status": "parsed",
-    "at": "2026-12-18T20:32:36.300451+00:00"
-  },
-  "https://www.livre-rare-book.com/book/5472273/127366aaf": {
-    "status": "parsed",
-    "at": "2026-12-18T20:32:38.795910+00:00"
-  },
-  "https://www.livre-rare-book.com/book/18940042/REL315M": {
-    "status": "parsed",
-    "at": "2026-12-18T20:32:41.556630+00:00"
-  },
-  "https://www.livre-rare-book.com/book/5472898/8320": {
-    "status": "parsed",
-    "at": "2026-12-18T20:32:44.115017+00:00"
-  },
-  "https://www.livre-rare-book.com/book/5472837/058116": {
-    "status": "parsed",
-    "at": "2026-12-18T20:32:46.647878+00:00"
-  },
-  "https://www.livre-rare-book.com/book/5472275/27660": {
-    "status": "parsed",
-    "at": "2026-12-18T20:32:49.183569+00:00"
-  },
-  "https://www.livre-rare-book.com/book/5472549/51833": {
-    "status": "parsed",
-    "at": "2026-12-18T20:32:51.701483+00:00"
-  },
-  "https://www.livre-rare-book.com/book/5472549/50189": {
-    "status": "parsed",
-    "at": "2026-12-18T20:32:54.231617+00:00"
-  },
-  "https://www.livre-rare-book.com/book/5472275/15494": {
-    "status": "parsed",
-    "at": "2026-12-18T20:32:56.804769+00:00"
-  },
-  "https://www.livre-rare-book.com/book/5472275/22848": {
-    "status": "parsed",
-    "at": "2026-12-18T20:32:59.348802+00:00"
-  },
-  "https://www.livre-rare-book.com/book/5472345/99941848": {
-    "status": "parsed",
-    "at": "2026-12-18T20:33:01.897855+00:00"
-  },
-  "https://www.livre-rare-book.com/book/29917375/WOC-2644": {
+  "https://www.livre-rare-book.com/book/30016679/025763": {
     "status": "request_error",
-    "at": "2026-12-18T20:33:23.937847+00:00"
+    "at": "2026-12-19T10:02:22.856977+00:00"
   },
-  "https://www.livre-rare-book.com/book/5472562/60335": {
+  "https://www.livre-rare-book.com/book/30345129/H59598": {
+    "status": "parsed",
+    "at": "2026-12-19T10:02:25.397180+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R101514": {
+    "status": "parsed",
+    "at": "2026-12-19T10:02:27.924532+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R102451": {
+    "status": "parsed",
+    "at": "2026-12-19T10:02:30.412872+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R108748": {
+    "status": "parsed",
+    "at": "2026-12-19T10:02:32.971942+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R118824": {
+    "status": "parsed",
+    "at": "2026-12-19T10:02:35.496973+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R63475": {
+    "status": "parsed",
+    "at": "2026-12-19T10:02:38.100629+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R74474": {
+    "status": "parsed",
+    "at": "2026-12-19T10:02:40.626251+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R79946": {
+    "status": "parsed",
+    "at": "2026-12-19T10:02:43.143618+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30345129/R92033": {
+    "status": "parsed",
+    "at": "2026-12-19T10:02:45.670667+00:00"
+  },
+  "https://www.livre-rare-book.com/book/30607419/057552": {
+    "status": "parsed",
+    "at": "2026-12-19T10:02:48.205766+00:00"
+  },
+  "https://www.livre-rare-book.com/book/31424634/4306": {
+    "status": "parsed",
+    "at": "2026-12-19T10:02:50.864552+00:00"
+  },
+  "https://www.livre-rare-book.com/book/5472273/101952aaf": {
+    "status": "parsed",
+    "at": "2026-12-19T10:02:53.396578+00:00"
+  },
+  "https://www.livre-rare-book.com/book/5472273/138386aaf": {
     "status": "request_error",
-    "at": "2026-12-18T20:33:45.958288+00:00"
+    "at": "2026-12-19T10:03:15.422516+00:00"
   },
-  "https://www.livre-rare-book.com/book/5472345/183796": {
+  "https://www.livre-rare-book.com/book/5472273/50803aaf": {
     "status": "request_error",
-    "at": "2026-12-18T20:34:07.969740+00:00"
+    "at": "2026-12-19T10:03:37.444448+00:00"
   },
-  "https://www.livre-rare-book.com/book/5472562/144610": {
-    "status": "host_error_cooldown",
-    "at": "2026-12-18T20:34:07.969780+00:00"
+  "https://www.livre-rare-book.com/book/5472273/54775aaf": {
+    "status": "request_error",
+    "at": "2026-12-19T10:03:59.466481+00:00"
   },
-  "https://www.livre-rare-book.com/book/5472668/LFA-126745061": {
+  "https://www.livre-rare-book.com/book/5472284/26773": {
     "status": "host_error_cooldown",
-    "at": "2026-12-18T20:34:07.969795+00:00"
+    "at": "2026-12-19T10:03:59.466526+00:00"
   },
-  "https://www.livre-rare-book.com/book/5472668/LFA-126748442": {
+  "https://www.livre-rare-book.com/book/5472284/26888": {
     "status": "host_error_cooldown",
-    "at": "2026-12-18T20:34:07.969807+00:00"
+    "at": "2026-12-19T10:03:59.466537+00:00"
   },
-  "https://www.livre-rare-book.com/book/5472345/122989": {
+  "https://www.livre-rare-book.com/book/5472284/9164": {
     "status": "host_error_cooldown",
-    "at": "2026-12-18T20:34:07.969818+00:00"
+    "at": "2026-12-19T10:03:59.466545+00:00"
   },
-  "https://www.livre-rare-book.com/book/5472837/013297": {
+  "https://www.livre-rare-book.com/book/5472297/582687": {
     "status": "host_error_cooldown",
-    "at": "2026-12-18T20:34:07.969828+00:00"
+    "at": "2026-12-19T10:03:59.466553+00:00"
   },
-  "https://www.livre-rare-book.com/book/11993095/61471": {
+  "https://www.livre-rare-book.com/book/5472391/42295": {
     "status": "host_error_cooldown",
-    "at": "2026-12-18T20:34:07.969840+00:00"
+    "at": "2026-12-19T10:03:59.466561+00:00"
   }
 }

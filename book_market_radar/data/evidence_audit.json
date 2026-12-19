@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-18",
-  "observations": 251,
+  "as_of": "2026-12-19",
+  "observations": 252,
   "errors": [],
   "flag_counts": {
     "listing_heading_not_verified_author": 130,
-    "stock_reference_missing": 106,
-    "author_missing": 100,
-    "availability_unverified": 53,
-    "observation_age_review": 105,
-    "seller_missing": 216,
-    "publication_year_missing": 217,
+    "stock_reference_missing": 107,
+    "author_missing": 101,
+    "availability_unverified": 51,
+    "observation_age_review": 96,
+    "seller_missing": 217,
+    "publication_year_missing": 218,
     "candidate_year_unverified": 94,
     "cached_metadata_review": 6,
     "metadata_from_other_listing": 2,
@@ -858,8 +858,7 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -899,8 +898,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -909,8 +907,7 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -920,8 +917,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -951,8 +947,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -1197,8 +1192,7 @@
         "publication_year_missing",
         "candidate_year_unverified",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -1207,8 +1201,7 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -1217,8 +1210,7 @@
       "flags": [
         "publication_year_missing",
         "seller_missing",
-        "listing_heading_not_verified_author",
-        "observation_age_review"
+        "listing_heading_not_verified_author"
       ]
     },
     {
@@ -1458,9 +1450,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified",
-        "observation_age_review"
+        "author_missing"
       ]
     },
     {
@@ -2514,8 +2504,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified"
+        "author_missing"
       ]
     },
     {
@@ -2535,8 +2524,7 @@
         "publication_year_missing",
         "seller_missing",
         "stock_reference_missing",
-        "author_missing",
-        "availability_unverified"
+        "author_missing"
       ]
     },
     {
@@ -2547,6 +2535,17 @@
         "seller_missing",
         "stock_reference_missing",
         "author_missing"
+      ]
+    },
+    {
+      "url": "https://antiquechapters.com/books/the-scottish-novel-from-smollett-to-spark-by-francis-russell-hart1978",
+      "title": "The Scottish Novel: From Smollett to Spark by Francis Russell Hart1978",
+      "flags": [
+        "publication_year_missing",
+        "seller_missing",
+        "stock_reference_missing",
+        "author_missing",
+        "availability_unverified"
       ]
     }
   ],
